@@ -1,0 +1,27 @@
+{
+ "cislo": 11,
+ "shrnuti": "Lucerne engages the widow of Master Jacob and her son Leodegar as town crossbow-makers and gives them a coat. The attached tariff: annual pay, a white-and-blue coat with the badge, prices for fitting a prod, a new string, a new crossbow, windlasses and small repairs, and the terms on which the crossbow-maker goes into the field with the army.",
+ "odstavce": [
+  {
+   "preklad": "The woman crossbow-maker and her son; the crossbow-maker’s tariff, 1477"
+  },
+  {
+   "preklad": "a) Crossbow-maker. We have engaged as our crossbow-maker the wife of the late Master Jacob and Leodegar, her son, for the wage and on the terms we have written in our book. And at his request, and not as of right, we have now given him a yearly coat. Done on the Wednesday before the Assumption of Mary in the year [14]77."
+  },
+  {
+   "preklad": "b) This is the crossbow-maker’s wage as it has been set for them. [1] He shall be given 5 pounds every Ember days as quarterly pay. Also every year a coat, white and blue. And if he wants the coat, he shall wear the badge. But should he not wear the badge, he shall be given no coat."
+  },
+  {
+   "preklad": "[2] For fitting a bow (prod) into the stock he shall be given 35 shillings. For a new stock (sul) 18 groats. For a new crossbow 5 pounds. For a new string of target yarn 3 shillings. For rigging a windlass with target yarn 3 shillings. For keys, for binding the bow into the crossbow, for a nut, for a stirrup and similar things, the shooting master shall have power to settle accounts with the crossbow-maker as is customary in the land at the time and as the going rate is."
+  },
+  {
+   "preklad": "[3] When we go into the field, a crossbow-maker or his journeyman shall go with us. They shall receive their pay like any other soldier and in addition the wage for each piece of work, as stated above. His tools shall also be carried for him without loss to himself, at my lords’ expense, from home and back home again.\n[4] And since the crossbow-makers have hitherto been with the banner, the flag and the captains and had their meals with them, this shall no longer be so; rather they shall henceforth eat out of their own purse without cost or loss to my lords."
+  }
+ ],
+ "poznamky": [
+  "Edition: SSRQ LU I/3 (Stadt und Territorialstaat Luzern 1461–1489, ed. K. Wanner 2005), no. 152a–b, p. 176–178; StALU RP 5B fol. 312r (a, entry: Johannes Schilling) and RP 5A fol. 442v (b, entry: Melchior Russ the Elder)",
+  "The widow of Master Jacob became the crossbow-maker; in a note to the document on field rations of 21 Feb. 1476 the edition quotes an entry according to which “Master Jacob, the crossbow-maker” gave notice of his service before the council. It is a rare record of a woman at the head of a crossbow workshop. The tariff (b) was entered in the council minutes only in November 1477, but according to the editor belongs to the engagement of 13 Aug. 1477 (“as we have written in our book”).",
+  "Terms: bogen schifften = fit the (horn or steel) prod into the stock; sul = stock (Säule) [?]; senwe = string; schiben garn = target yarn (cord) [?]; winden fassen = rig the windlasses with cord; schlüssel = keys (trigger parts?); nuß = nut (the rotating release); stegriff = stirrup. White and blue are the Lucerne colours; zeichen = the town badge."
+ ],
+ "prelozil": "Transcribed from the SSRQ LU I/3 edition from the page images and translated by Claude (Anthropic), 2026-11-28; not yet proofread."
+}

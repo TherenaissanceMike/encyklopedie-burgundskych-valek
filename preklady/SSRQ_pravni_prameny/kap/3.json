@@ -1,0 +1,27 @@
+{
+ "cislo": 3,
+ "nadpis": "22. Prämien für Gefangennahme von Feinden. 1470 Januar 27.",
+ "rok": 1470,
+ "edice": "SSRQ BE I/11 (Das Stadtrecht von Bern XI: Wehrwesen, 1975), č. 22, s. 32; RM 5.207",
+ "shrnuti": "Bernská rada vypisuje odměny za přivedené nepřátele Bernu nebo Spříseženců: za knechta 20 zlatých, za pána či junkera 40; za zabitého, je-li doložen věrohodným znamením, polovinu.",
+ "odstavce": [
+  {
+   "text": "22. Prämien für Gefangennahme von Feinden. 1470 Januar 27.",
+   "preklad": "Odměny za zajetí nepřátel, 27. ledna 1470"
+  },
+  {
+   "text": "[ed.: MgH haben einhellig geraten] - - - das, wer der ist, der mrgh, gemeiner Eidtgenossen oder iedes orts besunders vint ist, endheinen bringet, demselben wellen mgh geben: ist es ein knecht, 20 guldin, ist es aber ein herr oder iunckherr, 40 guldin;",
+   "preklad": "[ed.: Moji milostiví páni se jednomyslně usnesli,] – – – že kdo přivede někoho, kdo je nepřítelem mých milostivých pánů, všech Spříseženců nebo kteréhokoli místa (kantonu) zvlášť, tomu dají moji milostiví páni: je-li to knecht, 20 zlatých, je-li to však pán nebo junker, 40 zlatých;"
+  },
+  {
+   "text": "wirdt aber ein knecht erstochen, und bringt enkeinr ein redlich gewiß wortzeichen, demselben soll 10 guldin, und von dem hern 20 guldin werden.",
+   "preklad": "bude-li však knecht ubodán a někdo přinese poctivé a jisté znamení [na důkaz], tomu bude dáno 10 zlatých, a za pána 20 zlatých."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ BE I/11 (Das Stadtrecht von Bern XI: Wehrwesen, 1975), č. 22, s. 32; RM 5.207",
+  "Z protokolu bernské rady (Ratsmanual 5, s. 207). Usnesení spadá do doby napětí po mulhouské válce (1468) a sporech s rakouskou šlechtou v Sundgau.",
+  "wortzeichen = „znamení“ (důkaz o zabití nepřítele); edice blíže neurčuje, co se tím myslelo."
+ ],
+ "prelozil": "Přepis z edice SSRQ podle obrázků stran a překlad: Claude (Anthropic), 2026-11-28; bez lidské korektury."
+}

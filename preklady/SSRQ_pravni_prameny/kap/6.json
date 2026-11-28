@@ -1,0 +1,22 @@
+{
+ "cislo": 6,
+ "nadpis": "170. Schützenwesen als städtische Aufgabe. 1472 Februar 23.",
+ "rok": 1472,
+ "edice": "SSRQ BE I/11, č. 170, s. 319; RM 9.109",
+ "shrnuti": "Rada a měšťané se usnášejí, že střelbu (cvičení a soutěže střelců) převezme město do svých rukou.",
+ "odstavce": [
+  {
+   "text": "170. Schützenwesen als städtische Aufgabe. 1472 Februar 23.",
+   "preklad": "Střelba jako věc města, 23. února 1472"
+  },
+  {
+   "text": "[ed.: RuB haben] einhelliclich geraten, das die statt das schiessen zů iren handen nemen, und die schützen sich des nit annemen süllent; und sol man das dis jars fürnemen und verschriben.",
+   "preklad": "[ed.: Rada a měšťané se] jednomyslně usnesli, že město vezme střelbu do svých rukou a střelci se jí nemají ujímat [sami]; a má se to letos zavést a zapsat."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ BE I/11, č. 170, s. 319; RM 9.109",
+  "Z protokolu rady (Ratsmanual 9, s. 109). „Das schiessen“ jsou pravidelná cvičení a soutěže střelců z kuší a ručnic na městské střelnici."
+ ],
+ "prelozil": "Přepis z edice SSRQ podle obrázků stran a překlad: Claude (Anthropic), 2026-11-28; bez lidské korektury."
+}

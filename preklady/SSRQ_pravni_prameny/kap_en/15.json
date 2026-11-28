@@ -1,0 +1,24 @@
+{
+ "cislo": 15,
+ "shrnuti": "The mayor and council engage Heinrich Tröster of Nuremberg for six years as Bern’s master gunner: 50 guilders a year, a coat, house and yard, and in the field his keep and 4 groats a day.",
+ "odstavce": [
+  {
+   "preklad": "The master gunner, 27 February 1477"
+  },
+  {
+   "preklad": "[ed.: The mayor and council declare] that for the benefit, comfort and advantage of our city we have engaged Heinrich Tröster of Nuremberg as our master gunner (büchsenmeister) for the next six years – – – on these terms – – –:"
+  },
+  {
+   "preklad": "1. that as his annual wage we shall give him 50 guilders every year, divided over all the Ember days, and a coat, and in addition house and yard;\n2. and if he goes with us into the field, he shall receive his rations (lifrung) from us and in addition 4 groats of our coinage every day.\n3. And if he makes anything for us, be it guns, powder or other things, he shall be treated in this in the same way as formerly Hans Tillyer, our burgher and sometime our master gunner, and shall make and keep it faithfully."
+  },
+  {
+   "preklad": "4. And in these words we also promise to maintain and keep him for this number of years, since he too has sworn to us to serve out this term honourably, to keep faith and truth, further our benefit and avert harm, all deceit and gainsaying avoided, by virtue of this letter, which in witness thereof we have given to the said Heinrich Tröster – – –."
+  }
+ ],
+ "poznamky": [
+  "Edition: SSRQ BE I/11, no. 2, p. 3; Oberes Spruchbuch G 562",
+  "büchsenmeister = master gunner, i.e. an expert in casting and serving guns and making powder. Nuremberg gunners were sought after throughout the Empire in the 15th century.",
+  "blaphart = groat (a small silver coin); lifrung = rations, keep. Hans Tillyer is probably the same as the master of ordnance Hans Tilger of 1470."
+ ],
+ "prelozil": "Transcribed from the SSRQ edition from the page images and translated by Claude (Anthropic), 2026-11-28; not yet proofread."
+}

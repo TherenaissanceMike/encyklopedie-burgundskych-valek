@@ -1,0 +1,23 @@
+{
+ "cislo": 13,
+ "nadpis": "157. Massnahmen gegen den unbewilligten Reislauf. 1477 November 5–10",
+ "rok": 1477,
+ "edice": "SSRQ LU I/3 (Stadt und Territorialstaat Luzern 1461–1489, ed. K. Wanner 2005), č. 157, s. 182; StALU RP 5A fol. 441v, zápis: Melchior Russ st.",
+ "shrnuti": "Za těmi, kdo nyní běží do cizí války, se má poslat a pod přísahou, ctí, hrdlem a statkem je povolat domů; po návratu je dát do věže, dokud o nich nerozhodne rada, a mají uhradit náklady.",
+ "odstavce": [
+  {
+   "text": "157. Massnahmen gegen den unbewilligten Reislauf. 1477 November 5–10",
+   "preklad": "Opatření proti nepovolené žoldnéřské službě, listopad 1477"
+  },
+  {
+   "text": "Denen, so jetz aber jn frömd krieg louffen, denen sol man nach schicken und by eiden, eren, lib und gůtt erheim bietten. Und wann sy erheim komen, sol mann sy alle jn thurnn legen und da ligen laussen bis uff miner herrenn råtten und hunderten gnăd und bekantniß. – Und dz sy ouch den costen geben und ab tragen, so min herren dar von entpfachen.",
+   "preklad": "Za těmi, kdo nyní opět běží do cizích válek, se má poslat a pod přísahami, ctí, hrdlem a statkem je povolat domů. A až přijdou domů, mají se všichni dát do věže a nechat tam ležet až do milosti a rozhodnutí mých pánů, rady a Stovky. – A aby také dali a uhradili náklady, které z toho moji páni mají."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ LU I/3 (Stadt und Territorialstaat Luzern 1461–1489, ed. K. Wanner 2005), č. 157, s. 182; StALU RP 5A fol. 441v, zápis: Melchior Russ st.",
+  "Pozadí podle editora: válka mezi Francií a burgundskými zeměmi po smrti Karla Smělého u Nancy (5. 1. 1477) a po sňatku jeho dcery Marie s Maxmiliánem (21. 4. 1477). Sněm Spříseženců od května do září 1477 opakovaně zakazoval žoldnéřskou službu, aby zastavil příliv švýcarských žoldnéřů k válčícím stranám.",
+  "Edice uvádí i jednotlivé případy: Hans Satler ležel ve věži, protože proti zákazu odešel „do Burgund“; Hans Müller z Weggisu, syn ammanna Müllera, rovněž odešel „do Burgund do války“ a na přímluvu Unterwaldenských mu bylo odpuštěno."
+ ],
+ "prelozil": "Přepis z edice SSRQ LU I/3 podle obrázků stran a překlad: Claude (Anthropic), 2026-11-28; bez lidské korektury."
+}

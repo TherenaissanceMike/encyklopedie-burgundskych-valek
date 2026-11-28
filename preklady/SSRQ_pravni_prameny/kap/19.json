@@ -1,0 +1,35 @@
+{
+ "cislo": 19,
+ "nadpis": "190. Der reyß halb. Verbot des Reislaufens. 1479 Dezember 31. (vigilia circumcisionis).",
+ "rok": 1479,
+ "edice": "SSRQ BE I/11, č. 190, s. 355–356; Oberes Spruchbuch H 370",
+ "shrnuti": "Starosta a rada s velkou nelibostí vytýkají poddaným, že navzdory přísahám odešli bez dovolení na válečnou výpravu, a přikazují jim okamžitý návrat a vrácení přijatého žoldu; jinak budou prohlášeni za křivopřísežníky, zapsáni do knihy smrti a popraveni.",
+ "odstavce": [
+  {
+   "text": "190. Der reyß halb. Verbot des Reislaufens. 1479 Dezember 31. (vigilia circumcisionis).",
+   "preklad": "Kvůli výpravě: zákaz žoldnéřské služby, 31. prosince 1479"
+  },
+  {
+   "text": "[ed.: SchuR] embieten allen unsern, so disern brief såchen, låsen oder hören låsen, unser fürdrung zůvor. Uns langt aber in hochem mißvallen an, wie ir in reysen zů loufen understan und fürnemen, unangesechen der swåren hochen eyd, so ir gemeinlich und sunderlich haben geswor[e]n, in dehein reyß an unser besunder urloub zů ziechen, dz uns so hoch befrömbdt, so vast dz wider gott, alle erberkeit und glouben ist.",
+   "preklad": "[ed.: Starosta a rada] posílají všem našim, kdo tento list uvidí, budou číst nebo uslyší číst, nejprve svou přízeň. S velkou nelibostí se k nám však donáší, že se odvažujete a podnikáte běhat na válečné výpravy, bez ohledu na těžké a vysoké přísahy, které jste společně i jednotlivě složili, že bez našeho zvláštního dovolení na žádnou výpravu nepotáhnete; to nás velmi zaráží, neboť je to zcela proti Bohu, vší počestnosti a víře."
+  },
+  {
+   "text": "Und nach dem uns nu geburt, den ewigen gott für ougen zů haben, unser ere zů retten, gehorsame zů behalten und so swåren tråffenlichen mißhandel deheinswegs zů liden, dann es ouch dient zů bekråncken unser briefen und sigeln, so gebieten wir üch allen und jeklichen in sunders bi üwern gesworen eyden, so hoch und tråffenlich wi[r] jemer konnen und mogen, das ir an allen verzug wider heimkeren, und wz solds ir haben emphangen bi einem pfenning wider keren und darin dehein fürwort haben.",
+   "preklad": "A protože nám přísluší mít věčného Boha před očima, zachránit svou čest, udržet poslušnost a takový těžký a závažný přečin nijak nestrpět, neboť slouží i k oslabení našich listin a pečetí, přikazujeme vám všem i každému zvlášť při vašich složených přísahách, co nejvýše a nejdůrazněji jen můžeme, abyste se bez jakéhokoli odkladu vrátili domů a žold, který jste přijali, do posledního feniku vrátili a neměli k tomu žádné výmluvy."
+  },
+  {
+   "text": "Dann wo ir dz nit tůnd, so söllend ir üch gewüß halten, dz wir üch als gelob meineyd lüt, die weder an gricht, noch recht nie mer sitzen, noch ützit gelichs handlen söllen noch mogen, angends wellen offenlich lassen lutren, in das todtbůch schriben und ab üwerm lib und gůt als verzalten, erlosen lüten gestrags wellen richten und das fürwerthin niemer mer ungestråft vertragen, wievol wir bißher die strafen gnådlichen uffgehalten haben.",
+   "preklad": "Neboť neučiníte-li to, buďte si jisti, že vás jako lidi, kteří zrušili slib a křivě přísahali a kteří už nikdy nesmějí ani nemohou zasedat na soudu ani v právu ani nic podobného vykonávat, hned veřejně dáme vyhlásit, zapsat do knihy smrti a nad vaším hrdlem a statkem jako nad lidmi propadlými a bezectnými bez odkladu soudit, a že to napříště už nikdy nestrpíme bez trestu, ačkoli jsme až dosud tresty milostivě odkládali."
+  },
+  {
+   "text": "Wir haben ouch diserm unserm knecht gewalt geben, üch anzůvallen, in vancknüß zů werfen und mit recht zů verhefften, bis uff unser bottschaft zůkunft, die wir dann hin nach schicken, und mit recht bis in den todt vertigen wellen. Darnach wüssen üch zů richten.",
+   "preklad": "Dali jsme také tomuto našemu služebníkovi moc vás zadržet, uvrhnout do vězení a soudně uvěznit až do příchodu našeho poselstva, které pak pošleme za ním a které vás chce právem dovést až na smrt. Podle toho se zařiďte."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ BE I/11, č. 190, s. 355–356; Oberes Spruchbuch H 370",
+  "Vigilia circumcisionis = předvečer Obřezání Páně (1. 1.), tedy 31. 12. 1479. Jde patrně o odchod Bernských na válečnou výpravu za cizím žoldem na přelomu 1479/1480 (francouzské naverbování po burgundských válkách); edice to blíže neurčuje.",
+  "todbůch = kniha smrti, seznam odsouzených k smrti; knecht zde = městský služebník (posel s pravomocí zatknout). Podobné zákazy se opakovaly v letech 1484 a 1488."
+ ],
+ "prelozil": "Přepis z edice SSRQ podle obrázků stran a překlad: Claude (Anthropic), 2026-11-28; bez lidské korektury."
+}

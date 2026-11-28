@@ -1,0 +1,30 @@
+{
+ "cislo": 2,
+ "nadpis": "37. Soldzahlungen an die Hinterbliebenen von Gefallenen. 1468 Oktober 24",
+ "rok": 1468,
+ "edice": "SSRQ LU I/3 (Stadt und Territorialstaat Luzern 1461–1489, ed. K. Wanner 2005), č. 37, s. 48; StALU RP 5A fol. 142r, zápis: Johannes Schilling",
+ "shrnuti": "Rada rozhoduje, že pozůstalým po těch, kdo padli před Waldshutem, se má vyplatit plný žold za celou dobu, kdy korouhev byla v poli, stejně jako živým.",
+ "odstavce": [
+  {
+   "text": "37. Soldzahlungen an die Hinterbliebenen von Gefallenen. 1468 Oktober 24",
+   "preklad": "Žold pro pozůstalé po padlých, 24. října 1468"
+  },
+  {
+   "text": "An mendag vor Symonis et Jude anno etc. lxviijo. Warend presentes rete und hundert.",
+   "preklad": "V pondělí před svatými Šimonem a Judou léta [14]68. Přítomni byli radní a Stovka."
+  },
+  {
+   "text": "Uff disen tag hant sich unser herrn rete und hundert bekent, als denn ettlich biderblüt sich vor jnen erclagten, dz jnen die jren vor Waltzhůt und jn dem selben krieg umbkomenn werend, und begerten, dz man jnen jren vollen sold gebe, alle die wile die paner jm veld werr gelegen, die wile si doch umb der statt und unser herrn willen lib und gůt verlorn hetten, etc.,",
+   "preklad": "Tohoto dne se naši páni, rada a Stovka, usnesli, když si před nimi někteří poctiví lidé stěžovali, že jejich blízcí zahynuli před Waldshutem a v téže válce, a žádali, aby se jim dal jejich plný žold za celou dobu, co korouhev ležela v poli, protože přece kvůli městu a našim pánům ztratili život i statek, atd.,"
+  },
+  {
+   "text": "also ist bekent, dz man nüzemal got den almechtigen ansechen sol und den selben, die also jn myner herrn nöten umbkomenn sind, jren vollen sold glich als den lebenden nüzemal sol geben die zit us, die denn die paner jm veld gewesen ist.",
+   "preklad": "rozhodlo se tedy, že se má tentokrát hledět na Boha všemohoucího a těm, kdo tak zahynuli v nouzi mých pánů, se má tentokrát dát jejich plný žold stejně jako živým za celou dobu, co korouhev byla v poli."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ LU I/3 (Stadt und Territorialstaat Luzern 1461–1489, ed. K. Wanner 2005), č. 37, s. 48; StALU RP 5A fol. 142r, zápis: Johannes Schilling",
+  "Waltzhůt = Waldshut na Rýně, obléhané Spříseženci v červenci a srpnu 1468 (tzv. válka o Waldshut či Schaffhausen). Edice odkazuje na č. 138 (1476), kde je péče o pozůstalé upravena trvale."
+ ],
+ "prelozil": "Přepis z edice SSRQ LU I/3 podle obrázků stran a překlad: Claude (Anthropic), 2026-11-28; bez lidské korektury."
+}

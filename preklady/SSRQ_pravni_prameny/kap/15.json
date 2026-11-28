@@ -1,0 +1,31 @@
+{
+ "cislo": 15,
+ "nadpis": "2. Büchsenmeister. 1477 Februar 27. (donnstag nach invocavit)",
+ "rok": 1477,
+ "edice": "SSRQ BE I/11, č. 2, s. 3; Oberes Spruchbuch G 562",
+ "shrnuti": "Starosta a rada přijímají Heinricha Tröstera z Norimberka na šest let za bernského puškaře (mistra dělostřelby): 50 zlatých ročně, suknici, dům a dvůr, v poli strava a 4 groše denně.",
+ "odstavce": [
+  {
+   "text": "2. Büchsenmeister. 1477 Februar 27. (donnstag nach invocavit)",
+   "preklad": "Puškař, 27. února 1477"
+  },
+  {
+   "text": "[ed.: SchuR bekennen,] das wir zů nutz, trost und frommen unser statt Heinrich Tröster von Nüremberg zů unserm büchsenmeister dis nächstvolgenden sechs jär haben emphangen - - - in sölichen gedingen - - -:",
+   "preklad": "[ed.: Starosta a rada vyznávají,] že jsme k užitku, útěše a prospěchu našeho města přijali Heinricha Tröstera z Norimberka za našeho puškaře (büchsenmeister) na šest nejbližších následujících let – – – za těchto podmínek – – –:"
+  },
+  {
+   "text": "1. das wir im für sin järsold järlichen 50 guldin zů allen fronvasten zů teilen söllen geben und einen rock, und däbi hus und hof;\n2. und ob er mit uns zů våld zug, sol im von uns sin lifrung gelangen und därzů jeklichs tags 4 blaphart unser müntz.\n3. Und ob er uns etwas werckte, es syen büchsen, bulfer oder anders, därin sol er glicherwiß als vormalen Hanns Tillyer unser burger, etwan unser büchsenmeister, gehalten werden, und das getruwlichen machen und versorgen.",
+   "preklad": "1. že mu jako roční plat máme dávat každý rok 50 zlatých, rozdělených na všechny suché dny, a suknici, a k tomu dům a dvůr;\n2. a potáhne-li s námi do pole, má od nás dostávat svou stravu (lifrung) a k tomu každý den 4 groše naší mince.\n3. A bude-li nám něco dělat, ať děla, prach nebo jiné, má s ním být zacházeno stejně jako dříve s Hansem Tillyerem, naším měšťanem a někdejším naším puškařem, a má to věrně dělat a opatrovat."
+  },
+  {
+   "text": "4. Und in sölichen worten geloben wir in ouch sölich järzål däbi zů handthaben und beliben zů lassen, dann er uns ouch gesworen håt, söliche zil us erberlichen zů dienen, truw und warheit zů leisten, nutz zů fürdern und schaden zů wenden, alle gevård und widerred vermitten, in kraft dis briefs, den wir des zů urkünd dem vorberürten Heinrichen Tröster haben geben - - -.",
+   "preklad": "4. A v těchto slovech mu také slibujeme, že jej při tomto počtu let udržíme a ponecháme, neboť i on nám přísahal, že nám tu dobu čestně odslouží, bude zachovávat věrnost a pravdu, podporovat prospěch a odvracet škodu, s vyloučením vší lsti a odporu, mocí tohoto listu, který jsme na svědectví toho dali řečenému Heinrichu Trösterovi – – –."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ BE I/11, č. 2, s. 3; Oberes Spruchbuch G 562",
+  "büchsenmeister = puškař, mistr dělostřelby (glosář), tj. odborník na lití a obsluhu děl a výrobu prachu. Norimberští puškaři byli v 15. století vyhledávaní v celé říši.",
+  "blaphart = groš (glosář: plaphart); lifrung = proviant, stravné. Hans Tillyer je patrně tentýž jako zbrojmistr Hans Tilger z roku 1470."
+ ],
+ "prelozil": "Přepis z edice SSRQ podle obrázků stran a překlad: Claude (Anthropic), 2026-11-28; bez lidské korektury."
+}

@@ -1,0 +1,30 @@
+{
+ "cislo": 2,
+ "nadpis": "174. Der vennern eid. s.d.",
+ "rok": null,
+ "edice": "SSRQ BE I/1–2, č. 174, s. 552; Stadtbuch Bl. 227a",
+ "shrnuti": "Přísaha bernských praporečníků: střežit korouhev a znamení ve dne i v noci a neopustit je až do smrti, každou noc obsadit stráže, nic důležitého nepodnikat bez hejtmanů.",
+ "odstavce": [
+  {
+   "text": "174. Der vennern eid. s.d.",
+   "preklad": "Přísaha praporečníků (bez data)"
+  },
+  {
+   "text": "Item so swerent die venner ouch zů dem vordrigen eid, der statt Bernn trüw vnd warheit zů leisten, iren schaden zů wennden vnd nutz vnd frommen zů fürdren vnd ouch das volck nach gelegenheit vnd gestalt der ding zů vnnderwisen,",
+   "preklad": "Praporečníci přísahají rovněž k předchozí přísaze, že budou městu Bernu zachovávat věrnost a pravdu, odvracet jeho škodu, podporovat jeho prospěch a užitek a také lid podle okolností a stavu věcí poučovat;"
+  },
+  {
+   "text": "vnd sunders ouch der paner vnd des zeichens getrüwlich zů warten vnd zůuersechen, vnd tag vnd nacht das inmassen zů versorgen, damit es nit werde vervntrüwet noch verwarloset vnd sich ouch dauon, ob das zů nöten keme, nit scheiden noch trenngen lassen, sunder dabi bliben bis in den tod;",
+   "preklad": "a zvláště věrně opatrovat a střežit korouhev a znamení a ve dne i v noci se o ně starat tak, aby nebyly zrazeny ani zanedbány; a kdyby došlo na nejhorší, nedají se od nich oddělit ani odtrhnout, nýbrž u nich zůstanou až do smrti;"
+  },
+  {
+   "text": "darzů sullent ouch si all nacht die wachten nach aller notdurft besetzen vnd versorgen, als das von altem her komen ist, vnd ouch nit durch sich selber, daran etwas gelegen ist, handlen noch fürnemen dann mit der houptluten wissen vnd willen vnd in dem vnd anderm handlen vnd tůn, das der statt von Bernn vnd ouch ir nutz, ere vnd frommen ist, an alle geuerd.",
+   "preklad": "kromě toho mají každou noc obsadit a zajistit stráže podle vší potřeby, jak je odedávna zvykem; a v ničem, na čem záleží, nemají jednat ani nic podnikat sami od sebe, nýbrž jen s vědomím a vůlí hejtmanů; a v tom i v ostatním jednat a činit, co je k užitku, cti a prospěchu města Bernu i jich samých, bez jakékoli lsti."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ BE I/1–2, č. 174, s. 552; Stadtbuch Bl. 227a",
+  "Stejně jako přísaha hejtmanů navazuje na válečný řád z roku 1410 a je zapsána v bernské Městské knize bez data. Paner = hlavní korouhev města; zeichen = znamení, menší praporec."
+ ],
+ "prelozil": "Přepis z edice SSRQ podle obrázků stran a překlad: Claude (Anthropic), 2026-11-28; bez lidské korektury."
+}

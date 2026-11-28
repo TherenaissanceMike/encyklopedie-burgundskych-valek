@@ -1,0 +1,31 @@
+{
+ "cislo": 1,
+ "nadpis": "36. Spielverbot, Massnahmen gegen den Arbeitskräftemangel auf dem Lande und die Getreideverteuerung während des Krieges. 1468 Juli 6",
+ "rok": 1468,
+ "edice": "SSRQ LU I/3 (Stadt und Territorialstaat Luzern 1461–1489, ed. K. Wanner 2005), č. 36, s. 47; StALU „Ratsprotokollfragment I“ v COD 1240 fol. 31r, zápis: Johannes Schilling",
+ "shrnuti": "Zatímco jsou muži na tažení do Sundgau, rada zakazuje hry, nařizuje, aby ti, kdo mohou pracovat, pomáhali za mírnou mzdu rodinám mužů v poli, a stanoví nejvyšší cenu obilí.",
+ "odstavce": [
+  {
+   "text": "36. Spielverbot, Massnahmen gegen den Arbeitskräftemangel auf dem Lande und die Getreideverteuerung während des Krieges. 1468 Juli 6",
+   "preklad": "Zákaz her, opatření proti nedostatku pracovních sil na venkově a proti drahotě obilí za války, 6. července 1468"
+  },
+  {
+   "text": "[1] Uff mittwochen nach sant Ůlrichs tag anno etc. lxviijo hant myn herrn rete und hundert einhelligclich geraten, dz nieman weder jn der statt noch uswendig, wz zů jnen gehört, fürer me spilen sol.",
+   "preklad": "[1] Ve středu po svatém Oldřichu léta [14]68 se moji páni, rada a Stovka, jednomyslně usnesli, že nikdo, ani ve městě, ani venku, kdo k nim patří, už nemá hrát."
+  },
+  {
+   "text": "[2] Jtem sol man den botten, die jn die empter riten, enpfelhen: zem ersten spil zeverbieten; darnach mit allen denen zereden, die da arbeiten mögend, dz si biderben lüten, die denn nüzemal jm veld sind, werckent umb ein bescheidnen lon, nemlich iij pla.; ouch zereden mit mengclichem jn den emptern, dz si am korn kein uffslag machen.",
+   "preklad": "[2] Poslům, kteří pojedou do úřadů (venkovských okrsků), se má uložit: za prvé zakázat hry; potom promluvit se všemi, kdo mohou pracovat, aby pracovali poctivým lidem, kteří jsou nyní v poli, za mírnou mzdu, totiž 3 groše; také promluvit s každým v úřadech, aby nezvyšovali cenu obilí."
+  },
+  {
+   "text": "[3] Jtem sol man mit den hodlern reden, dz si by der pen, v lb., dz korn nit dürer denn ze viij pla. geben.",
+   "preklad": "[3] Také se má promluvit s překupníky (hodler), aby pod pokutou 5 liber neprodávali obilí dráž než za 8 grošů."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ LU I/3 (Stadt und Territorialstaat Luzern 1461–1489, ed. K. Wanner 2005), č. 36, s. 47; StALU „Ratsprotokollfragment I“ v COD 1240 fol. 31r, zápis: Johannes Schilling",
+  "Muži byli „v poli“ na tzv. tažení do Sundgau a ve válce o Waldshut (Schaffhausen) v červnu až srpnu 1468 – válce Spříseženců s rakouskou šlechtou, která předcházela burgundským válkám. Zápis učinil Johannes Schilling, luzernský městský písař a otec kronikáře Diebolda Schillinga mladšího (Luzerner Schilling).",
+  "rete und hundert = Malá rada a Velká rada (Stovka); pla. = groš (plaphart); hodler = překupník, kupec s potravinami."
+ ],
+ "prelozil": "Přepis z edice SSRQ LU I/3 podle obrázků stran a překlad: Claude (Anthropic), 2026-11-28; bez lidské korektury."
+}

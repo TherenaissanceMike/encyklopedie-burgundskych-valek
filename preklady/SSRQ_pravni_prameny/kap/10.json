@@ -1,0 +1,23 @@
+{
+ "cislo": 10,
+ "nadpis": "135. Salpetergraben und Pulvermachen. a) 1475 Mai 10.",
+ "rok": 1475,
+ "edice": "SSRQ BE I/11, č. 135a, s. 253; RM 17.89",
+ "shrnuti": "Starosta a rada přikazují obcím Unterseen a Interlaken, aby daly Hansi Wissovi dva nebo tři buky, aby mohl pro město vyrábět salnytr.",
+ "odstavce": [
+  {
+   "text": "135. Salpetergraben und Pulvermachen. a) 1475 Mai 10.",
+   "preklad": "Kopání salnytru a výroba prachu, 10. května 1475"
+  },
+  {
+   "text": "[ed.: SchuR befehlen denen] von Undersewen [und der] gemeind von Inderlappen, Hannsen Wiß zwo oder dryg bůchen zů geben, das er minen herren könn salpeter machen.",
+   "preklad": "[ed.: Starosta a rada přikazují obyvatelům] Unterseen [a] obci Interlaken, aby daly Hansi Wissovi dva nebo tři buky, aby mohl mým pánům vyrábět salnytr."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ BE I/11, č. 135a, s. 253; RM 17.89",
+  "Z protokolu rady (Ratsmanual 17, s. 89). Bukové dřevo sloužilo nejspíš k pálení na popel a potaš, kterou se surový salnytr čistil a převáděl na draselný salnytr pro střelný prach.",
+  "Edice uvádí pod stejným číslem i pozdější doklady: 26. 9. 1481 dostal jeden zájemce otevřeným listem povolení hledat a vyrábět salnytr v bernských zemích s podmínkou, že ho nikomu neprodá, jen městu (RM 34.2). Literatura: K. L. Schmalz, Bern-Pulver. Vom Pulvermachen und Salpetergraben im alten Bernbiet, Berner Zeitschrift für Geschichte und Heimatkunde 1956, s. 91 n."
+ ],
+ "prelozil": "Přepis z edice SSRQ podle obrázků stran a překlad: Claude (Anthropic), 2026-11-28; bez lidské korektury."
+}

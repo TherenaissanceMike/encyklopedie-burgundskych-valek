@@ -1,0 +1,31 @@
+{
+ "cislo": 8,
+ "nadpis": "200. Des houptmans eid, so gen Munpelgart erwellt ward; hat gesworen vff mentag sannt Frenen tag anno LXXIIIIo. 1474 [Sept. 5.?]",
+ "rok": 1474,
+ "edice": "SSRQ BE I/1–2, č. 200, s. 564; Stadtbuch Bl. 267a",
+ "shrnuti": "Hejtman bernského oddílu, který táhl k Montbéliardu, přísahá vést lid věrně, držet jej u praporce, nedovolit loupení, vykrádání kostelů ani ubližování kněžím, ženám a dětem, nehrát o peníze a neposlušné posílat domů.",
+ "odstavce": [
+  {
+   "text": "200. Des houptmans eid, so gen Munpelgart erwellt ward; hat gesworen vff mentag sannt Frenen tag anno LXXIIIIo. 1474 [Sept. 5.?]",
+   "preklad": "Přísaha hejtmana zvoleného pro výpravu k Montbéliardu, září 1474"
+  },
+  {
+   "text": "Item so swert der houptman, minen herren vnd der statt von Bernn von semlicher houptmanschafft wegen trüw vnd warheit zů leisten, ir schaden zů wenden vnd nutz ze fürdern vnd das volck trüwlichen zů füren vnd in keinen dingen zů verwisen, ouch bi dem vennli vnd zeichen zů bliben vnd sich das volck nit von einanndern sundern noch zertrennen lassen, weder vmb roubens noch keiner anderen sachen willen, da mitt inen schaden oder schand möcht beschechen, sunder bi einandren zů bliben,",
+   "preklad": "Hejtman přísahá, že bude mým pánům a městu Bernu z titulu tohoto hejtmanství zachovávat věrnost a pravdu, odvracet jejich škodu a podporovat jejich prospěch; že povede lid věrně a v ničem jej nesvede; že zůstane u praporce a znamení a nedopustí, aby se lid od sebe oddělil nebo rozptýlil, ať kvůli loupení, nebo z jiné příčiny, z níž by jim mohla vzejít škoda nebo hanba, nýbrž aby zůstali pohromadě;"
+  },
+  {
+   "text": "vnd ouch kein kilchen noch gotshus vnd das darzů gehört vff brechen noch berouben, ouch kein priester, frowen noch kind smächen noch schaden zůfügen lassen in keinen weg, vnd in dem allem handlen vnd tůn, das der stat von Bernn nutz, ere vnd fromen ist.",
+   "preklad": "a také nedopustí vylamovat ani vykrádat žádný kostel ani svatyni a co k nim patří, ani hanobit či jakkoli škodit kněžím, ženám a dětem; a ve všem tom bude jednat a činit, co je městu Bernu k užitku, cti a prospěchu."
+  },
+  {
+   "text": "Er sol ouch nieman erlouben zů spillen, das den pfenning gewünnen oder verlieren mag, vnd er sol das selber ouch nitt tůn, vmb das die andern ouch vngespilt belibent vnd dester gehorsamer funden werden, vnd wo er kein vngehorsam vnder im hat, den sol er harheim schicken, vmb das die andern gehorsam belibent, än geverd.",
+   "preklad": "Také nikomu nedovolí hrát hry, v nichž se dá vyhrát nebo prohrát peníz, a sám to také nebude činit, aby i ostatní nehráli a byli tím poslušnější; a koho bude mít pod sebou neposlušného, toho pošle domů, aby ostatní zůstali poslušní, bez lsti."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ BE I/1–2, č. 200, s. 564; Stadtbuch Bl. 267a",
+  "Datum v rukopisu je chybné: den sv. Verény (1. 9.) připadl roku 1474 na čtvrtek; edice proto navrhuje „pondělí po sv. Veréně“, tj. 5. září 1474 (srov. RM 15.60/61).",
+  "Munpelgart = Montbéliard (něm. Mömpelgard). Bernský oddíl táhl v září 1474 do oblasti Montbéliardu; následovalo vypovězení války Karlu Smělému (25. 10. 1474) a bitva u Héricourtu (13. 11. 1474)."
+ ],
+ "prelozil": "Přepis z edice SSRQ podle obrázků stran a překlad: Claude (Anthropic), 2026-11-28; bez lidské korektury."
+}

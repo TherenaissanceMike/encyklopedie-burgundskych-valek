@@ -1,0 +1,35 @@
+{
+ "cislo": 5,
+ "nadpis": "1. Zeugmeister. 1470 Mai 23. (mitwochen vor Urbani)",
+ "rok": 1470,
+ "edice": "SSRQ BE I/11, č. 1, s. 2–3; Oberes Spruchbuch F 227",
+ "shrnuti": "Starosta a rada jmenují měšťana mistra Hanse Tilgera zbrojmistrem Bernu na deset let: má spravovat výzbroj, děla a střelný prach, starat se o výzbroj na hradech a ve městech a za plat 20 zlatých ročně a suknici.",
+ "odstavce": [
+  {
+   "text": "1. Zeugmeister. 1470 Mai 23. (mitwochen vor Urbani)",
+   "preklad": "Zbrojmistr, 23. května 1470"
+  },
+  {
+   "text": "[ed.: SchuR urkunden,] das wir durch nutz und frommen - - - ünser statt zů unserm zügmeister bestelt haben den erbern meister Hans Tilger, unsern lieben burger, zechen jar aneinandern nach datum dis briefs komende,",
+   "preklad": "[ed.: Starosta a rada potvrzují,] že jsme pro užitek a prospěch – – – našeho města ustanovili naším zbrojmistrem (zügmeister) ctihodného mistra Hanse Tilgera, našeho milého měšťana, na deset let po sobě následujících ode dne data tohoto listu,"
+  },
+  {
+   "text": "1. also das er allen ünsern gezüg, büchsen und andern besorgen und in semlicher maß halten und haben sol, das der nit ze schanden, noch unnutz kom, nach sinem besten vermügen,\n2. und darzů ouch gewalt haben, erbern lüten in ünserm namen büchsen und büchsenbulver mitzeteilen, als sich nach gestalt der sach gebürt, und er getruw, unser nutz und ere ze sinde.\n3. Darzů sol ouch er pflichtig und verbunden sin, unsern züg in allen unsern slossen und stetten, wann das not ist, ze besorgen und darzů ze sechen;",
+   "preklad": "1. totiž že má opatrovat všechnu naši výzbroj, děla a ostatní a udržovat a mít ji v takovém stavu, aby nepřišla ke škodě ani nazmar, podle svých nejlepších sil;\n2. a k tomu má mít také moc vydávat jménem naším poctivým lidem děla a střelný prach, jak se podle povahy věci sluší, a být věrný našemu užitku a cti.\n3. Kromě toho má být povinen a zavázán starat se o naši výzbroj na všech našich hradech a ve městech, kdykoli je toho třeba, a dohlížet na ni;"
+  },
+  {
+   "text": "4. und wann er also zů ünserm züg ritt, den ze beschowen, sol man im täglichen sold, als andern unsern räten geben.\n5. Doch behalten wir im ouch mercklich vor, das er im veld nit verbunden sol sin, ze schiessen, weder vor stetten noch slossen, er tüge es dann gern und mit fryem willen.\n6. Als dicke er ouch in ünserm namen ützit werckte, es sie mit büchsengiessen, salpeter, bulver oder ander sachen ze machen, ze lütren oder ze arbeiten, sol man im davon sinen täglichen alten lon geben; und ob ouch er oder sin gesellen suß ander werck täten, sol man inen ouch iren taglon geben, und das alwegen ünser statt seckelmeister usrichten.",
+   "preklad": "4. A když tak pojede k naší výzbroji, aby ji prohlédl, má mu být dáván denní plat jako našim ostatním radním.\n5. Výslovně si však vyhrazujeme, že v poli nemá být povinen střílet, ani před městy, ani před hrady, leda by to činil rád a ze svobodné vůle.\n6. Kdykoli pak jménem naším něco dělá, ať je to lití děl, výroba, čištění či zpracování salnytru, prachu nebo jiných věcí, má mu za to být dávána jeho obvyklá denní mzda; a budou-li on nebo jeho tovaryši dělat jinou práci, má jim být také dána jejich denní mzda, a to vždy vyplatí pokladník našeho města."
+  },
+  {
+   "text": "7. Und darumb süllent und wellend wir dem - - - meister Hannsen für semlichen sinen sold alle jär jerlichen die zechen jar us zwentzig güldin zů den vier fronvasten und einen rock geben, und sol sin jär zů pfingsten nechst komen anfachen, än alle geverde und argenlist incraft dis briefs - - -.",
+   "preklad": "7. A proto máme a chceme – – – mistru Hansovi dávat za tuto jeho službu každý rok po celých deset let dvacet zlatých, [vyplácených] o čtyřech suchých dnech, a suknici; a jeho rok má začít o nejbližších letnicích, bez jakékoli lsti a zlého úmyslu, mocí tohoto listu – – –."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ BE I/11, č. 1, s. 2–3; Oberes Spruchbuch F 227",
+  "zügmeister = zbrojmistr, správce městské výzbroje a dělostřelectva (züg = výzbroj, dělostřelectvo). Následníkem Hanse Tilgera (Tillyera) byl od 1477 puškař Heinrich Tröster z Norimberka (viz dokument z 27. 2. 1477).",
+  "fronvasten = suché dny, čtyři čtvrtletní postní období, která sloužila jako výplatní termíny; rock = suknice, služební oděv v městských barvách."
+ ],
+ "prelozil": "Přepis z edice SSRQ podle obrázků stran a překlad: Claude (Anthropic), 2026-11-28; bez lidské korektury."
+}

@@ -1,0 +1,31 @@
+{
+ "cislo": 4,
+ "nadpis": "1.40 Eid des Hauptmanns und der Soldaten. 1478",
+ "rok": 1478,
+ "edice": "SSRQ FR I/2/9 (Freiburger Eidbücher 15.–18. Jh., ed. R. Binz-Wohlhauser a L. Dorthe, online), č. 1.40; StAFR Stadtsachen A 139, s. 37 (první kniha přísah)",
+ "shrnuti": "Hejtman přísahá věrnost oddílu, který mu byl svěřen „do posádky v Bellinzoně“; druhové přísahají poslušnost hejtmanovi až do smrti, nebrat a neloupit, nehrát v kostky ani karty a staré spory mezi sebou na této výpravě neoživovat, nýbrž táhnout „přátelsky, láskyplně a bratrsky ve jménu Božím“.",
+ "odstavce": [
+  {
+   "text": "1.40 Eid des Hauptmanns und der Soldaten. 1478",
+   "preklad": "Přísaha hejtmana a vojáků fribourské posádky v Bellinzoně, 1478"
+  },
+  {
+   "text": "Der hoͧptman sol schweren, diser geselschaft, die im also im zuͦ satz zuͦ Belletz enpfolen ist, truw und hold ze sin, oͧch nutzit understan ze tuͦn, den mit ir wuͤssen und willen, an al geverd.",
+   "preklad": "Hejtman má přísahat, že bude této společnosti (oddílu), která je mu svěřena do posádky v Bellinzoně, věrný a oddaný a že nic nepodnikne jinak než s jejím vědomím a vůlí, bez jakékoli lsti."
+  },
+  {
+   "text": "Gesellen. Ir werdent schweren, uwren hoͧptman disen zug gehorsam und gehoͤrig ze sin in allen sinen gebotten und heissen, im oͧch rat, hilff und bistand ze tuͦnd nach allem uwrem vermugend, oͧch nieman nutzit ze nemen noch ze roͧben, und nutzit understan ze tuͦn noch an ze fachen an sin rat, wissen oder heissen, und genemlich alles das tuͦn, das fromm biderblut irem hoͧptman tuͦn soͤllen untz in den tod ungevarlich,",
+   "preklad": "Druhové. Budete přísahat, že na této výpravě budete svému hejtmanovi poslušni a podřízeni ve všech jeho příkazech a rozkazech, budete mu radit, pomáhat a stát při něm ze všech svých sil, nikomu nic nebrat ani nelupovat a nic nepodnikat ani nezačínat bez jeho rady, vědomí či rozkazu, a vůbec činit všechno, co mají řádní poctiví lidé činit svému hejtmanovi, až do smrti, bez lsti;"
+  },
+  {
+   "text": "oͧch nutz ze spilen mit wurflen oder mit karten in deheinerley, und ob yeman under uch mit dem andren kein unwillen oder vyenschaft byß har gehept oder noch haben, das soͤlichß einer gegen dem andren diß fart nit aͤfre noch gedenke mit worten noch mit wercken in keinerley wise, sunder das ir fruntlich, lieplich und bruͤderlich in dem namen gotz ziechent.",
+   "preklad": "také nijak nehrát v kostky ani v karty; a jestliže někdo z vás měl až dosud nebo ještě má s druhým nějakou zlou vůli nebo nepřátelství, ať to jeden proti druhému na této výpravě neoživuje ani nepřipomíná slovy ani skutky žádným způsobem, nýbrž abyste táhli přátelsky, láskyplně a bratrsky ve jménu Božím."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ FR I/2/9 (Freiburger Eidbücher 15.–18. Jh., ed. R. Binz-Wohlhauser a L. Dorthe, online), č. 1.40; StAFR Stadtsachen A 139, s. 37 (první kniha přísah)",
+  "Podle komentáře edice pochází přísaha patrně z 15. století a souvisí s obléháním Bellinzony Švýcary v prosinci 1478; to vyplynulo z napětí mezi Milánem a Spříseženci po smrti vévody Francesca Sforzy (1466), které se vyostřilo po vítězství nad Karlem Smělým (1476). Na obléhání navázala bitva u Giornica (28. 12. 1478). Belletz = Bellinzona.",
+  "zuͦsatz = posádka (glosář: züsatz); gesellen = druhové."
+ ],
+ "prelozil": "Text podle edice SSRQ (Eidbücher: online přepis; Gruyères: regest editora), překlad: Claude (Anthropic), 2026-11-28; bez lidské korektury."
+}

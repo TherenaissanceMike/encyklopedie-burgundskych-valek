@@ -1,0 +1,18 @@
+{
+ "cislo": 10,
+ "shrnuti": "The mayor and council order the communes of Unterseen and Interlaken to give Hans Wiss two or three beech trees so that he can make saltpetre for the city.",
+ "odstavce": [
+  {
+   "preklad": "Digging saltpetre and making gunpowder, 10 May 1475"
+  },
+  {
+   "preklad": "[ed.: The mayor and council order the people] of Unterseen [and the] commune of Interlaken to give Hans Wiss two or three beech trees, so that he can make saltpetre for my lords."
+  }
+ ],
+ "poznamky": [
+  "Edition: SSRQ BE I/11, no. 135a, p. 253; RM 17.89",
+  "From the council minutes (Ratsmanual 17, p. 89). The beech wood was most likely burnt for ash and potash, which was used to purify raw saltpetre into the potassium nitrate needed for gunpowder.",
+  "Under the same number the edition also gives later evidence: on 26 Sept. 1481 an applicant received an open letter permitting him to search for and make saltpetre in the Bernese lands, on condition that he sold it to no one but the city (RM 34.2). Literature: K. L. Schmalz, Bern-Pulver. Vom Pulvermachen und Salpetergraben im alten Bernbiet, Berner Zeitschrift für Geschichte und Heimatkunde 1956, pp. 91 ff."
+ ],
+ "prelozil": "Transcribed from the SSRQ edition from the page images and translated by Claude (Anthropic), 2026-11-28; not yet proofread."
+}

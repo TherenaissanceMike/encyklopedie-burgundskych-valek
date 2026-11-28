@@ -1,0 +1,21 @@
+{
+ "cislo": 3,
+ "shrnuti": "The Bernese council sets rewards for bringing in enemies of Bern or of the Confederates: 20 guilders for a common soldier, 40 for a lord or junker; half for one killed, if proved by a credible token.",
+ "odstavce": [
+  {
+   "preklad": "Rewards for capturing enemies, 27 January 1470"
+  },
+  {
+   "preklad": "[ed.: My gracious lords have unanimously resolved] – – – that whoever brings in anyone who is an enemy of my gracious lords, of all the Confederates or of any canton in particular, shall be given by my gracious lords: if it is a common soldier (knecht), 20 guilders, but if it is a lord or a junker, 40 guilders;"
+  },
+  {
+   "preklad": "but if a common soldier is stabbed to death and someone brings an honest and certain token [as proof], he shall be given 10 guilders, and for a lord 20 guilders."
+  }
+ ],
+ "poznamky": [
+  "Edition: SSRQ BE I/11 (Das Stadtrecht von Bern XI: Wehrwesen, 1975), no. 22, p. 32; RM 5.207",
+  "From the minutes of the Bernese council (Ratsmanual 5, p. 207). The resolution falls in the tense period after the Mulhouse war (1468) and the disputes with the Austrian nobility of the Sundgau.",
+  "wortzeichen = “token” (proof that the enemy was killed); the edition does not specify what was meant."
+ ],
+ "prelozil": "Transcribed from the SSRQ edition from the page images and translated by Claude (Anthropic), 2026-11-28; not yet proofread."
+}

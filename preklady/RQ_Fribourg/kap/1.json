@@ -1,0 +1,26 @@
+{
+ "cislo": 1,
+ "nadpis": "28. La ville de Fribourg conclut un traité de combourgeoisie avec les bannières de Gruyères, la Tour-de-Trême et Montsalvens. — 1475 II 12. Gruyères; 1475 II 13. Fribourg.",
+ "rok": 1475,
+ "edice": "SSRQ FR I/1/4 (Le droit de Gruyères, ed. B. de Vevey 1939), č. 28, s. 42–43 (jen regest editora); originál: StAFR, titre de Gruyères č. 155",
+ "shrnuti": "Několik měsíců po vypovězení války Burgundsku si Fribourg spolkem o měšťanském právu připoutává korouhve hrabství Gruyère; listinu pečetí hrabě František I. z Gruyère a Jan z Gruyère, pán Montsalvens.",
+ "odstavce": [
+  {
+   "text": "28. La ville de Fribourg conclut un traité de combourgeoisie avec les bannières de Gruyères, la Tour-de-Trême et Montsalvens. — 1475 II 12. Gruyères; 1475 II 13. Fribourg.",
+   "preklad": "Fribourg uzavírá měšťanský spolek s korouhvemi Gruyères, La Tour-de-Trême a Montsalvens, 12.–13. února 1475"
+  },
+  {
+   "text": "[Regest] La ville de Fribourg conclut un traité de combourgeoisie avec les bannières de Gruyères, la Tour-de-Trême et Montsalvens. — 1475 II 12. Gruyères; 1475 II 13. Fribourg.",
+   "preklad": "[Regest editora] Město Fribourg uzavírá smlouvu o měšťanském právu (spolek) s korouhvemi Gruyères, La Tour-de-Trême a Montsalvens. — 12. 2. 1475 v Gruyères; 13. 2. 1475 ve Fribourgu."
+  },
+  {
+   "text": "Originaux: A parch. 54,5/42,5, y compris l’onglet de 8,5 cm.; Arch. d’Etat, Fribourg, titre de Gruyères n° 155. B perdu. Sceaux de A: cire rouge, pendus sur doubles cordons de soie rouge 1° de François Ier, comte de Gruyère, rond 45 cm.; légende ·S : FRANCE : CVNTE : DE : GRUIERE :· 2° De Jean de Gruyère, seigneur de Montsalvens, rond 36 mm.; légende S : JEHAN · DE · GRUYERE …",
+   "preklad": "Originály: A pergamen 54,5 × 42,5 cm včetně záložky 8,5 cm; Státní archiv Fribourg, titre de Gruyères č. 155. B ztracen. Pečeti originálu A: červený vosk, zavěšené na dvojitých šňůrách z červeného hedvábí: 1. Františka I., hraběte z Gruyère, kulatá 45 [mm]; opis ·S : FRANCE : CVNTE : DE : GRUIERE :· 2. Jana z Gruyère, pána Montsalvens, kulatá 36 mm; opis S : JEHAN · DE · GRUYERE …"
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ FR I/1/4 (Le droit de Gruyères, ed. B. de Vevey 1939), č. 28, s. 42–43 (jen regest editora); originál: StAFR, titre de Gruyères č. 155",
+  "Edice podává jen regest a popis listiny, plný text je otištěn v Mémoires et documents publiés par la Société d’histoire de la Suisse romande (MDR), 1re série XXIII, s. 81 č. 237. Hrabata z Gruyère byla savojskými vazaly, ale v burgundských válkách se přidala ke Spřísežencům (srov. regest z 1. 4. 1476)."
+ ],
+ "prelozil": "Text podle edice SSRQ (Eidbücher: online přepis; Gruyères: regest editora), překlad: Claude (Anthropic), 2026-11-28; bez lidské korektury."
+}

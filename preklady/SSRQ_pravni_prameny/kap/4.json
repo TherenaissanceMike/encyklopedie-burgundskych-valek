@@ -1,0 +1,32 @@
+{
+ "cislo": 4,
+ "nadpis": "189. Vff mitwochen nach Reminiscere in der vasten anno etc. LXXmo sind Anthoni zer Eich dem schützenmeister ingeantwurt worden durch Hanns Frenckli seckelmeister vnd Peter Symon vc hürnin armbrost. 1470 März 21.",
+ "rok": 1470,
+ "edice": "SSRQ BE I/1–2, č. 189, s. 559; Stadtbuch Bl. 243b",
+ "shrnuti": "Soupis výzbroje, kterou pokladník Hans Fränkli a Peter Simon předali veliteli střelců: 500 rohových kuší, 48 pancířů, kusy zbroje, 25 navijáků a dva tucty napínacích opasků ke kuším.",
+ "odstavce": [
+  {
+   "text": "189. Vff mitwochen nach Reminiscere in der vasten anno etc. LXXmo sind Anthoni zer Eich dem schützenmeister ingeantwurt worden durch Hanns Frenckli seckelmeister vnd Peter Symon vc hürnin armbrost. 1470 März 21.",
+   "preklad": "Výzbroj předaná veliteli střelců Anthonimu zer Eich, 21. března 1470 (500 rohových kuší)"
+  },
+  {
+   "text": "Vff mitwochen nach Reminiscere in der vasten anno etc. LXXmo sind Anthoni zer Eich dem schützenmeister ingeantwurt worden durch Hanns Frenckli seckelmeister vnd Peter Symon vc hürnin armbrost.",
+   "preklad": "Ve středu po neděli Reminiscere v postě léta [14]70 byly Anthonimu zer Eich, veliteli střelců (schützenmeister), předány pokladníkem Hansem Fränklim a Peterem Simonem: 500 rohových kuší."
+  },
+  {
+   "text": "Denne XLVIII pantzer, böß vnd gůt\nDenne III kragen\nDenne I par grüßner\nDenne ein küriß mit dem helm, an beingewant\nDenne fünff roß stirnen",
+   "preklad": "Dále 48 pancířů, špatných i dobrých\nDále 3 límce\nDále 1 pár holenic\nDále jeden kyrys s přilbou, bez nožní zbroje\nDále pět koňských čelních plátů"
+  },
+  {
+   "text": "Denne VIII engelsch huben, böß vnd gůt\nDenne II par arm züg\nDenne II par hentschů\nDenne XXV winden, böß vnd gůt\nDenne LI welkrapfen, böß vnd gůt\nDenn II totzen spann gürtel.",
+   "preklad": "Dále 8 anglických železných čepic [?], špatných i dobrých\nDále 2 páry ramenní zbroje\nDále 2 páry rukavic\nDále 25 navijáků, špatných i dobrých\nDále 51 „welkrapfen“ [?], špatných i dobrých\nDále 2 tucty napínacích opasků."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ BE I/1–2, č. 189, s. 559; Stadtbuch Bl. 243b",
+  "hürnin armbrost = kuše s rohovým (kompozitním) lučištěm. winden = navijáky k napínání kuší, spann gürtel = opasky s hákem k napínání kuše; obojí patří k výbavě kušiníků.",
+  "an beingewant: „an“ je v bernské němčině předložka „bez“ (srov. an alle geuerd = bez lsti), tedy kyrys s přilbou, ale bez nožní zbroje.",
+  "engelsch huben, welkrapfen: význam nejistý. Huben/hauben jsou železné čepice či kukly; welkrapfen mohou být háky (krapfen) k napínání kuše [?]."
+ ],
+ "prelozil": "Přepis z edice SSRQ podle obrázků stran a překlad: Claude (Anthropic), 2026-11-28; bez lidské korektury."
+}

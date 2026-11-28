@@ -1,0 +1,31 @@
+{
+ "cislo": 1,
+ "nadpis": "173. Der houptlüten eid. s.d.",
+ "rok": null,
+ "edice": "SSRQ BE I/1–2 (Das Stadtrecht von Bern I–II, 2. vyd. 1971), č. 173, s. 552; Stadtbuch Bl. 226b–227a",
+ "shrnuti": "Přísaha bernských hejtmanů na válečné výpravě: věrnost městu, péče o lid a korouhev, hlášení praporečníkům a radám, dohled nad nočními strážemi.",
+ "odstavce": [
+  {
+   "text": "173. Der houptlüten eid. s.d.",
+   "preklad": "Přísaha hejtmanů (bez data)"
+  },
+  {
+   "text": "Item so swerent die houptlüt zů dem vordrigen eid [betr. die Kriegsordnung], der statt von Bernn trüw vnd warheit zů leisten, iren schaden zů wennden vnd nutz zů fürdern, das volck nach gelegenheit vnd gestalt der ding zů vnnderwisen vnd niendert verfůren noch durch annder beschechen lassen, damit der statt von Bernn oder inen schand oder smach möcht beschechen oder widerfarn, als verr si das verstand;",
+   "preklad": "Hejtmani přísahají k předchozí přísaze [na válečný řád], že budou městu Bernu zachovávat věrnost a pravdu, odvracet jeho škodu a podporovat jeho prospěch; že budou lid podle okolností a stavu věcí poučovat a nikam jej nezavedou ani nedopustí, aby jej svedl někdo jiný, čímž by městu Bernu nebo jim samým mohla vzejít či přihodit se hanba nebo potupa, nakolik tomu rozumějí;"
+  },
+  {
+   "text": "vnd was inen durch schrift oder suß fürkompt, daran si bedunckt etwas gelegen sin, süllend si an die venner vnd rätt vnd, ob das not wer, witer bringen vnd semlichs mit ratt fürnemen vnd hanndlen, vnd ouch zů der paner ein getruw zůsechen haben vnd achten, das die wachten durch die venner nach aller nottdurft, vnd wie das von altem herkomen ist, besetzt vnd versorget werden,",
+   "preklad": "a co jim přijde písemně nebo jinak a v čem shledají, že na tom něco záleží, mají to předložit praporečníkům a radním, a bude-li třeba, i dál, a o tom s radou jednat a rozhodovat; a mají také věrně dohlížet na korouhev a dbát, aby praporečníci obsadili a zajistili stráže podle vší potřeby a jak je odedávna zvykem,"
+  },
+  {
+   "text": "vnd in dem vnd annderm tůn vnd hanndlen, das der stat von Bernn, vnd ouch ir nutz, ere vnd frommen ist vnd si sich verstand, an alle geuerde.",
+   "preklad": "a v tom i v ostatním činit a jednat, co je k užitku, cti a prospěchu města Bernu i jich samých, nakolik tomu rozumějí, bez jakékoli lsti."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ BE I/1–2 (Das Stadtrecht von Bern I–II, 2. vyd. 1971), č. 173, s. 552; Stadtbuch Bl. 226b–227a",
+  "Hejtmani přísahají „k předchozí přísaze“ – tou je bernský válečný řád z 26. 5. 1410 (SSRQ BE I/1–2 č. 172), zapsaný ve Stadtbuchu těsně před touto přísahou. Edice přísahu nedatuje; zápis pochází z bernské Městské knihy (Stadtbuch) 15. století.",
+  "venner = praporečník: jeden ze čtyř bernských praporečníků (podle městských čtvrtí), kteří vedli mužstvo své čtvrti a nesli její korouhev."
+ ],
+ "prelozil": "Přepis z edice SSRQ podle obrázků stran a překlad: Claude (Anthropic), 2026-11-28; bez lidské korektury."
+}

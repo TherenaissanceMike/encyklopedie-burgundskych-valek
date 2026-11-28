@@ -1,0 +1,26 @@
+{
+ "cislo": 14,
+ "nadpis": "165. Verteilung des Genfer und Lausanner Brandschatzungsgeldes auf die Kriegsleute. 1478 März 27",
+ "rok": 1478,
+ "edice": "SSRQ LU I/3 (Stadt und Territorialstaat Luzern 1461–1489, ed. K. Wanner 2005), č. 165, s. 187; StALU RP 5B fol. 319v, zápis: Johannes Schilling",
+ "shrnuti": "Rada rozhoduje, komu patří podíl na výpalném ze Ženevy a Lausanne za tažení k Morges (1475): kdo tehdy za sebe najal knechta a sám v poli nebyl, tomu podíl nepatří, ale najatému žoldnéři; kdo táhl sám a vedl s sebou knechta na své útraty, tomu patří i podíl jeho knechta.",
+ "odstavce": [
+  {
+   "text": "165. Verteilung des Genfer und Lausanner Brandschatzungsgeldes auf die Kriegsleute. 1478 März 27",
+   "preklad": "Rozdělení výpalného ze Ženevy a Lausanne mezi válečníky, 27. března 1478"
+  },
+  {
+   "text": "Umb büt oder brantschatzt den soldnern ze teylen.",
+   "preklad": "O dělení kořisti nebo výpalného mezi žoldnéře."
+  },
+  {
+   "text": "Uff frytag vor Quasimodogenitj anno etc. lxxviijo hant sich myn herrn die råte bekennt und uff gesetzt, als man den brantschatz von Jenff und Losen geteilt hatt, das welher dann, er sye jn unser statt oder jn unsern emptern, jn derselben reyse zůr Morse ein knecht oder soldner an sin statt gedinget hatt und aber er jn eigner person nit by uns jm velde gewesen ist, das denn demselben gedingoten soldner die büt, es sye mit brantschatz oder anderm, zů sim solde gelangen sol, es werr dann, dz sy ettwz sunderbarer tǻding oder verkomnis miteinandern gemachet hetten, darjnn behalten wir yederman sin recht vor. Ob aber einer jn eigner person mit üns zů reyse züchet oder ritet und der knecht oder soldner mit jm füret, die er gedinget und jn siner cost hatt, demselben herrn oder meister, wz da von büt oder brantschatz wegen erobret wirt, sol das selb und nit den knechten zůgehoren.",
+   "preklad": "V pátek před nedělí Quasimodogeniti léta [14]78 se moji páni, rady, usnesli a ustanovili, když se dělilo výpalné ze Ženevy a z Lausanne: kdo, ať v našem městě, nebo v našich úřadech, na téže výpravě k Morges najal za sebe knechta nebo žoldnéře a sám osobně s námi v poli nebyl, tomu najatému žoldnéři má k jeho žoldu připadnout kořist, ať výpalné, nebo jiné, leda by mezi sebou uzavřeli nějakou zvláštní dohodu či úmluvu, v níž každému vyhrazujeme jeho právo. Kdo však sám osobně s námi táhne nebo jede na výpravu a vede s sebou knechta nebo žoldnéře, kterého najal a má na svých útratách, tomu pánu nebo mistrovi má patřit, co se tam dobude na kořisti nebo výpalném, a ne knechtům."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ LU I/3 (Stadt und Territorialstaat Luzern 1461–1489, ed. K. Wanner 2005), č. 165, s. 187; StALU RP 5B fol. 319v, zápis: Johannes Schilling",
+  "Ženeva (smlouvou z Morges 29. 10. 1475) a město a kapitula Lausanne se během tažení Spříseženců do Vaudu v říjnu 1475 zavázaly zaplatit výpalné. Kvůli průtahům s placením došlo v únoru 1477 k tzv. „Saubannerzug“ (Kolbenpannerzug). Peníze přišly v zimě 1477/1478 a 11. 3. 1478 je vyslanci Spříseženců v Luzernu rozdělili na místa podle počtu knechtů, kteří se tažení 1475 účastnili."
+ ],
+ "prelozil": "Přepis z edice SSRQ LU I/3 podle obrázků stran a překlad: Claude (Anthropic), 2026-11-28; bez lidské korektury."
+}

@@ -1,0 +1,30 @@
+{
+ "cislo": 8,
+ "nadpis": "139. Disziplin im Felde. 1476 April 19",
+ "rok": 1476,
+ "edice": "SSRQ LU I/3 (Stadt und Territorialstaat Luzern 1461–1489, ed. K. Wanner 2005), č. 139, s. 165; StALU RP 5A fol. 374r, zápisy: Melchior Russ st. a Johannes Schilling",
+ "shrnuti": "Rada a Stovka se zabývají neposlušnými žoldnéři z tažení na Morges, kteří porušili přísahy do pole loupením a tím, co páchali na kněžích, ženách a dětech; tentokrát je nechají být, ale napříště mají být hejtmanovi poslušní a bez dovolení se od korouhve nehnout.",
+ "odstavce": [
+  {
+   "text": "139. Disziplin im Felde. 1476 April 19",
+   "preklad": "Kázeň v poli (neposlušní žoldnéři u Morges), 19. dubna 1476"
+  },
+  {
+   "text": "Antler und die ungehorsamen soldner zůr Morse.",
+   "preklad": "Antler a neposlušní žoldnéři u Morges."
+  },
+  {
+   "text": "Uff frittag vor sant Jörgen tag jm lxxvj jar ist von r. et c bekent von der ungehorsamen soldneren wegen, so jm zug ze Morse gesin sint, und jnen für gehaltten: Vor ab der eydt, den man jm veld sweret. – Dz ye myn herrn daruff syend, dz der also von menglichem gehalten werde, wann sy ab solichem rouben und andern dingen, die man mit priestern, wiben und kinden tribt, gantz nit gevallen haben.",
+   "preklad": "V pátek před svatým Jiřím léta [14]76 rozhodla rada a Stovka ohledně neposlušných žoldnéřů, kteří byli na tažení u Morges, a předložila jim: především přísahu, kterou se přísahá v poli. – Že moji páni na tom trvají, aby ji každý takto zachovával, protože se jim takové loupení a jiné věci, které se páchají na kněžích, ženách a dětech, vůbec nelíbily."
+  },
+  {
+   "text": "Meinent ouch, das ye nit me zevertragen, wann dz yederman nů fürbashin eim houbtman gehorsam sin und ŏn des urlob von der paner nit ziechen noch anders ützit fürnemen sol als denn dz mit jnen allen nach notturft gerett worden ist. Und wiewol sich mengerley ungehorsamm jn der kuntschaft funden hatt, so haben doch myn herrn jn dis sachen gnedigclich gsechen und wöllen die sachen jr aller halb nůzemal jm besten rüwen lassen und sich da by witer erkunden und darjnn handlen, sovil und jnen dann ye begegnet, dz nach gestalt der sach billich ist. Doch so sollend sich die und ander fürbashin desterbas hüten und dester fürer gehorsamm sin, dz solichs von jnen by pen und harter straff nit me beschech.",
+   "preklad": "Míní také, že se to už nedá snášet, a že každý má napříště být hejtmanovi poslušný a bez jeho dovolení se od korouhve nehnout ani nic jiného nepodnikat, jak s nimi se všemi bylo potřebně promluveno. A ačkoli se při vyšetřování našla mnohá neposlušnost, moji páni se na tu věc podívali milostivě a chtějí ji ohledně nich všech tentokrát v dobrém nechat spát; budou se však dál vyptávat a jednat v tom, nakolik se jim co naskytne, jak je podle povahy věci spravedlivé. Ti i ostatní se však napříště mají tím lépe chránit a být tím poslušnější, aby se od nich nic takového pod pokutou a tvrdým trestem už nestalo."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ LU I/3 (Stadt und Territorialstaat Luzern 1461–1489, ed. K. Wanner 2005), č. 139, s. 165; StALU RP 5A fol. 374r, zápisy: Melchior Russ st. a Johannes Schilling",
+  "Morges (Vaud) obsadili a vyplenili Spříseženci koncem října 1475 během tažení do Vaudu. „Přísaha, kterou se přísahá v poli“ je zachována jen v mladším zápisu (viz polní řád v kapitole „Die eidt jn das veld“). Antler je patrně jméno jednoho z obviněných; nadpis připsal Johannes Schilling."
+ ],
+ "prelozil": "Přepis z edice SSRQ LU I/3 podle obrázků stran a překlad: Claude (Anthropic), 2026-11-28; bez lidské korektury."
+}

@@ -1,0 +1,30 @@
+{
+ "cislo": 2,
+ "shrnuti": "The oath of the bailiff of the lordship of Illens after its capture in 1475, when it belonged jointly to Bern and Fribourg: loyalty to both towns, collecting and accounting for fines (half to the bailiff, half to the towns), no gifts or bribes, selling the towns’ grain at the highest price.",
+ "odstavce": [
+  {
+   "preklad": "The oath of the bailiff of Illens, 1475–1483"
+  },
+  {
+   "preklad": "The oath of the bailiff of Illens while the lordship belonged to Fribourg and Bern"
+  },
+  {
+   "preklad": "The bailiff of Illens swears to keep faith and truth to both towns, Bern and Fribourg, to avert their harm and further their benefit, to perform his office rightly and honestly, to account to both towns, Bern and Fribourg, for all fines and offences, whatever they are called, be they breaches of the peace, of sureties, of the market or other, and to leave none unsettled and uncollected, as far as he can track them down and find them."
+  },
+  {
+   "preklad": "And of these same offences, so that people may the better avoid them, he shall remit nothing to anyone but collect them in full. In the other offences, however, he may graciously let up to a third go, according to how the offence was committed. Unless an offence was committed with such wantonness that it was noticed and understood that wantonness was in it; then the officer shall have as little power to remit and let go the third as the other two parts. And of all the said fines and offences half shall go to the bailiff and the other half to the two said towns."
+  },
+  {
+   "preklad": "And therefore the bailiff shall be diligent, on his oath, in collecting the fines, so that he pays each of the two towns its share. Further, fines and offences touching body, life and limb – the proceeds of such fines shall go to the two towns alone. And the bailiff shall settle none of them except with the knowledge and will of both towns, and shall collect such assessed fines without [deduction from the] sum, and render account of them to both towns."
+  },
+  {
+   "preklad": "Also neither the bailiff nor his men shall, on this oath, accept gifts or bribes from anyone. And with those who receive the tithes and the acorn mast each year they shall have no association, either secret or open. And they shall sell the grain of both towns at the dearest and highest price, and help to lease the tithes and the acorn mast at the highest price. And they shall also collect in full the money for which the grain is sold and the tithes and the mast, and render account of it, all deceit avoided."
+  }
+ ],
+ "poznamky": [
+  "Edition: SSRQ FR I/2/9 (Freiburger Eidbücher 15.–18. Jh., ed. R. Binz-Wohlhauser and L. Dorthe, online), no. 1.87; StAFR Stadtsachen A 139, p. 69 (first book of oaths)",
+  "Illens (Illingen), with its castle near Rossens, was captured by the Confederates in October 1475 during the Vaud campaign (cf. the event Capture of the castle of Illens 1475). The lordship was then administered jointly by Bern and Fribourg until 1483/1484; the edition dates the entry 1475–1483.",
+  "achram = acorn mast (pannage for pigs in oak woods); frid, trostung = breach of a proclaimed peace and of a surety; marckt bruch = breach of the market peace."
+ ],
+ "prelozil": "Text from the SSRQ edition (Eidbücher: online transcript; Gruyères: editor’s regest), translated by Claude (Anthropic), 2026-11-28; not yet proofread."
+}

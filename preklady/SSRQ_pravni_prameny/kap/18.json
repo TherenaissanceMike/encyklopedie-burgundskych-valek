@@ -1,0 +1,23 @@
+{
+ "cislo": 18,
+ "nadpis": "189. Reislaufverbot. 1479 März 4.",
+ "rok": 1479,
+ "edice": "SSRQ BE I/11, č. 189, s. 355; RM 26.72; Miss. D 430",
+ "shrnuti": "Starosta a rada nařizují, aby úředníci ve městech a na venkově shromáždili obce a dali jim přísahat, že nepůjdou do žádné cizí války; přestupníky mají zapsat, zanést do knihy smrti, považovat za křivopřísežníky a sáhnout na jejich statky.",
+ "odstavce": [
+  {
+   "text": "189. Reislaufverbot. 1479 März 4.",
+   "preklad": "Zákaz žoldnéřské služby, 4. března 1479"
+  },
+  {
+   "text": "[ed.: SchuR beschließen einen Befehl] an miner herren amptlüt in stett und lender, das man allenthalb die gemeinden samle und heis an hellgen sweren, in keinen frömbden krieg zů züchen; und welich das brächen, das die minen herren in schryft geben werden; wellen min herren in ir todbůch schriben und für meineyd halten und zů iren gütern grifen.",
+   "preklad": "[ed.: Starosta a rada vydávají rozkaz] úředníkům mých pánů ve městech a zemích, aby všude shromáždili obce a dali jim přísahat na svaté, že nepotáhnou do žádné cizí války; a kdo by to porušili, ty aby mým pánům dali písemně; moji páni je chtějí zapsat do své knihy smrti, považovat je za křivopřísežníky a sáhnout na jejich statky."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ BE I/11, č. 189, s. 355; RM 26.72; Miss. D 430",
+  "Z protokolu rady (RM 26.72) a knihy odeslaných dopisů (Missivenbuch D 430), podle níž přestupníkům „se už nikdy nemá věřit ve cti“, a kdyby se některý vrátil do země, má být „bez milosti“ popraven. Po burgundských válkách byli švýcarští žoldnéři nesmírně žádaní (Francie, Itálie) a vrchnosti se marně snažily „reislaufen“ (běhání do cizích válek) zastavit.",
+  "Edice v poznámkách uvádí i dřívější zákazy: 3. 7. 1470 (kdo by šel na výpravu bez dovolení, bude těžce potrestán na hrdle i statku, RM 6.128), 27. 8. 1470 fojtům ve Wangenu, Aarwangenu a Bippu a 11. 3. 1474 (cizí tovaryši řemesel a jiní mají v neděli přísahat, že nikoho nebudou lákat do žádné války, RM 14.103). Valerius Anshelm zmiňuje zákaz z roku 1478."
+ ],
+ "prelozil": "Přepis z edice SSRQ podle obrázků stran a překlad: Claude (Anthropic), 2026-11-28; bez lidské korektury."
+}

@@ -1,0 +1,27 @@
+{
+ "cislo": 4,
+ "nadpis": "86. Verbot des unbewilligten Reislaufs. 1471 März 10",
+ "rok": 1471,
+ "edice": "SSRQ LU I/3 (Stadt und Territorialstaat Luzern 1461–1489, ed. K. Wanner 2005), č. 86, s. 92–94; StALU RP 5A fol. 293v, zápis: Melchior Russ st.",
+ "shrnuti": "Luzern dává vyhlásit, že nikdo nesmí bez dovolení pánů běžet, jít ani jet do války, pod trestem na hrdle, cti a statku; usedlí cizinci a čeledíni, kteří tak učiní, se už nesmějí vrátit.",
+ "odstavce": [
+  {
+   "text": "86. Verbot des unbewilligten Reislaufs. 1471 März 10",
+   "preklad": "Zákaz nepovolené žoldnéřské služby, 10. března 1471"
+  },
+  {
+   "text": "Von der reiseren wegen bekannis.",
+   "preklad": "Usnesení kvůli žoldnéřům (reiser)."
+  },
+  {
+   "text": "Uff sunnentag nach sant Fridlins tag jm lxxj jar hatt mann usrůffen laussen, dz niemann jn kein krieg louffen, gann noch ritten sol ăn miner herrenn urloub. Und wer dz über sicht, den wil und sol mann sträffen an sim lib, gůtt und leben. – Und ob ein hinderses old dienstknecht und der glich jn krieg lüf, als ob stad, der sol niemer mer jn unser statt noch jn alle unser empter komen. Und welcher und welche dar über dann har jn ăn urlöb miner herren kemen old komen wurden, den und die selben wil und sol mann ouch sträffen an sim lib, gůtt und leben ăn gnăd.",
+   "preklad": "V neděli po svatém Fridolínovi léta [14]71 se dalo vyhlásit, že nikdo nesmí bez dovolení mých pánů běžet, jít ani jet do žádné války. A kdo to přestoupí, toho se má a bude trestat na těle, statku a životě. – A kdyby usedlý cizinec (hinderses) nebo čeledín a podobný běžel do války, jak stojí výše, ten už nikdy nesmí přijít do našeho města ani do žádného z našich úřadů. A kdo by pak přesto bez dovolení mých pánů sem přišel, toho se má a bude také trestat na těle, statku a životě bez milosti."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ LU I/3 (Stadt und Territorialstaat Luzern 1461–1489, ed. K. Wanner 2005), č. 86, s. 92–94; StALU RP 5A fol. 293v, zápis: Melchior Russ st.",
+  "Podle editora chtěl Luzern stejně jako sněm v Badenu v červnu 1471 zabránit, aby Karlu Smělému, který byl od konce roku 1470 ve válce s francouzským králem, přibíhali švýcarští „knechti“; s francouzským králem Spříseženci uzavřeli 13. 8. 1470 smlouvu namířenou proti Burgundsku.",
+  "Edice v poznámkách uvádí i navazující zápisy: v srpnu 1471 bylo potrestáno pět mužů, kteří „proti přísaze“ odešli na výpravu, a v lednu 1473 další (mezi nimi Heini Mure, Rudolf Hase, Ludwig Meyer…), kteří chtěli odejít do cizích válek; v říjnu 1474 Ludy Meyer, který bez dovolení odešel s výpravou a „přestoupil zákaz mých pánů“."
+ ],
+ "prelozil": "Přepis z edice SSRQ LU I/3 podle obrázků stran a překlad: Claude (Anthropic), 2026-11-28; bez lidské korektury."
+}

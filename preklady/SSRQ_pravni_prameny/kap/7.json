@@ -1,0 +1,26 @@
+{
+ "cislo": 7,
+ "nadpis": "262. Die Stadt Bern erneuert den Burgrechtsvertrag mit Murten. 1473 VI 13.",
+ "rok": 1473,
+ "edice": "SSRQ FR I/1/1 (Das Stadtrecht von Murten, ed. F. E. Welti 1925), č. 262, s. 259; StaatsABern, Oberes Spruchbuch G 128 f.",
+ "shrnuti": "Starosta, rada a obec města Bernu potvrzují a ratifikují dřívější spolek (měšťanské právo) s Murtenem, který jejich vyslanci obnovili přísahou.",
+ "odstavce": [
+  {
+   "text": "262. Die Stadt Bern erneuert den Burgrechtsvertrag mit Murten. 1473 VI 13.",
+   "preklad": "Bern obnovuje smlouvu o měšťanském právu s Murtenem, 13. června 1473"
+  },
+  {
+   "text": "Nos scultetus, consules et communitas vrbis Bernensis, Lausannensis dyocesis, presentium publico fatemur tenore, nos confederaciones laudabiles, pristinis annis inter bone memorie predecessores nostros et spectabiles viros amicos et confederatos nostros carissimos ville Mureti initas et contractas, die date presentium, dum ob eam solam rem agregati essemus, confirmasse et per juramenta nostra ambasiatoribus eiusdem nomine prefate ville Mureti prestita approbasse quoque et ratifficamus vigore presentium easdem confederaciones in omnibus et singulis suis punctis, articulis et declaracionibus, prout littere principales desuper confecte continent et exponunt,",
+   "preklad": "My, starosta, rada a obec města Bernu, lausannského biskupství, tímto listem veřejně vyznáváme, že jsme chvályhodné spolky, uzavřené a sjednané v dřívějších letech mezi našimi předchůdci dobré paměti a urozenými muži, našimi nejmilejšími přáteli a spojenci z města Murtenu, v den data tohoto listu, kdy jsme se kvůli této věci sešli, potvrdili a přísahami, které naši vyslanci jménem téhož města Murtenu složili, schválili; a mocí tohoto listu tytéž spolky ratifikujeme ve všech jednotlivých bodech, článcích a ustanoveních, jak je obsahují a vykládají hlavní listiny o nich sepsané,"
+  },
+  {
+   "text": "obligantes nos et posteros nostros vniuersos, easdem inconcusse seruare et tenere, omni dolo et fraude prorsus seclusis. In quorum omnium efficaciam has litteras nostras sigillo vrbis nostre, ad hec vti solito, duximus muniendas, datas die solis festi sanctissime et indiuidue trinitatis anno domini MCCCCLXXIIIo.",
+   "preklad": "a zavazujeme sebe i všechny své potomky, že je budeme neotřesitelně zachovávat a dodržovat, s vyloučením jakékoli lsti a podvodu. Na důkaz toho všeho jsme dali tento náš list opatřit pečetí našeho města, jíž k tomu obvykle užíváme. Dáno v neděli o svátku Nejsvětější a nerozdílné Trojice léta Páně 1473."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ FR I/1/1 (Das Stadtrecht von Murten, ed. F. E. Welti 1925), č. 262, s. 259; StaatsABern, Oberes Spruchbuch G 128 f.",
+  "Latinsky. Murten (Morat) byl až do roku 1475 savojský, ale už od 14. století měl s Bernem spolek o měšťanském právu (burgrecht). Obnovení spolku dva roky před válkou ukazuje, proč se Murten v říjnu 1475 Bernu bez boje podřídil."
+ ],
+ "prelozil": "Přepis z edice SSRQ podle obrázků stran a překlad: Claude (Anthropic), 2026-11-28; bez lidské korektury."
+}

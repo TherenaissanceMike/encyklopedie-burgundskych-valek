@@ -1,0 +1,32 @@
+{
+ "cislo": 14,
+ "nadpis": "266. Adrian von Bubenberg, Hauptmann zu Murten, übergibt dem Henzmann Brünis, Weibel zu Murten, ein Haus daselbst zu eigen, das der frühere Eigentümer, Peter von Wiler, durch „unerber abflucht“ verwirkt hatte. 1476 VI 24.",
+ "rok": 1476,
+ "edice": "SSRQ FR I/1/1, č. 266, s. 263–264; StaatsABern, Oberes Spruchbuch G 427",
+ "shrnuti": "Dva dny po bitvě u Murtenu dává Adrian z Bubenbergu jako hejtman v Murtenu se svolením Bernu biřici Henzmannu Brünisovi do vlastnictví dům a dvůr ve městě, který dřívější majitel Peter z Wileru propadl tím, že nečestně uprchl.",
+ "odstavce": [
+  {
+   "text": "266. Adrian von Bubenberg, Hauptmann zu Murten, übergibt dem Henzmann Brünis, Weibel zu Murten, ein Haus daselbst zu eigen, das der frühere Eigentümer, Peter von Wiler, durch „unerber abflucht“ verwirkt hatte. 1476 VI 24.",
+   "preklad": "Adrian z Bubenbergu, hejtman v Murtenu, dává biřici Henzmannu Brünisovi dům, který Peter z Wileru propadl „nečestným útěkem“, 24. června 1476"
+  },
+  {
+   "text": "Ich Adrian von Bůbemberg, ritter, herre zů Spietz, der zit hoptman zů Murten, bekenn offenlich mit disem brief, das ich mit gunst vnd gehäll miner gnedigen hern von Bern Hentzman Brünis, dem weibel zů Murten, vfrecht vnd redlich zů eygen geben hab vnd gib im wüssentlich hie mit hus vnd hof zů Murten in der statt, zwüschend Tschan Busak, zů sunnen vfgang, vnd Tschan Tschirrin, zů sunnen vndergang, hüsern gelegen,",
+   "preklad": "Já, Adrian z Bubenbergu, rytíř, pán ve Spiezu, toho času hejtman v Murtenu, veřejně vyznávám tímto listem, že jsem s přízní a svolením svých milostivých pánů z Bernu dal Henzmannu Brünisovi, biřici v Murtenu, upřímně a poctivě do vlastnictví, a vědomě mu tímto dávám dům a dvůr v Murtenu ve městě, ležící mezi domy Tschana Busaka na východní straně a Tschana Tschirrina na západní straně,"
+  },
+  {
+   "text": "mit der beladnis daruf, ist vormaln gewesen her Peters von Wiler vnd durch in gegen den genempten minen gnedigen herren durch sin vnerber abflucht verwürkt, also, das der selb Hentzman Brünis das vermeldet hus vnd hof nun hinfür sol vnd mag innhaben, besitzen, besetzen vnd entsetzen, nutzen vnd niessen, damit thůn, lassen vnd handeln als mit anderm sinem eigen gůt, von menklichem vnbekümbert,",
+   "preklad": "i s břemeny na nich váznoucími; [dům] patřil dříve panu Peterovi z Wileru a ten jej vůči řečeným mým milostivým pánům propadl svým nečestným útěkem; a to tak, že týž Henzmann Brünis má a smí řečený dům a dvůr odnynějška držet, vlastnit, obsazovat i vyklízet, užívat a požívat, nakládat s ním, ponechat jej a jednat s ním jako s jiným svým vlastním majetkem, nikým neobtěžován,"
+  },
+  {
+   "text": "doch also, das si dauon die zins vnd schulden, so daruf stan vnd noch vallen werden, jerlichen abrichten, dabi si ouch dann söllen gehanthapt werden, geuerd hie mit gemitten. Des zů warem vrkünd hab ich obgenanter Adrian von Bůbemberg dem vorgenempten Hentzman Brünis disen brief mit minem eigen insigel mit gehell als vor offenlich versigelt geben vff mentag nach der XM ritter tag anno etc. LXXVIo. Executum quarta post natiuitatem Marie coram schultheis de Wabern, Bůbemberg et Kistler.",
+   "preklad": "avšak tak, aby z něj každoročně spláceli úroky a dluhy, které na něm váznou a ještě připadnou, a při tom mají být také chráněni; lest je tím vyloučena. Na pravé svědectví toho jsem já, výše jmenovaný Adrian z Bubenbergu, dal řečenému Henzmannu Brünisovi tento list, veřejně zapečetěný mou vlastní pečetí se svolením jako výše, v pondělí po dni deseti tisíc rytířů léta [14]76. Provedeno ve středu po Narození Panny Marie před starostou z Wabernu, Bubenbergem a Kistlerem."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ FR I/1/1, č. 266, s. 263–264; StaatsABern, Oberes Spruchbuch G 427",
+  "Den deseti tisíc rytířů (mučedníků) je 22. června – den bitvy u Murtenu (22. 6. 1476). „Pondělí po“ je tedy 24. června 1476, dva dny po bitvě. Adrian z Bubenbergu vedl obranu Murtenu během obléhání Karlem Smělým (9.–22. 6. 1476).",
+  "„vnerber abflucht“ = nečestný útěk; Peter z Wileru zřejmě opustil město před obléháním nebo během něj, a proto jeho majetek propadl Bernu. „Executum“ (provedeno) ve středu po Narození Panny Marie = 11. září 1476, před bernským starostou Petermannem z Wabernu, Bubenbergem a Peterem Kistlerem.",
+  "weibel = biřic (civilní městský úředník)."
+ ],
+ "prelozil": "Přepis z edice SSRQ podle obrázků stran a překlad: Claude (Anthropic), 2026-11-28; bez lidské korektury."
+}

@@ -19,6 +19,9 @@ Dobové kroniky, deníky, sněmovní záznamy a depeše k burgundským válkám 
 | Olivier de La Marche, *Mémoires* (francouzsky) | | H. Beaune a J. d'Arbaumont, Paris 1883–1888 | `preklady/LaMarche_Memoires/kap/` (11 kapitol) |
 | Jean Molinet, *Chroniques* (francouzsky) | | J.-A. Buchon, Paris 1827 | `preklady/Molinet_Chroniques/kap/` (39 kapitol) |
 | Depeše milánských vyslanců (Panigarola, Appiano, Petrasanta…; italsky) | Milán, Archivio di Stato | F. de Gingins-La Sarra, Paris–Genève 1858 | `preklady/Gingins_Depese_milanske/kap/` (287 depeší 1473–1477, čísla podle edice) |
+| Právní prameny Bernu a Murtenu (přísahy, nařízení, soupisy, listiny) | Bern, Staatsarchiv; Murten, Stadtarchiv | Sammlung Schweizerischer Rechtsquellen BE I/1–2, BE I/11, FR I/1/1 | `preklady/SSRQ_pravni_prameny/kap/` (19 dokumentů 1470–1479) |
+| Luzernská nařízení a polní řád | Luzern, Staatsarchiv | Sammlung Schweizerischer Rechtsquellen LU I/3 (K. Wanner 2005) | `preklady/RQ_Luzern/kap/` (15 dokumentů 1468–1479) |
+| Prameny kantonu Fribourg | Fribourg, Staatsarchiv | Sammlung Schweizerischer Rechtsquellen FR I/2/9 (online), FR I/1/4 | `preklady/RQ_Fribourg/kap/` (5 dokumentů 1475–1478) |
 
 U každého pramene je vedle `kap/` (český překlad) i `kap_en/` s anglickým překladem. Web má přepínač jazyka CZ/EN; texty pramenů načítá po částech ze složky `rejstrik_data/`.
 

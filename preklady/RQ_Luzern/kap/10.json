@@ -1,0 +1,26 @@
+{
+ "cislo": 10,
+ "nadpis": "144. Verteilung der Burgunderbeute. 1476 November 27",
+ "rok": 1476,
+ "edice": "SSRQ LU I/3 (Stadt und Territorialstaat Luzern 1461–1489, ed. K. Wanner 2005), č. 144, s. 168–169; StALU RP 5A fol. 430r, zápis: Melchior Russ st.",
+ "shrnuti": "Kdo má kořist z bitvy u Murtenu, musí ji pod přísahou okamžitě složit u radního soudce. Spor o vůz s nákladem dobytý u Murtenu mezi Entlebuchskými a Bürenskými rada rozsoudí: Entlebuchským tři díly, Bürenským čtvrtý, vůz připadne městu.",
+ "odstavce": [
+  {
+   "text": "144. Verteilung der Burgunderbeute. 1476 November 27",
+   "preklad": "Rozdělení burgundské kořisti z Murtenu, 27. listopadu 1476"
+  },
+  {
+   "text": "[1] Uff mitwuchenn nach sant Kathrinen tag jm lxxvj jar hant rått und hundert sich bekent, dz alle die, so des gůtz hant, so zů Murtten erobrett und zů der paner und minen herren gebrăcht und komen, es sig jm wagen gesin und sust ander gůtt, dz sy dz alles, sy haben dz old sy wüsen dz, angentz hinder einen rătzrichtter legen söllen by den eiden, so sy geschworen hant. Sy sollen ouch jn dem rătt by den dingen nitt sitzen, so man umb dz gůtt richtten wil.",
+   "preklad": "[1] Ve středu po svaté Kateřině léta [14]76 se rada a Stovka usnesly, že všichni, kdo mají něco z majetku, který byl dobyt u Murtenu a přinesen a dostal se ke korouhvi a k mým pánům, ať to bylo ve voze, nebo jiný majetek, to všechno, ať to mají, nebo o tom vědí, mají okamžitě složit u radního soudce, pod přísahami, které složili. Také nemají v radě zasedat při těch věcech, když se bude o tom majetku soudit."
+  },
+  {
+   "text": "[2] So dann von des wagens und des gůtz wegen, so jm wagen gesin, so zů Murtten erobrett und die von Entlibůch meinen, er söl jnen zů gehören, und aber die von Bürren meintten und getrüwtten, er sölt jnen bliben, dann sy des ersten by dem wagen gesin. Alsso nach clag, antwurt, red und wider red, ouch nach verhörung der kuntschafft haben sich rått und hundertt bekent nach glegenheitt der dingen und nach sag der küntschafft, dz denen vonn Entlibůch des gůtz, so uff dem wagen erobrett, dry teil und denenn von Büren der vierd teil werden und gelangen sol, doch dz minen herren der wagen für jren costen und dz sy den beschirmtt, bliben sol. – Hant tröst: Heinrich Tanmann mit Petter von Meggen und er für jn dem under schriber mit sim eid, die vonn Entlibůch mit dem statschriber und die von Bürren mit Ůlrich Feissen.",
+   "preklad": "[2] Dále ohledně vozu a majetku, který byl ve voze, dobytého u Murtenu, o němž Entlebuchští míní, že má patřit jim, ale Bürenští mínili a doufali, že má zůstat jim, protože byli u vozu první: Po žalobě, odpovědi, řeči a protiřeči a po výslechu svědků se rada a Stovka podle okolností věci a podle výpovědí svědků usnesli, že Entlebuchským mají připadnout a dostat se tři díly majetku dobytého na voze a Bürenským čtvrtý díl, avšak tak, že vůz má zůstat mým pánům za jejich náklady a za to, že jej chránili. – Rukojmě dali: Heinrich Tanmann s Peterem von Meggen a on za něj podpísaři pod přísahou, Entlebuchští s městským písařem a Bürenští s Ulrichem Feissem."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ LU I/3 (Stadt und Territorialstaat Luzern 1461–1489, ed. K. Wanner 2005), č. 144, s. 168–169; StALU RP 5A fol. 430r, zápis: Melchior Russ st.",
+  "Kořist z bitvy u Murtenu (22. 6. 1476). Entlebuch a Büren (Büron) jsou luzernské venkovské úřady. Tisk: Deuchler, Burgunderbeute s. 35 (omylem k 2. 11.)."
+ ],
+ "prelozil": "Přepis z edice SSRQ LU I/3 podle obrázků stran a překlad: Claude (Anthropic), 2026-11-28; bez lidské korektury."
+}

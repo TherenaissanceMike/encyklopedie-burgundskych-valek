@@ -1,0 +1,27 @@
+{
+ "cislo": 19,
+ "shrnuti": "The mayor and council, with great displeasure, reproach their subjects for having gone off on a campaign without permission in spite of their oaths, and order them to return at once and give back the pay received; otherwise they will be declared perjurers, entered in the book of death and executed.",
+ "odstavce": [
+  {
+   "preklad": "Concerning the campaign: ban on mercenary service, 31 December 1479"
+  },
+  {
+   "preklad": "[ed.: The mayor and council] send all our people who see, read or hear read this letter our favour first. But it reaches us, to our great displeasure, that you venture and undertake to run off on campaigns, regardless of the heavy and high oaths which you have sworn jointly and severally not to go on any campaign without our special leave; this astonishes us greatly, since it is so utterly against God, all honour and faith."
+  },
+  {
+   "preklad": "And since it now behoves us to keep the eternal God before our eyes, to save our honour, to maintain obedience and in no way to tolerate such heavy and grave misconduct, since it also serves to weaken our letters and seals, we command you all and each in particular by your sworn oaths, as highly and earnestly as we ever can and may, to return home without any delay, and to give back every last penny of the pay you have received, and to make no excuses about it."
+  },
+  {
+   "preklad": "For if you do not do this, you may be certain that we shall at once have you publicly proclaimed as oath-breaking perjurers, who may never again sit in court or at law or do anything of the kind, write you in the book of death and sit in judgement at once on your body and goods as on forfeited and dishonoured people, and that henceforth we shall never again tolerate this unpunished, although we have hitherto graciously held back the punishments."
+  },
+  {
+   "preklad": "We have also given this our servant power to seize you, throw you into prison and hold you in lawful custody until the arrival of our delegation, which we shall then send after him and which will bring you by law even to death. Govern yourselves accordingly."
+  }
+ ],
+ "poznamky": [
+  "Edition: SSRQ BE I/11, no. 190, p. 355–356; Oberes Spruchbuch H 370",
+  "Vigilia circumcisionis = the eve of the Circumcision (1 Jan.), i.e. 31 Dec. 1479. It evidently concerns Bernese men leaving on a campaign in foreign pay at the turn of 1479/1480 (French recruitment after the Burgundian Wars); the edition does not specify.",
+  "todbůch = book of death, register of those condemned to death; knecht here = a city servant (messenger with power of arrest). Similar bans were repeated in 1484 and 1488."
+ ],
+ "prelozil": "Transcribed from the SSRQ edition from the page images and translated by Claude (Anthropic), 2026-11-28; not yet proofread."
+}

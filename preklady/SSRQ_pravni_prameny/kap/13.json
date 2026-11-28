@@ -1,0 +1,31 @@
+{
+ "cislo": 13,
+ "nadpis": "193. Der eyd zů der büt. s.d. [nach 2. März 1476]",
+ "rok": 1476,
+ "edice": "SSRQ BE I/1–2, č. 193, s. 560; Stadtbuch Bl. 249",
+ "shrnuti": "Všechny obce, mladí i staří, přísahají ohlásit a odevzdat správcům kořisti všechno, co v bitvě u Grandsonu nebo na výpravě získali, našli, dostali, koupili či dále prodali, a udat každého, kdo by něco zatajil; neposlušní budou potrestáni jako křivopřísežníci.",
+ "odstavce": [
+  {
+   "text": "193. Der eyd zů der büt. s.d. [nach 2. März 1476]",
+   "preklad": "Přísaha o kořisti (po bitvě u Grandsonu, březen 1476)"
+  },
+  {
+   "text": "Sweren all gemeinden, jung vnd allt, in was stats oder wesens die sind: des ersten, der statt Bernn truw vnd warheit zů leisten, irn schaden zů wenden vnd nutz zů fürdern, irn gebotten vnd verbotten, ordnungen vnd lütrungen gehorsam zů sind",
+   "preklad": "Přísahají všechny obce, mladí i staří, ať jsou jakéhokoli stavu nebo postavení: za prvé, že budou městu Bernu zachovávat věrnost a pravdu, odvracet jeho škodu a podporovat jeho prospěch, budou poslušni jeho příkazů a zákazů, nařízení a výkladů;"
+  },
+  {
+   "text": "vnd dabi alles das gůt, so in dem stritt zů Granssen oder vff der selben reyß durch si gewunnen, erobert oder funden ist, es sy inen geschenckt, vergabet, durch si koufft, oder si in ander wiß ankomen, oder hinwider durch si oder jemand von ir wegen, an willen vnd gehell vnnser oder vnnser büttmeisternn, hingeben, verkoufft, verschenckt, verwächsellt oder noch vorhand, das minder vnd mer, gantz nütz vsgenomen, vnnser vonn Bernn büttmeistern oder irn gewallthabernn zů antwurten, offnen, lütern vnd fürzůbringen,",
+   "preklad": "a přitom že veškerý majetek, který v bitvě u Grandsonu nebo na téže výpravě získali, dobyli nebo nalezli – ať jim byl darován, odkázán, ať jej koupili, nebo jim připadl jiným způsobem, nebo jej naopak oni sami či někdo jejich jménem bez vůle a svolení našeho nebo našich správců kořisti dali pryč, prodali, darovali, vyměnili, anebo jej ještě mají –, menší i větší, docela nic nevyjímaje, odevzdají, ohlásí, vysvětlí a předloží našim bernským správcům kořisti nebo jejich zmocněncům;"
+  },
+  {
+   "text": "vnd je einr den andern zů leyden bi irnn geswornnen eyden, so erst si das vernämen, vnd darinn niemands zů schonen, si syen geistlich oder welltlich, niemand hindangesetzt. Vnd wo jemand darinn brüchig oder sümmig wurd funden, vnns oder vnnsern amptlüten fürzůbringen, dann welich das nitt tůn vnd ütz hinder in funden oder deß ding halb gebresten gemerckt wurd, die söllen als offen meineyd von aller wellt vnd besunder der statt Bernn gestrafft vnd ir lib vnd gůt darumb begriffen werden, alle geuärd vermittenn.",
+   "preklad": "a že jeden druhého udá pod svými složenými přísahami, jakmile se to dozví, a nikoho přitom nešetří, ať je duchovní nebo světský, nikoho nevyjímaje. A kde by byl někdo shledán, že v tom přestoupil nebo zanedbal předložit [věc] nám nebo našim úředníkům – neboť kdo to neučiní a u koho se něco najde nebo u koho se v té věci zjistí nedostatek, ten má být potrestán jako zjevný křivopřísežník přede vším světem a zvláště městem Bernem a má na něj kvůli tomu být sáhnuto na hrdle i statku, bez jakékoli lsti."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ BE I/1–2, č. 193, s. 560; Stadtbuch Bl. 249",
+  "Edice datuje „po 2. březnu 1476“, tedy po bitvě u Grandsonu, kde Spříseženci ukořistili Karlu Smělému obrovský tábor (stany, dělostřelectvo, klenoty, poklad). Kořist se měla dělit společně mezi všechna místa Spříseženstva; rozkrádání a tajný prodej byly velkým problémem, o němž jednaly i sněmy (srov. Abschiede 1476).",
+  "büttmeister = správce kořisti (glosář: bütmeister). Bernský fond StABern U.P. 22 obsahuje podle edice i akta „Burgundische Kriegsbeute“."
+ ],
+ "prelozil": "Přepis z edice SSRQ podle obrázků stran a překlad: Claude (Anthropic), 2026-11-28; bez lidské korektury."
+}

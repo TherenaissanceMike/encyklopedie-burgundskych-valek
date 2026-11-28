@@ -1,0 +1,24 @@
+{
+ "cislo": 1,
+ "shrnuti": "The oath of Bernese captains in the field: loyalty to the city, care for the troops and the banner, reporting to the banner-bearers and councillors, oversight of the night watches.",
+ "odstavce": [
+  {
+   "preklad": "The captains’ oath (undated)"
+  },
+  {
+   "preklad": "The captains swear, in addition to the preceding oath [concerning the war ordinance], to keep faith and truth to the city of Bern, to avert its harm and further its benefit; to instruct the troops according to the occasion and the state of affairs, and neither to lead them astray anywhere nor to let others do so, whereby shame or disgrace might befall or come upon the city of Bern or themselves, as far as they understand it;"
+  },
+  {
+   "preklad": "and whatever comes to them in writing or otherwise that seems to them to be of importance, they shall bring before the banner-bearers and councillors, and further if need be, and take it up and deal with it by counsel; and they shall also keep faithful watch over the banner and see to it that the watches are manned and provided for by the banner-bearers as fully as necessary and as has been the custom of old,"
+  },
+  {
+   "preklad": "and in this and in all else to do and act as is to the benefit, honour and advantage of the city of Bern and of themselves, as far as they understand it, without any deceit."
+  }
+ ],
+ "poznamky": [
+  "Edition: SSRQ BE I/1–2 (Das Stadtrecht von Bern I–II, 2. ed. 1971), no. 173, p. 552; Stadtbuch Bl. 226b–227a",
+  "The captains swear “in addition to the preceding oath”, i.e. the Bernese war ordinance of 26 May 1410 (SSRQ BE I/1–2 no. 172), entered in the Stadtbuch just before this oath. The edition gives no date; the entry comes from the 15th-century Bernese Stadtbuch.",
+  "venner = banner-bearer: one of the four Bernese banner-bearers (one per city quarter), who led the men of their quarter and carried its banner."
+ ],
+ "prelozil": "Transcribed from the SSRQ edition from the page images and translated by Claude (Anthropic), 2026-11-28; not yet proofread."
+}

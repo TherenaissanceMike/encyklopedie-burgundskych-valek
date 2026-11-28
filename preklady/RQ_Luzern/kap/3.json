@@ -1,0 +1,31 @@
+{
+ "cislo": 3,
+ "nadpis": "60. Rückgabe von Kriegsmaterial. 1470 Januar 12",
+ "rok": 1470,
+ "edice": "SSRQ LU I/3 (Stadt und Territorialstaat Luzern 1461–1489, ed. K. Wanner 2005), č. 60, s. 66–67; StALU RP 5A fol. 217v, zápis: Melchior Russ st.",
+ "shrnuti": "Kdo má městskou výzbroj – kuše, pušky, navijáky, toulce, šípy a podobně –, musí ji do měsíce vrátit veliteli střelců, jinak bude potrestán jako křivopřísežník. Zvláštní ujednání se starostou Hasfurterem a Ludwigem von Büren.",
+ "odstavce": [
+  {
+   "text": "60. Rückgabe von Kriegsmaterial. 1470 Januar 12",
+   "preklad": "Vrácení válečného materiálu, 12. ledna 1470"
+  },
+  {
+   "text": "[1] Uff fritag vor Hilarye jm lxx jar hand sich min herrenn rått und c bekent und hant dz den vögten by jr eyden gebotten, dz sy jn emptteren ouch gebietten sollen: Wer miner herrenn züg, armbrest, büchssen, winden, kocher, pfil oder der glich hab, dz er das by sim eyd jn eim manot eim schützen meister wider antwurtte. Und welcher dz nit tůd, den sol und wil man sträffen als ein meineyder. Und sol jegklicher denn anderen leiden by sim eyd.",
+   "preklad": "[1] V pátek před svatým Hilariem léta [14]70 se moji páni, rada a Stovka, usnesli a přikázali fojtům pod jejich přísahou, aby i v úřadech přikázali: Kdo má výzbroj mých pánů, kuše, pušky, navijáky, toulce, šípy nebo podobné, ať to pod svou přísahou do měsíce vrátí veliteli střelců (schützenmeister). A kdo to neučiní, toho se má a bude trestat jako křivopřísežníka. A každý má druhého udat pod svou přísahou."
+  },
+  {
+   "text": "[2] Uff dem obgnttn. tag hant sy sich aber bekent von des zügs wegen, so mann schulth[eis] Hasfurt und Ludwig von Bürren gelichen hatt: Des erstenn von schulth[ei]s Hasfurtz wegen, dz er den züg, bulffer und pfil bezallen sol. Aber umb büchssen, armbrest und der glich: Sol man jm noch laussen, doch das jn schriben, das nüt vergessen werd.",
+   "preklad": "[2] Téhož dne se také usnesli ohledně výzbroje, kterou půjčili starostovi Hasfurterovi a Ludwigovi von Büren: Za prvé co do starosty Hasfurtera, že má výzbroj, prach a šípy zaplatit. Pušky, kuše a podobné mu však mají ještě ponechat, ale zapsat je, aby se nic nezapomnělo."
+  },
+  {
+   "text": "Aber von Ludwig von Bürrenn wegen, dem ist pfil und bulffer geschenckt, da by laust mann das bliben. Aber umb büchssen und armbrest und der glich: Sol mann jm noch laussen, doch sol mann dz jn schriben, wann mann dz vordret, dz sy dz dann antwurttenn sollen.",
+   "preklad": "Co do Ludwiga von Büren, jemu jsou šípy a prach darovány a při tom se to nechá. Pušky, kuše a podobné mu však mají ještě ponechat, ale zapsat to, aby je, až se o ně požádá, vrátili."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ LU I/3 (Stadt und Territorialstaat Luzern 1461–1489, ed. K. Wanner 2005), č. 60, s. 66–67; StALU RP 5A fol. 217v, zápis: Melchior Russ st.",
+  "Podle editora šlo možná o materiál, který nebyl vrácen po tažení do Sundgau a válce o Waldshut (1468). Heinrich Hasfurter (starosta) potřeboval výzbroj snad kvůli svým sporům; Ludwig von Büren se podle Liebenaua 5. 2. 1470 dal do služeb vévody Ludvíka IX. Bavorsko-Landshutského.",
+  "winden = navijáky ke kuším, kocher = toulce, pfil = šípy (střely do kuší), bulffer = střelný prach."
+ ],
+ "prelozil": "Přepis z edice SSRQ LU I/3 podle obrázků stran a překlad: Claude (Anthropic), 2026-11-28; bez lidské korektury."
+}

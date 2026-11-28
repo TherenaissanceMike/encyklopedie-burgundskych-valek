@@ -1,0 +1,27 @@
+{
+ "cislo": 9,
+ "nadpis": "140. Hosenpreise für die Büchsenschützen. 1476 Mai 13",
+ "rok": 1476,
+ "edice": "SSRQ LU I/3 (Stadt und Territorialstaat Luzern 1461–1489, ed. K. Wanner 2005), č. 140, s. 165–166; StALU RP 5A fol. 423v, zápis: Johannes Schilling",
+ "shrnuti": "Rada letos opět dá střelcům z ručnic nohavice jako cenu do soutěže, ale soutěžit smí jen ten, kdo má vlastní ručnici, nosí ji v nouzi do pole a střílí vlastním prachem a kulemi; kdo by střílel půjčenou ručnicí, toho mají ostatní udat.",
+ "odstavce": [
+  {
+   "text": "140. Hosenpreise für die Büchsenschützen. 1476 Mai 13",
+   "preklad": "Nohavice jako cena pro střelce z ručnic, 13. května 1476"
+  },
+  {
+   "text": "Hantbüchssen schützen.",
+   "preklad": "Střelci z ručnic."
+  },
+  {
+   "text": "Uff mendag nach Cantate hant sich beid råte bekennt, dz man aber dis jar jnen die hosen geben sol, doch dz ein jeglicher, der darumb schüsset, sin eigen büchssen sol han und ouch die jn unsern nöten jns veld tragen. Sy sollen ouch ir eigen pulver und stein haben und nieman us entlechneten büchssen umb die hosen schiessen lassen, sunder wer darumb wil schiessen, der sol sin eigen büchssen han. Sust wil man nieman die hosen geben. Und ob yeman by jnen us entlechneten büchssen oder andern, die nit sin werend, schusse, die sollend ye einer den andern by dem eyd leyden, damit man wisse, wem man die hosen geben solle öder nit.",
+   "preklad": "V pondělí po neděli Cantate se obě rady usnesly, že se jim letos opět mají dát nohavice, avšak tak, že každý, kdo o ně střílí, má mít vlastní ručnici a také ji v naší nouzi nosit do pole. Mají mít také vlastní prach a kule (stein) a nikoho nenechat střílet o nohavice z vypůjčených ručnic, nýbrž kdo o ně chce střílet, ten má mít vlastní ručnici. Jinak se nohavice nikomu nedají. A kdyby u nich někdo střílel z vypůjčené ručnice nebo z jiných, které by nebyly jeho, mají jeden druhého udat pod přísahou, aby se vědělo, komu se nohavice mají dát a komu ne."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ LU I/3 (Stadt und Territorialstaat Luzern 1461–1489, ed. K. Wanner 2005), č. 140, s. 165–166; StALU RP 5A fol. 423v, zápis: Johannes Schilling",
+  "„Hosen“ jsou nohavice (punčochové kalhoty v městských barvách), které město dávalo jako cenu ve střelecké soutěži; nejde o cenu nohavic. Podmínka vlastní ručnice měla zajistit, aby město mělo v nouzi ozbrojené střelce. stein = kule do ručnic (původně kamenné).",
+  "Edice uvádí i starší zápis z 15. 5. 1469: rada dala střelcům z úřadů opět sukno na nohavice ke střelbě; a pozdější z listopadu 1488: nikdo nesmí vyhrát nohavice na dvou koncích, tj. kuší i ručnicí – kdo střílí kuší, může je vyhrát kuší, kdo ručnicí, ručnicí."
+ ],
+ "prelozil": "Přepis z edice SSRQ LU I/3 podle obrázků stran a překlad: Claude (Anthropic), 2026-11-28; bez lidské korektury."
+}

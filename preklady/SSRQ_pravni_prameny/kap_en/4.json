@@ -1,0 +1,25 @@
+{
+ "cislo": 4,
+ "shrnuti": "Inventory of arms handed by the treasurer Hans Fränkli and Peter Simon to the shooting master: 500 horn crossbows, 48 mail shirts, pieces of armour, 25 windlasses and two dozen spanning belts for crossbows.",
+ "odstavce": [
+  {
+   "preklad": "Arms handed over to the shooting master Anthoni zer Eich, 21 March 1470 (500 horn crossbows)"
+  },
+  {
+   "preklad": "On the Wednesday after Reminiscere Sunday in Lent in the year [14]70 the following were handed over to Anthoni zer Eich, the shooting master (schützenmeister), by Hans Fränkli, treasurer, and Peter Simon: 500 horn crossbows."
+  },
+  {
+   "preklad": "Further 48 mail shirts, bad and good\nFurther 3 collars\nFurther 1 pair of greaves\nFurther one cuirass with the helmet, without leg harness\nFurther five horse chanfrons"
+  },
+  {
+   "preklad": "Further 8 English iron caps [?], bad and good\nFurther 2 pairs of arm harness\nFurther 2 pairs of gauntlets\nFurther 25 windlasses, bad and good\nFurther 51 “welkrapfen” [?], bad and good\nFurther 2 dozen spanning belts."
+  }
+ ],
+ "poznamky": [
+  "Edition: SSRQ BE I/1–2, no. 189, p. 559; Stadtbuch Bl. 243b",
+  "hürnin armbrost = crossbows with a horn (composite) prod. winden = windlasses for spanning crossbows; spann gürtel = belts with a hook for spanning the crossbow; both belong to the crossbowman’s kit.",
+  "an beingewant: in Bernese German “an” means “without” (cf. an alle geuerd = without deceit), so a cuirass with the helmet but without leg harness.",
+  "engelsch huben, welkrapfen: meaning uncertain. Huben/hauben are iron caps or coifs; welkrapfen may be hooks (krapfen) for spanning a crossbow [?]."
+ ],
+ "prelozil": "Transcribed from the SSRQ edition from the page images and translated by Claude (Anthropic), 2026-11-28; not yet proofread."
+}

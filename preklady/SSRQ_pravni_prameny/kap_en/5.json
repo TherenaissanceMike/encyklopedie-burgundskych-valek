@@ -1,0 +1,27 @@
+{
+ "cislo": 5,
+ "shrnuti": "The mayor and council appoint the burgher Master Hans Tilger master of ordnance of Bern for ten years: he is to keep the arms, guns and gunpowder, look after the ordnance in the castles and towns, for a wage of 20 guilders a year and a coat.",
+ "odstavce": [
+  {
+   "preklad": "The master of ordnance, 23 May 1470"
+  },
+  {
+   "preklad": "[ed.: The mayor and council attest] that for the benefit and advantage – – – of our city we have appointed as our master of ordnance (zügmeister) the honourable Master Hans Tilger, our dear burgher, for ten consecutive years from the date of this letter,"
+  },
+  {
+   "preklad": "1. namely that he shall look after all our ordnance, guns and the rest, and keep and maintain it in such condition that it comes to no harm or waste, to the best of his ability;\n2. and he shall also have the power to issue guns and gunpowder in our name to honest people, as is fitting according to the matter, and be faithful to our benefit and honour.\n3. Moreover he shall be obliged and bound to look after our ordnance in all our castles and towns whenever there is need, and to see to it;"
+  },
+  {
+   "preklad": "4. And when he rides to our ordnance to inspect it, he shall be given a daily wage like our other councillors.\n5. But we expressly reserve that in the field he shall not be bound to shoot, neither before towns nor before castles, unless he does so gladly and of his own free will.\n6. And whenever he does any work in our name, be it casting guns or making, refining or working saltpetre, powder or other things, he shall be given his customary daily wage for it; and if he or his journeymen do other work, they shall also be given their daily wage, and this shall always be paid by the treasurer of our city."
+  },
+  {
+   "preklad": "7. And therefore we shall and will give – – – Master Hans for this his service every year for the ten years twenty guilders, [paid] at the four Ember days, and a coat; and his year shall begin at the coming Whitsun, without any deceit or guile, by virtue of this letter – – –."
+  }
+ ],
+ "poznamky": [
+  "Edition: SSRQ BE I/11, no. 1, p. 2–3; Oberes Spruchbuch F 227",
+  "zügmeister = master of ordnance, keeper of the city’s arms and artillery (züg = ordnance, artillery). Hans Tilger (Tillyer) was succeeded in 1477 by the gunner Heinrich Tröster of Nuremberg (see the document of 27 Feb. 1477).",
+  "fronvasten = Ember days, the four quarterly fast periods used as pay dates; rock = coat, an official garment in the city’s colours."
+ ],
+ "prelozil": "Transcribed from the SSRQ edition from the page images and translated by Claude (Anthropic), 2026-11-28; not yet proofread."
+}

@@ -1,0 +1,26 @@
+{
+ "cislo": 6,
+ "nadpis": "137. Auslagen der Armbruster und Harnischmacher für Verpflegung im Felde. 1476 Februar 21",
+ "rok": 1476,
+ "edice": "SSRQ LU I/3 (Stadt und Territorialstaat Luzern 1461–1489, ed. K. Wanner 2005), č. 137, s. 162; StALU RP 5A fol. 420r, zápis: Johannes Schilling",
+ "shrnuti": "Kušaři a platnéři, kteří táhnou s korouhví nebo praporcem do pole, už nebudou jíst u korouhve na útraty města; mohou se přidat k jiné společnosti na vlastní náklady, ale město jim doveze jejich nástroje.",
+ "odstavce": [
+  {
+   "text": "137. Auslagen der Armbruster und Harnischmacher für Verpflegung im Felde. 1476 Februar 21",
+   "preklad": "Stravné kušařů a platnéřů v poli, 21. února 1476"
+  },
+  {
+   "text": "Ordnung der armbrustern und harnescher jn das veld.",
+   "preklad": "Řád pro kušaře a platnéře do pole."
+  },
+  {
+   "text": "Råte und hundert hand sich bekennt, wenn und als dick man nů fürbashin mit der paner oder dem vennly zů veld zücht, dz denn der armbruster und harnescher nit jn myner herrn cost by der paner sin söllend. Sy mögend sich aber ettwan zů einer andern geselschaft slagen und da jn irem eignen costen sin, doch so söllend myn herrn jnen das jr und iren gezüg uff iren wegnen fertigen und füren.",
+   "preklad": "Rada a Stovka se usnesli: kdykoli a kolikrát se napříště potáhne do pole s korouhví nebo s praporcem, nemají kušař a platnéř být u korouhve na útraty mých pánů. Mohou se však přidat k nějaké jiné společnosti a být tam na vlastní náklady; moji páni jim však mají jejich věci a jejich nářadí naložit a dovézt na svých vozech."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ LU I/3 (Stadt und Territorialstaat Luzern 1461–1489, ed. K. Wanner 2005), č. 137, s. 162; StALU RP 5A fol. 420r, zápis: Johannes Schilling",
+  "Podle editora patřilo nařízení nejspíš k přípravám tažení, během něhož byla 2. 3. 1476 svedena bitva u Grandsonu. Kušař a platnéř táhli s vojskem, aby v poli opravovali kuše a zbroj. Bezprostředně za zápisem následuje nedokončená věta „Když mistr Jacob, kušař, vypověděl službu před radou a Stovkou…“."
+ ],
+ "prelozil": "Přepis z edice SSRQ LU I/3 podle obrázků stran a překlad: Claude (Anthropic), 2026-11-28; bez lidské korektury."
+}

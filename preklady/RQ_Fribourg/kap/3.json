@@ -1,0 +1,22 @@
+{
+ "cislo": 3,
+ "nadpis": "29. Les gens de Grandvillard ayant aidé la ville de Gruyères dans la guerre … — 1476 IV 1.",
+ "rok": 1476,
+ "edice": "SSRQ FR I/1/4 (Le droit de Gruyères, ed. B. de Vevey 1939), č. 29, s. 43 (jen regest editora); originál: Archiv Grandvillard",
+ "shrnuti": "Rada Gruyères potvrzuje lidem z Grandvillard, že jejich pomoc ve válce burgundského vévody a hraběte z Romontu proti Spřísežencům – na jejichž straně stáli měšťané Gruyères i hrabě z Gruyère – nemá být na újmu jejich svobodám.",
+ "odstavce": [
+  {
+   "text": "29. Les gens de Grandvillard ayant aidé la ville de Gruyères dans la guerre … — 1476 IV 1.",
+   "preklad": "Revers pro Grandvillard za pomoc Gruyères ve válce, 1. dubna 1476"
+  },
+  {
+   "text": "[Regest] Les gens de Grandvillard ayant aidé la ville de Gruyères dans la guerre entre le duc de Bourgogne et le comte de Romont, d'une part, et les Allemands et Confédérés allemands, aux côtés desquels étaient les bourgeois de Gruyères et le comte de Gruyère, d'autre part, le Conseil de Gruyères leur délivre une lettre reversale certifiant que cette aide ne saurait préjudicier aux libertés, immunités et franchises des gens de Grandvillard. Louis, comte de Gruyère, fait sceller l'acte du contre-sceau du comté. — 1476 IV 1.",
+   "preklad": "[Regest editora] Protože lidé z Grandvillard pomáhali městu Gruyères ve válce mezi vévodou burgundským a hrabětem z Romontu na jedné straně a Němci a německými Spříseženci na straně druhé – po jejichž boku stáli měšťané z Gruyères a hrabě z Gruyère –, vydává jim rada Gruyères revers, potvrzující, že tato pomoc nemá být na újmu svobodám, imunitám a výsadám lidí z Grandvillard. Ludvík, hrabě z Gruyère, dává listinu zpečetit kontrasigilem hrabství. — 1. 4. 1476."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ FR I/1/4 (Le droit de Gruyères, ed. B. de Vevey 1939), č. 29, s. 43 (jen regest editora); originál: Archiv Grandvillard",
+  "Datum je mezi bitvami u Grandsonu (2. 3. 1476) a Murtenu (22. 6. 1476). Plný text: MDR 1re série XXIII, s. 97 č. 243. Hrabě Ludvík z Gruyère a gruyérské oddíly bojovali na straně Spříseženců mj. u Murtenu."
+ ],
+ "prelozil": "Text podle edice SSRQ (Eidbücher: online přepis; Gruyères: regest editora), překlad: Claude (Anthropic), 2026-11-28; bez lidské korektury."
+}
