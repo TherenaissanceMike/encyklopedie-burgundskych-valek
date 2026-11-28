@@ -1,0 +1,25 @@
+{
+ "cislo": 260,
+ "odstavce": [
+  {
+   "preklad": "CCLX. Galeazzo Maria Sforza to Filippo Sacramoro of Rimini, [apostolic protonotary,] his envoy in Florence. Pavia, 29 June 1476"
+  },
+  {
+   "preklad": "To Lord Filippo of Rimini. Pavia, 29 June 1476."
+  },
+  {
+   "preklad": "Yesterday we had letters saying that the Duke of Burgundy, having had to deal with the Swiss, has been routed once again, with great damage to himself and the loss of his infantry; which we did not make known to you sooner, being uncertain of such news. Now, this day, we have had letters from our people who are in those parts, confirming the certainty of this matter; and therefore it has seemed good to us to write you this and give you notice of it, charging you to inform the Magnificent Lorenzo of it discreetly, and no one else, so that it may not appear that it is we who wish to be the authors of spreading such news."
+  },
+  {
+   "preklad": "The signature, the endorsement and the seal are missing."
+  }
+ ],
+ "poznamky": [
+  "Division corrected: the salutation to the addressee and the date (“Domino Filippo Ariminense. Papie die 29 Juny 1476.”) had slipped to the end of Gingins's summary; moved into the paragraphs. “flora” > “Hora”, hyphenated words and footnote numbers removed.",
+  "Gingins: Filippo Sacramoro of Rimini, the permanent Milanese envoy in Florence; Gingins corrects his earlier confusion (at no. 121) with the bishop of Parma of the same surname, who was then Milanese envoy in Rome (no. 138).",
+  "Gingins: the letters of “our people” are evidently Appiano's dispatches from Gex of 23 June (nos. 249, 250 and 251), the first of which could have reached Pavia on the evening of 28 June and the last on the morning of 29 June.",
+  "Gingins: Lorenzo = Lorenzo de' Medici, called the Magnificent."
+ ],
+ "shrnuti": "Galeazzo Maria Sforza informs his envoy in Florence that Charles the Bold has once again been defeated by the Swiss with the loss of his infantry, and orders him to pass this on in confidence to Lorenzo de' Medici alone, so that it should not appear that Milan is spreading the news.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

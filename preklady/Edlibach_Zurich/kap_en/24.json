@@ -1,0 +1,31 @@
+{
+ "cislo": 24,
+ "odstavce": [
+  {
+   "preklad": "Here this book tells of the expedition to Héricourt, how it was besieged and then taken."
+  },
+  {
+   "preklad": "While the above-said things were thus coming together, all the allies assembled and took counsel on the matter, what they should do or leave undone in it. They agreed to undertake a military expedition into Upper Burgundy; this was then announced to all the allies and everyone equipped himself for the campaign, in the year of the Lord 1474."
+  },
+  {
+   "preklad": "In the same year 1474, on All Souls’ day in winter, all the allies marched together before the castle of Héricourt, which lies in Upper Burgundy on the border of the Austrian territory, and encamped before it with fifteen thousand men, for the land had suffered much damage from that castle. When my lords of Zurich with 1,500 men, together with all the Confederates and the entire Great Union, had lain there for some three full weeks, the Count of Romont gathered with other counts and landed nobles (lantsessen) in Upper Burgundy to relieve the castle of Héricourt, and approached quite close to the German camp with 30,000 men, mounted and on foot, without the Germans knowing of it. When they then came to the camp and were seen, both sides drew up in battle order, and the Confederates together with all the allies attacked bravely. But the Burgundians fled at once, before they even clashed, and the allies laid low 1,500 of the Welsch, whom they killed, and pursued them a good two miles until night. Nothing ill befell the allies in this, only two were slightly wounded. This attack took place on the Sunday before St Martin’s day at noon. On the third day after, those in the castle asked to be allowed to depart with their goods. This was done; the castle was taken and garrisoned. Then everyone marched home again, for no one could stay in the field because of the great cold. Much booty was thus taken from the Welsch: guns and wagons, pennons, armour, and also clothes and ready money which those who were killed had on them and which was found on them."
+  },
+  {
+   "preklad": "On the expedition of my lords of Zurich, Felix Keller was [captain?] and with him from the council Herr Hans Waldmann and four other councillors."
+  },
+  {
+   "preklad": "And because the same castle of Héricourt and also Montbéliard lay on the border of Burgundy, both were very strongly garrisoned, to the harm of the Burgundians. Those of Héricourt and Montbéliard have since also taken many castles, done the Burgundians much harm and gradually killed over 1,500 or 2,000 of them."
+  },
+  {
+   "preklad": "And that was the first battle with the Duke of Burgundy."
+  }
+ ],
+ "poznamky": [
+  "OCR correction: ‘ralt’ → ‘rat’, ‘ihun’ → ‘thun’, ‘ıxxiiij’ → ‘Lxxiiij’, ‘ju’ → ‘jn’, ‘xve’/‘xy°’ → ‘xvᶜ’, ‘xxx’ with quotation mark → ‘xxxᵐ’, ‘vad’ → ‘vnd’, ‘lütschen’/‘tützschen’ → ‘tütschen’, ‘janen’ → ‘jnnen’, ‘vif’ → ‘vff’, ‘eilegart vod’ → ‘ellegart vnd’, ‘band’ → ‘hand’, ‘geihan’ → ‘gethan’, ‘xv*’/‘ij”’ → ‘xvᶜ’/‘ijᵐ’. A paragraph split by a page break has been joined; note marks and Usteri’s note ‘(Belagerung von Ericourt.)’ (an illustration) removed.",
+  "Dates: All Souls’ day = 2 November 1474. The Sunday before St Martin (11 November) would be 6 November 1474, but the battle of Héricourt took place on Sunday 13 November 1474 (Tobler on Schilling ch. 133). Nor do the ‘three weeks’ of siege before the battle fit. Cf. Schilling chs 128–137.",
+  "‘graff von remund’ = the Count of Romont, James of Savoy (outside the text). The numbers 15,000 and 30,000 are Edlibach’s own.",
+  "According to Usteri the fourth paragraph is a later addition; the copy has it, but without the four fellow councillors. ‘arg’ is unclear (perhaps a garbled designation of an office, e.g. captain) and ‘jm a von rat’ perhaps ‘jm zu von rat’ [?]. Hans Waldmann, later burgomaster of Zurich (outside the text).",
+  "‘Vnd wass diss die erste schlacht’: Usteri gives a note on this sentence (added later)."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026, Usteri's edition, 1847); revised against the original by Claude Opus on 26 November 2026; not proofread by a human"
+}

@@ -1,0 +1,47 @@
+{
+ "cislo": 40,
+ "odstavce": [
+  {
+   "preklad": "XL. Azzo Visconti, inspector-general of the sub-Alpine fortresses, to the Duke of Milan. Bellinzona, 14 May 1475"
+  },
+  {
+   "preklad": "Most Illustrious and Most Excellent Prince and my most dread lord."
+  },
+  {
+   "preklad": "On my arrival here, which was today, I have news by several ways and from persons who arrived from Germany yesterday and today that last Wednesday the general council of the whole Swiss league was held at Zug, where it was resolved that all their communities [terre] which had men of theirs in Burgundy making war should recall them, and that in future these should not stir from home; and so, it is said, it has been carried out. I also hear that these Swiss are indeed making a good many complaints and grievances that Your Most Illustrious Lordship should be allied with the Most Illustrious Lordship of the Duke of Burgundy; but of their threatening to make war on you I hear nothing. I do have news, however, that those of the Leventina are afraid lest Your Most Illustrious Lordship make war on them; for which reason it might be that this was the cause why the said Swiss have recalled their men from the war in Burgundy. — The opinion of everyone who comes from the Swiss parts is that the league means to stand by and see what outcome this war of the Sacred Majesty of the Emperor and of the Most Illustrious Duke of Burgundy will have, and that, should the Lord Duke succumb, they are to make some new move [novità] on this side. I also have news that the Swiss horse-dealers are coming with their horses to the fair of Arona, and some of them are already close by here; it is a fairly good sign that at present they have no thought of making any new move on this side. I have sent, in a discreet manner and not by one way only [non per una parte ?], to Count Arrigo de Saccho, to learn what security he is willing to give these peasants of the country who have taken his Alps in order to send their livestock there to graze; and if he gave them security, it will be a good sign, because he would not bind himself to make good the damage unless he were first assured by those German Leagues that they will make no new move. If Your Most Illustrious Lordship were to show this Count Arrigo some favour at present, it would perhaps be well. Tomorrow I shall send a knowledgeable and experienced person into the lands of the League to learn more about this matter. On the road today, coming here, I met certain priests from Scotland who are going to Rome, with whom was a German, who says that His Majesty the Most Serene King of France has certainly taken the field against certain lands of the Duke of Burgundy, and that he has sent a very great army into Upper Burgundy to lay siege to Dijon; and he speaks very much to the disadvantage of the Duke of Burgundy, though he seems to me to speak somewhat partially; and he says that in some places in Burgundy these Swiss have committed great cruelties, both by fire and by killing people. The said Scottish priests say that the English are not stirring otherwise. Tomorrow I shall see to inspecting this castle and the passes, and of whatever I find I shall send word at once; and when the messenger I have sent to Count Arrigo has returned, I shall set out towards Locarno and Domodossola, and from there I shall send someone knowledgeable into the lands of the Swiss, so as to understand the matter better. With Giovanni Capano, sent by Your Most Illustrious Lordship to the Bishop of Chur, I have an understanding that he is to send me word here with all speed [volando] of whatever he has been able to learn from the said Bishop and by any other means in those parts; and of whatever is learnt from day to day I shall send word with all speed."
+  },
+  {
+   "preklad": "[I commend myself to] Your Most Illustrious Lordship, etc."
+  },
+  {
+   "preklad": "Given at Bellinzona, 14 May 1475."
+  },
+  {
+   "preklad": "Of the same Your Most Illustrious Lordship"
+  },
+  {
+   "preklad": "Signed: faithful servant Azzo Visconti."
+  },
+  {
+   "preklad": "On the back: To the Most Illustrious Prince and Most Excellent Lord, my most dread lord, the Duke of Milan, etc."
+  },
+  {
+   "preklad": "De Cambiago . . . In haste, in haste, in haste."
+  },
+  {
+   "preklad": "With seal."
+  }
+ ],
+ "poznamky": [
+  "The address on the back, the instruction “cito cito cito” and the note of the seal stood in the edition among the editor's notes; as part of the original they have been added to the paragraphs (the poznamky_editora field left unchanged).",
+  "Gingins: 14 May 1475 was a Sunday, so “last Wednesday” is 10 May.",
+  "Gingins: the recall of the Swiss contingents from Burgundy had already been discussed at the diet in Lucerne (Schilling, letter of 19 April); because Bern and Lucerne did not agree, the envoys of the other cantons met at Zug at the beginning of May and approved the recall just as the contingents of those two cantons were returning from the expedition into Vaud.",
+  "Gingins: the Leventina (the upper valley of the Ticino from the Gotthard to Pollegio) belonged to Uri, the Riviera (the lower valley) to the Duke of Milan.",
+  "Gingins: Arona on Lake Maggiore, whose fairs were frequented by Swiss, Piedmontese and Lombard horse-dealers. Choyra = Chur (Coire) in Graubünden.",
+  "Count “Arrigo de Saccho” (Gingins: Henri de Sacco ?) – perhaps of the family of the lords de Sacco (Sax) of Misox; uncertain. In the heading Gingins has “mal” (a misprint for mai).",
+  "OCR “Locamo” corrected to Locarno; “Dondossola” = Domodossola.",
+  "Of interest: the Milanese view of the diet at Zug (10 May 1475), which recalled the Swiss contingents from Burgundy; as a possible reason Visconti gives Uri's fear of a Milanese war over the Leventina."
+ ],
+ "shrnuti": "Azzo Visconti reports from Bellinzona that the Swiss diet at Zug has recalled the contingents from Burgundy and that the Swiss resent the Milanese–Burgundian league but are not yet threatening war. He adds rumours from Scottish pilgrims about a French campaign against Dijon and Swiss cruelties in Burgundy.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

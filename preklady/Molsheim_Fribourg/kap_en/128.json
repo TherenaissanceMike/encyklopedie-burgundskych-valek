@@ -1,0 +1,19 @@
+{
+ "cislo": 128,
+ "odstavce": [
+  {
+   "preklad": "128. How the men of the Upper Simmental marched on Vevey, took the town and plundered it."
+  },
+  {
+   "preklad": "Item, and when the forces were now in the Vaud and were taking the land, some valiant men of the Upper Simmental, and others with them, marched to Vevey, intending to “thank” them for the insult and disgrace that [the people of Vevey] had earlier done, in words and in deeds, to their lords of Bern [and of Fribourg, the two valiant cities, to curry favour with the Lady of Savoy], and also for the unchristian things they had painted of them. And so they took the town of Vevey and plundered it. Afterwards the same town was taken again and burned."
+  }
+ ],
+ "poznamky": [
+  "OCR corrections: “Obersybentai” → “Obersybental”, “in- namen” → “innamen”, “schmacli” → “schmach”, “Frtburg” → “Friburg”, “zirein” → “zwein”, “f'rowen” → “frowen”; note markers removed.",
+  "“ze ögendienst” = literally “as eye-service”, i.e. to please, to curry favour (with Duchess Yolande of Savoy). “in der Watt” = in the Vaud, i.e. on the autumn campaign in the second half of October 1475.",
+  "The poznamky_editora field of this chapter in fact belongs to the list in chap. 127 (Attalens to Cugy). Büchi’s notes on chap. 128 are in the field of chap. 130: on the insulting pictures he refers to chap. 96; the first taking of Vevey probably relates to a brief entry in the Fribourg council minutes of 7 November 1475, while the burning came only on 8 June 1476.",
+  "Variant S: the pictures were “gemalet und an die wend und türen geschlagen” (painted and nailed to the walls and doors).",
+  "Compared with Schilling: Molsheim adds Fribourg as the second city insulted, and the motive that the people of Vevey meant thereby to please the Duchess of Savoy; he omits Schilling’s addition about further towns and castles burned and about the well-deserved retribution."
+ ],
+ "prelozil": "Claude Opus (AI), 26 November 2026, from the original (Büchi's edition, 1914), with the Czech translation as an aid; not proofread by a human"
+}

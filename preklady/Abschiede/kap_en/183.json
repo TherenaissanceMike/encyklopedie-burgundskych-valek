@@ -1,0 +1,40 @@
+{
+ "cislo": 183,
+ "nadpis": "note to No. 800; No. 801 Orbe and Jougne, 26 June 1475 – courts, excommunication, bailiff",
+ "odstavce": [
+  {
+   "preklad": "[Note to No. 800:] Basler Offnungsbuch V. 135: On the Thursday before St John the Baptist's Day at Grandson, “by all the lords having a share therein, with full power to conclude all matters concerning the castles”. — These negotiations are also referred to in the Lucerne Rathsbuch (council book) V. B. 405, 1475, 12 July (Wednesday before St Margaret): “Whereas our Confederates of Bern marched this May with ours before Grandson, Orbe and Jougne and with God's help conquered them, the six cantons Zurich, Uri, Schwyz, Unterwalden, Zug and Glarus stayed here at home and did not come to us in the field, although the matter was announced to them and written to them in a very friendly manner; and those same six cantons, both at that time and since, have held diets without those of Bern and us and have conferred secretly, so much so that it vexed us, and we took them to task about it and asked them to let us know what these secret diets of theirs might mean. Then they answered us that it was true: they had agreed at that time that none of the six cantons should follow us without the others; but if any canton wished to press ahead and march off, it should first announce this to the others. Beyond that they had made no union, nor vowed this by oath or honour, nor pledged it to one another. Done in the year etc. [14]75.”"
+  },
+  {
+   "preklad": "**No. 801 – Orbe and Jougne, 26 June 1475** (Monday after St John the Baptist). Archiv Solothurn: Abschiedeband O. 9."
+  },
+  {
+   "preklad": "a. At Orbe the same has been ordained concerning the courts, and put before the burgesses and the community, as at Grandson; at Jougne excommunication (Bannen) and appeals have been abolished. The burgesses declared that they indeed hoped to remain in their liberties, but would be “obedient” to our demand. On the other hand, they said, there had always been a bailiff (Landvogt) at Orbe to whom one could appeal; now the bailiwick was at Grandson, and that was contrary to their liberties. To this they are answered that the Vogt at Orbe shall be called and be their bailiff; to him they may appeal and be relieved of the Vogt of Grandson; thus they remain in their liberty, as was promised them."
+  },
+  {
+   "preklad": "b. “Item, as regards excommunication, if someone lost something for which he ought to be able to have the ban pronounced, it is answered: whoever loses something, or suffers damage to his goods, if he knows [who did it], may bring [the offender] before the Vogt for the offence (freffel), and shall not pronounce the ban on that account. But if someone lost anything without knowing anything [of who did it], he may well have the ban pronounced.”"
+  },
+  {
+   "preklad": "c. A “techen” (dean) has power, in a certain “rifier” (district), by permission of the bishopric of Lausanne, to put people under the ban for debts and other things. An explanation was requested on this point. “They were answered: whatever concerns spiritual matters, matrimonial cases and the like, they may exercise as before; but for debts they shall leave the three lordships of Grandson, Orbe and Jougne entirely untroubled. But if other towns and lordships, which it does not fall to us to answer for, are included in the district as stated above, then, since this same recourse serves the town of Orbe and the burgesses to their benefit, the envoys have granted this request of theirs [?].”"
+  },
+  {
+   "preklad": "d. The councillors of Orbe further asked that the members of the court be paid by the lordship. Since, according to their statement, the losing party must pay 3 gros each time, the envoys have permitted this money to be put in a box and distributed quarterly by the Vogt among the members of the court, until revoked by the five towns, without prejudice to all other fines due to the lordship."
+  },
+  {
+   "preklad": "e. Peter Steiger is land clerk (Landschreiber); he was previously sworn in and charged to attend to his office. The five towns are to fix him a wage."
+  },
+  {
+   "preklad": "f. Concerning a bailiff at Orbe it is agreed that, as long as the towns have their captains and mercenaries there, the bailiwick shall be entrusted to the captain; later, then,"
+  }
+ ],
+ "poznamky": [
+  "The first paragraph is Segesser's note to No. 800 (Grandson). “Donstag vor St. Johann Baptist” 1475 = 22 June 1475; the Lucerne entry: Wednesday before St Margaret = 12 July 1475 (Julian calendar).",
+  "No. 801: Monday after St John the Baptist = 26 June 1475.",
+  "The Lucerne entry documents a rift within the Confederation: the campaign against Grandson, Orbe and Jougne (May 1475) was conducted only by Bern and Lucerne (with Fribourg, Solothurn and Basel), while the six other cantons stayed at home (outside the text: background).",
+  "“Bannen” = the pronouncing of an ecclesiastical ban (monitory) against an unknown offender or a debtor; “freffel” = an offence, and the fine for it.",
+  "Item c. is unclear in the old German; the rendering of the last sentence “Ob aber ander Stett …” is uncertain [?]. (In the Czech note: “the translation is freer”; adapted for the English, which follows the original more closely.)",
+  "“Jungii”, “Jonye” = Jougne; “Orben”, “Orbun” = Orbe; “3 Groß” = 3 gros.",
+  "OCR corrected against the scan: the entry number 801, the date 26. Juni, the shelfmark O. 9, “bruchen” (OCR “beuchen”), “dryg”, “nüt wüst” and a number of garbled readings in the quotation."
+ ],
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Segesser's edition, OCR corrected against the scan), with the Czech translation as an aid; not proofread by a human"
+}

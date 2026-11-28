@@ -1,0 +1,36 @@
+{
+ "cislo": 119,
+ "odstavce": [
+  {
+   "preklad": "CXIX. Antonio, of the marquises of Romagnano, canon of Geneva, etc., to Amedeo of Romagnano, apostolic protonotary and ducal councillor. Geneva, 5 March 1476"
+  },
+  {
+   "preklad": "Reverend father and honoured kinsman. That you may be certain of what has been done in this province, and above all of the encounter in the camp of the Most Illustrious Lord Duke of Burgundy: in it, on the 2nd day of this month at the hour of noon, Pietro da Lignana, Jacopo Galeotto and another, one de Masa, condottieri, and a great number [magnus miles] of foot soldiers and archers died, and may they rest in peace; of the horse, however, few perished, although through their disorderly running about they had taken to flight, with the Most Illustrious Lord Duke, whose horse was killed [under him] by a spingard, and at once he recovered himself upon another. Had he stayed in his camp with his men and not marched out [demercasset] against the enemy, there would have been no danger, for they were on a very strong plain, with the castle of Grandson, which had been won by force of arms and which is now held occupied by the enemy, together with the whole camp and with 40 pieces of bombards; through which defeat the Most Illustrious Lady Duchess is pressed by anguish. It is said that the Most Illustrious Duke of Burgundy saved himself, with the Most Illustrious Lord Prince of Taranto, in a town of his in Burgundy, about three leagues away from there, whose name has slipped my mind; and the excessive courage of the said Duke was also the cause of his very great harm. Further, after this was written, there arrived a servant of the Magnificent Lord Troilo, who said in the council that not so much harm had come about, since the Most Illustrious Lord Bastard of Burgundy had recovered the bombards and other things left in the camp. Whether this be true [I know not]; however, it is not believed: this messenger brought no letter. Rather it is believed it may be possible that few horsemen perished, and that the plate and the money in gold and silver could have been recovered by the aforesaid with the mounted troops; [things] remaining there [?], as is said, in very great and countless quantity, and his gilded pavilion left there. And truly this most wretched province, unless it be guarded by divine protection, stands ill: for yesterday I was in the secret ducal council, and there were read three letters of the Governor of the Dauphiné, by which he writes to the Most Illustrious Lady Duchess and her council and threatens, as they had often written in aid of justice, with many terms given, that there be delivered into their power the lord of Pomier, brother of the lord of Ranverso, and Amédée de Lornay, who had invaded the Dauphiné provinces .... M. Capronem [?], a doctor, a religious of Saint-Antoine of Vienne."
+  },
+  {
+   "preklad": "Wherefore, since the Most Illustrious Lady would not do this, nor the council of Chambéry, to which the same Governor wrote other letters, which were also read in the council, he therefore intends to grant reprisals throughout the whole dominion of Savoy, and thereafter to make open war on the King's behalf, unless the said persons named are delivered within ten days. And it will be difficult, for they are servants of the Most Reverend Lord Bishop of Geneva."
+  },
+  {
+   "preklad": "Given at Geneva, the 5th day of March."
+  },
+  {
+   "preklad": "Signed: Antonius of the marquises of Romagnano, canon of Geneva and protonotary."
+  },
+  {
+   "preklad": "On the back: To the Reverend doctor of decrees, Lord Amedeo of the marquises of Romagnano, apostolic protonotary, ducal councillor, his dearest kinsman."
+  },
+  {
+   "preklad": "With seal."
+  }
+ ],
+ "poznamky": [
+  "The letter is in Latin. OCR corrections: 'Must'' / 'Must.' > 'Illust.', 'abus' > 'alius', 'teruit' > 'periit' (by sense: few of the horse perished), 'Ilust 11', 'lllu.', 'Ul mo', 'etsuopavaglone' split; note numbers removed, split words joined; the address, split over two paragraphs, joined. The dots '…' are a gap in the edition; 'M. Capronem' stands without context.",
+  "'magnus miles peditum et archeriorum' I take as a collective, 'a great number of foot soldiers and archers' (in contrast to 'miles equitum modicus periit'); Gingins in his summary understands it as 'the commander of the foot soldiers and archers'.",
+  "Gingins: an error; the excellent captain Jacopo Galeotto did not fall at Grandson, he fought later at Murten and Nancy. The killing of the Duke's horse is not mentioned by historians, but is recalled in a letter of the Bernese council to the Baslers of 23 March 1476 (Knebel). The town = Jougne. Troilo = a Lombard captain in Burgundian service. The Bastard of Burgundy = Anthony, the Grand Bastard, who was at Grandson together with his brother, the Bastard Baldwin.",
+  "The Prince of Taranto = Federico of Aragon, son of the King of Naples (Gingins does not identify him here).",
+  "Gingins: the Governor of the Dauphiné = Jean de Daillon, lord du Lude. Pomier = a charterhouse in the Genevois. The lord of Ranverso = Jean de Montchenu, commander of Ranverso (Piedmont). Lornay = a noble family of the Genevois. The Bishop of Geneva = Jean-Louis of Savoy. Amedeo of Romagnano became Bishop of Mondovì in 1496 and died in 1509.",
+  "Of interest: according to the letter the battle began at noon on 2 March; the Duke's horse was killed under him by a shot from a spingard; the Swiss are said to have taken the camp with 40 pieces of bombards (cf. the Biel inventory of 419 guns in the note to dispatch CXVI, CXVII in the printed headings of the edition). Charles's 'excessive courage' as the cause of the defeat."
+ ],
+ "shrnuti": "The canon Antonio of Romagnano sends his kinsman news of the battle of Grandson: the condottieri Pietro da Lignana, Galeotto (mistakenly) and de Masa fell, together with many foot soldiers, the Duke's horse was killed under him, and the Swiss took the camp with 40 guns. At the same time the Governor of the Dauphiné is threatening Savoy with reprisals and war unless the lords who invaded the Dauphiné are handed over to him.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

@@ -1,0 +1,43 @@
+{
+ "cislo": 14,
+ "odstavce": [
+  {
+   "preklad": "XIV. Johannes Irmi (burgher of Basel) to the Duke of Milan. Basel, 20 February 1475"
+  },
+  {
+   "preklad": "Jesus Christus Maria."
+  },
+  {
+   "preklad": "Most Illustrious and Most Serene Prince, my gracious Lord. Of the events at Neuss I do not doubt that Your Lordship is well informed of what has passed; but at present nothing new is said, except that the Emperor is with a great force in a town on this side [?] of Cologne, about 30 Lombard miles, and his barons have besieged a town of the Bishop of Cologne called Linz, which is 8 Lombard miles from the town where the Emperor is staying. And the Duke of Burgundy does not move from his purpose, for he still keeps his camp round Neuss, and they fight and skirmish with one another continually, so that the Duke of Burgundy has lost a great many men and suffered great damage in the time he has been before Neuss. May God make peace. Item, the King of Denmark, who, as I know, and as Your Lordship [knows], had been interposing to negotiate between the Emperor and the Duke of Burgundy; but I believe it did not please the Emperor, and he is now in the city of Cologne and dares not go to the said Duke any more; and the Emperor is sending out a mandate in writing to all lords and towns and to all the nobility of the Empire that they should rise and come to him in force. God lend me His grace. Item, the Duke of Burgundy has made houses and ditches and bastions round his army, so that it looks like a town, and he means to deal with [?] whoever would hinder him. Item, I further inform Your Lordship that here every kind of war is being waged on the Burgundians: the lords and towns of the League and of this magnificent Union have put a quantity of men into the towns and castles that border on the Duke of Burgundy's country; and perhaps, when good weather comes, it will come to deeds."
+  },
+  {
+   "preklad": "Item, it is further rumoured here among the common people that the Bernese mean to make war on the House of Savoy, because the Lord of Romont [Raymont] holds with the Duke of Burgundy, and that Your Lordship means to help the lordship of Savoy against the League and this Union; but I hope that the Lord God will send His grace, so that war does not break out, but peace or a truce is made by some means. I hope to be in Como [Chumnio] shortly; and if I hear anything more I shall let you know of it, as far as it will be lawful for me with honour: for in any case Your Lordship has accepted me as a familiar and courtier of Your Lordship, and a faithful familiar and courtier of Your Most Illustrious Lordship I wish to be and to remain for ever: whom may God most high preserve in long health and good estate, amen."
+  },
+  {
+   "preklad": "Given at Basel, 20 February 1475."
+  },
+  {
+   "preklad": "Johannes Irmi, faithful servant of Your Lordship."
+  },
+  {
+   "preklad": "Item, I have heard that the King of France has written to the Bernese that the Lady of Savoy has done wrong towards the Bernese in letting the Lombards pass, and having had them [?] at Héricourt [Erinkor] against the League, and that he is content that she be chastised a little; but that His Majesty does not wish her to be undone, not for anything: that should they wish to undo her, he would give her succour and aid with all his power. And yet I hope that, with God's help, there will be no war; and therefore I beg Your Lordship not to venture too far in any undertaking against the League and this magnificent Union until you hear how the matter is going to turn out, etc."
+  },
+  {
+   "preklad": "On the back: To the Most Illustrious and Most Serene Prince and Lord, Lord Galeazzo Maria Sforza Visconti, Duke of Milan, Count of Pavia and Angera, and Lord of Genoa and Cremona, etc., my most gracious lord."
+  },
+  {
+   "preklad": "With seal."
+  }
+ ],
+ "poznamky": [
+  "Correction of the division: the invocation “Jésus Christus Maria.” (a separate line above the letter in the raw edition, l. 874) had slipped to the end of the editor's French summary; it has been moved into the paragraphs as the heading of the letter. OCR corrections: footnote numbers and asterisks removed, “Baymont” > “Raymont” (B/R confusion; = Romont), “]y” > “ly”, divided words joined.",
+  "The writer uses a broken northern Italian with German elements (“scharamutzen”, “Tennimark”). “deza de colonia” is unclear (Gingins: 30 Italian miles above Cologne, at Andernach); “vole ridure chy ly vora dare impazo” is translated tentatively (Gingins: he is angry with those who wish to dissuade him). “Chase et fosse et pastione” = houses, ditches and bastions (bastioni). “avuto ly sia a Erinkor” is unclear.",
+  "Gingins: Jean Irmy, a burgher of Basel, was one of the Basel envoys at Breisach at the condemnation of Peter von Hagenbach, the Burgundian governor of Alsace; Hagenbach chose him as his defender, and Irmi carried out this thankless task energetically and honestly. He traded with Como and other Lombard towns, and was a confidant of the Duke of Milan and his well-informed secret informant.",
+  "Gingins: from the end of December 1474 the Emperor was at Andernach, some 40 km above Cologne. Linz, on the right bank of the Rhine between Koblenz and Cologne, was a stronghold held by the Burgundians; in February 1475 it was supplied by Olivier de La Marche.",
+  "Gingins: the King of Denmark = Christian I; he tried to reconcile the Emperor and the Duke, and the last meeting took place in Charles's camp on 17 February 1475. On his return from Rome in the autumn of 1474 he passed through Milan. The Emperor forbade Cologne and others to negotiate peace with the Duke. On the fortified camp see Molinet, ch. IX, “La Magnificence du siège de Neuss”.",
+  "“The League and this magnificent Union”: the Swiss Confederation and the Lower Union (the Basel and Alsatian towns); Gingins speaks of the “haute et basse ligue”.",
+  "Of interest: the Burgundian camp at Neuss is surrounded by houses, ditches and bastions “so that it looks like a town”; the constant skirmishes cost the Duke many men. According to Irmi the allies hold strong garrisons in the border towns and castles and are waiting for spring. According to the report, Louis XI wrote to the Bernese that the Duchess of Savoy should be punished for the passage of the Lombards to Héricourt, but that he would not allow her to be destroyed."
+ ],
+ "shrnuti": "The Duke of Milan's informant in Basel reports that Charles the Bold is still besieging Neuss from a large fortified camp and has suffered heavy losses, that the Danish mediation has failed, and that the Emperor is summoning the Empire. The allies hold garrisons on the borders of Burgundy, the Bernese are said to be preparing war on Savoy, and Irmi warns the Duke not to commit himself against the League.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

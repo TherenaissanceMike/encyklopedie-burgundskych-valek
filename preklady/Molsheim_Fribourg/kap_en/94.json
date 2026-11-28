@@ -1,0 +1,24 @@
+{
+ "cislo": 94,
+ "odstavce": [
+  {
+   "preklad": "94. How the castle of Valant (Fallon) surrendered and was burned."
+  },
+  {
+   "preklad": "Item, below the castle of Grammont there lay yet another very fine castle, called Valant; at first it too would not surrender and likewise undertook to offer resistance. But when they saw how Grammont had been dealt with, [how it had been stormed so fiercely and won so quickly, and how those who were in it had been slain so pitifully without any mercy, and that neither help nor defence, neither throwing nor striking, had availed them anything, nor could any shooting avail against such manly men, they begged for mercy and pity] and surrendered the castle. Then they too were shown mercy and were received to mercy, but with such words and conditions that they had to leave behind all their property and goods and armour [?], and go naked and bare, in nothing but their shirts and with staves in their hands, and so part from the fine castle and from all that was theirs. And none dared take anything with him; and yet they praised God that they were thus left alive."
+  },
+  {
+   "preklad": "A great many goods were also found in that castle. This too was permitted to everyone: whatever a man could carry away from there was left to him. And so the two castles were won by manly hand, and with effort, in less than five hours. And none of ours was killed, though some comrades were wounded in the assault; these, however, recovered. And those castles were burned to the ground."
+  }
+ ],
+ "poznamky": [
+  "Valant = the castle of Fallon (Tobler on Schilling, chapter 194; Büchi “Vallant (Fallon)”). Taken on 21 August 1475 together with Grammont (Büchi).",
+  "Büchi (note stored at chapter 95): cf. the Anonymous Chronicle 516, Rüsch 315; Tütsch 68 names further castles stormed at that time: Lomont, Montan, Mathe, “Beta” [?], Mandeure, Bavans.",
+  "“an harneschs” is uncertain [?]: I take it as “and (also) armour”; it is missing in manuscripts B, E, St.",
+  "Compared with Schilling: according to Molsheim the capture of both castles took less than five hours, according to Schilling less than four; Schilling writes that some were “badly hit by throwing”, Molsheim only “wounded”. The insertion about the fierce storming of Grammont and the futile defence is Molsheim’s.",
+  "The editor’s note stored at this chapter belongs to the capture of Grammont (chapter 93) and is used at chapter 91.",
+  "OCR corrections: paragraphs joined across the page break and redivided; “grim- menlich” → “grimmenlich”, “gewannen wärt” → “gewunnen wart”, “ivaren” → “waren”, “tourden” → “wurden”, “erschies- 10 sen” → “erschiessen”, “ßch” → “öch”, “mflsten” → “müsten”, “gilt” → “güt”, “»”, “s” (line numbers) omitted, note marker omitted.",
+  "Passages in square brackets are apparently Büchi’s marking of Molsheim’s additions compared with Schilling."
+ ],
+ "prelozil": "Claude Opus (AI), 26 November 2026, from the original (Büchi's edition, 1914), with the Czech translation as an aid; not proofread by a human"
+}

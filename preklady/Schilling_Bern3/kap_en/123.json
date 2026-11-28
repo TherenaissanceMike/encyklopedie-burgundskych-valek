@@ -1,0 +1,21 @@
+{
+ "cislo": 123,
+ "nadpis": "How the Duke of Burgundy with his whole force encamped before the city of Neuss",
+ "odstavce": [
+  {
+   "preklad": "Now when the said Roman Emperor and also the Duke of Burgundy had been together for some time [?] at Trier and in other places, and the said duke had done homage to the emperor in the name of the Holy Roman Empire and had sworn that he would permit or undertake no harm against the Empire or its members,"
+  },
+  {
+   "preklad": "and [when] they lived together very amicably, so that it was said publicly that they wished to marry their children to each other, and this could not be brought about [?], they parted again. And straight afterwards the Duke of Burgundy, by his own might and without right, tried to undertake something against the bishopric of Cologne, to oppress it against its ancient custom and liberty, and thereby to burden the Holy See at Rome and the Roman Empire. When this could not succeed according to his wishes as he had intended, he soon marched with great might and force before the town of Neuss, which belonged to the bishopric of Cologne and was also an imperial city, and at once encamped before it. That oath of his, which he had sworn to the emperor shortly before, that he would do nothing against the Roman Empire, he kept very badly, and he gave very little thought to the fact that the Bishop of Cologne is also an elector of the Holy Empire."
+  }
+ ],
+ "poznamky_prekladu": [
+  "The sentence is divided in the transcription between two paragraphs (‘kein beschedigung zů / Stünde noch für ze nemen’); the translation preserves the division.",
+  "‘angzit[?]’: perhaps ‘ein zit’ = for some time; the [?] comes from the transcription.",
+  "The meeting of Frederick III and Charles the Bold at Trier, September to November 1473; the intended marriage = Maximilian and Mary of Burgundy (concluded 1477) (outside the transcription).",
+  "The siege of Neuss began on 29/30 July 1474 and lasted until June 1475 (outside the transcription).",
+  "‘Bischof von Cölne’ = the Archbishop of Cologne; translated ‘Bishop’ as in the text (the archbishop is meant)."
+ ],
+ "poznamky": [],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original by Claude Opus on 25 November 2026; not proofread by a human"
+}

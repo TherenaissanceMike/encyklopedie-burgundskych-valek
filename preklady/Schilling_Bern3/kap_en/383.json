@@ -1,0 +1,25 @@
+{
+ "cislo": 383,
+ "nadpis": "How the Duke of Milan was stabbed in his own church",
+ "odstavce": [
+  {
+   "preklad": "On St Stephen’s day at Christmas in the year [14]77 Duke Galeazzo of Milan was stabbed in the church of St Francis. And the cause was this: in Milan there were five brothers who came from old, good families. Their forefathers and they themselves had held certain estates for a long time; the duke took these from them and gave them to other people. Against this the brothers appealed to the Pope and three times won such disputes at law. The duke would not heed that and even threatened them that they should not remind him of the matter any more, otherwise he would have them hanged. The brothers complained of this to their friends and other common people and resolved to do something about it and to remove the duke in secret. For that purpose they bound to themselves a considerable number of people and hoped thereby also to free themselves and to have no such lord any more. And when on the said St Stephen’s day the duke came, as was his custom, with his servants into the church, he was stabbed by one of those brothers. In the church and in the city of Milan there was great uproar. But those who had promised them help did not dare, and would not take it up or admit to it. And the doer himself was put to death very cruelly, and with him a part of his brothers. Truly, those poor and honest people were more to be pitied than the duke, for he had done them violence and wrong."
+  }
+ ],
+ "poznamky_prekladu": [
+  "Schilling: St Stephen’s day at Christmas in the year [14]77 = 26 December 1476 (year counted from Christmas); Galeazzo Maria Sforza was indeed murdered on 26 December 1476 (outside the transcription).",
+  "Schilling gives the church of St Francis; according to other sources it was the church of St Stephen (Santo Stefano) in Milan (discrepancy, outside the transcription).",
+  "The story of the five brothers deprived of their estates is Schilling’s version; according to other sources the assassins were Giovanni Andrea Lampugnani, Girolamo Olgiati and Carlo Visconti (outside the transcription)."
+ ],
+ "poznamky": [
+  {
+   "strana": 870,
+   "text": "Galeazzo Maria Sforza murdered on 26 December 1476 (year “lxxvij” counted from Christmas); in reality in the church of St Stephen, the text gives “Sant Franciscen kirchen”"
+  },
+  {
+   "strana": 871,
+   "text": "Schilling’s version of the motive for the murder (five brothers deprived of their estates); the murderer was cruelly executed"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original by Claude Opus on 25 November 2026; not proofread by a human"
+}

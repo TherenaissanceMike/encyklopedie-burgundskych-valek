@@ -1,0 +1,36 @@
+{
+ "cislo": 78,
+ "nadpis": "How the three cities met and also agreed on a reply",
+ "odstavce": [
+  {
+   "preklad": "And when the three cities had agreed on an answer and taken counsel on it, they summoned a diet [?] for the lands and gave them as their answer: they hoped and believed that they had done and carried out nothing other than what befitted honour and what they could well do by virtue of the perpetual leagues, be it the alliance of the Four Forest Cantons or another. Moreover, the honest men of Fribourg and Solothurn had conducted themselves so honourably with all of them in the Burgundian wars and had so faithfully staked life and goods for them that it would be right, since [the lands] did not grant them the honour of an alliance with the Confederates, to show them for that at least some other kindness and friendship. They therefore intended and wished also to try to remain by right in this civic right. They also hoped that no one could prevent them from accepting such citizens, for they did not mean to depart from it, but to go to law with them according to the wording of the leagues, since they [the cities] had never prevented them [the lands], nor wished to prevent them, from accepting countrymen or citizens wherever it pleased them. When this had dragged on for a long time on both sides and many diets were held on account of it at great expense, a very bad quarrel and a great rupture arose from it. And in particular the lands began to threaten my lords severely and to cast many cutting little words, in such a way that my lords, although they always offered them justice, nevertheless thought it necessary to guard their city. In the meantime they set up a protective portcullis on the defence tower (wickhuß) and also some loopholes in the towers and walls, whether towards the lake or elsewhere. That vexed the lands all the more. Nevertheless the two sides offered each other justice according to the wording of the leagues, and such [proceedings at] law were set for Stans in Nidwalden. There each laid his case before the court. But it came about, though there were many people on both sides, negotiators and others, that at two diets it broke down completely and they parted in enmity. Even so, so much labour was put into it that one more diet was fixed, eight days before Christmas, at Stans, which both sides promised and also kept. And when the time came and they came again to Stans, the matter would not turn to any friendship even after much effort and labour. It dragged on, however, until the eve of St Thomas, and it grew ever [?] worse, etc."
+  }
+ ],
+ "poznamky_prekladu": [
+  "\"ein tagen[?]\" - an uncertain reading (edition \"ein tag\"), translated \"a diet [?]\".",
+  "\"wickhuß\" - a defence tower (Wighus) of the Lucerne fortifications at the lake; its exact location is not verified (outside the transcription). \"schutzgatter\" = protective (drop) portcullis.",
+  "\"gan stans nit dem wald\" = to Stans in Nidwalden (nid dem Wald, \"below the forest\").",
+  "\"eight days before Christmas\" = 17 December 1481; \"eve of St Thomas\" = 20 December 1481 (the feast of St Thomas the Apostle is 21 December) (outside the transcription). The Covenant of Stans is dated 22 December 1481 (outside the transcription) - see also ch. 79.",
+  "\"je lenger je[?] vnd böser\" - the word \"je\" is uncertain (the edition lacks it); translated \"ever [?] worse\".",
+  "Lines 25-39 of p. 253 were read with support from the 1862 edition because of show-through."
+ ],
+ "poznamky": [
+  {
+   "strana": 253,
+   "text": "line 3 manuscript perhaps \"ein tagen\" (edition \"ein tag\"); lines 25-39 read with support from the 1862 edition because of show-through; \"nit dem wald\" = nid dem Wald, so also in the edition"
+  },
+  {
+   "strana": 254,
+   "text": "the 1862 edition has the mark \"Fol. 125 b.\" in the middle of the text (\"achtag (Fol. 125 b.) vor dem Wiennachttag\"), corresponding to the transition from p. 253"
+  },
+  {
+   "strana": 254,
+   "text": "line 1 manuscript \"zestans zesin\", edition \"ze Stans zeſin\"; line 6 manuscript perhaps \"je lenger je[?] vnd böser\", edition \"je lenger vnd böſer\""
+  },
+  {
+   "strana": 255,
+   "text": "page without illumination, the illumination from p. 256 shows through strongly; the 1862 edition has the marks \"Fol. 126.\" and \"(Bild.)\" here, but the picture is only on p. 256"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation of our own transcription of manuscript S 23 fol. (25 November 2026); revised against the original transcription by Claude Opus on 26 November 2026; not proofread by a human"
+}

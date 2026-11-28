@@ -1,0 +1,38 @@
+{
+ "cislo": 311,
+ "nadpis": "That the Bernese wrote to the Confederates and informed them that the Duke of Burgundy intended to march in force to Lausanne",
+ "odstavce": [
+  {
+   "preklad": "Our friendly, willing services, and whatever we can do in all things with honour and faithfulness, first. Especially dear brotherly friends and faithful Confederates! Since, moved by brotherly faithfulness, you came to us and fought manfully with us against the enemies of us all, as has passed to us from your forebears and ours, we thank your brotherly faithfulness with great thanks and offer to repay it for ever with all our strength, sparing neither life nor goods. And at the same time we make known to your special friendship in truth that the Duke of Burgundy last Saturday held a muster of his troops at Nozeroy and on the Sunday after moved [?] to Jougne, and is marching with his whole force again into Savoy as far as Lausanne, in order to lay hands at once on us and our small [?] lands. He also takes his guns with him, and whatever he could muster has come to him, very many people, as we observe. He also had some of his men killed because they had given him to understand that the Germans were unarmed; and through the loss of provisions he was two days and nights without food and drink. In view of this, and of what is at stake in it for you, for us and for the whole German nation, we ask your brotherly love to send out all your people with all your force, as strongly and as swiftly as ever possible. And moreover that you send your envoys with full powers, to be at the inn in Lucerne on the evening of next Sunday, and on the morrow to resolve how to meet manfully and like knights that said duke, who desires nothing more than the destruction of us all and with all his strength intends to hasten it. For our part too we shall fearlessly stake all our strength in lives and goods and everything God has lent us, and we wish nothing other than that your love do likewise. With this be commended in faithfulness to Almighty God. Given on the Tuesday after Reminiscere in the year [14]76."
+  },
+  {
+   "preklad": "The said Duke of Burgundy nevertheless had countless gold and silver brought to him from all his lands; for those who did not march to him sent him gold and money. In addition other lords and cities gave and lent him great sums against the Bernese and the other Confederates. With that money he paid his mercenaries, Lombards and others, so that they should be willing to him. He also gave them great advantages in money and armour, as those who came from him themselves reported. It was also well established in Bern that he had with him at Lausanne two great siege guns (bombards) and over a hundred and fifty serpentines, which he had set up around himself in a ring, so that he could not easily be approached. In the camp at Lausanne he also fell ill, and it was thought he would die of true grief; but, alas, he recovered again, for he had a good physician in the Duchess of Savoy, who was with him in person and spared nothing that might be used against the Bernese and the other Confederates."
+  },
+  {
+   "preklad": "The Bernese, the Small and the Great Council, were together day and night to devise how they might set and offer resistance to that great force and how they might also comfort their people who were in Murten. And they summoned the Confederates [to allied aid], as is set out below."
+  }
+ ],
+ "poznamky_prekladu": [
+  "The date “zinstag nach Reminiscere Anno lxxvjto”: Reminiscere Sunday 1476 = 10 March, the Tuesday after it = 12 March 1476 (Julian). The note on the transcription gives 19 March – it differs by a week and is worth checking. “Last Saturday” would then be 9 March 1476.",
+  "“gefriedert[?]” translated as “moved [?]” (perhaps “gefürdert”); “cleynen[?] lande” – reading uncertain; both [?] from the transcription. “sind sind” is doubled in the text.",
+  "The sentence about the people killed is translated literally; its sense (apparently a punishment for false reports that the Germans were unarmed) is uncertain.",
+  "“anslag ze tünde” = to resolve (on a plan). The inn in Lucerne = the place where the diet met.",
+  "“vndermůt” = grief, dejection. The allusion to Yolande as a “good physician” is ironic.",
+  "“manten” = summoned to fulfil the alliance obligation (manen)."
+ ],
+ "poznamky": [
+  {
+   "strana": 700,
+   "text": "“gefriedert” – uncertain (perhaps “gefürdert”); “cleynen lande” – reading uncertain"
+  },
+  {
+   "strana": 701,
+   "text": "date “zinstag nach Reminiscere Anno lxxvjto” = 12 March 1476"
+  },
+  {
+   "strana": 701,
+   "text": "“welche nit zů im zugen” – those who could not come to him in person sent money"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original by Claude Opus on 25 November 2026; not proofread by a human"
+}

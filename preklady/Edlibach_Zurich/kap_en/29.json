@@ -1,0 +1,18 @@
+{
+ "cislo": 29,
+ "odstavce": [
+  {
+   "preklad": "Here stand the names of all the towns and castles which the Confederates have taken so far in this war."
+  },
+  {
+   "preklad": "First Murten, town and castle. Sant Marttis [?], castle. Byoly [?], castle. Cudrefin, town and castle. Payerne, town. Estavayer, town and castle. Yverdon, town and castle. Sainte-Croix [?], castle. Les Clées, town and castle. Cuse [?], castle. Font [?], town and castle. Lamathan [?], castle. Tschawan [?], castle. La Sarraz, town and castle. Munersy [?], castle. Cossonay, castle and small town. Wullery [?], castle. Saint-Barthélemy [?], castle. Morge [?], castle. Musling [?], castle. Allaman [?], castle. Män [?], new castle. Morges, town and castle. Nyon, town and castle. Sant Sorgen [?], castle. Coppet [?], town and castle. Bayogy [?], castle. Thescherling [?], castle. Bemund [?], castle. Moudon, town and castle. Rue, town and castle. Etwallung [?], castle. Bossonnens [?], castle. Tischattee [?], castle. Warruw [?], castle. Romont, town and castle. Everdes [?], castle. Bant [?], castle. Wiblingen [?], castle. Erling [?], castle. Salipier [?], castle. Granckort [?], castle. Montuch [?], castle and town. Pontarlier, town. Grandson, town and castle. Blamont, castle. Orbe, town and castle. Jougne, town and castle. Héricourt, town and castle. Lausanne, town. And Geneva, town."
+  }
+ ],
+ "poznamky": [
+  "OCR correction: ‘stat von sloss’ (5×) → ‘stat vnn sloss’.",
+  "Certain identifications (from outside the text): Cuderiffe = Cudrefin, Betterlingen = Payerne, Stäflis = Estavayer, Ifferdun = Yverdon, Eccly = Les Clées, Lasserra = La Sarraz, Cusseney = Cossonay, Morse = Morges, Neuss = Nyon, Milden = Moudon, Ruw = Rue, Remund = Romont, Innien = Jougne.",
+  "Uncertain identifications [?] (from outside the text, suggestions only): Dass heillig crütz = Sainte-Croix; Fontt = Font near Estavayer; Sant barttelomeus = Saint-Barthélemy near Echallens; Alleman = Allaman; Boppet = perhaps Coppet (B/C confusion); Bossenung = Bossonnens; Ewerde = Everdes; Tschawan = perhaps Champvent; Wullery = perhaps Vufflens or Vuillerens; Tischattee = perhaps Châtel-Saint-Denis; Warruw = perhaps Vaulruz; Wiblingen = perhaps Avenches (Wiflisburg). ‘Morge dz sloss’ stands beside ‘Morse stat vnn sloss’ (Morges), so it is probably a different place. The other names are left in Edlibach's form.",
+  "The list is not in chronological order; it includes places from 1474–1475 (Héricourt, Pontarlier, Blamont, Grandson, Orbe) as well as from the expedition into Vaud in October 1475. Cf. Schilling ch. 208–222."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026, Usteri's edition, 1847); revised against the original by Claude Opus on 26 November 2026; not proofread by a human"
+}

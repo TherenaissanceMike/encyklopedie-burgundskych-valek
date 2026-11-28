@@ -1,0 +1,21 @@
+{
+ "cislo": 162,
+ "odstavce": [
+  {
+   "preklad": "162. How Vevey was taken by storm."
+  },
+  {
+   "preklad": "Meanwhile brisk, good comrades from the Simmental and from the territories of Bern and Fribourg gathered and chose a captain, namely Niclaus Zurkinden, at that time castellan (tschachtlan) in the Upper Simmental. And they marched up through the Simmental and over the Jaman to Vevey. And they at once ran at the town of Vevey in an assault and took it outright. And they stabbed and slew every man they found in it, and took everything that they could carry off with them, by driving and by carrying. And they set fire to the town and burnt it to the ground, and so marched home again unharmed. [And so they avenged on the people of Vevey the great shame and unchristian things which they had shown and done, in words and in deeds, against their lords and against the two valiant cities of Bern and Fribourg, and which they had done, as stated above, out of love and eye-service to their lady, the Duchess of Savoy, who, however, could not relieve them in their need.]"
+  }
+ ],
+ "poznamky": [
+  "OCR corrections: Büchi’s reference “Vgl. Schilling C 233, Variante” removed from the heading; line numbers and footnote markers removed (“*”, “n>”, “16 .”); gestlirmpt → gestürmpt, machteti → machtent, zfimal → zümal, lüften → lüffen (ran, attacked), fr amen → fromen.",
+  "Jönen = the Col de Jaman pass (1,510 m) above Montreux (Büchi). “tschachtlan” = castellan, a Bernese district official (administrator) in the Upper Simmental.",
+  "Büchi: Fribourg garrisons lay in Bulle, Gruyères and Montbovon until the duke withdrew towards Murten; Fribourg had 40 men in Gruyères under the captain Krebs, and the burning of Bulle was also considered. On 8 June envoys of the count and of the people of Gruyères thanked the Fribourg council for the garrison.",
+  "Büchi: the raid over the Jaman took place on 9 April 1476, not in June; the chronicler has confused it with the Bernese expedition against Vevey, which belongs to June. The actual taking of Vevey by men of Gruyères and Saanen, with Bernese participation (85 men), was on 9 June 1476; on their return from Vevey and La Tour the Fribourg council entertained them, and the Bernese messenger bringing the news of the victory received a wine of honour in Fribourg. The convent of St Clare in Vevey was evidently badly damaged; Vevey and La Tour later received 100 shillings from the Fribourg council for their losses, “pour l’amour de Dieu”.",
+  "“als vor statt” (as stated above) refers, according to Büchi, to chapters 96 and 128.",
+  "The variant of manuscript S specifies how the people of Vevey had offended: they had mocked with words and with paintings, for they painted Germans riding on goats and called the Bernese and the men of Fribourg “giessbrutter” [?] (meaning unclear, a term of abuse).",
+  "The “schilling” field is empty; Büchi refers to Schilling C 233 only as a variant. In the Zurich Schilling, chapter 233 is about the battle of the Valaisans, so the numbering does not correspond, and I have not made a comparison."
+ ],
+ "prelozil": "Claude Opus (AI), 26 November 2026, from the original (Büchi's edition, 1914), with the Czech translation as an aid; not proofread by a human"
+}

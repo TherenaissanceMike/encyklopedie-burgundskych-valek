@@ -1,0 +1,48 @@
+{
+ "cislo": 80,
+ "odstavce": [
+  {
+   "preklad": "LXXX. The Chancellor Cicco Simonetta to the Duke of Milan. Vigevano, 6 September 1475"
+  },
+  {
+   "preklad": "Most Illustrious Prince and [my lord?] most singular."
+  },
+  {
+   "preklad": "Baptista de Marin, who has arrived here at this hour, being asked when he left Lyon, says that he left on Monday a week ago, and this last Monday, which was the 4th of the present month, he arrived at Asti. He says that Monseigneur de Brosse is to arrive at Asti tomorrow or the day after. I asked him whether at Lyon, when he left, there was anything else new; he says that someone had arrived from the King's court who reports that the King of France has made a truce for 7 years with the King of England, and that he takes one of his daughters for the Dauphin, and that the said two Kings were to speak together on this account."
+  },
+  {
+   "preklad": "Item, that the Constable was intervening on the other side to reconcile the Duke of Burgundy with the King of France, and that the said King had given him full discretion in this, that he should go and make the said agreement. These are great things, and such as I would not wish to take place at present, as far as my own taste goes, because I do not believe they would be to our purpose."
+  },
+  {
+   "preklad": "I send these enclosed letters, which have come at this hour."
+  },
+  {
+   "preklad": "From Vigevano, 6 September 1475."
+  },
+  {
+   "preklad": "Of Your Most Illustrious Lordship"
+  },
+  {
+   "preklad": "Servant Cichus."
+  },
+  {
+   "preklad": "On the back: To Giovanni Simonetta, most beloved son, etc."
+  },
+  {
+   "preklad": "Villenove [?], quickly, quickly."
+  },
+  {
+   "preklad": "With seal."
+  }
+ ],
+ "poznamky": [
+  "Paragraph division corrected: the salutation “Illustrissime princeps et (ine fine singularissime.” had slipped to the end of Gingins's summary (obsah_editora); it has been moved into the paragraphs, and the garbled “(ine fine” replaced by the uncertain conjecture “[dne mi?]”. Two paragraphs split by a page break in mid-sentence joined; OCR “(lieto Re” corrected to “dicto Re”, “Curri” to “Cum”; footnote numbers removed.",
+  "Gingins: Monseigneur de Brosse = Jean Tiercelin, Lord of Brosse, chamberlain of Louis XI and tutor of the young Duke of Orléans, the future Louis XII. According to Gingins's summary, Baptista left Lyon on Monday 28 August and arrived at Asti on Monday 4 September.",
+  "Gingins: this is the seven-year truce concluded at Amiens on 29 August 1475 (Lenglet). The Constable = Louis of Luxembourg, Count of Saint-Pol, Constable of France.",
+  "Gingins: Vigevano (province of Novara); the writer, Cicco Simonetta, called the Calabrian, chancellor and first minister of the Duke of Milan.",
+  "The address on the back reads “Johanni Simonetta filio”, although the edition lists the dispatch as a letter to the Duke; Cicco's brother was called Giovanni Simonetta (secretary and historian); whether he or a son is meant cannot be determined from the text. “Villenove” is probably the place where the addressee was staying.",
+  "Of interest: the Milanese chancellor saw France's reconciliation with England and the impending reconciliation of France with Burgundy as unfavourable to Milan, because it would free the forces of the great powers."
+ ],
+ "shrnuti": "Chancellor Simonetta passes on the news brought by a messenger from Lyon: France and England have concluded a seven-year truce linked to the Dauphin's marriage, and the Constable has full powers from the King to reconcile him with the Duke of Burgundy; Simonetta considers this unfavourable for Milan.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

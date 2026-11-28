@@ -1,0 +1,35 @@
+{
+ "cislo": 100,
+ "odstavce": [
+  {
+   "preklad": "C. Giovanni Pietro Panigarola to the Duke of Milan. Jougne (Franche-Comté), 10 February 1476"
+  },
+  {
+   "preklad": "My Most Illustrious Lord. This Most Excellent lord came here to Jougne on the eighth of the present [month], a town still of Burgundy, about a league and a half from the frontier of the Vaud and the country of Savoy, which a good part of his men-at-arms has already entered, and they continually pass over, taking up quarters in it. Three leagues from here are two strong castles occupied by the Swiss and fortified, a league from each other. His Lordship says he will leave here on the 13th at the latest to go and pitch his camp before those places and castle, around which he is continually having soldiers quartered; and there, he says, he will bring his whole army together, and then he will advance with the army in battle order, as it is customary to march so in enemy country. Of Lausanne and Romont he says he is assured, they are at his disposal, and he will send garrisons of soldiers there at once. He says he is informed that the Swiss are holding a diet at Lucerne to learn what they have to do; and they are fortifying themselves as best they can, but as yet he does not hear that they are massed in any place in strength. At these castles he will make his beginning, waiting for the Most Illustrious Madame to cross to this side and for the whole army of Burgundy to have come, whereupon he will order the enterprise to be pursued further: which, he has told me, he intends to carry on as far forward as he sees he can conquer of the country."
+  },
+  {
+   "preklad": "From the town of Jougne on the borders of Savoy, 10 February 1476."
+  },
+  {
+   "preklad": "Signed: The servant"
+  },
+  {
+   "preklad": "J. Petrus Panicharolla [Giovanni Pietro Panigarola]."
+  },
+  {
+   "preklad": "On the back: To the Most Illustrious Prince and Most Excellent my lord, Galeazzo Maria Sforza Visconti, Duke of Milan, etc."
+  },
+  {
+   "preklad": "(With seal.)"
+  }
+ ],
+ "poznamky": [
+  "OCR corrections: the noise '-iv'' removed from the heading, 'a liocto' = a li octo (on the eighth), 'Yaud' = Vaud, '(lieto' = dicto, 'conflnibus' = confinibus; note numbers removed, the address joined.",
+  "'lega' = the French lieue, a league, about 4–5 km; not a league in the sense of an alliance. (The Czech translation renders it as 'míle'; the English has 'league'.)",
+  "Gingins: Jougne (arrondissement of Pontarlier, dép. Doubs) is a town with an old fortified castle on one of the most used roads from the Vaud into France. The two castles occupied by the Swiss are Yverdon and Grandson on Lake Neuchâtel, which the Swiss had taken from Savoy in the autumn.",
+  "Gingins: Lausanne was the seat of a bishopric that took in the whole of Romance-speaking Switzerland; Romont (canton of Fribourg) is a fortified town with a castle, chief place of the county of the same name, an appanage of younger members of the house of Savoy. Madame is the Duchess of Savoy, Yolande of Savoy (Yolande de France), who was preparing to join Charles.",
+  "Of interest: on 8 February 1476 Charles is at Jougne; according to Panigarola the Swiss have not yet massed in strength anywhere. In enemy country the Duke marches 'in battle order' and first concentrates his whole army before setting out against Grandson and Yverdon."
+ ],
+ "shrnuti": "Charles the Bold reached Jougne on 8 February and his army is already entering the Vaud. He is preparing to march on 13 February against two castles occupied by the Swiss (Yverdon and Grandson); according to him, the Swiss have not yet massed in strength anywhere.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

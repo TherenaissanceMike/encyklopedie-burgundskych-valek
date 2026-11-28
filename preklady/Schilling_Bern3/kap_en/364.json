@@ -1,0 +1,31 @@
+{
+ "cislo": 364,
+ "nadpis": "On the valiant deed performed by the men of the Count of Valangin",
+ "odstavce": [
+  {
+   "preklad": "On the Tuesday before All Saints of the said year some Burgundians and mercenaries who were in the castles of Tschüpe [?], In Aetzes [?] and elsewhere marched with a large band and force into the land of the Count of Valangin, who is a hereditary burgher of the Bernese. They broke by force into the valley called Lorla [?], at once stabbed two poor peasants, took what they found, and drove together all the cattle from the whole valley. The poor people did not dare to resist them and had to cower, for the enemy were too strong for them. Meanwhile some foot soldiers from the same valley and from another valley called Sassanien [?], which also belongs to the Count of Valangin, came running together. They tore down the bridge over the river which the enemy had to cross with the cattle and the booty, and hid themselves in secret, so that the enemy did not notice them. And when the enemy came to the water, they charged into them, struck and stabbed them from behind so fiercely that they had to retreat into the water in great distress. And those who got onto the ansböme [?] and planks of the bridge were for the most part all stabbed and drowned, so that afterwards over a hundred dead were found and stripped in the water and on the land. The poor people recovered all their cattle and the goods that had been taken, and moreover won great booty."
+  }
+ ],
+ "poznamky_prekladu": [
+  "The Tuesday before All Saints 1476 = 29 October 1476.",
+  "Walendis = Valangin; Count John of Arberg-Valangin (outside the transcription). “erbburger” = hereditary burgher (hereditary right of citizenship in Bern).",
+  "The place names are uncertain: “Tschüpe[?]” (perhaps Joux / Jougne?), “In Aetzes[?]”, the valley “Lorla[?]” (perhaps Le Locle?), “Sassanien[?]” (perhaps La Sagne?) – kept in the form of the transcription.",
+  "“ansböme[?]” – uncertain reading; perhaps the beams (supports) of the bridge; kept in the original.",
+  "“reubeten[?]” – uncertain reading, translated by sense as “drove together”."
+ ],
+ "poznamky": [
+  {
+   "strana": 830,
+   "text": "Walendis = Valangin (Count John of Arberg-Valangin, a Bernese “erbburger”)"
+  },
+  {
+   "strana": 831,
+   "text": "“zinstag vor aller heiligen tag” 1476 = 29 October 1476; the place names (Tschüpe = Joux? / Jougne, In Aetzes, valley Lorla = Le Locle?) are uncertain"
+  },
+  {
+   "strana": 832,
+   "text": "“Sassanien” uncertain (perhaps Val-de-Ruz / La Sagne?); over 100 dead Burgundians in the river"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original by Claude Opus on 25 November 2026; not proofread by a human"
+}

@@ -1,0 +1,103 @@
+{
+ "cislo": 274,
+ "odstavce": [
+  {
+   "preklad": "274. These pieces named below came into the booty at Lucerne and were shown there."
+  },
+  {
+   "preklad": "First, silver jugs, bowls, dishes, goblets and other silver plate, gilt and ungilt, as far as it was weighed and came to light: over four hundredweight (zentner), which makes eight hundred marks; not counting the rest, which was not shown but concealed and taken out of the country, or stayed in the country and yet did not come to light. For simple folk sold very many silver bowls and other things as pewter ware, so that it is well credible and probable that not even a hundredth came into the booty and was shown."
+  },
+  {
+   "preklad": "Item, a great many gold, silver and silk gowns and costly silk cloths and garments, besides other great costly things that cannot well be described or valued."
+  },
+  {
+   "preklad": "Item, the duke’s costly diamond, which no one can value because of its great rarity; it is as large as half a walnut, set in gold, and from it hang two large pearls in the shape of two pears."
+  },
+  {
+   "preklad": "Item, the duke’s dagger (tegen): in the hilt are set 7 large diamonds, 7 large rubies and 15 large pearls, so costly that it too cannot well be valued."
+  },
+  {
+   "preklad": "Item, an immensely costly golden tablet (tefelin) with six beautiful pearls and six large rubies; in the middle of that tablet are very precious relics."
+  },
+  {
+   "preklad": "Namely, first, a piece of the Holy Cross of our dear Lord and Saviour Jesus Christ."
+  },
+  {
+   "preklad": "Item, a piece of the crown of thorns of the same our Saviour."
+  },
+  {
+   "preklad": "Item, a piece of the lance of Jesus Christ, our Redeemer and Saviour."
+  },
+  {
+   "preklad": "Item, a piece of the rod (marterrüte) with which Christ was tormented."
+  },
+  {
+   "preklad": "Item, a piece of the scourges (martergeissel) with which Jesus Christ was tormented."
+  },
+  {
+   "preklad": "Item, a piece of the Holy Sepulchre of our dear Lord and Saviour."
+  },
+  {
+   "preklad": "Item, a piece of Christ’s tunic."
+  },
+  {
+   "preklad": "Item, a piece of the garment that Herod put on him when he was to suffer his bitter Passion."
+  },
+  {
+   "preklad": "Item, a piece of the tablecloth on which he celebrated the [Last] Supper with his dear disciples."
+  },
+  {
+   "preklad": "Item, a piece of the tablet of Moses on which the 10 commandments stood."
+  },
+  {
+   "preklad": "Item, a piece of Aaron’s rod, and besides this an unspeakable number of other costly relics."
+  },
+  {
+   "preklad": "Item, another golden costly tablet in which are also very precious relics of all twelve apostles and others."
+  },
+  {
+   "preklad": "Item, a costly piece of gold and rock crystal in which are relics of St Andrew."
+  },
+  {
+   "preklad": "Item, a costly pax (pacem, the tablet for kissing at Mass) with the Mount of Olives in mother-of-pearl."
+  },
+  {
+   "preklad": "Item, the duke’s rosary (pater noster): it is entirely of gold, the 12 apostles are enamelled on it, and there are also great costly relics in it."
+  },
+  {
+   "preklad": "Item, the duke’s true [personal] seal: it is entirely of gold and weighs about a pound."
+  },
+  {
+   "preklad": "Item, the seal of the Bastard of Burgundy: it is of silver and gilt."
+  },
+  {
+   "preklad": "Item, a carved ivory tablet (diptych): on both leaves are depicted the old and the new Duke of Burgundy. Besides this many other jewels and other things that it would take too long to list."
+  },
+  {
+   "preklad": "In addition, the booty was also divided in common in the city of Bern and among all the other Confederates, in towns and lands, and indeed everywhere in the Lower Union, who took part in these things; for what was put into the booty and shown, a great deal of money was also raised and distributed among the common people, as the Confederates and allies established and ordered."
+  },
+  {
+   "preklad": "And when, before Grandson, by the grace of Almighty God, everything had turned out so well and happily, and, as stated above, they had stayed mightily in the camp until the fourth day, as honour required and befitted, plenty of food, drink and all other things was also found in the camp. There were also many honest men who would gladly have wished, and thought it right, that after such a victory they should not march by the shortest road but another way, through Savoy. But the wagons, carts and horses were so heavily loaded with the captured goods that this was hardly feasible, and so each marched home again by the shortest road through Neuchâtel."
+  },
+  {
+   "preklad": "And that it may be known what power and strength of men the Duke of Burgundy had before Grandson: I have heard from those who were then in the Burgundian army and were taken prisoner by the Confederates that the duke’s force was estimated at a hundred thousand men, bad and good together. The Confederates with all their allies were eighteen thousand and no more, as was well shown at the division of the booty, when each had himself entered on the list."
+  },
+  {
+   "preklad": "The said Duke of Burgundy also had with him before Grandson not the worst but picked, good nobility and people, namely from England, Picardy, Flanders, Burgundy, Savoy, Piedmont, Lombardy, Italy and Venice; besides, the son of the King of Naples was with him in person, and also [men] from the German lands and from many princes and lords. All of them, however, gained little by it, for by God’s grace they had to leave behind all their property and some of them their lives. May Almighty eternal God grant us such fortune and success at all times!"
+  }
+ ],
+ "poznamky": [
+  "Completeness: in the cleaned-up text a whole page of the edition, p. 389, was missing (after the garbled header ‘re 389’): the items from ‘martergeisslen’ to the ivory diptych with both dukes (11 items, lines 27675–27712 of the raw OCR). Supplied from the raw text.",
+  "OCR corrections: from the heading ‘. ’ (in die. but) and the note mark ‘‘)’ were removed; ‘das man or gewegen’ → ‘das man gewegen’; a variant line had been pasted into the paragraph on the size of the army (‘3. warent ouch ander ding gebütet, das man nit kond oder mocht gen’), removed, and ‘achtzechen-’/‘tusent’ joined; ‘nechsten.’ → ‘nechsten,’; ‘Nuüwenburg’ → ‘Nüwenburg’; ‘Der.’ → ‘Der’; ‘vıl’ → ‘vil’; ‘J)enne’ → ‘Denne’. The items of the inventory were divided into separate paragraphs following the edition.",
+  "The edition page corrected to Tobler I, p. 387 (in kapitoly.json the OCR wrongly has ‘337’; the text continues on pp. 388–391).",
+  "Tobler: a somewhat different inventory of the booty is given by Edlibach (p. 151) and Eidgenössische Abschiede II, 591. According to the Abschiede the silver weighed 647 marks 15 lots (Schilling: 800 marks = 4 hundredweight); the diamond was valued at 20,000 gulden; the dagger ‘over 400 gulden’.",
+  "The golden tablet with relics according to the Abschiede: it weighs 2 marks 1 lot of gold, and has in it 8 oriental pearls, 3 sapphires, 3 balas rubies (spinels) and ‘over 80 pieces’ of relics; Schilling’s list of relics is absent from the Abschiede. The tablet with relics of the apostles is absent from the Abschiede; in the crystal reliquary there was, according to the Abschiede, a finger of St Andrew and a piece of his cross. The pax according to the Abschiede ‘with a cameo’, 12 lots of gold; the rosary is mentioned by Etterlin too; the weights of the seals according to the Abschiede (the duke’s and the bastard’s, the latter 14 lots) are partly illegible in the OCR. The diptych is absent from the Abschiede.",
+  "Variants of the Bernese manuscript: heading ‘pieces and jewels … came into the common booty and were not otherwise shown’; ‘over eight hundred marks’; the rosary is that of ‘the old Duke of Burgundy’. In the paragraph on the division of the booty the Bernese manuscript adds that ‘other things that could not be taken to Lucerne were also divided’.",
+  "‘büten’ = to divide booty, ‘büt’ = booty (not in Tobler, from context). ‘höfte’ = hilt, handle; ‘wirdikeit’ = rarity; ‘geamaliert’ = enamelled (Tobler’s glossary). ‘Zentner’ = hundredweight, 100 pounds; 1 mark = half a pound, hence 4 hundredweight = 800 marks (not in Tobler). ‘bastart von Burgunnen’ = Anthony, the Great Bastard of Burgundy (not in Tobler); ‘der alt und der nüwe herzog’ = Philip the Good and Charles the Bold (not in Tobler).",
+  "‘bis an den vierden tag, als davor stat’ refers to ch. 271 (Tobler).",
+  "Strengths: the men of Lucerne wrote from the field on 6 March that the enemy had over 100,000 men; Abschiede II, 595: the duke had 60,000 horsemen and still more of other troops, the Confederates were no more than about 18,000 (in agreement with the muster list there). Knebel: over 50,000 Burgundians and at most 24,000 Confederates (Tobler). Bernese manuscript: the Confederates ‘were not over eighteen thousand’.",
+  "‘des küngs sün von Napels’ = Frederick of Taranto (Tobler), son of King Ferdinand of Naples (the father’s name not in Tobler).",
+  "Revision of 14 November 2026: ‘in der vereinung’ (par. 24) translated as ‘in the Lower Union’ (the 1474 vereinung according to the glossary)."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

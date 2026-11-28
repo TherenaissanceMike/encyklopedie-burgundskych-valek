@@ -1,0 +1,29 @@
+{
+ "cislo": 185,
+ "odstavce": [
+  {
+   "preklad": "185. How the Bernese and others wrote to their lords and superiors for more men."
+  },
+  {
+   "preklad": "When the army had withdrawn from the assault with great loss, some were of the opinion that it could not be taken by assault; that it must be bombarded from other sides as well, since so far the great guns had been fired without effect. The men of Strasbourg and Basel also loaded up their guns, and these stood for some days on their wagons, and people began to grow unwilling. For when those in Blamont had withstood the assault, they were in high spirits in their firing and other things and kept expecting that their own people would relieve them. Besides this, very great warnings came into the camp that the Bastard of Burgundy and other lords were marching with very great power to relieve Blamont."
+  },
+  {
+   "preklad": "And because the bailiff had departed with his men, of whom there were very many, into Lorraine, the great warnings were also taken into consideration, as was the fact that there were not many men. The men of Strasbourg asked that each should report to his lords and superiors how dangerous it was to lie in enemy country with so few men, so that they might be somewhat reinforced; then they would aim their guns anew at the rear of the town of Blamont and work in such a way that, as they hoped, it would be of great benefit to all. They discussed this most earnestly with the Bernese in particular, and said that to help them in this they wished to give them ‘kitchen money’, which was also done, as is written below."
+  },
+  {
+   "preklad": "To this the Bernese captain, Sir Niklaus von Diesbach, agreed, although he thought it unnecessary, since there were such valiant men before Blamont that with God’s help they would resist the enemy well. Nevertheless, for the sake of the men of Strasbourg, for whose sake the Bernese too had set out, everything was written to Bern about how things had gone in the assault, and about the warnings that came daily, and everything was left to them. And so at once there marched out from Bern two and a half thousand armed men with the city banner. As captain there was given and appointed to them Sir Niklaus von Scharnachtal, knight, as standard-bearer (Venner) Ludwig Brügler of the honourable craft of the tanners, and as captain and adviser to him Hans Kutler of the honourable guild of the butchers."
+  },
+  {
+   "preklad": "In Bern they also learned that their men before Blamont were not all of one mind and that some would gladly have been at home again. They therefore wrote them a letter, before the banner arrived there, as is written below."
+  }
+ ],
+ "poznamky": [
+  "Textual correction: the OCR omitted the whole middle part of the chapter (from ‘beschiessen, dann man noch bis dar…’ to ‘…drithalbtusent gewapneter’) and joined the beginning to the end; supplied from the raw OCR (Tobler I, 254–256). Remnants of ‘FH’ and a quotation mark removed. Text divided into paragraphs.",
+  "Hidden chapter (only in the Bern manuscript): at l. 23, p. 255 (‘Semlichs wart von dem houptman…’) Tobler gives the variant ‘Titel: Das der houptman von Bern und ander im velde semlich sachen iren hern und obern heimschribent’ – so the Bern manuscript begins a new chapter here (How the Bernese captain and others in the field wrote these matters home to their lords and superiors). The text is not divided, because the JSON follows Tobler’s numbering.",
+  "Tobler: Anthony, Bastard of Burgundy, had just then arrived at Besançon from Italy with newly recruited troops.",
+  "Tobler: the levy of 2,500 men was approved unanimously by the council and burghers on 4 August 1475; departure, together with the contingents from Fribourg and Solothurn, was fixed for 8 August. The Bernese entrusted the land and people to the remaining Confederates.",
+  "‘unverfanglichen’ = without effect. ‘den sturm behalten’ = to withstand, repel the assault. ‘erschiessen’ = to benefit, to be of use (Tobler, glossary; a pun on shooting). ‘kuchigelt’ = a contribution to the kitchen, to provisions (Tobler, glossary).",
+  "Bern variants: heading ‘und ander ir verwanten … umb noch me lüten heim schribent’; ‘nit me gewinnen, sunder müst man es an andern enden vorhin ouch beschiessen und bas versüchen’; ‘Diespach und andern bi im’; ‘satzt man inen das alles heim’."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

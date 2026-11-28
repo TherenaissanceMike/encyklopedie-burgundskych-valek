@@ -1,0 +1,64 @@
+{
+ "cislo": 135,
+ "nadpis": "Hunger in the Burgundian camp, Bernese reports from spies at Lausanne, the Rottenburg dispute (May 1476)",
+ "odstavce": [
+  {
+   "preklad": "deliberating how, when and by what means they would attack the Duke of Burgundy in his camp."
+  },
+  {
+   "preklad": "And at that time there was hunger in the whole land of Savoy and in neighbouring Burgundy, so that bread which sold in Basel for one penny sold in the Burgundian camp for two blancs, that is, for 20 Basel pence, and people ate herbs, if they could get them."
+  },
+  {
+   "preklad": "The Duke of Burgundy wrote to all the Low Countries, namely to the people of Brabant, Zeeland, Holland and Flanders and to all subject to his rule, that they should send him in aid every sixth man throughout all his dominion, and from all their goods the sixth penny. To the first they gave him a refusal, namely that they would send him not a single man, but would collect the money requested and dispatch it in due course as quickly as possible. This man, perplexed and as it were in despair, does not know how he is to avenge himself on the Swiss and those who side with them. From Geneva in Savoy as far as Luxembourg and beyond there is no standing corn, nor does grass grow, but everything in between is laid waste. And many in his camp would wish that he were killed, so that they might freely leave the camp and return home. And only the Savoyards, who invited him, keep him there, fearing that when he turns his back, the Bernese and the men of Fribourg will rise against them and subjugate the whole country."
+  },
+  {
+   "preklad": "[Mai 19] [550] On Sunday, which was the day of St Potentiana, the Bernese wrote to the people of Basel, among other things, the following: Two of ours were dispatched into the Burgundian army, and one of them came out of it again on Tuesday last [Mai 14] and on Wednesday [Mai 15] reached our people, and he says the Duke lies in the town at Lausanne and is paying his riders there, and is having many long fir-wood pikes made for his nobles [?], longer than ours, and no one knows for certain when he will march off."
+  },
+  {
+   "preklad": "It is said in the army that he means to go before Murten or Fribourg, and that there at Fribourg all victuals are dear."
+  },
+  {
+   "preklad": "Item, when the English and the Lombards fought each other, he says that no more than 30 persons were left dead."
+  },
+  {
+   "preklad": "This spy of ours was stopped at Yverdon as he went about and thrown into the tower; and he cut up his clothes, tied them together and let himself down from the top, and when he came to half the height of the tower the clothes broke, and he fell from a great height, and yet no harm came to him."
+  },
+  {
+   "preklad": "Yesterday evening the other spy came and says this: the Duke has mustered his troops and mustered them again, and they lie there waiting for their pay to be issued, and no one can know when they mean to set out; and the troops are reckoned at 60,000 men."
+  },
+  {
+   "preklad": "[551] There are said to be up to 2,000 women in the army."
+  },
+  {
+   "preklad": "Of guns, 4 great bombards (hoptbüchsen) and a great many serpentines."
+  },
+  {
+   "preklad": "Of the Liégeois he is said to have 600 handgunners."
+  },
+  {
+   "preklad": "They will not move from the spot until their pay is issued."
+  },
+  {
+   "preklad": "Our spy could not see the Duke, but he saw the Bastard riding in parti-coloured clothes."
+  },
+  {
+   "preklad": "We are now sending in again, to learn all things for certain."
+  },
+  {
+   "preklad": "[Mai 19] The envoys of the Confederates came from Lucerne on the Sunday before the Ascension of the Lord and reported how the spoils had been valued and divided."
+  },
+  {
+   "preklad": "At that time Count Eberhard of Württemberg sent his letter of defiance to Herr Sigismund, Duke of Austria, and the cause was this: his mother, who is the sister of Duke Frederick, Count Palatine of the Rhine, had, when she was betrothed to Duke Albert of Austria, been given the county of Rottenburg on the Neckar as her dower, on the terms that she should enjoy its usufruct for her lifetime and that after her death it should return to Duke Sigismund, Duke of Austria; and letters were drawn up and sealed concerning this."
+  }
+ ],
+ "poznamky_prekladu": [
+  "Para. 0 completes the sentence from section 134 (the Confederates at Lucerne). Vischer: see the recess of the diet of 15 May (Eidg. Absch. II, 589 ff.).",
+  "Para. 1: 'pro 20 denariis': the number 20 was missing in the file (deleted as a line number) and has been supplied from the source OCR. Blanc = a small silver coin ('white groat').",
+  "[Mai 19] Sunday of St Potentiana = 19 May 1476 (also Rogate Sunday, before Ascension). Vischer: the Bernese report with a covering letter of 17 May is in the Basel archives; Vischer prints the original. [Mai 14] Tuesday, [Mai 15] Wednesday.",
+  "Para. 5: the number 30 was missing in the file and has been supplied from the OCR (Buxtorf also has 30). Compare the 125 dead according to the deserter in section 134. OCR corrections: 'mütz' → nütz, 'sosinen' → sinen, 'Basiliensedus' → Basiliensibus, 'diffdavit' → diffidavit.",
+  "Para. 12: Vischer: in his copy Knebel writes 'den hertzogen hand', the original has 'haut'; for basthard one could equally read baschard. 'Geteillte kleider' = clothes divided into two colours (livery).",
+  "Liégeois (Lütker) = men of Liège. The expression 'tannin spiessen' (long fir-wood pikes, longer than the Swiss ones) testifies to the re-equipping of the Burgundian army after Grandson.",
+  "Vischer on para. 15: this is Eberhard the Elder (im Bart). His mother Mechthild, daughter of the Elector Palatine Louis and sister of Frederick the Victorious, after the death of Count Louis of Württemberg-Urach (1450) married Duke Albert of Austria, brother of Emperor Frederick, in 1452. The dispute concerned the lordship of Hohenberg (Rottenburg). The sentence continues in section 136."
+ ],
+ "prelozil": "Claude Opus (AI), 26 November 2026, from the original (Vischer's transcription of the autograph, Basler Chroniken), with the Czech translation as an aid; not proofread by a human"
+}

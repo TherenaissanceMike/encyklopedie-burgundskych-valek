@@ -1,0 +1,30 @@
+{
+ "cislo": 224,
+ "nadpis": "The defence of Montbéliard; a letter of Hugo Avene on the destruction of Dole and the ransoms (June 1479)",
+ "odstavce": [
+  {
+   "preklad": "[226] At that time, too, they began to harass Montbéliard, for whose protection the people of Basel sent 20 of their men with what was needed for fighting and defence. So likewise each of the lower confederates sent [men], each according to its proportion; and this was done [Juni 25] on the morrow of the Nativity of St John the Baptist."
+  },
+  {
+   "preklad": "At that time there was at Besançon a certain doctor who had escaped naked from Dole with his wife, leaving behind there all his goods. He wrote from Besançon to Herr Friedrich de Gwarrletis, doctor of laws, residing at Basel, in these words."
+  },
+  {
+   "preklad": "To the noble and respected professor of civil law, Herr Friedrich de Gwarletis, citizen of Basel, his lord and most honoured teacher, Your Magnificence's most humble and most devoted servant Hugo Avene."
+  },
+  {
+   "preklad": "As I reflect, most singular teacher, amid the clamorous din and the storms of misfortune in which the fugitive and ever-to-be-pitied people of Dole is wasting away, upon what ought to be done [?], my mind meets with doubt. And since I was drawn by wavering judgement now this way, now that, I thought nothing more fitting for recovering my strength than to relate to our friends and kin the fall of our misfortune and the pitiable history of an unheard-of calamity. Hence it is that I address these elegiac words to your most humane gentleness and your gentle kindness towards the people of Dole, and rightly indeed do I address them; for we have come to know that, so to speak, with no stranger, nay, not even with kinsfolk, do the pledges of old love and of past smiling fortune live on, save with Your Magnificence. But, to pursue what I set out to do: I would now recount the calamities of our whole affair, the want, the conspiracies, the captivities and the other misfortunes all around, as I myself have learned them for certain with my own eyes, if only the more than hasty departure of the bearers of this letter allowed it. For I know that you desire the true course of this matter, not that you may rejoice but that you may feel compassion. And if the bearers themselves do not tell you the event at length, I shall afterwards inform you fully and faithfully, in writing, or even in person, if fortune allows. And lest you be troubled by waiting longer, I add the particular fortunes and ruin of certain of your dear ones. Master Johannes Viquot, our advocate, suffers total loss of house, books and household goods; [226b] moreover he is taken by the enemy together with his son, and for their ransom fifty-two francs are paid. He now lives with his whole household at Dijon. Herr Stephanus de Lannageto, our doctor, has lost a rich and splendid store of books and other movable goods. The treasure he had hidden in the ground the enemy find, and having found it they seize it. Nor did he escape captivity, but for how much he is to be ransomed is not known. He himself now lives at Beaune in the Duchy, where he has a prebend and canonry. Master Theobaldus de Casseyo, of whom, when I speak, pity drives me to tears, suffers inestimable loss and did not escape the bloody hands of the enemy, by whom he is dragged from place to place. He still lives, half dead, in the hands of the enemy. For his ransom six score crowns (scuta) are demanded. Thenem, having lost all his goods entirely, is a captive with his two sons; for his ransom a thousand francs are demanded, and for each of his sons a hundred crowns (scuta)."
+  },
+  {
+   "preklad": "Ludovicus Thobin, my wife's uncle, lost a very great heap of gold and silver and jewels when the enemy broke in and his treasures were dug up, and he is made captive; for his ransom fourteen hundred francs are exacted. Master Johannes Thobin, my brother-in-law, is a slave of the enemy; for the ransoming of his person a hundred crowns (scuta) are asked. I, for my part, came out of the enemy's hands with my wife naked as from my mother's womb, yet only after making payment, as I relate with grief, of fifty crowns (scuta) for ransom."
+  }
+ ],
+ "poznamky_prekladu": [
+  "[Juni 25] The morrow of the Nativity of St John the Baptist = 25 June 1479 (OCR of the margin ‘Juni 33’, second OCR ‘Juni 25’). The number ‘20 viros’ was deleted by the splitting as a line number; restored from the source OCR (both OCRs agree).",
+  "Vischer: on the occupation of Montbéliard see Eidg. Absch. III, 1, p. 40d; Count Heinrich (of Württemberg) also asked the Confederates for help.",
+  "Vischer: the text of the letter is corrupt in several places and cannot be reliably emended. The opening phrase imitates Leonardo Bruni's preface to his Latin translation of Plato's letters (‘Inter clamosos strepitus negotiorumque procellas…’), printed in Paris about 1470. ‘quidnam factum lui oporteret’ is unintelligible, translated freely with [?].",
+  "Vischer: Friedrich de Guarletis was probably a Lombard by birth, a professor of law at Basel; his wife Margarethe was a Countess of Thierstein. Hugo Avene's letter is dated 16 June 1479 according to Vischer's index (see the date at the end in ch. 225).",
+  "Vischer: the learned Burgundian uses the correct classical forms Divio (Dijon) and Belna (Beaune). Dolona = Dole.",
+  "‘scuta sex viginti’ = six times twenty, i.e. 120 crowns (gold écus); ‘quatuordecim centum’ = 1,400 francs. Apparatus: the manuscript has ‘Gwarreltis’, ‘penite’, ‘reconditam’, ‘lator’, ‘cupire’."
+ ],
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Vischer's transcription of the autograph, Basler Chroniken), with the Czech translation as an aid; not proofread by a human"
+}

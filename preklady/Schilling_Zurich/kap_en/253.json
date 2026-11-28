@@ -1,0 +1,23 @@
+{
+ "cislo": 253,
+ "odstavce": [
+  {
+   "preklad": "253. How the Bernese marched with their banner unfurled and their whole force to Murten, to relieve their people at Grandson."
+  },
+  {
+   "preklad": "When the Duke of Burgundy, then, with such great force and power, had encamped before Grandson and taken the town, and had also previously made two assaults in succession, the Bernese learnt of it well. They therefore marched out at once with their banner and their whole force as far as Murten. Their captains were Sir Niklaus von Scharnachtal, knight, then Schultheiss, and with him Hans von Halwil, a very brave and distinguished nobleman, who had earlier been in many a pitched battle in Hungary, Bohemia and elsewhere and had conducted himself very well and honourably, as is said of him everywhere. He was a burgher of Bern and had earlier also been with Sir Niklaus von Diesbach at Pontarlier, and there too had conducted himself very well and honourably. For his manliness and bravery he was therefore unanimously appointed captain alongside von Scharnachtal. The banner was carried again by Hans Kutler, standard-bearer (Venner) of the honourable guild of the butchers; Ludwig Brügler, also a standard-bearer, of the honourable guild of the tanners, was given and assigned to him as captain. The commander of the marksmen (Schützenmeister) on this expedition was Peter Simon."
+  },
+  {
+   "preklad": "These captains and standard-bearers, together with the other councillors and burghers assigned to them, conducted themselves very honourably and well in these matters, and met day and night to consider how they might relieve and free their people."
+  }
+ ],
+ "poznamky": [
+  "Chapter number: the OCR read the heading as ‘255.’; correctly 253 (sequence 252 → 253 → 254 → 255, edition pp. 356–357). The content matches the heading (the Bernese march to Murten, the captains Scharnachtal and Hallwyl). The ‘°)’ (note reference) was removed from the heading.",
+  "Text correction: a stray bracket after ‘erlich gehalten.)’ (reference to note 3) and the colon in ‘hielten und : tag’ removed. The text is complete.",
+  "Tobler: Bern’s mobilisation began on 31 January 1476; on 7 February there was a muster of arms at Thun, on 10 February the town and countryside were summoned and the departure fixed for 16 February; the men of Burgdorf marched to Murten as early as 13 February, the Bernese set out on 16 February 1476. Then follow arrangements for provisions (baking bread at Büren, Aarberg and Bern, milling grain from Payerne); on 19 February the gunner Hans Tillier was recalled from the field to make powder ‘for the comfort of us all’.",
+  "Tobler: on Hans von Hallwyl see Argovia VI, 206 ff.; Knebel too writes that he fought in many wars in Hungary. The burgher letter of Hans and Walther von Hallwyl was issued on 13 August 1470. Pontarlier: ch. 154.",
+  "Bernese variants: ‘herr Hans von Hallwil, ouch ein fromer und türer ritter’ (thus a knight, not merely a nobleman); the sentence ‘der was der von Bern burger’ is missing; ‘Peter Simon, ouch ein venner’.",
+  "‘gerwer’ = tanner, currier; ‘schützenmeister’ = master (commander) of the marksmen."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

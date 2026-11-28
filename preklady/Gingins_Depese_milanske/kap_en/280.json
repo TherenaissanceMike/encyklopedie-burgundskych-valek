@@ -1,0 +1,36 @@
+{
+ "cislo": 280,
+ "odstavce": [
+  {
+   "preklad": "CCLXXX. Leonardo Botta (Milanese envoy in Venice) to the Duke of Milan. Venice, 30 October 1476"
+  },
+  {
+   "preklad": "Most Illustrious my Lord. — (Omissis omittendis.) — News has come here by way of the Fondaco dei Tedeschi, and also by way of Lyon, that while the Swiss were besieging Nancy, the principal town of Lorraine, and the Duke of Burgundy was sending a thousand horse to relieve it, the said Swiss went out to meet them and routed and shattered the said thousand horse, and have brought that town to such a pass that it must surrender and give itself up to the Swiss. Whereupon today this Signoria sent for me and asked me whether I had any word of this matter; and because I answered that I had heard what was being spread about the city, but that I had no notice of it from Your Sublimity, the said Signoria judged the news not to be true, since nothing further was known of it from Your Excellency."
+  },
+  {
+   "preklad": "Given at Venice, 30 October 1476."
+  },
+  {
+   "preklad": "Your Most Illustrious Lordship's"
+  },
+  {
+   "preklad": "Signed: Little servant"
+  },
+  {
+   "preklad": "Leonardo Botta."
+  },
+  {
+   "preklad": "On the back: To the Most Illustrious Prince and Most Excellent Lord, the Duke of Milan, etc."
+  },
+  {
+   "preklad": "(With seal)"
+  }
+ ],
+ "poznamky": [
+  "OCR corrections: 'omütendis', 'dieta' > 'dicta', hyphenated words, a note number. 'I. D. D. V.' = Illustrissimae Dominationis Vestrae (Your Most Illustrious Lordship's).",
+  "Fondaco dei Tedeschi: the house and warehouse of the German merchants in Venice, the main channel of news from the lands beyond the Alps.",
+  "Gingins: the report of the capitulation of Nancy (6 October) was true, the report of the defeat of the Burgundian relief force invented; the relief came too late to prevent the capitulation (Molinet)."
+ ],
+ "shrnuti": "Botta reports from Venice a rumour that the Swiss at Nancy have defeated a thousand Burgundian horse sent to its relief and that the town must surrender; the Venetian Signoria considers it untrue, since the Duke of Milan knows nothing of it.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

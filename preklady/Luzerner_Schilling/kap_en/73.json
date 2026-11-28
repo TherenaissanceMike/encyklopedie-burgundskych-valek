@@ -1,0 +1,25 @@
+{
+ "cislo": 73,
+ "nadpis": "How the King of Hungary knighted Melchior Russ of Lucerne and clothed him in a robe of cloth of gold",
+ "odstavce": [
+  {
+   "preklad": "As was heard above, the King of Hungary wrote to my lords of Lucerne that he would honourably send their people home. He proceeded to this in such a way that on St John's day he summoned the envoys to himself in the church for Mass, as they also did. And when the Mass was over, a golden sword was brought to the king. He took it in his hand, called Sir Melchior, had him kneel and knighted him. He promised to give him [the means] to maintain a knight's estate, clothed him in a golden coat and said that he wished to have a knight of his own among the Confederates. But that did Sir Melchior little good, for he took up knighthood and therefore came to ruin, because he borrowed great sums and the king did not keep what he had promised him. Letters and seals could well still be found on this."
+  }
+ ],
+ "poznamky_prekladu": [
+  "\"sant johans tag\" - the text does not specify which feast of St John is meant (St John the Baptist, 24 June, or St John the Evangelist, 27 December); a later hand wrote the year 1479 in the margin. The exact date cannot be determined from the text.",
+  "The rubric speaks of a \"guldin stuck\" (a piece of cloth of gold, a fabric interwoven with gold), the text of a \"guldinen rock\" (golden coat); both mean the same robe of costly gold cloth.",
+  "\"verhieß jm zegeben ritterlich stat zevolbringen\" = promised to give him [the means] to maintain a knight's estate; the addition in square brackets is according to sense."
+ ],
+ "poznamky": [
+  {
+   "strana": 246,
+   "text": "line 14 of the 1862 edition garbled (\"ae man noch wol en vnd figel funde\"), manuscript \"Darvmb man noch wol brieff vnd sigel funde\"; rubric in the edition \"küng von — Melchiorn\", manuscript \"küng von vngern melchiorn\""
+  },
+  {
+   "strana": 247,
+   "text": "page without illumination (bottom left a drawing of a plant in the margin), the illumination from p. 248 shows through strongly; the 1862 edition has the marks \"Fol. 122.\" and \"(Zwei Bilder.)\" here, but the pictures only come on p. 248"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation of our own transcription of manuscript S 23 fol. (25 November 2026); revised against the original transcription by Claude Opus on 26 November 2026; not proofread by a human"
+}

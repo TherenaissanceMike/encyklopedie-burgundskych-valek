@@ -1,0 +1,41 @@
+{
+ "cislo": 45,
+ "nadpis": "How the whole army gathered at Neuchâtel, how the men in Grandson meanwhile surrendered with their castle, and how they fared",
+ "odstavce": [
+  {
+   "preklad": "When the whole army had come to Neuchâtel, it lay there making its plans, and all the Confederates and the others who were there judged that the Bernese and the men of Fribourg must have sure news from their people lying in Grandson as to how and where the Duke of Burgundy lay. Likewise it was supposed that those in Grandson had been informed and encouraged by their lords that all the Confederates were coming and intended to relieve them. But on neither side was there any sure news to or from the other. To the valiant people in Grandson this turned out very badly, alas, for if they had had a letter or encouragement from anyone, they would well have kept themselves from great distress. But no one came to them, either over the lake or by land, although it could well have been done; but the Bernese too hoped and judged that their people could well await relief. The distress which the Duke of Burgundy inflicted on them, however, was too hard for them in the long run. Thereupon some German foot soldiers who were with the duke, and other traitors, persuaded them to surrender, thinking that by so doing they would save their lives. Alas, they delivered themselves up to death. The Bernese had in the castle a captain named Hans Wiler, a member of the council, a valiant and honourable man, and with him five hundred upright honest men. All of them together surrendered, for they knew of no relief. But there the Duke of Burgundy lost his princely honour and squandered fortune and success, although he had always been praised as an honourable warrior. For he thought he would avenge there what had happened at Estavayer, although it did not concern him at all, since at that time nothing of that land had yet been surrendered to him. Besides this, however, talk spread that the Margrave of Rötteln was to blame for what was done to those poor people, although he afterwards cleared himself sufficiently of it before the Bernese. The other Confederates left it at that. They still lay at Neuchâtel, and no one brought any true news where or how the duke lay, except that it was said he had dug himself in, ringed himself with his guns and had a very powerful army with him, so that it was judged nothing at all could be won against him, still less than if he lay in a strong suburb. Nevertheless the Confederates took counsel how and in what manner they might attack him with the least harm to all. And so, as every honourable man can well believe, various proposals were made there. Some judged that they should march up beyond the lake, others however advised attacking him on both sides of the lake. But in the end it was advised, and said to be true, that the Duke of Burgundy and his best counsellors and nobles lay in the castle at Vaumarcus. Upon this it was resolved to march before it and besiege them in it. It was judged that as soon as the duke's army learned of this, it would break up its camp before Grandson and try to relieve the duke, his counsellors and nobility. Then they could be struck at without fear of the guns. This plan pleased everyone, and since no other news could be had, it was a very good plan. They held to it, and that night they still stayed at Neuchâtel, for nothing was known of what was happening in Grandson. Otherwise there would have been no waiting or sparing, but young and old would have been eager and of a mind to rescue the poor people. But to them, alas, they came too late, yet to the Burgundians they came soon enough."
+  }
+ ],
+ "poznamky_prekladu": [
+  "“famerkü” = Vaumarcus (castle on the northern shore of Lake Neuchâtel between Neuchâtel and Grandson).",
+  "“hans wiler” – Compared with Bern 3: Lucerne expressly names the commander of the garrison, Hans Wiler, a member of the council; Bern 3 (chap. 284) does not give his name (he is usually identified with Hans Wyler). The earlier commander, Brandolf vom Stein, had already been captured before, according to both chronicles (Lucerne chap. 38, Bern 3 chap. 269).",
+  "“fünff hundert” = five hundred men; retained as in the text. Bern 3 (chap. 285) gives over 450 executed, other sources about 410 (outside the transcription).",
+  "“die sach ze staffies zerechen” = to avenge Estavayer (the massacre at its capture in October 1475). Schilling here claims that nothing “of that land had yet been surrendered” to the duke, although in chap. 44 he writes that the Lady of Savoy had surrendered Vaud to him (inconsistency in the text).",
+  "“margraff von rötelen” = the Margrave of Rötteln, Rudolf of Hochberg, lord of Neuchâtel (outside the transcription).",
+  "“über se” = across the (Neuchâtel) lake.",
+  "“jn die harr” = for a longer time, for long."
+ ],
+ "poznamky": [
+  {
+   "strana": 194,
+   "text": "lines 7–8 of the edition are garbled (“— neh nie beren berichtet”), the manuscript has “ouch vermeint die zů granson wärend von jren heren berichtett”; lower third of the page empty, a small painted bee/fly in the margin"
+  },
+  {
+   "strana": 195,
+   "text": "page without illumination, lower third empty; the 1862 edition has no folio mark here (the text continues from “Fol. 96 b.”, corresponding to fol. 97)"
+  },
+  {
+   "strana": 195,
+   "text": "line 12 edition “ze Stäfſies”, manuscript “ze staffies”; lines 44–45 edition garbled (“kam man den ur ern früg genuog”), manuscript “Denen man aber leider zespat doch kam man den burgundern früg genug”"
+  },
+  {
+   "strana": 196,
+   "text": "full-page illumination without text (fol. 97 b.)"
+  },
+  {
+   "strana": 197,
+   "text": "the folio mark in the 1862 edition is garbled (“wol 20 Wie gemein Eitgnoſſen …”), corresponding to fol. 98; the text of the page is largely missing from the edition"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation of our own transcription of manuscript S 23 fol. (25 November 2026); revised against the original transcription by Claude Opus on 26 November 2026; not proofread by a human"
+}

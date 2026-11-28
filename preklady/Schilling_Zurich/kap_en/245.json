@@ -1,0 +1,24 @@
+{
+ "cislo": 245,
+ "odstavce": [
+  {
+   "preklad": "245. How the Bernese marched with their banner and their whole force to Yverdon."
+  },
+  {
+   "preklad": "These murderous deeds and the treachery were at once reported and made known in Bern on Saturday afternoon at about one o’clock, having happened the Friday night before. So the Small Council and the Council of Two Hundred were summoned as quickly and immediately as possible; these matters touched them very closely, and it was at once resolved and decided to march with the banner and the whole force to Yverdon, to relieve the brave men and to see what was needed. Sir Peterman von Wabren was appointed and sent out as common and supreme captain. The banner was carried by Anthoni Archer, standard-bearer (Venner) of the honourable guild of the bakers, and Gilian Achshalm, also a standard-bearer, of the honourable guild of the smiths, was given and assigned to him as captain and adviser."
+  },
+  {
+   "preklad": "And so the next day, Sunday, early in the morning, in the name of the Holy Trinity, they marched out of the city with as many men as could then be raised in haste. Everyone was cheerful and eager to relieve the brave men. It was exceedingly cold and a great deal of snow lay on the ground. That day the march went as far as Murten, and before they reached Gümmenen, news came on the way of how manfully the brave comrades in Yverdon had conducted themselves, that they still held the castle by force and that the enemy had withdrawn most shamefully."
+  },
+  {
+   "preklad": "The Bernese, however, paid no heed to this and wished all the same to do their part so that the brave men would be relieved and not attacked again, since they were surrounded on all sides by enemies and their own strength was small. And so on Monday the march went as far as Payerne; the men of Payerne had behaved most honourably in these matters: they were the very first to report it to Bern and Fribourg, and they also promised the foot soldiers in Yverdon help and support to the utmost of their ability. Then the march went on into the town of Yverdon. And as soon as these murderous events had been reported to the Bernese and they had learnt of them, they at once wrote of it to Lucerne and Solothurn, who also had their men there, as stated in the letter below."
+  }
+ ],
+ "poznamky": [
+  "Text correction: a pasted-in line of variants (‘3. wolt die ouch ufwecken und warnen und tet das in erlicher und’), which split the sentence ‘für einen gemeinen und obristen houptman | geordnet und usgezogen herr Peterman von Wabren’, was removed from the 1st paragraph. Further ‘ziü’ → ‘zü’, ‘entschuüt’ → ‘entschüt’. The text is complete.",
+  "Dates (Tobler): Saturday = 13 January 1476 (the attack on Yverdon on the night of Friday 12 to Saturday 13 January), Sunday = 14 January, Monday = 15 January 1476.",
+  "Bernese variants: ‘Peterman von Wabern, ritter’; ‘schne’; ‘ir gelegenheit erfaren’ (to learn their situation). For the last letter the Bernese manuscript specifies that Bern wrote to Lucerne and Solothurn ‘before the march’ and that they did not yet know of the matter.",
+  "‘räte und zweihundert’ = the Bernese Small Council and Great Council of Two Hundred. ‘Gumynen’ = Gümmenen, ‘Betterlingen’ = Payerne. Peterman von Wabern (Wabren in Tobler, Wabern) – identification in the variant ‘ritter’."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

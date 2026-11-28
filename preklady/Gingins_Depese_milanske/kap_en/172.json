@@ -1,0 +1,35 @@
+{
+ "cislo": 172,
+ "odstavce": [
+  {
+   "preklad": "CLXXII. Giovanni Pietro Panigarola to the Duke of Milan. Lausanne, 16 April 1476"
+  },
+  {
+   "preklad": "Most Illustrious my Lord. Yesterday evening two great bombards, two courtauds (cortaldi) and some serpentines arrived in the camp, with about 25 carts of powder, bridges, mantlets and bombard stones [prede di bombarde; Gingins: carriages]. The others, they say, are likewise close by here. The money has not yet come, and of departure I hear nothing else; moreover this Lord is not in very good health, as I have written already. Yet if the Swiss were to go and lay siege to Romont, as they had given out, he would move with the army. What follows from day to day you shall hear [?]."
+  },
+  {
+   "preklad": "Lausanne, 16 April 1476."
+  },
+  {
+   "preklad": "Signed: Servant"
+  },
+  {
+   "preklad": "Jo. Petrus Panigarola."
+  },
+  {
+   "preklad": "On the back: To the Most Illustrious Prince and Most Excellent Lord, Lord Galeazzo Maria Sforza Visconti, Duke of Milan etc."
+  },
+  {
+   "preklad": "(With the seal.)"
+  }
+ ],
+ "poznamky": [
+  "OCR corrections: note numbers omitted, “e qui preso” → “e qui presso”, “E mo” → “Ex.mo”, “Gum” → “Cum”. “lo intendente” at the end is probably a corruption of “lo intenderete” / “la intenderà”.",
+  "“cortaldi” (Fr. courtaux): short heavy guns of medium calibre; the term is missing from the glossary, rendered “courtauds (cortaldi)”. “mantelletti” = portable shields (mantlets) for besiegers. “prede di bombarde”: Gingins explains it as predelle, gun carriages; but in Lombard “preda” means stone, so “bombard stones” (stone shot) is the more likely reading [?].",
+  "Gingins: according to a contemporary who saw the convoy pass through Metz, each of these bombards was drawn by about thirty horses (Knebel II, 49); the guns the Swiss captured at Grandson weighed 26 hundredweight (Ochs, Gesch. Basel IV, 318).",
+  "Gingins: “Lossane” = Lausanne.",
+  "Of interest: the new artillery after the loss at Grandson arrived with its own bridging equipment, mantlets and 25 carts of powder."
+ ],
+ "shrnuti": "Two great bombards, two courtauds, serpentines, about 25 carts of powder, bridges, mantlets and bombard stones (or carriages) arrived in the camp at Lausanne. The money has not yet come and the Duke is ill, but if the Swiss besiege Romont he will march against them.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

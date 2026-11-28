@@ -1,0 +1,66 @@
+{
+ "cislo": 258,
+ "odstavce": [
+  {
+   "preklad": "CCLVIII. Giovanni Agostino da Vimercate to the Duke of Milan. Como, 28 June 1476, evening"
+  },
+  {
+   "preklad": "Most Illustrious and Most Excellent my Lord. At this hour Gabriele of Basel has come here to me; he left Chur last Tuesday, and says that while he was there news was brought to the bishop of that place that the Swiss had routed the Duke of Burgundy and wrought great havoc upon him. The same has been said by a Swiss merchant who has come today from Schwyz, and he tells it more fully, in this way: the Duke, having made three great camps at that town named Murten, of which I wrote to Your Lordship, which is a strong place of the Swiss and lies midway between Fribourg and Bern, fifteen Lombard miles from each of those towns, because he wished to have it at all costs, the said Swiss, to help them [the defenders] with all their might, took up position against him, attacked two of the said camps and shattered them completely, and two thousand died on both sides together, as was said. This is what I have learned of this affair. I shall strive to obtain certainty, and [to learn] precisely how the matter went, whatever it may be, and of everything I shall give notice to Your Highness, to whom I ever commend myself."
+  },
+  {
+   "preklad": "Como, 28 June 1476, at the 22nd hour."
+  },
+  {
+   "preklad": "Of the same Your Most Illustrious Lordship."
+  },
+  {
+   "preklad": "Signed: The most faithful servant"
+  },
+  {
+   "preklad": "Johannes Augustinus de Vicomercato."
+  },
+  {
+   "preklad": "On the back: To the Most Illustrious Prince and Most Excellent my Lord, Galeazzo Maria Sforza Visconti, Duke of Milan, etc."
+  },
+  {
+   "preklad": "Handed to the Lord Referendary of Como, that they may be sent in haste, in haste, into the hands of the Magnificent Lord Cicco."
+  },
+  {
+   "preklad": "(With the seal.)"
+  },
+  {
+   "preklad": "CCLIX. Report on the battle of Murten, sent by a Swiss to the court of Milan. (No certain date)"
+  },
+  {
+   "preklad": "After the Duke of Burgundy had in recent days encamped by the small town called Murten, not far from Bern, and had assaulted it several times, then the faithful Confederates and those attached to them, namely the captain of the Duke of Austria with five hundred horse, Strasbourg and Basel with a splendid army, and the Duke of Lorraine — who in these days was at the town of Lucerne and joined himself to the Confederates in friendship and alliance, and who, when he learned that all the Confederates were to march against the Duke of Burgundy, hastily withdrew into his own land and returned in person to the camp of the Confederates with a very fine company of six hundred horse — so, on the Saturday before St John's, all the Confederates set out, attacked the Duke of Burgundy without fear and with God's help conquered; they drove him from his own camp and at the same time despoiled him of the guns, the artillery pieces and all the goods whatsoever they had in the camp; and they slew an immense multitude of men and drowned many in the nearby lake. A mounted messenger, and a reliable one, brought letters that twenty thousand of the enemy had been killed, but no one knows for certain except the Duke of Burgundy himself, once he has counted his men. In that fight the auxiliaries of the Duke of Austria and of Lorraine, the men of Strasbourg and of Basel, bore themselves so splendidly together with the Confederates that a very great and perpetual union between them will be recognised from it. So after the fight they entered the Burgundian camp and stayed there three days, as is their custom. They found a great abundance of victuals, both food and drink; and moreover now twice as much gold, silver and precious garments as before [at Grandson], above all fine arms in abundance. They are, however, still in the camp, and intend to destroy the towns and castles of the enemy all around, though for the sake of the poor they do not wish to burn the villages, as the enemy themselves did; and this so that the tyrant may not be able to return and take refuge in fortified places. And since six parts of the old Confederates previously led an army to Lausanne and against Geneva, and the enemy of that same land promised ours twenty thousand francs and more to turn back, but these have by no means been paid, they now therefore intend to take revenge: so let Geneva beware, or bring wagons laden with gold and silver."
+  },
+  {
+   "preklad": "Item, today, when I dispatched this letter, a prudent man of the Confederates came here from the camp on certain business; he relates how auxiliaries arrive every day against the tyrant; in particular it is said that the Count Palatine is sending a company ready for action. For many reckoned that the Confederates would not march out so suddenly against the enemy and the Duke of Burgundy, since he had so great a multitude of horse and foot, and also because the Confederates themselves had fixed St John's Day beforehand. But after the Duke of Burgundy attacked their scouts, they, waiting for no one, attacked with all their force around midday of the said Saturday, drove [the enemy] back five thousand paces and more, and slaughtered whatever they struck down, horse and foot. Thus God almighty helped us, the faithful Confederates, so that the tyrant has been driven off and cannot presume to come every day and hang the beggars (as he called us); but we bear that name from one who has left behind so much goods."
+  },
+  {
+   "preklad": "Whatever I have written I have had from our captain and standard-bearer, partly by letters, partly by word of mouth. — Farewell."
+  },
+  {
+   "preklad": "The signature, the endorsement and the seal are missing."
+  }
+ ],
+ "poznamky": [
+  "Division corrected: the whole of the following dispatch CCLIX (in the OCR “COL IX.”) had slipped into the editor's notes (poznamky_editora): the Latin report of a Swiss on the battle of Murten, with Gingins's French summary and notes 1–12. As instructed, its heading is translated as a subheading, followed by the Latin original with a translation; the French summary is omitted, and the field poznamky_editora has been left unchanged. Dispatch CCLIX is therefore embedded in this file (paragraphs 9–13); dispatch CCLX follows as no. 260.",
+  "OCR corrections (CCLVIII): “bora” > “hora”, “bavevano” > “havevano”, “cadmia” > “caduna”, “itefferendario” > “Refferendario”; footnote numbers removed.",
+  "Gingins (CCLVIII): Coyra = Chur, seat of the bishopric and capital of Graubünden; Seuyc = Schwyz; Morten = Murten. Last Tuesday = 25 June.",
+  "Gingins (CCLVIII): this summary report agrees with what is known of the disposition of the Burgundian corps before Murten at the time of the battle (Calmet).",
+  "OCR corrections (CCLIX): “liaud” > “haud”, “fldeles” > “fideles”, “capitaneoY^” > “capitaneus”, “conjungetfsfcj” read as “conjunxit”, “bue” > “huc”, “cohortera” > “cohortem”, “baberet” > “haberet”; footnote numbers removed. “prio (sic)” taken as “prius”.",
+  "Gingins (CCLIX): the captain of the Duke of Austria = Count Oswald of Thierstein, governor in Alsace and commander of Archduke Sigismund's troops. Gingins's French summary gives 300 horse; the Latin text has 500.",
+  "Gingins (CCLIX): the forces of Strasbourg and Basel and of other towns of Upper Alsace and the Black Forest (Schilling). On the Duke of Lorraine see Calmet.",
+  "Gingins (CCLIX): the Saturday before St John's = 22 June 1476, the feast of the Ten Thousand Martyrs.",
+  "Gingins (CCLIX): the Strasbourg captain Hans von Kageneck, in a letter from Murten of 23 June, gives 10,000 Burgundians fallen on the field, in the pursuit and drowned in the lake. According to Commynes, the lord of Contay admitted to the King that the Duke had lost eight thousand paid soldiers and a good many other common folk, which agrees with Panigarola's dispatch from Salins of 8 July, no. 267.",
+  "Gingins (CCLIX): according to Kageneck, the auxiliary forces of Austria, the Duke of Lorraine, Strasbourg and Basel, under the command of the Strasbourg captain Wilhelm Herter with 1,100 horse and 6,000 foot, were in the vanguard of the Confederates that attacked the Duke of Burgundy's position on the hill.",
+  "Gingins (CCLIX): according to Müller, who cites the eyewitness Etterlin, the booty of Murten was on the contrary much smaller than that of Grandson. The word “adhuc” (still) shows that the report was written while the Confederates were still encamped at Murten, that is, three or four days after the battle.",
+  "Gingins (CCLIX): the word “nostris” (ours) betrays a Swiss author; Gingins takes him to be Burkhard Stör, provost of Amsoldingen (canton of Bern), from whom dispatches to the chancellor Cicco Simonetta survive (see no. 87).",
+  "Gingins (CCLIX): this is the ransom of 28 thousand gold écus which Geneva promised in October 1475 to buy itself off from the plundering with which the Swiss were threatening it. “Six parts of the old Confederates” (sex partes antiquorum confederatorum) probably means the six old cantons.",
+  "Gingins (CCLIX): Kageneck's letter says nothing of an attack on the scouts; according to Panigarola's dispatch of 19 June (no. 243) it was on the contrary the Swiss who attacked the Burgundian outposts. The date, signature and address are missing in the Milanese copy.",
+  "Of interest: the Swiss report gives 600 horse with René of Lorraine and 500 horse with the Austrian captain; according to it the Confederates stayed three days in the captured camp, “as is their custom”, and in the booty they prized above all the fine arms. Charles the Bold is said to have called the Swiss beggars and threatened them with the gallows. The attack began around midday, earlier than the Confederates had originally planned (St John's Day, 24 June), and the pursuit ran for more than five thousand paces. Vimercate's report from Como speaks of three Burgundian camps at Murten, two of which the Swiss broke up."
+ ],
+ "shrnuti": "News reaches Como by way of Chur and Schwyz that the Swiss have broken up two of the three Burgundian camps at Murten. In the embedded dispatch CCLIX a Swiss describes in Latin the victory of the Confederates and their allies (Austria, Lorraine, Strasbourg, Basel), the booty in the camp and the revenge being prepared against Geneva.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

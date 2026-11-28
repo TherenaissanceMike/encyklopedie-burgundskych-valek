@@ -1,0 +1,28 @@
+{
+ "cislo": 26,
+ "nadpis": "How court was convened at Breisach, and how Hagenbach was brought in and set before the court",
+ "odstavce": [
+  {
+   "preklad": "When the day of the court had thus been appointed, and everyone was at Breisach, as was heard above, and in addition a very great number of people, the men of Breisach were nevertheless constantly afraid of an attack from the Duke of Burgundy. Even so, they did not wish to close the town, but manned all the gates well with men. So that it should not happen in secret, but that everyone might hear and see his misdeeds, they brought him before the court on the strength of his own confession and also of the very considerable testimony that had been gathered against him. There the burgomaster and council of Breisach, and all the embassies named above, sat in public and waited for him. And when he came before the court, a town constable of Breisach stood there, proclaimed and said: whoever wished to bring a complaint against Sir Peter von Hagenbach should do so; judgment would be given to him and to them according to the form of the imperial laws, for that day had been appointed so that justice should be done to him and to his adversaries."
+  }
+ ],
+ "poznamky_prekladu": [
+  "“vergicht” = confession (under torture); “kuntschafft” = testimony, witnesses’ statements.",
+  "The court sat on 9 May 1474 (according to Bern 3 and other sources; outside the transcription); Lucerne gives no date."
+ ],
+ "poznamky": [
+  {
+   "strana": 169,
+   "text": "in the heading the beginning of the 2nd line (“bach an”) is smudged/overwritten"
+  },
+  {
+   "strana": 169,
+   "text": "the 1862 edition has gaps in ll. 15–18 (“Hagenbach — tuon”, “Wann der tag — inne * lassen”); the manuscript is entirely legible: “clagen der möcht das tůn”, “was darum[b] angesetzt jnn vnd sine widersacher rächt lassen zeergan”; l. 16 manuscript “der keiserlichen”, edition “des”"
+  },
+  {
+   "strana": 170,
+   "text": "page without illumination; the 1862 edition has the mark “Fol. 84 b.” here"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation of our own transcription of manuscript S 23 fol. (25 November 2026); revised against the original transcription by Claude Opus on 26 November 2026; not proofread by a human"
+}

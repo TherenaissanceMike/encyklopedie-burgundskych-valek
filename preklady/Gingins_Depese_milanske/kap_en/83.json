@@ -1,0 +1,36 @@
+{
+ "cislo": 83,
+ "odstavce": [
+  {
+   "preklad": "LXXXIII. André Bonivard, captain and castellan of Montréal in Bugey, to the Duchess of Savoy. Chambéry, 12 September 1475"
+  },
+  {
+   "preklad": "(Copy of a letter written to the Most Illustrious Madame the Duchess of Savoy by Andrea Bonivardo, captain and castellan of Montréal in the country of Bugey in Savoy.)"
+  },
+  {
+   "preklad": "Most Illustrious Lady, I humbly commend myself to your benign grace. As to the news from these parts: I have been at Saint-Laurent in Burgundy, and it is publicly said there that Monseigneur of Burgundy has had a great clash (destorba) with the King, so great that, as I have seen in a letter written by Courbouson, 221 horsemen [cavallero] of France have been taken prisoner; and this clash took place at a small town near ‘Namours’ [?], which belonged to the Duke of Lorraine, and it is said that from 18 to 20 thousand combatants died there and the field remained to Monseigneur the Duke of Burgundy. The way the thing went was this: first, news came to Monseigneur of Burgundy that the King meant to have him besieged where he was. He had his council assembled to deliberate on what was to be done, and his council resolved that he ought to withdraw; he answered that he would not withdraw a single step, but rather wished to see the whole strength of the King. And he had his artillery drawn out of the town, took the field, and had the said artillery planted there. At once his scouts (cavalcatori) came in and told of the great power of the King; he answered them that he was there to await the King and his power, believing that the King was there in person. And indeed he did not let the artillery fire until the men-at-arms were close. Then the artillery fired in such a way that many were terrified by the said artillery; and at once the vanguard struck, close behind the artillery, and the main battle (la Battaglia) after it. And it is said that Monseigneur of Burgundy will be at Châlons this week without fail. May Christ of His grace give you what you desire."
+  },
+  {
+   "preklad": "Written at Chambéry, 12 September 1475."
+  },
+  {
+   "preklad": "Signed: Your obedient servant"
+  },
+  {
+   "preklad": "Andrea Bonivardo."
+  },
+  {
+   "preklad": "The endorsement and the seal are missing."
+  }
+ ],
+ "poznamky": [
+  "This is a contemporary Italian translation of a French letter (Gingins: ‘Traduction italienne’). Correction of the division: the last two paragraphs were editor’s notes and have been removed; paragraphs 2 and 3, split in mid-sentence, have been joined. The opening bracket has been supplied; OCR ‘III™’ = Ill.ma, ‘grafia’ = gratia.",
+  "Gingins: Bonivard is a Savoyard noble family holding the lordship of Lompnes in Bugey; Urbain de Bonivard was Bishop of Vercelli in 1475. Montréal is a castle and lordship in Bugey (dép. Ain); Saint-Laurent lies in the dép. Jura. Gingins thinks the translator misread an unclear signature (Boardo for Bonivardo).",
+  "Gingins: Courbouson is a nobleman of Franche-Comté, an equerry of the stable (écuyer d’écurie) of Charles the Bold.",
+  "Namours [?]: Gingins takes the place to be ‘a small town in Lorraine not far from Namur’. The figure of 18–20 thousand stands in the text as the number of dead; in his summary Gingins turns it into the strength of the Duke’s army.",
+  "Gingins: the Duke left Namur on 1 September, after the meeting of the Kings of France and England at Picquigny, joined his army in Luxembourg, which was fighting successfully against the French and the Lorrainers, and on 13 September signed at Soleuvre a nine-year truce with the King of France, who was in person at Soissons. No contemporary historian speaks of this clash; perhaps it is a confusion with the fighting at the end of August near Conflans-en-Jarnisy, led by Campobasso (see the dispatch of the lord of Rochefort of 31 August). Châlons = Châlons-sur-Marne.",
+  "Of interest: although the report is plainly a rumour, it shows how Burgundian tactics were told of in Savoy: guns brought out of the town and planted in the field, fire held until close range, then the attack of the vanguard and the main battle."
+ ],
+ "shrnuti": "Bonivard passes on a rumour from Burgundy of a great victory of Charles the Bold over the King of France: the Duke is said to have refused to retreat, set his guns in the field and held fire until the enemy was close. Gingins points out that nothing is known of any such battle.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

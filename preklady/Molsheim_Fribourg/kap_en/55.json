@@ -1,0 +1,18 @@
+{
+ "cislo": 55,
+ "odstavce": [
+  {
+   "preklad": "55. How the army marched home from Héricourt, and how those who had been captured there were taken to Basel and burned there."
+  },
+  {
+   "preklad": "So, after the departure of the enemy who marched out of Héricourt [, as you have heard], a common council was held as to what should be undertaken further and (how) to harm the enemy. But since it was very cold and unsettled weather with snow and frost and storms, and especially since in those parts the plague was raging everywhere, and there was also dearth, and no intelligence or guides of any kind could be had – although the Confederates had previously been given to understand something very different, and it had been promised them by the towns, as stated above – and since moreover the Duke of Burgundy was still lying before Neuss and his army was nowhere to be met with, they broke camp in the name of God and everyone marched home again by the shortest way."
+  }
+ ],
+ "poznamky": [
+  "Text corrections: heading “uff- genommen” → “uffgenommen”, “geflirt” → “gefürt” (also in the heading field); note markers removed (“2 )”, “3 )”, “l”); OCR: “weite” → “wölte”, “sehne” → “schne”. Büchi's reference “(Das folgende Alinea s. Schilling C. 136.)” removed from the text: the following paragraph (on the burning of the prisoners in Basel, to which the heading refers) is not printed by Büchi, who refers to Schilling's chap. 136 (18 Lombards burned in Basel as heretics).",
+  "Square brackets [ ] are taken over from Büchi's edition; according to his apparatus they mark passages missing in some of the manuscripts (often in D and N); in the case of “Friburg” they are often Fribourg additions.",
+  "Büchi: on the foul weather, the Lucerne Bekanntnusbuch 66; return home on 23 November 1474 (Knebel). The Fribourg council presented a commemorative coin to the poet of the song on the battle of Héricourt, who had taken part in it; probably Veit Weber, as no other song on this battle is known (Büchi, Freiburger Akten 57). (These notes are mistakenly placed with chap. 56 in the JSON.) Manuscripts D and N add that the Bernese marched with their banner to Basel and home over the Hauenstein.",
+  "The reference “Schilling C. 185, al. 2” is apparently a misprint or OCR error: in content the paragraph corresponds to the last paragraph of Schilling's chap. 134 [?]. Compared with Schilling: Molsheim omits that the Confederates left the further course of action to the Austrian lordship and the towns as the principal parties to the war."
+ ],
+ "prelozil": "Claude Opus (AI), 26 November 2026, from the original (Büchi's edition, 1914), with the Czech translation as an aid; not proofread by a human"
+}

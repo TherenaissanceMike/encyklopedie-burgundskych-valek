@@ -1,0 +1,29 @@
+{
+ "cislo": 51,
+ "odstavce": [
+  {
+   "preklad": "51. Here follows how many horses the princes and lords rode into Regensburg with."
+  },
+  {
+   "preklad": "First, the Bishop of Mainz, the Margrave of Brandenburg and the Duke of Mecklenburg arrived together and had 1100 horses. Item, the envoys of the towns had 360 horses. Item, the legate arrived with 65 horses. Item, Duke Wolfgang of Munich 100 horses. Item, the Bishop of Trier arrived with 300 horses. Item, the Bishop of Eichstätt with 120 horses. Item, the Bishops of Salzburg and Passau 360 horses. Item, the Bishop of Trent with 100 horses. Item, the Bishop of Speyer with 50 horses. Item, the Bishop of Brixen with 30 horses. Item, the Bishop of Basel with 40 horses. Item, the Bishop of Augsburg with 40 horses. Item, the Bishop of Gurk with 18 horses. Item, the Bishop of Chiemsee with 21 horses."
+  },
+  {
+   "preklad": "Temporal princes and lords:"
+  },
+  {
+   "preklad": "First, the emperor with his lords and servants and with other towns [?] that are with him, with 1800 horses. Item, Duke Louis with 1300 horses. Item, Duke Albrecht of Munich with 400 horses. Item, Duke Otto and his brother with 415 horses. Item, Count Eberhard of Württemberg with 255 horses. Item, the councillors from Burgundy with 20 horses. Item, the abbot of Waldsassen with 20 horses. Item, the envoys from Milan with 8 horses. Item, the landgrave of Pfreimd [?] with 20 horses. Item, the councillors of the Duke of Saxony with 16 horses. Item, the envoys from Venice with 44 horses. Item, the Margrave of Baden and the Count of Württemberg arrived together with 3000 horses [?]. Item, the Landgrave of Hesse with 335 horses. Item, other lords, knights and squires with 400 horses."
+  },
+  {
+   "preklad": "In addition many other persons, spiritual and temporal, men and women, and these were beyond counting."
+  }
+ ],
+ "poznamky": [
+  "This is a list of the participants of the Imperial Diet at Regensburg in 1471 (the so-called great Christian diet against the Turks; identification of the event is not from Tobler). Tobler: the list is an appendix to the report of the Bernese envoys from Regensburg (Absch. II, 424, a letter of 1 July 1471 at the earliest); a more detailed list is given in the Speyer Chronicle (Mone, Quellensammlung I, 506–8).",
+  "Correction of the text: OCR split the list into columns and separated the numbers of horses from the names. The numbers on p. 88 were reassigned according to their order; for Munich and Salzburg the form ‘pferde’ (without ‘mit’) fits, which confirms the assignment. Heading ‘5l.’ → ‘51.’, stray dots and dashes removed. Paragraphs: clergy / ‘Die weltlichen fürsten und herren:’ / temporal lords / conclusion.",
+  "[?] The assignment of the last four numbers (Venice 44, Baden and Württemberg 3000, Hesse 335, other lords 400) is based only on their order in the OCR and is uncertain; 3000 horses for the Margrave of Baden and the Count of Württemberg (more than the emperor) is suspicious and might belong rather to ‘other lords, knights and squires’. To be checked in the manuscript or in Mone.",
+  "Variants of another manuscript: the Mainz group ‘mit 1160’, the towns ‘mit 365’; for the emperor ‘und andern bi im wonende’ (and others residing with him). The main text ‘andern stetten, die bi im sind’ is probably corrupt, hence the [?] in the translation.",
+  "Tobler identifies: Bishop of Speyer = Mathias von Ramingen (Rammung, 1464–78), Brixen = Georg Golser (1464–89), Gurk = Lorenz von Freiberg (1469–87), Chiemsee = Bernhard von Kraiburg (1466–77); Duke Otto and his brother = Otto II, Count Palatine of Mosbach and Neumarkt (1461–99), and his brother Johann, canon at Augsburg and Mainz. Tobler did not identify the Duke of Mecklenburg (‘Welcher?’).",
+  "Not from Tobler: the ‘bishops’ of Mainz and Trier are archbishop-electors; the Margrave of Brandenburg = probably Albrecht Achilles; Duke Louis = Louis the Rich of Bavaria-Landshut; Albrecht and Wolfgang of Munich = the Bavarian dukes Albrecht IV and his brother Wolfgang. ‘lantgraf von Pfrem’ [?] = probably the Landgrave of Leuchtenberg, seated at Pfreimd."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

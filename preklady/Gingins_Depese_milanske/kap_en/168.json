@@ -1,0 +1,34 @@
+{
+ "cislo": 168,
+ "odstavce": [
+  {
+   "preklad": "CLXVIII. Giovanni Pietro Panigarola to the Duke of Milan. Lausanne, 14 April 1476"
+  },
+  {
+   "preklad": "Most Illustrious my Lord. It seems the Swiss sent word to Romont that the day after tomorrow they mean to go and lay siege there, but nothing certain is known. The Emperor's ambassador says he is awaiting a man whom His Majesty sent there [to the Swiss]; when he comes here he will report everything to him, and what he has done, from which the certainty will be known of what they [the Swiss] mean to do: whether they mean to take the field or to wait at home."
+  },
+  {
+   "preklad": "Lausanne, 15 April 1476."
+  },
+  {
+   "preklad": "Subscribed: Servant"
+  },
+  {
+   "preklad": "J. Petrus Panicharola."
+  },
+  {
+   "preklad": "On the back: To the Most Illustrious and Most Excellent Prince the Duke of Milan, etc."
+  },
+  {
+   "preklad": "With the seal."
+  }
+ ],
+ "poznamky": [
+  "OCR corrections: the character “■” removed, “sigitlo” → “sigillo”, “us- sire iu” → “ussire in”; note number omitted, the address joined.",
+  "Date: Gingins dates the dispatch 14 April 1476 in the heading, but the text of the dispatch has “15 aprilis”. Left as it stands.",
+  "“andare la a campo” = to march to a place and lay siege to it.",
+  "Gingins: the awaited messenger is Count Heinrich von Rechberg [OCR “Bechberg”], who wrote a detailed account of the outcome of his mission to the Swiss to his colleague Hesler (see no. 169)."
+ ],
+ "shrnuti": "The Swiss are said to have threatened to besiege Romont the day after tomorrow, but the report is not certain. The imperial ambassador is waiting for Count von Rechberg, from whom he will learn whether the Swiss will take the field or wait at home.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

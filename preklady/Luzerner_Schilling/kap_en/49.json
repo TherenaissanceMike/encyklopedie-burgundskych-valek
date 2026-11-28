@@ -1,0 +1,31 @@
+{
+ "cislo": 49,
+ "nadpis": "What remarkable pieces of relics, jewels, golden seals and other things [were found], and also how those who had been hanged were found",
+ "odstavce": [
+  {
+   "preklad": "And when, with God's help, the enemy had now been driven off, there was first found so much money that it would not be good to write much about it; also an unspeakable number of great and small guns. Likewise silver plates, silver tableware, and also a golden seal which had belonged to the Bastard of Burgundy. Likewise the true great golden seal of the Duke of Burgundy, which still lies in Lucerne in the Water Tower in everlasting memory. A golden tablet of four marks of gold with a very large relic was also found. Likewise a golden rosary (pater noster), on which were the twelve apostles, each with his own relic. Likewise the thumb of St Andrew was found, expensively set in gold. All this was finally divided among all who were in the field. There was also won a chair which was estimated to be wholly of gold, but it was not gold; this was given to Our Lady at Einsiedeln. Likewise a whole golden chalice was found and [?] coverings of gold brocade and otherwise many precious silk vestments, church ornaments and other things. And with all that there was won a jewel which no one knew how to value or could value. It was a stone set in a golden rose, called a diamond or adamas; on it hung two large pearls the size of a proper hazelnut. It was finally sold for a great sum of money. Further, the Duke of Burgundy's dagger was found; its hilt was set all over with precious stones in pure gold: sapphires, rubies, turquoises, diamonds, hyacinths and others. This too was of great value. Then at last were found so many costly banners and pennons, gilded as beautifully as possible and bearing the duke's arms, and on each one written in golden letters “Je lay emprins”; not to mention other property, of which there was so much that it cannot be described. All this was afterwards taken as booty and honourably divided. When all this had now been found and secured and the enemy driven off, the Confederates and others with them marched on the same day to Grandson to see how the people there were faring, for as yet no one knew anything of their death. And when they came to Grandson, they found, alas, that pitiful sight and saw how shamefully they had been treated: they hung on trees, in some places twenty on one branch bound together like birds. Then at last the Confederates were enraged, and there arose such lamentation and misery from those who had fathers, sons, brothers or friends there. All of them first of all cut down their [kin] and the others and buried them all honourably at Grandson in the church of the Barefoot friars and in great pits. May God be gracious and merciful to them all. And this battle took place on the second day of March, which was on old Shrovetide, in the year since Christ's birth 1476. And on the same day the town of Yverdon was also burned. And had the Confederates known of that murder at Grandson, they would not have left off from the enemy but would have pressed on after them."
+  }
+ ],
+ "poznamky_prekladu": [
+  "Date: Schilling “uff den andern tag mertzen” = 2 March 1476 (Saturday), “uff der alten vasnacht”. Old (peasants’) Shrove Sunday (Invocavit) fell in 1476 on 3 March; the battle of Grandson is usually dated 2 March 1476 (outside the transcription). Retained as it stands in the text.",
+  "“bastartz von burgun” = Anthony, the Great Bastard of Burgundy, half-brother of Duke Charles (identification outside the transcription).",
+  "“jm wasserturn” = the Water Tower (Wasserturm) in Lucerne, where the city treasure and archive were kept.",
+  "“täfeli von vier marck goldes” – the mark as a unit of weight (glossary); “heltum” = relic; “die zwölff botten” = the twelve apostles.",
+  "“on guldine stuck techinen” – “on” is unclear (perhaps “und”, or “ohne”); translated as “and [?] coverings of gold brocade” (guldin stuck = gold brocade, techinen = coverings). Worth checking in the manuscript.",
+  "“tägen” = Degen, dagger/short weapon; “höffti” = hilt (Heft). “jacincten” = hyacinths (an orange-red gemstone, zircon).",
+  "“Je lay emprins” (Je l'ay emprins = I have undertaken it) – the motto of Charles the Bold; in the margin of p. 203 a German translation in a later hand, “Ich hab mich des vnderwunden”.",
+  "The diamond in a golden rose with two pearls is one of the famous jewels of the Burgundian booty; the later fate of the stone is not given in the text.",
+  "“gepüttiget” = taken as booty (büt) and divided."
+ ],
+ "poznamky": [
+  {
+   "strana": 203,
+   "text": "edition 1862 (Fol. 100) “vnd an eim 1 mit guldin buochstaben” (garbled OCR), manuscript “an eim jeglichen”; edition “diemanten, jacindten”, manuscript “diemant / jacincten”; edition “hertzogen von Burgund tagen”, manuscript “tägen”; the edition places “Fol. 100 b.” only after “suon”, that is, at the end of this page"
+  },
+  {
+   "strana": 204,
+   "text": "edition 1862 “merken” (OCR), manuscript “mertzen”; edition “Pferden” (OCR), manuscript “yferden” (Yverdon)"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation of our own transcription of manuscript S 23 fol. (25 November 2026); revised against the original transcription by Claude Opus on 26 November 2026; not proofread by a human"
+}

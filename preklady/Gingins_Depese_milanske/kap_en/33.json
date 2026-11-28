@@ -1,0 +1,38 @@
+{
+ "cislo": 33,
+ "odstavce": [
+  {
+   "preklad": "XXXIII. Giovanni Pietro Panigarola to Salvatore de Clarici, ducal secretary, sent by the Duke of Burgundy to the Duke of Milan. Camp at Neuss, 25 April 1475"
+  },
+  {
+   "preklad": "Honourable and distinguished Sir, to be honoured as an elder. Since your departure nothing worth mentioning has happened: the agreement is continually being negotiated with the Emperor and with the Germans, who say that they will come to fight us and that they are waiting for help from France: by which, I believe, they mean, rightly understood, that the truce is to expire, which is the greatest help they could have. The bombards knocked down that earthwork [terra] by the mill [?]. Know that [part] of Neuss [?] has fallen, with perhaps 20 men who were inside, all of whom were done for. The bank [dova] of the ditch has been undermined, and our men are lodged very high up there, so that they say the bank is ready to tumble down and the assault to be given; afterwards the plan is to batter with the bombards as much as possible. On the other side certain countermines have been made in order to recover the first [ditch?] if they can; so that we are still here. This Most Illustrious Lord strives to bring this business to a speedy conclusion so as to get away from here as soon as he can, and loses no time over it. Amé de Valperga, the present bearer as far as Turin, carries the despatched instruction and all that is needed to Messer Guglielmo de Rochefort, so that he may prepare the oration he will have to deliver; and all the ambassadors will meet at Milan with the Illustrious Monseigneur the Bastard, and we [noy] too, on his return. The aforesaid ambassadors are Monseigneur the Bastard, Messer Francesco d'Este, the Bailli of Saint-Quentin, Antoine d'Orlier, Messer G. de Rochefort, the Dean of Dole, Amé de Valperga, Regnier Macella and we [noy]; and since I am writing the particulars to our aforesaid Lord, I shall not enlarge further, for I know for certain that His Excellency will tell you everything. Perpignan, according to reports, is lost; and I do not think that Don Federico will get through [?] (di Parichi), because the Duke of Lorraine says that he will not give passage to the enemies of Anjou; and the French and the Germans are growing stronger. Master Matteo is well; he and I commend ourselves to you, begging you to write to us now and then."
+  },
+  {
+   "preklad": "From the camp at Neuss, 25 April 1475."
+  },
+  {
+   "preklad": "Yours, Johannes Petrus Panicharoela."
+  },
+  {
+   "preklad": "On the back: To the honourable and distinguished man, to be honoured as an elder, the Lord Salvatore de Clarici, ducal secretary and ambassador to the Most Illustrious Lord Duke of Milan, etc. In haste."
+  },
+  {
+   "preklad": "With seal."
+  }
+ ],
+ "poznamky": [
+  "Gingins: Salvatore de Clarici left Neuss on 11 April 1475 (see dispatch XXX); his brother Master Matteo was Charles's physician (cf. dispatch XX).",
+  "Gingins quotes Molinet: according to a prisoner, the weakest part of the town was by the windmill; the Duke had a great siege gun aimed there, which brought the mill down. The Burgundians took the first ditch and the ridge between the two ditches, where they built a great bastion from which they could see into the first fortification of the town, and advanced towards the second ditch; the defenders fortified themselves against this very diligently.",
+  "Gingins: 'this Most Illustrious Lord' = Charles the Bold.",
+  "Gingins: Amé of the counts of Valperga (Piedmont), squire of Charles the Bold; René de Valperga commanded a company of archers of the bodyguard at Neuss.",
+  "Gingins: the Bastard = Anthony of Burgundy, the Grand Bastard, who passed through Milan on '23 March' on his way to Naples and was to return to Milan. (Dispatch XX, however, reports his arrival in Milan on 13 March 1475.)",
+  "Gingins: Panigarola's letter to the Duke of Milan with the particulars referred to here is missing from the collection; the purpose of this extraordinary meeting at Milan of the ambassadors of the three allied powers is therefore unknown.",
+  "Gingins: Perpignan surrendered to the King of France on 14 March 1475 (according to Duclos).",
+  "Gingins: Don Federico (of Aragon), Prince of Taranto, reached Besançon around Easter with a retinue of 40–50 horse, but could go no further: the King of France had occupied the passage at Saint-Nicolas-de-Port in Lorraine, and the men of Basel with the Lower Union, warned by the King, sent detachments of German horse into the Vosges to capture him and his treasure on the way (according to Knebel's diary, 13–17 April 1475). As late as 10 May he had still not reached Charles.",
+  "Uncertain readings: 'Sapiti di Nus e cascho con torsi 20 homini' – 'torsi' read as 'forsi' (perhaps); 'la dova del fossato' translated as 'the bank of the ditch' (Gingins: parapets); 'noy' (we) in the list of ambassadors is, according to Gingins, who counts Salvatore among them, evidently a misreading of 'voy' (you); 'non credo passi di Parichi' unclear, left with [?]. 'Renerò Macella' after Gingins Regnier Macella. (The English translation keeps the original 'we' and marks it [noy].)",
+  "OCR corrections: in the heading 'Panigap.ola' → Panigarola, 'Claigci' → Clarici (field `nadpis` left unchanged); '111 1110' → Ill mo, 'secretano' → secretario, '111™ domi- num' → Ill mum dominum, 'Curri' → Cum; note numbers removed, split words joined.",
+  "Of interest: a concrete picture of siege technique at Neuss in April 1475: the bombards brought down the earthwork by the mill together with some 20 defenders, the Burgundians dug in on the edge of the ditch and undermined its bank, the defenders replied with countermines – 'so that we are still here'. At the same time Panigarola reads the Swiss and German waiting for 'help from France' as waiting for the truce to expire."
+ ],
+ "shrnuti": "From the camp at Neuss Panigarola describes to Salvatore de Clarici the progress of the siege (the collapse of the earthwork by the mill, mines and countermines) and the negotiations with the Emperor; he announces a meeting of Burgundian, Savoyard and Milanese ambassadors at Milan after the return of the Grand Bastard. Perpignan is lost and Don Federico cannot get through to Neuss.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

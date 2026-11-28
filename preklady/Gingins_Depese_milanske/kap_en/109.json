@@ -1,0 +1,29 @@
+{
+ "cislo": 109,
+ "odstavce": [
+  {
+   "preklad": "CIX. The Duke of Burgundy to the Duchess of Savoy. In his camp before Grandson, 27 February 1476"
+  },
+  {
+   "preklad": "Madame, I commend myself to you as affectionately as ever I can. You have taken so much trouble in so very harsh a season that, notwithstanding my singular desire to see you, I dare not urge you to come to Lausanne with greater speed. Albeit it is a very secret matter, [I do not come to meet you] so as not to hold up the conduct of the war [?]. And upon my faith, were it not that the enemies have made so very open a show of wishing to fight, I would go in person to meet you. But I well know that you desire above all the security of our approaching victory. And therefore, although I do not find the said enemies as eager for battle as was said, I nevertheless pray you, Madame, that it may please you to persevere in the purpose you have of letting matters be made secure, which, if you do so, will come to a good and profitable issue. At the pleasure of God, who, Madame, keep you in His holy protection and grant you what you desire."
+  },
+  {
+   "preklad": "Written in my camp of Grandson, 27 February in 474."
+  },
+  {
+   "preklad": "Your dear brother Charles."
+  },
+  {
+   "preklad": "Without endorsement or seal."
+  }
+ ],
+ "poznamky": [
+  "Correction of the paragraph division: the dispatch had no original text; Charles the Bold's French letter stood entirely in the editor's summary; it has been moved into the paragraphs and divided (text, date, signature, archivist's note). Divided words joined (“say- son”, “diligente - ment”), the footnote mark after the year removed. In the raw file the dispatch wrongly bears the number CX.",
+  "Gingins: the Milan archive holds only a copy of the letter, for whose accuracy he does not vouch; the year in the copy (CCCCLVI) is evidently wrong, the original probably had 1475 old style, i.e. 1476. The date in the edition (“en 474”) has been left as it stands.",
+  "The sentence “Combien que ce soit chose fort secrete pour non retarder lexpedicion de la guerre” is unclear in the copy (perhaps a piece of text is missing); translated with an addition in square brackets and [?]. “je nendure” = “je n'ose” (I dare not).",
+  "“Votre cher frere”: Charles addresses Yolande of Savoy as a sister, after the courtly custom among sovereigns.",
+  "Of interest: a few days before the battle of Grandson (2 March), Charles writes that he does not find the Swiss as resolved to fight as was said; an underestimation of the enemy."
+ ],
+ "shrnuti": "From the camp before Grandson, Charles the Bold asks Yolande of Savoy to persevere in her purpose and come on to Lausanne; he would ride out to meet her himself were the enemy not showing that they mean to fight. He says he does not find the Swiss as resolved to give battle as was said.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

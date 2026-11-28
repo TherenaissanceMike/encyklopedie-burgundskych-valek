@@ -1,0 +1,30 @@
+{
+ "cislo": 150,
+ "odstavce": [
+  {
+   "preklad": "150. On the precious and holy relics."
+  },
+  {
+   "preklad": "Item, an exceedingly costly little tablet with six beautiful pearls and six large rubies. In the middle of this same tablet there are very costly relics, namely, first, a piece of the Holy Cross, a piece of the crown of thorns of our Lord Jesus Christ, a piece of the lance, a piece of the rods with which God was scourged, a piece of the scourge of Jesus Christ, a piece of the Holy Sepulchre, a piece of the tunic of our Lord, a piece of the garment that Herod put on our Lord in his Passion, a piece of the tablecloth on which our Lord Jesus Christ ate the Last Supper with his disciples, a piece of the tablet of Moses on which the ten commandments stand, and a piece of Aaron’s rod, and an unspeakable quantity of other relics."
+  },
+  {
+   "preklad": "Item, another golden, costly little tablet, in which there are also many great relics of all twelve apostles."
+  },
+  {
+   "preklad": "Item, another costly piece of crystal set in gold, in which there are relics of St Andrew. Item, a costly pax (pacem) with a Mount of Olives in mother-of-pearl."
+  },
+  {
+   "preklad": "Item, the duke’s rosary (paternoster), entirely of gold, in which the twelve apostles are set in crystals; and there are costly relics in it too. Item, the duke’s own seal: it is entirely of gold and weighs about a pound. Item, the seal of the Bastard of Burgundy: it is of silver and gilt. Item, a little ivory tablet, on whose two wings the old and the young Duke of Burgundy are portrayed; besides many other jewels and other things that it would take long to write down."
+  },
+  {
+   "preklad": "Moreover, [in the city of Bern and Fribourg] and among all the Confederates in the towns and lands, and among all the allies who had taken part in these things, whatever each man had won and taken was shared out in common as booty and also put into the booty; from it much money was raised and divided among everyone, as all the Confederates had decided and ordained, but on condition that, before anything else, all the wounded were first paid their surgeons’ fees (arzetlon) and board out of the common booty."
+  }
+ ],
+ "poznamky": [
+  "Text: Büchi’s footnotes (see below), which had found their way into the text mechanically, have been removed from the beginning of paragraph [5]; line numbers and note markers removed, OCR corrected (“heltfim” → heltüm, “eristallen” → cristallen).",
+  "Büchi: “pacem” (pax, instrumentum pacis) is probably a palm-sized tablet which the priest or deacon kisses with the words “Pax tecum” and by which the kiss of peace is passed on at Mass before Communion. “Paternoster” = rosary. On the seal see Knebel; the seal of the Bastard of Burgundy fell to the men of Basel. Variant B adds “the duke’s chair of gilded copper”.",
+  "Büchi (note printed under ch. 151): according to Eidgenössische Abschiede II, 588 and 593 and the list (rodel) there, the costs of treating the wounded were indeed deducted from the common booty.",
+  "Compared with Schilling: the list of relics agrees, but the apostles on the rosary are “set in crystals” (Schilling: enamelled). In addition to Schilling, Molsheim states that the wounded were first paid for surgeons and board out of the common booty, and among those sharing it he names [Bern and Fribourg] explicitly."
+ ],
+ "prelozil": "Claude Opus (AI), 26 November 2026, from the original (Büchi's edition, 1914), with the Czech translation as an aid; not proofread by a human"
+}

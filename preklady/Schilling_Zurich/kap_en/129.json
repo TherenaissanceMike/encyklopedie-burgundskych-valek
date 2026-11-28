@@ -1,0 +1,25 @@
+{
+ "cislo": 129,
+ "odstavce": [
+  {
+   "preklad": "129. How the Bernese marched with their banner and a distinguished army to Héricourt."
+  },
+  {
+   "preklad": "And so, in the name of God and of the heavenly queen, the Virgin Mary, the Bernese marched out with unfurled banner and with three thousand able-bodied, well-armed men. They had with them knights and squires of their city, also from the Aargau and elsewhere, from those who belonged to them, that is honourable nobility. This happened on the day of St Simon and Jude of the said year [14]74. The captains were Sir Niclaus von Scharnachtal, knight, and Sir Peterman von Wabren, both former Schultheisses of Bern. The banner, however, was carried by Anthoni Archer, standard-bearer (Venner) of the honourable guild of the bakers. As captain and counsellor there was assigned to him Gilgian Achshalm of the guild of the smiths, likewise a standard-bearer."
+  },
+  {
+   "preklad": "With the Bernese there also marched the men of Fribourg with a pennon of well-armed people. The men of Solothurn too joined them with a pennon and with very many well-equipped and capable men, who had never abandoned Bern in any need and had always borne good and ill with it. And so they marched to the town of Porrentruy, where they lay for several days and each awaited his own people."
+  }
+ ],
+ "poznamky": [
+  "Date: the day of St Simon and Jude = 28 October 1474.",
+  "The manuscript, pp. 276–277 (checked against the image), follows Tobler’s variants, not the main text: heading ‘mit ir stat paner und einem erlichen volk’; ‘mit drü tusent gewapneter und streitbarer mannen’; ‘von rittern und andern edlen us der Statt ouch us dem Ergow und andern den iren’; the year is missing (‘in dem vorgenanten Jare’); ‘herr Niclaus von Scharnachtal und herr Peterman von Wabern ritter’ (both are knights); ‘pfistern, des houptman was Gilian Achshalm ouch ein venner von den smiden’; ‘Es zugen ouch mit inen die von Sollotern und Friburg mit iren venlinen und vil erlicher lüten’. A hand translation of the manuscript wording is in preklady/s276-277_kap129.md.",
+  "The sentence ‘Darzü kamen … zü erwarten’ (about the men of Solothurn, who never abandoned Bern, and about the stay at Porrentruy) is missing in the Bernese manuscript; it occurs only in Tobler’s main text.",
+  "Tobler: on the day of departure the council ordered that in all monasteries and churches in the city and the country a mass of Christ’s Passion be said every Friday for peace and the victory of Bern.",
+  "Tobler: the Bernese muster roll (Reisrodel) lists 181 men from the city, 2,173 from the countryside, 260 co-burghers and 50 from Biel.",
+  "Route according to Tobler (Witte): Nidau (there the men of Fribourg with 500 men and the men of Solothurn joined) – Biel – Pierre-Pertuis – Tavannes (Dachsfelden) – over Les Rangiers (Repetsch) – Porrentruy – Montbéliard – Héricourt.",
+  "‘knechten’ here in the pair ‘ritter und knechte’ = esquires (noble but not knighted), hence ‘knights and esquires’.",
+  "Correction of the text: the chapter number ‘123.’ → ‘129.’ (OCR)."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

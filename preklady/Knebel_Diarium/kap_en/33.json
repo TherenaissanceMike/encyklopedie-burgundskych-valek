@@ -1,0 +1,52 @@
+{
+ "cislo": 33,
+ "nadpis": "The Confederates in Basel, declaration of hostilities, Bern occupies Rötteln, the armies depart (October–November 1474)",
+ "odstavce": [
+  {
+   "preklad": "[…] and they stayed at Hésingue (Hesingen), Blotzheim and other neighbouring villages, and of these too there were a thousand men. The men of Basel, for their part, stayed in Basel with the Confederates in good cheer, marked with white crosses, and they had very great expenses; and they were quartered in every single house of the whole city."
+  },
+  {
+   "preklad": "At that time there was plenty of wine, so that a cartload (plaustrum) of new wine was bought for 3 pounds of Basel pennies."
+  },
+  {
+   "preklad": "Meanwhile the lord bishops of Strasbourg and Basel and the citizens of Strasbourg, together with the Bernese, finished off the Count of Varembon (Warenbona) down to the dregs, turned against the Count of Blâmont and burned all the villages in those parts near Blâmont and Héricourt."
+  },
+  {
+   "preklad": "[Oct. 19] On Wednesday, 19 October, all the members (comites) of that league declared hostilities against the Lord Duke of Burgundy and at the same time sent their envoys to Blâmont, where they also found the Count himself. He received them all, likewise, led them into a hall, had a table laid there and entertained them most sumptuously, and during the meal had pipes and trumpets sounded; and straight afterwards he arranged for a messenger to be sent to the Duke of Burgundy to deliver this letter of defiance."
+  },
+  {
+   "preklad": "[121] [Oct. 31] On the said Saturday, namely the last day of October, the lords of the council of Cologne wrote to the lords of the council of Basel how the illustrious Lord Hermann, Landgrave of Hesse, who is in Neuss with his soldiers (milites) and the loyal burghers there, [Oct. 15] on 15 October, observing that that Duke was making many underground works, fortifications and galleries (maneries), had secretly sallied out with two thousand men, destroyed many such fortifications, ditches and galleries, killed more than a thousand of the Burgundians and, by strong hand and fighting in their own defence, returned once more to their own place with rejoicing; and that they had learnt that the Lord Duke of Burgundy was afraid to await the coming of our lord, the Emperor Frederick, and was therefore making haste, if by any means he might take that city before the Emperor's arrival. They further asked the citizens of Basel to be so good as to inform them how matters had been concluded at Feldkirch with the Lord Sigismund and the partners of that great league. Whereupon envoys were at once sent there by boat to report everything they had seen and heard here and what had been resolved at Feldkirch."
+  },
+  {
+   "preklad": "This morning also the reverend father Lord Nicholas of Tripoli sang [Mass] in the church of Basel for the welfare of the living, and the people were blessed."
+  },
+  {
+   "preklad": "[Nov. 1] On Tuesday was the feast of All Saints. More than ten thousand men assigned to this expedition against the Burgundian remained in Basel on account of the feast."
+  },
+  {
+   "preklad": "[122] And because the Lord Rudolf, Margrave of Rötteln, would not prepare himself for the expedition either, the Bernese seized him and made him swear to keep to a certain inn at Bern; they sent their envoys to Rötteln, Sausenburg and Badenweiler and set their captains there and their arms, [Oct. 29] on the said Saturday. Behold how wondrous is the change of the right hand of the Most High! On this account the men of Zurich were indignant with the Bernese, for they thought that they themselves would obtain those castles and that lordship, because William, the father of this same Margrave Rudolf, had remained indebted to them for a great deal of money at the time of the wars between the lord Dukes of Austria and the Swiss."
+  },
+  {
+   "preklad": "[Nov. 1] On the same day, namely All Saints, after the midday meal the men of Schwyz, Unterwalden, Glarus and Zurich marched out of Basel with their people in great numbers."
+  },
+  {
+   "preklad": "And at the same time the people of the Abbot of St Gall came as well, in abundant numbers."
+  },
+  {
+   "preklad": "[Nov. 2] On the Wednesday immediately following, the men of Basel marched out with their people, three thousand strong; the captain was Sir Johann von Bärenfels, a knight valiant in arms, and the standard-bearer Jakob von Sennheim, a citizen of Basel."
+  },
+  {
+   "preklad": "[Nov. 2] On the same day after the midday meal the men of Lucerne marched out with their people, namely four hundred well-armed men."
+  }
+ ],
+ "poznamky_prekladu": [
+  "The section continues section 32 in the middle of a sentence about the contingents from the Austrian lands. Vischer: Häsingen (Hésingue) and Blotzheim are Sundgau villages north-west of Basel. Cartload (plaustrum) = a wagon measure for wine, not converted.",
+  "Vischer: no other sources know of such a success against the lord of Varembon before the siege of Héricourt. “expediverunt … usque ad feces” (literally “down to the dregs”) is rendered in the Czech as “vyřídili až do dna” and in the English as “finished off … down to the dregs”, i.e. thoroughly. The name has been corrected from the OCR “Waiwrenbona” (with a line number stuck to it) to Warenbona.",
+  "Vischer: the Confederates' letter of defiance is dated 25 October and was delivered at Blâmont on 29 October (see section 34), so Knebel's Wednesday 19 October does not fit. “comites” (members, partners, not counts) has been kept as it stands; it would be worth checking in the manuscript. [Added in the English: both OCRs of the edition (including the second, Google OCR) read “comites”, so the word is not an OCR error.]",
+  "Dates: [Oct. 31] Knebel writes “on Saturday”, but 31 October 1474 was a Monday (Vischer). [Oct. 15] the sally from Neuss; Vischer: Wierstraat and the Koelhoff chronicle place it on 14 October. [Nov. 1] All Saints, Tuesday; [Nov. 2] Wednesday; [Oct. 29] the marginal “0ct.%9” = Saturday, 29 October. “maneries” is unclear (perhaps mines or galleries); rendered “galleries” with the original word. Apparatus: the manuscript has “Vltklich/Vltkilch” = Feldkirch.",
+  "Nicholas “Tripolitanus” is the titular Bishop of Tripoli, apparently the auxiliary bishop of Basel (outside the transcription, not verified). The word “[Mass]” has been supplied from the sense.",
+  "Vischer: Margrave Rudolf IV of Hochberg, Count of Neuchâtel, lord of Rötteln, Sausenburg and Badenweiler, was bound to Bern by a right of citizenship (burgrecht); the Bernese occupied his lordships chiefly in his own interest, since because of his ties to Burgundy he had to remain neutral and the allies distrusted him. “jurare in certum hospicium” = an oath to remain in an appointed inn (a kind of honourable captivity). “mutacio dextre excelsi” = Ps 77(76):11. Apparatus: the reading “gwerrarum” is fairly certain; the end of the word is rubbed.",
+  "Vischer: according to the muster roll of the Abbot of St Gall, these were 203 men. The section ends with the departure of the men of Lucerne and continues in section 34."
+ ],
+ "prelozil": "Claude Opus (AI), 26 November 2026, from the original (Vischer's transcription of the autograph, Basler Chroniken), with the Czech translation as an aid; not proofread by a human"
+}

@@ -1,0 +1,49 @@
+{
+ "cislo": 222,
+ "nadpis": "continuation of the inventory of the booty from Grandson (seals, diamond, sword, tents, cannon, wagons; proceeds of the individual cantons and towns)",
+ "odstavce": [
+  {
+   "preklad": "Item, the Duke of Burgundy's own seal; it is of good gold and weighs 18½ lot."
+  },
+  {
+   "preklad": "Item, the seal of the Bastard of Burgundy; it is of silver gilt and weighs 14 lot."
+  },
+  {
+   "preklad": "Item, a precious stone set in gold; it is a great diamond, and from it hang 2 large pearls. The stone and pearls, set as they are, are valued at 20,000 gulden."
+  },
+  {
+   "preklad": "Item, a precious sword (degen): in the hilt there are 7 diamonds, 7 rubies and 15 pearls, which are large. It is worth more than 400 gulden."
+  },
+  {
+   "preklad": "Item, 2 precious tents of silk damask with golden flames, which are very large, and besides these more than 4000 tents."
+  },
+  {
+   "preklad": "Item, more than a hundred wagon guns and field guns (karrenbüchsen), some of which need more than 24 horses to draw them, the others large and costly, and besides these about 300 guns of all kinds, much gunpowder, lead balls, hoes, shovels, picks, scaling ladders and other things."
+  },
+  {
+   "preklad": "Item, then many precious silk coverings, and very many horses beyond counting, and more than 1500 wagons."
+  },
+  {
+   "preklad": "Item, then many silk gowns, silk doublets, cash and other finery, which was won and sold, and the cash realised from it, as follows below:"
+  },
+  {
+   "preklad": "Item, those of Zurich have realised in cash 299 gulden.\nItem, those of Bern have realised 1540 gulden.\nItem, those of Lucerne have realised 829 gulden 20 shillings.\nItem, those of Uri have realised 126 gulden 15 shillings.\nItem, those of Schwyz have realised 231 gulden 3 quarters (Ort).\nItem, those of Unterwalden have realised 113½ gulden.\nItem, those of Zug have realised, together with cash, 1406½ gulden.\nItem, those of Glarus, the Oberland, Thurgau and Uznach 311 gulden.\nItem, those of Solothurn 595 gulden 5 shillings.\nItem, those of Fribourg 412 gulden.\nItem, those of Strasbourg 46 gulden 1 quarter.\nItem, those of Basel 259 gulden.\nItem, those of St Gallen 49 gulden 1 quarter.\nItem, the Abbot of St Gallen's people 40 gulden 1½ quarters.\nItem, those of Schaffhausen 52 gulden 10 plapparts.\nItem, from Bern there has come out of the common booty 517 gulden.\nItem, those of Colmar nothing.\nItem, those of Sélestat 1 gulden.\nItem, those of Delémont 35 pounds of Stebler 11 shillings.\nItem, those of Biel 42 pounds in heller 25 shillings.\nItem, those of Bremgarten 77 gulden.\nItem, those of Baden and Mellingen 100 gulden 3 quarters."
+  },
+  {
+   "preklad": "Item, it is thought that of the goods and money that were won and did not come into the booty, but were embezzled by the volunteers (friheiten) and others, in gold, money and jewels, there was more than of what came into the booty, as stated above."
+  },
+  {
+   "preklad": "Item, the Duke of Burgundy has complained that he lost about five thousand men in the battle, but no more than 1500 or 1600 men were found. And the Duke and his men …"
+  }
+ ],
+ "poznamky": [
+  "Figures checked against the scan (OCR: Uri 120 → 126, Schwyz “.1 Ort” → 3 Ort, Zug 1400½ → 1406½, Strasbourg 40 → 46, Telsperg 11 Schilling, “1000 man” → 1600). Line endings (berly, gezelt, groß, bickel, verkoufft, verschlagen, fünff thussent) supplied from the image.",
+  "The Bastard of Burgundy = Antoine, the “Great Bastard” of Burgundy, half-brother of Charles the Bold (not in the text).",
+  "Ort = a quarter of a gulden; plappart (glossary); Stebler = Basel pfennig (with the bishop's crozier); Pfund Haller = pound in heller (money of account).",
+  "Telsperg = Delémont (Delsberg); Schletstat = Sélestat; Kolmer = Colmar; Vtznacht = Uznach; Oberland = the Bernese Oberland or rather the Oberland of Sargans/Glarus [?].",
+  "Wagen- und Karrenbüchsen: “wagen” is taken here as guns carried on wagons; karrenbüchse = field gun (glossary). The statement that one gun needed more than 24 horses points to heavy siege pieces.",
+  "The diamond valued at 20,000 gulden = probably the famous diamond of Charles the Bold (the so-called “Florentine” or “Sancy” – the tradition is uncertain) (not in the text) [?].",
+  "The text continues on the next page (ch. 223)."
+ ],
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Segesser's edition, OCR corrected against the scan), with the Czech translation as an aid; not proofread by a human"
+}

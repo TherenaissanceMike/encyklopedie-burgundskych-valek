@@ -1,0 +1,37 @@
+{
+ "cislo": 223,
+ "nadpis": "A warning to the Sundgau about the French, punishments for the traitors of Dole, fighting at Lure (June 1479)",
+ "odstavce": [
+  {
+   "preklad": "[Juni 15] [225] In the year of the Lord 1479, on the day of St Vitus and Modestus, Herr Wilhelm, lord of Ropoltzstein [Rappoltstein], bailiff of our lord Sigismund, Duke of Austria, in those parts of the Sundgau, the Breisgau and the adjoining parts of the Black Forest, admonished and warned all the country people on this side of the Rhine in the Sundgau to take their goods and belongings to the cities, towns or fortified castles, because the Lord King of France intends to enter that country and lay it utterly waste and burn it."
+  },
+  {
+   "preklad": "Meanwhile in all those towns the scoundrels were being seized who had come from Dole and had been present at that robbery."
+  },
+  {
+   "preklad": "[Juni 19] On Saturday, the day of Gervasius and Protasius, four of these scoundrels were beheaded at Neuenburg, and many others were held at Ensisheim, Colmar, Sélestat and here and there."
+  },
+  {
+   "preklad": "[Juni 19] On the same Saturday a diet of the lower confederates (the Lower Union) was held at Colmar, and it was deliberated what should be done with those German robbers who had betrayed Dole; also about the fact that the Upper Confederates, at the diet held at Zurich, had asked the lower for a thousand horsemen for Bellinzona, where the Lady of Milan had, as was the common talk and report, three thousand horsemen of the Turks and eight thousand of her own and of others, and held Mount Blatifer under her guard and did the men of Urseren and of Uri much harm, whereby more of the Swiss were killed than had been killed all told in the four past battles."
+  },
+  {
+   "preklad": "[225b] At that time the robbers who had betrayed Dole fled from the King, and many came to Alsace and the Sundgau and the Breisgau, and as many as were found were taken captive and afterwards hanged, drowned or beheaded. No one at that time was so old that he had heard of such cruelty practised upon Christians as has now been done at Dole and in the places round about by the German scoundrel soldiers: they knew women shamefully and committed many rapes on those poor wretched women and maidens, and when they had done their whole will with them, they then drew their swords and ripped them up through the womb and the whole belly to the throat; they cut off the feet and hands of infants; they perpetrated every evil. And this the King allowed, and his captain, that scoundrel the Margrave of Rötteln, following in the footsteps of his father Rudolf, who forbade all those living in his lordship of Rötteln to farm or buy any tithes belonging to the monastery of St Blasien in the Black Forest, or to help them collect them, or for anyone to admit them into his house or barn for any money whatever, under a penalty of 20 pounds."
+  },
+  {
+   "preklad": "[Juni 23] Item, on the eve of St John the Baptist, Herr Burkhard Hanfstengel, vicar of the Lord Kaspar, Bishop of Basel, told me how today the Lord Sigismund, Duke of Austria, Count of Tyrol, had written a lamentable letter to the Lord [Bishop] of Basel, saying that the Turks were attacking him through the castles of the Venetians on the Adige, and asking that the Lord [Bishop] of Basel would appoint processions and have public and private prayers said for him and for his army, which he had arrayed to defeat the Turks. And the Lord [Bishop] of Basel appointed a procession to be held [Juni 28] on the Monday next following. The Pope sends his envoys against Christians, that they may be overcome, and permits the Turk to invade the Christians. A strange thing! The Pope would rather perish together with the cardinals than that a general council should be convoked and reform, unity and peace be made in the Church of God."
+  },
+  {
+   "preklad": "Every day the King's army attacks the town of Lure, and there, on behalf of our lord Sigismund, Duke of Austria, Sir Jakob Rich von Richenstein is captain. When some of the King's army had plundered them and taken cows and horses and also seized and carried off some peasants, the said Sir Jakob pursued them; and while these robbers were sleeping in the dead of night, he fell upon them, killed thirty or more of them and recovered the booty together with 30 horses, all of which he brought back with the prisoners into Lure, and with his men he gained a great deal of money."
+  }
+ ],
+ "poznamky_prekladu": [
+  "[Juni 15] St Vitus and Modestus = Tuesday 15 June 1479. [Juni 19] Saturday, St Gervasius and Protasius = 19 June 1479. [Juni 23] The eve of St John the Baptist = 23 June; the procession on Monday 28 June 1479.",
+  "Nuwenburg here = Neuenburg am Rhein (Breisgau). Vischer: the Confederates dealt with the malefactors of Dole at the diets in Lucerne on 16 June and in Bern on 24 June, and on 14 July in Lucerne they passed very severe resolutions against them.",
+  "Vischer: according to the Basel Öffnungsbuch the diet of the Lower Union at Colmar concerning Montbéliard was summoned for the Tuesday before St John's Day (22 June); the Confederates asked for 1,000 riders (reisige pferde). Knebel's date of 19 June differs from this.",
+  "‘Dolam tradiderunt’ = the German mercenaries in Dole who betrayed the town to the French (the fall of Dole at the end of May 1479). The Lady of Milan = Duchess Bona of Savoy, regent (outside the transcription). Mons Blatiferus = the Plattifer (Monte Piottino) in the Leventina above Faido (outside the transcription). The three thousand Turkish horsemen are a rumour.",
+  "The Margrave of Rötteln = Philipp of Hachberg-Sausenberg, a French captain, son of Margrave Rudolf IV (outside the transcription). Apparatus: the manuscript has ‘turpi’ (= turpiter).",
+  "Athasis = the Adige (Etsch) in Tyrol (Vischer's index). Lutra, Lutrense opidum = Lure in Upper Burgundy (Vischer's index).",
+  "The numbers ‘sub pena 20 librarum’ and ‘cum 30 equis’ were deleted by the OCR splitting as line numbers; restored from the source OCR (both OCRs agree). The marginal dates ‘Juni 23’ and ‘Juni 28’ have been put into brackets, ‘[Juni. 19]’ corrected."
+ ],
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Vischer's transcription of the autograph, Basler Chroniken), with the Czech translation as an aid; not proofread by a human"
+}

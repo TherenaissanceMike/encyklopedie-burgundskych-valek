@@ -1,0 +1,30 @@
+{
+ "cislo": 349,
+ "odstavce": [
+  {
+   "preklad": "349. How the said archbishop of Besançon came to Bern again."
+  },
+  {
+   "preklad": "At that time, after the said diet at Zurich, the said archbishop of Besançon came again in person to Bern, and with him many lords, spiritual and temporal. They were greatly distressed that no peace had been concluded between the king and themselves, and especially between the Confederates and themselves, for they feared that the truce with them would not be kept and that they would be overrun, harmed and attacked. They therefore asked to be allowed to appear before the council and the commune of the burghers and set out to them their great anxiety and need."
+  },
+  {
+   "preklad": "First of all, for God’s sake and out of true compassion, they were heard; their orator and spokesman was Sir Wilhelm von Rotschifort, knight and doctor. He began with very mournful words, more than half in tears, and explained first how their lord of Burgundy, following his own head and caprice, had ruled so ill, and how by heavy penalties and threats he had forced them all, especially those of the County of Burgundy, to do what they had never done with greater reluctance, so that they had suffered grievously in life and property and were quite ruined."
+  },
+  {
+   "preklad": "They had always, he said, stood with the Bernese and the other Confederates in loyalty and affection, had never done anything against them and would never do so in future. Then, with tears in their eyes, they begged the Bernese to counsel and help them in this, so that they might come out of such sorrow to lasting peace. They also adjured the Bernese by the hard, bitter death of our Lord and Saviour Jesus Christ, by the cross, the nails, the spear, the crown of thorns, the five wounds and all the Passion that he suffered for us and by which he delivered us from the eternal curse and damnation; further by our dear Lady, all the saints and the angels; whatever they could think of, they left nothing out."
+  },
+  {
+   "preklad": "In this way they moved most of the burghers to compassion and entrusted their affairs wholly to the protection and power of the Bernese. They stayed in Bern for some days, and the city paid at the inn for everything they spent; that too amounted to a good deal. And with that they departed from Bern."
+  }
+ ],
+ "poznamky": [
+  "Date: on 29 August 1477 the archbishop of Besançon and the Burgundian counsellors were heard before the Bernese council, then the Savoyards, and finally the king’s envoys (Rats-Manual, according to Tobler).",
+  "Wilhelm von Rotschifort = Wilhelm (Guillaume) Rochefort, Dr. (Tobler’s index); later Chancellor of France (not in Tobler).",
+  "“von der herberg gelöst” = released from the inn, i.e. the city paid their expenses (Tobler’s glossary: lösen von der herberg = freihalten).",
+  "“fünf minnzeichen” = the five wounds of Christ (glossary: Wundmale).",
+  "Variant: chapter 349 is missing in the variant manuscript.",
+  "OCR corrections: “vilherren” → “vil herren”, “küing” → “küng”, “eronen” → “cronen”; the OCR residue “BER RER Ye A a Sc” removed at the end.",
+  "Completeness check: the raw range of lines 10872–10947 is entirely present in the text."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

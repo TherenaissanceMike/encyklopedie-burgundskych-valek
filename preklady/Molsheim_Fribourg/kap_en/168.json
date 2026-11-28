@@ -1,0 +1,27 @@
+{
+ "cislo": 168,
+ "odstavce": [
+  {
+   "preklad": "168. How the Duke of Burgundy began to dig trenches before Murten and set up two great siege guns (bombards) against the town."
+  },
+  {
+   "preklad": "Item, on the Tuesday, after the duke had encamped before Murten, he began to dig towards the town and placed the two great siege guns (bombards) on this side of the town, towards Bern. From them they fired hard and shot down the walls at that same place, and there was a very great outcry among the Burgundians. And every hour they threatened to hang those in the town. They also shot arrows from bows into the town of Murten with paper notes, on which was written: “You peasants, give up the town, you cannot hold out, for all the hammers could not forge money enough for you to be ransomed with it."
+  },
+  {
+   "preklad": "We shall soon come into the town and hang you all by your belts [?].”"
+  },
+  {
+   "preklad": "And on another note was also written: “You peasants, you should make your confession and prepare yourselves for another existence. As we well know, you can have no relief from your own people, and they cannot deliver you from our great power. Therefore give yourselves up.” They uttered many such threats and did not consider that the Almighty still lives and watches over the small host [?]. But the captain and the valiant comrades who lay inside Murten kept very quiet and neither shouted nor said anything, except that daily they wore the enemy down by shooting and skirmishing and did them great damage. And they lay in the outer bulwarks day and night and had great toil and labour to sustain and hold themselves against so great a power and force. They took comfort and knew well that they would be relieved and not abandoned."
+  }
+ ],
+ "poznamky": [
+  "Text: line numbers removed, as well as the running head “184 1476”, footnote markers (“a j”, “')”) and the reference “Vgl. Schilling, C. 295 gekürzt” from the heading (moved to the schilling field). OCR “liamer” corrected to “hamer” (hammer), “zü*” to “zü.”.",
+  "Date: the Tuesday after the duke’s arrival before Murten (he arrived on Trinity Sunday, 9 June 1476), thus most probably 11 June 1476.",
+  "“gürtel” [?]: the OCR has “gürtet”, most probably “gürtel” (belt); Schilling and variant Sch. have “üwer gurglen” (throats), which makes better sense (“we shall hang you by the neck”).",
+  "“des kleinen heres waltet” [?]: OCR “des Meinen heres”; read as “kleinen” (watches over the small host, i.e. the defenders). “himelschen” (rules the heavenly host) is also possible, but fits the OCR form less well.",
+  "Büchi: the same threat (of hanging) is also mentioned by Brennwald II, 253. Notes 1 and 2 in the poznamky_editora field still belong to the end of chapter 167 (Héricourt, Blamont, Grandson, the bridge at Laupen; Laupen and Gümmenen on the road from Murten to Bern).",
+  "Büchi (a note on the end of the chapter, stored in the file under chapter 169): during the siege the men of Fribourg were precisely informed by spies of everything that went on in the Burgundian army; the council afterwards compensated the spies Nicod Bergins, Henri Berverscher, Hans Schubach and others for their services.",
+  "Compared with Schilling: Molsheim abridges the chapter. He omits the castle (“town and castle” is found only in variant D), the mention of the Count of Romont at the bombards, the reflection on tyrants and on the gates kept constantly open. In addition he has the closing sentence that the defenders trusted that no one would abandon them."
+ ],
+ "prelozil": "Claude Opus (AI), 26 November 2026, from the original (Büchi's edition, 1914), with the Czech translation as an aid; not proofread by a human"
+}

@@ -1,0 +1,33 @@
+{
+ "cislo": 88,
+ "odstavce": [
+  {
+   "preklad": "LXXXVIII. Giacomo Bonarelli to the Duke of Milan. Cremona, 28 October 1475"
+  },
+  {
+   "preklad": "My Most Illustrious and Most Excellent Lord. At this hour there has arrived here a soldier of Cremona who comes from Burgundy; I asked him for news of those parts. And he has told me that it is about 20 days since he left Burgundy, and that he left the Most Illustrious Lord Duke [of Burgundy] in a town called Saint-Nicolas, which is in Lorraine; and he says that His Excellency has taken the whole province called Lorraine except two cities, one called Nancy, the other Épinal (el Pinale). And with His Highness was the Illustrious Lord Don Federico, who was much made of by him; and it was said that he meant to open war against the county of Ferrette, whose people are Germans, and that he had sent Monseigneur Jacques of Savoy [Count of Romont] to begin the war against those of Bern. He says he has heard nothing else new. It seemed good to me to inform Your Most Excellent Lordship of what I hear, to whom I ever devotedly commend myself."
+  },
+  {
+   "preklad": "Cremona, 28 October 1475."
+  },
+  {
+   "preklad": "Of Your Excellency"
+  },
+  {
+   "preklad": "Signed: Most faithful servant Jacobus Bonarellus."
+  },
+  {
+   "preklad": "On the back: To the Most Illustrious Prince, etc., Lord Galeazzo Maria Sforza Visconti, Duke of Milan, etc."
+  },
+  {
+   "preklad": "(With seal.)"
+  }
+ ],
+ "poznamky": [
+  "Correction of the division: the signature (‘Fidelissimus servitor Jacobus Bonarellus’) and the endorsement had slipped into the editor’s notes; they have been restored to the original (the poznamky_editora field left unchanged). Note numbers removed; ‘maricomando’ = me ricomando.",
+  "Gingins: Saint-Nicolas(-de-Port) (dép. Meurthe); the Duke came on 30 September to La Neuville near Saint-Nicolas and stayed there until 3 October. Nancy was the capital of Lorraine; Épinal lies in the Vosges. Don Federico is the Prince of Taranto; Ferrette is a county in Upper Alsace.",
+  "Gingins: Jacques of Savoy, Count of Romont and lord of Vaud; in October 1475 Charles the Bold appointed him his lieutenant-general in Burgundy. The Bernese still held garrisons in some places of Upper Burgundy and the Jura, notably at Jougne."
+ ],
+ "shrnuti": "A Cremonese soldier returning from Burgundy relates that Charles the Bold has taken all Lorraine except Nancy and Épinal and is entertaining the Prince of Taranto. He is said to be preparing war against Ferrette and to have sent the Count of Romont to open the war against Bern.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

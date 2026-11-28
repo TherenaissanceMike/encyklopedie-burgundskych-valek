@@ -1,0 +1,40 @@
+{
+ "cislo": 71,
+ "odstavce": [
+  {
+   "preklad": "LXXI. Claude d'Arney, esquire, castellan of Belmont, to the Duchess of Savoy. Lausanne, 10 August 1475"
+  },
+  {
+   "preklad": "(Italian translation of the original.)"
+  },
+  {
+   "preklad": "Most Illustrious Lady, I commend myself to Your Excellency as humbly as I can. May it please you to know that on Tuesday I arrived at Lausanne; on the Wednesday I saw a letter which had been written to the bailli of Lausanne, how Messer Niklaus von Diesbach and the Büttikon (lo Boytont) had died at the place of Bern, whither he had had himself carried from before Blamont; and the said letter says for truth that he was dead. I have read the letter, according to which [?] (per la qual) some say he was wounded by a culverin (colovrina). Others say that it is of the plague, and they say that the plague is strong among their troops and that they are dying in great numbers. These Germans have had my lord the Bastard asked to have a truce with them, and they have taken 12 days' time; and they have written to Fribourg and to Bern and to others to send them men up to the number of 5,000; of which those of Fribourg furnish 300, Bern 600, and the others what they can, but they have not been able to raise more than a thousand; and they have lost of their free pennon [?] (francho penone) more than 500 persons. My lord the Bastard is near Besançon, who keeps them under the bridle; and they have sent off some of those who are at Jougne, Orbe and Grandson, and at present there are few men at the said passes. It is said for truth that Nancy is taken and all plundered, and that the greater part of the nobles of Lorraine have gone to my lord of Burgundy to beseech him that it may please him to take the country to mercy, and that they wish to give themselves to him. — Two of the garrison of Orbe have been killed, and others beaten to death, near Les Clées; on account of which the Germans make great threats of taking the said Les Clées."
+  },
+  {
+   "preklad": "Written at Lausanne on St Lawrence's day."
+  },
+  {
+   "preklad": "Your servant Claudio de Arney."
+  },
+  {
+   "preklad": "A monk of St Benedict has come, a servant of my lord the Bishop of Geneva, who says that he left the Majesty of the King of France at Amiens, a fortnight ago last Sunday [?], and that he saw ambassadors of the King of England, duly arrayed, who were speaking of peace [?] (ala percepute) or battle; which King, and with him my lord of Burgundy, were at Saint-Omer near Beauvais (sic), and he says that they are very powerful."
+  },
+  {
+   "preklad": "Without the address on the back and the seal."
+  }
+ ],
+ "poznamky": [
+  "Correction of the division: two notes by Gingins (Lausanne, Diesbach) that had slipped in between the paragraphs of the original have been removed; the paragraph about the Benedictine, split by a page break, has been joined; note numbers removed; OCR \"pestìienfia\" corrected to \"pestilentia\", \"Ernians\" to \"Emians\" (Amiens). The opening \"(Traduction italienne de l'original.)\" is Gingins's note, kept as information on the nature of the text.",
+  "Date: St Lawrence's day = 10 August 1475.",
+  "Gingins: Niklaus von Diesbach, knight, chamberlain and pensioner of Louis XI, Schultheiss of Bern. Before the small town of L'Isle-sur-le-Doubs he was kicked in the thigh by a horse; he was taken to Blamont and from there had himself carried to Porrentruy, where he died on the third day of the plague that was raging in the region; he was buried at Bern in the family tomb (Schilling, p. 200). The text of the letter says that he died \"al loco de Berna\".",
+  "Gingins: \"Boytont\" = J. Th. von Büttikon, knight, one of the commanders of the Bernese contingents at Blamont; he lived long after the siege, and the report of his death is mistaken.",
+  "Gingins: Blamont (dép. Doubs) belonged to Bonne de Châteauvilain, widow of Marshal Thiébaut IX of Neuchâtel; it was commanded by Thiébaut de Blamont; it capitulated on 13 August after a siege of 14 days (Schilling, p. 202).",
+  "Gingins: the Bastard = Antoine, the Great Bastard of Burgundy, who on his return took over the supreme command of the army of both Burgundies. The reinforcements marched out of Bern on 8 August (J. v. Müller). In his summary Gingins writes that about 2,000 men were assembled; the text has \"mille\" (a thousand).",
+  "\"francho penone\": unclear; perhaps the Freifähnlein, a volunteer \"free company\" of the Swiss, or a corruption. Translated with [?].",
+  "Gingins: Jougne = a border place between Burgundy and Vaud in the gorges of the Jura; Les Clées (district of Orbe) = a small town with a castle which commanded one of the Jura passes. Nancy was invested only on 24 October and capitulated on 27 November, so the report of its capture is premature.",
+  "Gingins: \"Ernians\" = Amiens; according to Commynes, Edward IV sent his herald with the challenge only after landing at Calais. Saint-Omer lies in Artois, not near Beauvais (sic in the text); the Duke arrived there on 19 July. Gingins: the Italian translation was enclosed with Appiano's dispatch of 15 August (Gingins no. LXXIII, here no. 72). In his summary Gingins puts the monk's departure on 20 July.",
+  "Of interest: concrete figures for the Swiss reinforcements to Blamont (Fribourg 300, Bern 600, in all only about a thousand of the 5,000 requested), plague in the Confederates' camp, the loss of more than 500 men and the weakening of the garrisons at Jougne, Orbe and Grandson; it supplements Schilling's account of the siege of Blamont and of Diesbach's death."
+ ],
+ "shrnuti": "Claude d'Arney reports from Lausanne the death of Niklaus von Diesbach (by a shot or of the plague), plague and losses in the Swiss army at Blamont, a truce with the Great Bastard, meagre reinforcements from Fribourg and Bern, the weakening of the garrisons in the Jura passes, and a rumour of the fall of Nancy.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

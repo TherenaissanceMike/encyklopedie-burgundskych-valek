@@ -1,0 +1,18 @@
+{
+ "cislo": 72,
+ "odstavce": [
+  {
+   "preklad": "72. What the Bernese answered to the envoy from Strasbourg."
+  },
+  {
+   "preklad": "73. How the men of Solothurn, at the request of the people of Strasbourg, also sent them 150 men."
+  }
+ ],
+ "poznamky": [
+  "Büchi prints only the heading with the reference 'Vgl. Schilling C. 171'; the text of the chapter presumably corresponds to Schilling (for the translation see Schilling_Zurich, ch. 171).",
+  "Hidden chapter 73 (heading only); Büchi refers to Schilling, ch. 171, p. 245, ll. 1–4, i.e. the end of that chapter, where the men of Solothurn give 150 men with a pennon for pay. The line number '20' has been removed.",
+  "The editor's notes placed with this chapter belong to ch. 70 (the Constable Saint-Pol) and are used there.",
+  "The field schilling has been corrected (it had been filled automatically with line and page numbers as well: 1–4, 245)."
+ ],
+ "prelozil": "Claude Opus (AI), 26 November 2026, from the original (Büchi's edition, 1914), with the Czech translation as an aid; not proofread by a human"
+}

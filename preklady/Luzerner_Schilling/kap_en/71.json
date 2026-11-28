@@ -1,0 +1,25 @@
+{
+ "cislo": 71,
+ "nadpis": "How everyone set off for home, straight to Basel, where the duke promised to pay the wages, as he also did",
+ "odstavce": [
+  {
+   "preklad": "And right on the next day [?] after Epiphany everyone marched, as agreed, to Basel. There each was promised his wages, which [the duke] also honourably paid. And when they had received their wages in Basel, they marched home again with great honour and joy. And when they had come home, it so happened that in those times the Turk was causing Christendom much distress and affliction, in people and in lands, particularly in Hungary and everywhere on the borders, also in the lands and cities that belonged to the holy Christian Church. He also had such great power that Sixtus, who was pope in those times, was in great anxiety day and night and had to keep many mercenaries at sea day and night. The same befell Mathias, King of Hungary. He was a very good Christian and set himself against the Turk in such a way that many people and lands, which would otherwise have been destroyed, were thereby protected."
+  }
+ ],
+ "poznamky_prekladu": [
+  "\"the next day after Epiphany\" = 7 January 1477, the day after the feast of the Epiphany (6 January), two days after the battle of Nancy (5 January 1477) (outside the transcription). The word \"morndes\" (next day) is uncertain [?] in the transcription; the 1862 edition has a dash in its place.",
+  "The duke who paid the wages is meant to be René II, Duke of Lorraine, in whose pay the Confederates fought at Nancy (outside the transcription); the text does not name him.",
+  "Sixtus = Pope Sixtus IV (1471-1484); Mathiasken = Matthias Corvinus, King of Hungary (1458-1490) (outside the transcription)."
+ ],
+ "poznamky": [
+  {
+   "strana": 243,
+   "text": "line 1 of the 1862 edition has a dash in place of the word after \"glich\", manuscript perhaps \"morndes\"; line 1 the rubric in the edition is garbled by OCR (\"Merinän hem … Da Bei der Berbon hen\"), manuscript: \"Wie jederman heim vnd den nächsten gan basel zoch Da verhieß der hertzog den sold zegeben\""
+  },
+  {
+   "strana": 244,
+   "text": "page without illumination; the 1862 edition has the marks \"Fol. 120 b.\" and \"(Zwei Bilder.)\" here, but the pictures only come on p. 245"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation of our own transcription of manuscript S 23 fol. (25 November 2026); revised against the original transcription by Claude Opus on 26 November 2026; not proofread by a human"
+}

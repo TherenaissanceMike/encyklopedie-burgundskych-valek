@@ -1,0 +1,31 @@
+{
+ "cislo": 30,
+ "nadpis": "On the Krienbach stream, and how it once rose so high that great damage resulted",
+ "odstavce": [
+  {
+   "preklad": "In the year mentioned above, when one wrote from the birth of Christ [?], our Lord, one thousand four hundred and seventy-five years, on the eve of St John in summer, after supper, there came upon Lucerne such a storm as no one there had experienced, nor has experienced since. It happened thus. Everyone knows of the mountain not far from the city of Lucerne which is called Fräckmont, but which the common people call Pilate’s Mount. On it, in a pond or lake, there lies a spectre, and according to the contents of old histories it is held to be the spirit of Pilate. Therefore nobody may presumptuously walk about at that place by the lake or throw anything into it. My lords of Lucerne have also forbidden, on pain of life and property, going there without permission. It happened in the year and on the day written above – although nobody could know for certain whether there were people at the lake or not; one had to fear it, however – that there came such an immensely great storm with thunder, lightning and unheard-of rain that the Krienbach stream flooded and rose so high that it rolled over all the fields, meadows and fences in Kriens and down over the Obergrund, so that it drowned, carried off and destroyed entire houses, barns, people and property. At the Barefoot Gate it broke through the protective grating where it runs under the Kriens bridge and footbridge [?] into the Reuss, in such a manner that women and men fled with their children and other things into the Small Town. They were also so greatly terrified that they feared the Small Town would perish and be destroyed altogether, for no one could any longer walk in the streets, and one had to travel [by boat] from one house to another. That stream costs my lords of Lucerne great sums every year to keep it in check so that it does not destroy people and property. Nor should anyone be so presumptuous or have a mind to go on that mountain at forbidden times, to tempt it and bring about misfortune, for my lords would truly not forgive anyone who was caught."
+  }
+ ],
+ "poznamky_prekladu": [
+  "“cri[sti][?]”: [?] from the transcription (end of the line unclear).",
+  "The eve of St John the Baptist 1475 = 23 June 1475 (Friday, Julian calendar).",
+  "“fräckmont” = Fräkmünt, the old name of Pilatus; legend of Pilate’s spirit in the little lake on the mountain, the disturbing of which is followed by storms; the Lucerne council forbade the ascent of the mountain (outside the transcription).",
+  "“der städ[?]”: [?] from the transcription; edition “ståg” = footbridge (Steg), translated “footbridge [?]”. The sentence about the flow under the bridge into the Reuss is unclear in the original, translated according to the sense.",
+  "“barfüß tor” = the gate by the Franciscans (Barefoot friars) in Lucerne; “cleine statt” = the Small Town, the left-bank part of Lucerne; “obern grund” = Obergrund (a quarter of Lucerne) (outside the transcription)."
+ ],
+ "poznamky": [
+  {
+   "strana": 176,
+   "text": "in the heading “zit” is written above the line; in place of “schaden” the edition has a garbled “8 *”"
+  },
+  {
+   "strana": 176,
+   "text": "l. 24 “maß” written above “sollicher”; l. 23 edition “ståg”; l. 1 end of line unclear (cri… / vnnsers), edition “Efti [= Cristi] vnnsers heren”; l. 7 manuscript “fräckmont”, edition “Frackmont”"
+  },
+  {
+   "strana": 177,
+   "text": "the 1862 edition has the mark “Fol. 88.” here"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation of our own transcription of manuscript S 23 fol. (25 November 2026); revised against the original transcription by Claude Opus on 26 November 2026; not proofread by a human"
+}

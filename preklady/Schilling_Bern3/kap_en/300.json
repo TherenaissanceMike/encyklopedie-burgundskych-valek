@@ -1,0 +1,72 @@
+{
+ "cislo": 300,
+ "nadpis": "How very many knights from Bern and elsewhere were dubbed at Grandson",
+ "odstavce": [
+  {
+   "preklad": "In the camp at Grandson, after the battle was won, very many nobles and other valiant men from Bern and from the other Confederates were also dubbed knights, and besides them men from Strasbourg, Basel and other valiant imperial cities, who had well deserved it with honour and afterwards wore their knightly order until their death."
+  },
+  {
+   "preklad": "Then all the Duke of Burgundy's guns, large and small, were taken from him in the camp with great valour, and besides them a great quantity of powder and other war materiel. Of these guns there were four hundred and twenty in number, among them many great siege guns (bombards); the rest were mostly serpentines and guns firing stone balls, and there was no small gun among them. They were all taken to Moudon and there divided among the Confederates and the other allies who had been at these events, so that everyone, as circumstances allowed, was well content. The powder and the other materiel, however, were for the most part burnt and destroyed on the field, which was very badly done; some, however, received their just reward for it, for they were badly burnt and maimed."
+  },
+  {
+   "preklad": "In the camp that was taken from him there were also found very many costly banners and pennons of gold and silk, whether those taken by hand on the field or found in chests or sacks; there were more than six hundred of them, large and small. These banners and pennons, and especially those captured in chests, were afterwards taken to Lucerne and divided among the Confederates and the other allies according to the number of men; afterwards each hung them up or kept them as he pleased."
+  },
+  {
+   "preklad": "Why the Duke of Burgundy always had so many banners and standards with him and carried them about: we learnt that it was for this reason and that it was his will and intention that, whenever he or his father, the old Duke, took cities or lands by the sword and subdued them, they would at once raise and set out many Burgundian banners in such cities and lands. They did this to put the common people in fear and dread, as was done by him in Lenn [?], Liège, Dinant and other great cities."
+  },
+  {
+   "preklad": "Besides this, all the goods which he and his men had in the field were captured from him: costly cloths and garments of gold and silk, gold [coin] and silver, gold, silver and precious stones and other possessions and wealth so great that it cannot well be described. For as I later heard and understood more than once from lords of the land and other valiant people, the Duke of Burgundy and his men lost at the camp at Grandson in one thing and another more than a million in gold, that is, ten times a hundred thousand gulden. Yet not so much as a hundredth part came to light, for dishonourable people secretly stole it, against their oath and honour. Nevertheless something got into the common booty at Lucerne and was displayed, as stated below."
+  },
+  {
+   "preklad": "The silk tent of the old Duke of Burgundy was also captured, which was very costly, and many other tents besides that had been pitched at Grandson. Merchants and pedlars also left most of their wares and spices there, so that they too were left with very little."
+  },
+  {
+   "preklad": "In the camp there were also found more than four thousand great maces; each had about four pounds of lead in it and they were as long as a war axe, so that an ox could easily be felled with one."
+  },
+  {
+   "preklad": "Very many war axes, spears and other weapons were also found, and especially more than a barrel full of nooses and ropes with which he had resolved to hang valiant [?] people, which, by God's grace, he did not then manage to do."
+  },
+  {
+   "preklad": "Very many hand bows were also found, and many large casks [?] of arrows, whose heads were almost all poisoned, which was dishonourable in so mighty a prince; but he cared nothing for all that."
+  },
+  {
+   "preklad": "Besides this he had also set up a mint in the field and in the camp, and had with him all kinds of splendour and luxury in abundance, as was afterwards well shown. For it soon came about that among all the Confederates and in other towns and everywhere in the countryside so many costly silk clothes and doublets and other finery were made and worn that it became as common as other plain cloth and clothes. With some, however, such pride very soon passed, for many a man bought a silk doublet or something else at the sale of the booty who had before hardly been able to pay for a doublet of coarse linen. That could not last long, for as soon as those things were worn out they could not pay for any others. Yet this is neither to be condemned nor taken amiss, for such goods and clothes were won very honourably, by God's grace, and the poor did as much for it as the rich."
+  }
+ ],
+ "poznamky_prekladu": [
+  "The number of guns, 420, and “more than six hundred” banners and pennons are kept as in the text.",
+  "“alle sin büchsen groß vnd clein” and immediately afterwards “vnd was kein clein büchß darunder” – an internal contradiction in the text, translated literally.",
+  "“houptbüchsen” = great siege guns (bombards); Mudow = Moudon.",
+  "“rich Stetten” = imperial cities.",
+  "Lenn – uncertain (perhaps Lens? or another place in the Netherlands); Lüttich = Liège, Dynant = Dinant (both punished by Charles and Philip the Good in 1466–1468, outside the transcription).",
+  "The value of the booty “me dann einer millium goldes” (= “zechen malen hundert tusent guldin”) is kept as in the text.",
+  "The old Duke = Philip the Good, father of Charles the Bold (outside the transcription).",
+  "“kolben” = maces weighted with lead (about 4 pounds of lead), “mordax” = war axe (probably poleaxe).",
+  "“from leuten[?] lüte” – uncertain reading, perhaps a doubled “fromen lüte”; translated “valiant [?] people”.",
+  "“grosser vassen[?]” – uncertain reading (casks/vessels of arrows).",
+  "“in den büten” = at the sale (auction) of the booty; “zwilchen wamsel” = doublet of coarse linen (zwilch)."
+ ],
+ "poznamky": [
+  {
+   "strana": 660,
+   "text": "the garrison of Vaumarcus (about 350 men) escaped while the Swiss were plundering; they cut the horses' hamstrings"
+  },
+  {
+   "strana": 662,
+   "text": "booty at Grandson: 420 guns (divided at Moudon), over 600 banners (divided at Lucerne); Mudow = Moudon"
+  },
+  {
+   "strana": 663,
+   "text": "Lenn = Lens? (Lenz), Lüttich = Liège, Dynant = Dinant"
+  },
+  {
+   "strana": 664,
+   "text": "value of the booty according to Schilling over a million gulden; silk tent of the old Duke (Philip the Good); over 4,000 lead-weighted maces"
+  },
+  {
+   "strana": 665,
+   "text": "barrel full of nooses and ropes for hanging prisoners; poisoned arrows; field mint; “from leuten” – uncertain (perhaps “frommen”)"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original by Claude Opus on 25 November 2026; not proofread by a human"
+}

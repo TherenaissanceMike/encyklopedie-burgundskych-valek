@@ -1,0 +1,37 @@
+{
+ "cislo": 334,
+ "odstavce": [
+  {
+   "preklad": "334. Here you will read quite exactly where the Dukes of Burgundy come from and whence they sprang."
+  },
+  {
+   "preklad": "Be it known that a King of France, called John, had a wife called Lady Bona, who was the daughter of the King of Bohemia."
+  },
+  {
+   "preklad": "From those two a son was born called Philip the Landless; by his boldness and fortunate fighting he spread his fame so far through France and England that he was called Philip the Bold, and therefore King John of France, his father, handed over to him the duchy of Burgundy."
+  },
+  {
+   "preklad": "This Duke Philip the Bold took to wife Lady Margaret, Countess of Flanders and Artois, and became lord of the following lordships: Limburg, Flanders, Artois, the County of Burgundy, Namur, Tyrbel [Rethel?] and Charolais, Count Palatine of Hainaut, lord of Salins and of Marbus [Mechelen]. He also founded a Carthusian monastery outside Dijon, where he and his successors have their costly tombs."
+  },
+  {
+   "preklad": "From the above-named Duke Philip the Bold and the Countess of Flanders Duke John was born. Not long afterwards, in the year fourteen hundred and four, the said Duke Philip died, and after him his son Duke John inherited the duchy of Burgundy and in addition all the above-named lordships."
+  },
+  {
+   "preklad": "This Duke John took to wife a Bavarian duchess named Lady Margaret; from those two a son was born, likewise named Philip. But Duke John did not rule longer than 15 years, because he was suddenly and treacherously betrayed and slain."
+  },
+  {
+   "preklad": "After Duke John the aforesaid Duke Philip inherited, who fought valiantly against the English, the French, against the land of Bar and against Lorraine; he also well avenged the death of his father, Duke John, on King Charles of France, whom he overcame and humbled, and he also overcame the land of Ghent. He also crowned Edward, Duke of York, King of England; he also gave refuge to Louis, now King of France, son of King Charles, who had driven him out. When Duke Philip had grown old, at 71, he died at Bruges in Flanders, in the year 1467, on the 15th day of June, and had ruled for 48 years. His wife was called Lady Isabella and was a daughter of the King of Portugal."
+  },
+  {
+   "preklad": "From the above-named Philip and the Queen of Portugal Duke Charles was born, their only heir, about whom this chronicle is for the most part written; his wife is likewise called Lady Margaret, a queen of England. He inherited all the above-named lordships, subdued also the noble land of Liège, and undertook other great things against the German nation, and especially against the Bernese and their other Confederates of the great league of the Upper German lands, which in the end did not succeed for him, as has been set out many times above. He begot no legitimate son, but left behind only a single daughter named Mary; after his death she was married to Duke Maximilian of Austria, son of the Roman Emperor, of whom something will also be told further on."
+  }
+ ],
+ "poznamky": [
+  "Completeness: in the cleaned text the end of the chapter was missing (ll. 8766–8770: ‘keinen elichen sün … wirt gesagt.’), which the OCR had placed after the notes of the next page; it has been restored. OCR corrections: ‘Flan- > dern’ → ‘Flandern’, ‘sin sin’ → ‘sin sün’, ‘herzogthtim’ → ‘herzogthüm’, ‘süin’ → ‘sün’, ‘l5iare’ → ‘15 iare’, ‘ertött. !’ → ‘ertött.’, ‘mengenmalenerlütert’ → ‘mengenmalen erlütert’; note marks removed. Paragraphs divided after Tobler.",
+  "Tobler: the same survey of the history of the Burgundian dukes is also in Knebel (Basler Chroniken III, 127–129). King John = John II the Good (1350–1364); Bona was the daughter of King John of Bohemia (of Luxembourg). Philip (the Bold) received Burgundy in 1363 and died in 1404.",
+  "Tobler on the lordships: Philip acquired Limburg by cession from Duchess Joanna of Brabant; ‘County of Burgundy’ = Franche-Comté; Namur was acquired only by his grandson Philip; Tyrbel is, according to the editor of the Basel chronicles, perhaps the county of Rethel; Charolais was acquired only by his son John; Hainaut only by his grandson Philip (‘Count Palatine’ is a wrong designation); ‘Marbus’ is a misreading of Knebel’s ‘Marlins’ = Mechelen. The Charterhouse outside Dijon = Champmol (not in Tobler).",
+  "Tobler: John (the Fearless) 1404–1419, married Margaret of Bavaria in 1385; ‘Bor’ = Bar (Knebel has an unintelligible ‘Boppo’); King Charles = Charles VII (1422–1461); Edward IV of York (1461–1483); the Portuguese king = Afonso V (1438–1481) – Isabella was in fact his aunt, a daughter of John I (not in Tobler). Mary married Maximilian on 19 August 1477. ‘Maximian’ = Maximilian I.",
+  "Not in Tobler: Charles’s wife Margaret of York was not an English queen but a sister of King Edward IV; ‘Philip the Landless’ (on land) – Philip, as the youngest son, had no inheritance. ‘ufenthalten’ = to give refuge (Tobler, glossary). Variant: ‘Eidgnossen und verwanten’."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

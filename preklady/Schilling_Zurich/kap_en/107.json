@@ -1,0 +1,20 @@
+{
+ "cislo": 107,
+ "odstavce": [
+  {
+   "preklad": "107. How this matter and Hagenbach’s capture were reported to the Duke of Austria."
+  },
+  {
+   "preklad": "As soon as the upper towns on the Rhine and others learned of it, they at once reported it to the Prince of Austria, who was then at Constance with the envoys of all the Confederates and of other princes, lords and towns, in order to learn the prince’s will in the matter. And when they learned that the reconciliation had been concluded and that the pledge sum, eighty thousand gulden, had also been deposited at Basel, and that they were thereby released from their Burgundian obligations and oaths, and understood that the Confederates meant to cover their backs in this matter, only then did the people of Breisach and the other towns and communities, nobles and commoners alike, take courage for the business. They at once put Hagenbach into a tower and recognised Duke Sigismund, by oath and otherwise, as their rightful lord. Thus the lands and people passed out of the power of the Welsch back into the prince’s hands. The prince would doubtless not have embarked upon it had he not known well that it was in accordance with the Confederates’ will and that they would help him in it, which they also faithfully did."
+  },
+  {
+   "preklad": "What great joy and comfort the poor pledged people, nobles and commoners, received from this redemption and from returning, with the Confederates’ help, from the power of the Welsch to their natural lord, could doubtless be told at length. For on account of the perpetual peace, and especially of Hagenbach’s capture, loud rejoicing resounded in all the neighbouring lands and everywhere among the Confederates, and doubtless even the child in its mother’s womb rejoiced. And everyone, as was right, also honoured Almighty God for it with other praiseworthy deeds; all this I leave aside, except to say that everyone should thank Almighty God from the heart and praise Him for it, for by His divine grace He ordered it, and for the comfort and salvation of the Holy Empire and of the whole German nation He tied this saving knot, which, God willing, will never be undone."
+  }
+ ],
+ "poznamky": [
+  "Structure: the file for ch. 106 originally also contained the whole of ch. 107 (‘Das man dis sachen und gevangnüs des Hagenbachs dem herzogen von Oesterich verkünt.’), which the OCR reads as ‘10%.’ and which is therefore missing from kapitoly.json. Ch. 107 is now in a separate file; note p2 in ch. 106 (the pledge sum) concerns the text of this chapter.",
+  "OCR corrections: stray ‘un’ (the remains of a line number) removed after ‘swüren’, ‘10%.’ → ‘107.’, ‘Eid_ gnossen’ → ‘Eidgnossen’, ‘erlosungeund’ → ‘erlosunge und’, ‘lederman’ → ‘iederman’.",
+  "Variants (perhaps the Bern manuscript): in the heading of 107 ‘dem fürsten’ instead of ‘dem herzogen’; ‘in Eidgnossen fröud lut und on allen zwivel’; at the end ‘der sich … niemermer von einandern tüt’ = which will never come apart again. In the sentence about the Welsh: ‘des wütrichs und verräters anslege’."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

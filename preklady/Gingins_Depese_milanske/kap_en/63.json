@@ -1,0 +1,38 @@
+{
+ "cislo": 63,
+ "odstavce": [
+  {
+   "preklad": "LXIII. Antonio d'Appiano to the Duke of Milan. Moncrivello, 22 July 1475"
+  },
+  {
+   "preklad": "Most Illustrious and Most Excellent my Lord. Commending myself always to the good grace of Your Sublimity. This evening, after this courier had been dispatched, three copies were brought of letters of the Most Illustrious my lord of Burgundy, written by His Lordship, as they say, to the Lord of Fay, his lieutenant in the duchy of Luxembourg. In them he writes of two feats of arms done against the Emperor and of all the methods and dispositions observed, which is a long piece of writing of six leaves. And because it would be a long delay to wait for the copy of the whole, I shall see to having tomorrow morning the copy of the last letter, written on the 21st [?] (a 21 parti), in which he writes that the agreement with the Emperor has at last been made, and that he meant to leave in the morning and come towards the said country of Luxembourg. And then I shall see to having all the others copied as well and shall send them, so that Your Excellency may understand their dispositions in the feat of arms and the deception the Emperor had prepared against my lord of Burgundy, had he succeeded in it, as is contained in the said copies. I do not know what to believe, but I inform Your Excellency of what I hear. To whom I commend myself."
+  },
+  {
+   "preklad": "From Moncrivello, 22 July 1475."
+  },
+  {
+   "preklad": "I send the copy as I have received it."
+  },
+  {
+   "preklad": "Of the same Your Highness,"
+  },
+  {
+   "preklad": "The most devoted little servant Antonius de Aplano."
+  },
+  {
+   "preklad": "On the back: To the Most Illustrious Prince, etc., Lord Galeazzo Maria Sforza Visconti and Duke of Milan, etc."
+  },
+  {
+   "preklad": "(With seal.)"
+  }
+ ],
+ "poznamky": [
+  "OCR: \"un tengo scrivere\" and \"tenga dimora\" corrected to \"longo\"/\"longa\" (confusion of l/t), \"Ridomandandomi\" to \"Ricomandandomi\", \"Curri\" to \"Cum\".",
+  "\"a 21 parti\": unclear; according to Gingins this is the letter of 21 June 1475. Translated with [?].",
+  "Gingins: the Lord of Fay = Claude de Neuchâtel, lieutenant-general of the Duke of Burgundy in Luxembourg.",
+  "Gingins: these three letters of Charles the Bold to the Lord of Fay were printed in the original by L. F. J. de La Barre, Mémoires pour servir à l'histoire de France et de Bourgogne (Paris 1729): the first from the siege of Neuss, 27 May 1475 (pp. 360–364), the second from the camp at Grevelichausen near Neuss, 17 June (p. 365), the third from the same place, 21 June (p. 366); the Italian translation of the third is placed in Gingins's edition under no. LIV. In his summary Gingins wrongly writes \"1478\" and \"11 juin\".",
+  "Of interest: the Duke himself circulated detailed reports on the dispositions of his army in the fighting at Neuss (six leaves); they are available in La Barre and are a valuable source for Burgundian tactics."
+ ],
+ "shrnuti": "Appiano reports that the Savoyard court has received copies of three letters of Charles the Bold to the Lord of Fay, with a detailed account of two engagements with the Emperor at Neuss and news of the agreement concluded; he promises to send the copies, the last one first.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

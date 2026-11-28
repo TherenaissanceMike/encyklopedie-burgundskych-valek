@@ -1,0 +1,35 @@
+{
+ "cislo": 255,
+ "odstavce": [
+  {
+   "preklad": "CCLV. Giovanni Bianco of Cremona to the Duke of Milan. Lyon, 26 June 1476"
+  },
+  {
+   "preklad": "Since I can obtain no dispatch from the Royal Majesty concerning my commission, I have resolved to return there soon. The defeat inflicted on the Duke of Burgundy by the Germans, of which I do not think Your Excellency is ignorant, and which was very great if report is to be believed, seems to have changed many things. By this fortune the King's spirit has been greatly raised. He has ordered all his forces to assemble at Grenoble, and is hastening to Savoy, so it is said, to protect the dominion of his nephew. The illustrious Admiral has already set out for Grenoble. The King, for his part, went down the river Saône yesterday to visit the church of Le Puy; he is to return within 10 days, so it is said. His disposition towards Your Excellency, if the words of his that I have heard are to be believed, is not such as I should wish."
+  },
+  {
+   "preklad": "On his return, so it is said, he will set out for his army. Meanwhile this whole province is taking up arms. The Duke of Burgundy has withdrawn to near Geneva, but it is held that he will retire into Burgundy, since report has it that he has lost his whole army and all his munitions, and that the slaughter too was very great. I learn very little, for none of the French speaks with me. I am entirely resolved, as I have said, to leave soon and hasten home."
+  },
+  {
+   "preklad": "Carlo Adorno was here, but left yesterday. It is uncertain where he has gone; he has nothing certain in hand. I commend myself to Your Highness. I have found, from the beginning and throughout, that the King's mind has been most ill-disposed towards Your Excellency, to whom I again most humbly commend myself."
+  },
+  {
+   "preklad": "Lyon, 26 June 1476."
+  },
+  {
+   "preklad": "The signature, the endorsement and the seal are missing."
+  }
+ ],
+ "poznamky": [
+  "Division corrected: the Latin original of the first two paragraphs had slipped into Gingins's summary (obsah_editora); it has been moved into the paragraphs and removed from the summary. In the heading the OCR “.1. Branco … nue” has been corrected to “J. Bianco … duc”.",
+  "OCR corrections: “ereditar” > “creditur”, “Ilac” > “Hac”, “lotum” > “totum”, “qu^” > “que”; footnote numbers and hyphenated words removed.",
+  "Gingins: the dispatch is unsigned; Gingins attributes it to Giovanni Bianco of Cremona, the Duke of Milan's secret envoy to Louis XI (see nos. 150 and 158). In place of the signature the duplicate has the word “Arrirmans”, perhaps a pseudonym.",
+  "Gingins: the King was staying at Lyon. Between the first and second paragraphs the duplicate has the sentence: “Concerning Your Highness's letter given at Pavia on the 20th of the same month, I have done what was enjoined on me. But I no longer expect any further commission.”",
+  "Gingins: the duplicate has “the church of the Blessed Mary of Le Puy” (Notre-Dame du Puy, Haute-Loire).",
+  "Gingins: “heri” refers to Tuesday 25 June and shows that Louis XI already had the news of the defeat at Murten (Saturday 22 June) at Lyon by then.",
+  "Gingins: for the Saône read the Rhône. In place of “ad patriam” (home) the duplicate has “to Your Highness”.",
+  "Gingins (summary): the Admiral = Louis, Bastard of Bourbon, Admiral of France."
+ ],
+ "shrnuti": "The Milanese envoy at Lyon reports that Charles the Bold's defeat has emboldened Louis XI, who is assembling an army at Grenoble to “protect” the Savoy of his nephew, and has himself gone down the river on a pilgrimage to Le Puy. The King is hostile to Milan and the envoy is preparing to return.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

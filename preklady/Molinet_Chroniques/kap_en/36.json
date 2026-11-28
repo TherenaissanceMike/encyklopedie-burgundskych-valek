@@ -1,0 +1,56 @@
+{
+ "cislo": 36,
+ "nadpis": "The magnificences of Duke Charles, collected by Messire Georges Chastellain, knight, his indiciaire (official chronicler)",
+ "odstavce": [
+  {
+   "preklad": "The first magnificence of Duke Charles, may God absolve him!, was at Brussels, where, he being seated on his throne, with the naked sword held by his equerry of the stable (escuyer d'escuyrie), he made the men of Ghent come before him on their elbows and knees, with all their privileges; and in their presence he cut and tore them up at his pleasure; which is a thing of perpetual record, and the like was never seen."
+  },
+  {
+   "preklad": "The second was at Bruges, in the church of Our Lady, where he held his first feast of the Golden Fleece, in the presence of the embassies of the Pope, of the Duke of Guyenne, of the King of Sicily, of the King of Aragon, of the King of Naples, of the King of Scotland, of the Duke of Calabria and of the Duke of Brittany. The third was soon afterwards, at the solemnity of his wedding, likewise at Bruges, as much for the rich and sumptuous jousts that were held there as for the various excessive outlays and pomps displayed in the hall during the said feast."
+  },
+  {
+   "preklad": "The fourth magnificence lies in the audience which he set up on his first coming, whereby, in the various towns to which he went and where he stayed, he presented himself in public, a spectacle to all the world, to hear all causes."
+  },
+  {
+   "preklad": "The fifth magnificence was shown in his great fleet, which he kept at sea for a very long time against the French and the Earl of Warwick."
+  },
+  {
+   "preklad": "The sixth he showed at Saint-Omer, before the King's embassy, where his throne had five steps, from bottom to top, and on the ground and everywhere all was spread with cloth of gold, so that the like had never been seen."
+  },
+  {
+   "preklad": "The seventh was shown at Trier, before the Emperor Frederick, in many diverse and very lofty ways."
+  },
+  {
+   "preklad": "The eighth, at Valenciennes, at the feast of the Golden Fleece, where he changed the mantles [of the Order] from scarlet to crimson velvet, together with his entry, which was marvellously pompous, and jousts and tourneys likewise."
+  },
+  {
+   "preklad": "The ninth he showed in the translation of the body of his father Duke Philip, with singular and much-commended ceremonies, by which he won praise and magnificent glory."
+  },
+  {
+   "preklad": "The tenth was at Ghent, on receiving the Order of the Garter. The eleventh was at Mechelen, where he came to sit in his Parlement in ducal robes, and entered the town in that same state, with the cap (chaspel) on his head, which a multitude of people judged to be a crown."
+  },
+  {
+   "preklad": "The twelfth and last magnificence was at the siege of Neuss, where all things, merchandise as well as spices and drugs (drogueries), could be had as at Bruges or Ghent; and how, while keeping up the said siege, he attacked the Emperor together with the might of Germany."
+  },
+  {
+   "preklad": "[Here the edition prints the table of contents of vol. I of Buchon's edition; it is not Molinet's text and is not translated.]"
+  },
+  {
+   "preklad": "[omitted – table of contents of the edition's volume]"
+  },
+  {
+   "preklad": "[omitted – table of contents of the edition's volume]"
+  }
+ ],
+ "poznamky_prekladu": [],
+ "poznamky": [
+  "Paras 11–13 (indices 10–12) contained the beginning of the table of contents of vol. I of Buchon's edition (the automatic division attached it to the chapter); the text has been replaced by a note “omitted” and the number of paragraphs kept.",
+  "OCR corrections: magnificeDccs → magnificences, Chastellàin → Chastellain (heading); d'iicosse → d'Escosse; e>st → est; Wervnc → Werwic (Warwick); n^voit → n'avoit; veloiix → velours; monslra → monstra; Tordre → l'ordre; vintseoir → vint seoir.",
+  "The chapter is Molinet's extract from Chastellain's list of twelve “magnificences”, i.e. ostentatious public displays by Duke Charles; it follows on from the list of feats of arms at the end of ch. XXXV.",
+  "Dating (outside the text, approximate): 1. humbling of the men of Ghent at Brussels, 15 January 1469; 2. chapter of the Golden Fleece at Bruges, May 1468; 3. wedding with Margaret of York at Bruges, July 1468; 5. fleet against Warwick and the French, 1470; 7. meeting with Frederick III at Trier, September–November 1473; 8. chapter of the Golden Fleece at Valenciennes, May 1473; 9. translation of the remains of Philip the Good to Dijon, early 1474; 10. Order of the Garter received at Ghent, February 1470; 11. Parlement of Mechelen set up at the end of 1473.",
+  "Embassies (outside the text): the Duke of Guyenne = Charles of France, brother of Louis XI; “King of Sicily” = probably René of Anjou (titular king); the Duke of Calabria = John of Calabria of the House of Anjou.",
+  "“escuyer d'escuyrie” = equerry of the stable (master of the horse), a court office; “chaspel” = the ducal cap or hat which people took for a crown.",
+  "“Que Dieu absolve!” – rendered in the Czech by the pious wish “Bůh mu buď milostiv!” (God have mercy on him); in the English literally “may God absolve him!”."
+ ],
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (J.-A. Buchon, Chroniques de Jean Molinet, vol. I, Paris 1827), with the Czech translation as an aid; not proofread by a human"
+}

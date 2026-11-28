@@ -1,0 +1,43 @@
+{
+ "cislo": 254,
+ "odstavce": [
+  {
+   "preklad": "CCLIV. Francesco Petrasanta to the Duke of Milan. Turin, 26 June 1476"
+  },
+  {
+   "preklad": "Most Illustrious and Most Excellent my Lord. Although I am most certain that Your Highness has been informed of everything by your own people, nevertheless, as is also my duty, I report that it has been written here, in letters from worthy men, that on the 22nd of this month the Duke of Burgundy was routed and shattered, the greater part of the infantry killed, and many of the horsemen taken and killed. And this news came to Geneva as soon as Don Federico and Monseigneur de La Marche had arrived at Geneva. Then on the 23rd messengers arrived at Geneva who said that Monseigneur of Burgundy had saved his person, had withdrawn to Morges, 2 leagues on this side, and was coming to Madame. The artillery is all lost, and in sum [?] it has been a most terrible rout."
+  },
+  {
+   "preklad": "Of the aforesaid things I have seen a letter written from Geneva by the factor of Ruffino de Mûris."
+  },
+  {
+   "preklad": "I commend myself to Your Highness."
+  },
+  {
+   "preklad": "Turin, 26 June 1476."
+  },
+  {
+   "preklad": "Signed: The most devoted little servant"
+  },
+  {
+   "preklad": "Franciscus Petrasancta."
+  },
+  {
+   "preklad": "On the back: To the Most Illustrious and Most Excellent Prince and Lord, my most dread Lord, the Duke of Milan."
+  },
+  {
+   "preklad": "By the posts. — In haste, in haste."
+  },
+  {
+   "preklad": "With the seal."
+  }
+ ],
+ "poznamky": [
+  "OCR corrections: “L’artin. gliaria” > “Lartigliaria”, “Gito” > “Cito”; footnote numbers removed. “et in sera e stata” is unclear (perhaps “in summa”, in short), translated with [?].",
+  "“di qua da 2 leghe”: Morges lies about two leagues from Lausanne on the Geneva side; what “on this side” refers to is not specified in the text.",
+  "Gingins: see Appiano's dispatches from Gex of 23 June, nos. 250 and 251.",
+  "Gingins: Ruffino de Mûris, or Mora, general treasurer (receiver-general of finances) of Savoy."
+ ],
+ "shrnuti": "Petrasanta reports from Turin, on the strength of letters from Geneva, that Charles the Bold was shattered on 22 June, that most of the infantry fell and all the artillery is lost; the Duke escaped to Morges and is on his way to the Duchess of Savoy.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

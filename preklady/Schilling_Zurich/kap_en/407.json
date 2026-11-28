@@ -1,0 +1,31 @@
+{
+ "cislo": 407,
+ "odstavce": [
+  {
+   "preklad": "407. How the men of Strasbourg also wrote to the men of Zurich in reply to their declaration."
+  },
+  {
+   "preklad": "To the burgomaster and council, the guild masters, Great Council and community of the city of Zurich. We, Hans Böckel, knight, master and council of the city of Strasbourg, have received your open letter, in which you write to us about matters concerning your burgher, Hochenburger, and announce that we are to give you and your burgher without delay amends and restitution as your honour in every respect requires, together with costs and damages; and should this not happen, we are to expect from you your feud and enmity, with the further contents of your letter."
+  },
+  {
+   "preklad": "We did not expect such unseemly writing from you. We also think that, in view of the whole course and nature of the matter and of the old inherited friendship between you and us, you have no need of it, for we do not admit the causes stated in your writing and hope that it will never be proved, by law or otherwise, that they occurred as you assert. Nor do we know that we were obliged in that matter to give you or your burgher any amends or restitution."
+  },
+  {
+   "preklad": "Should you or your burgher nevertheless wish to persist in your resolve on account of the said causes, we offer ourselves to the law before your and our good friends, the cities of the Holy Empire, whichever of them you wish, namely Basel, Worms or Ulm – to which we and our city of Strasbourg, as a free city of the Holy Empire, are laudably privileged and bound by ancient custom [?] – or also before the councils of our gracious lords the princes and the councils of the cities and lands, good friends of us all, from our common alliance. And should even that not suit you, then before the councillor friends of our good friends and faithful dear fellow-members, the other cantons of the general Confederation."
+  },
+  {
+   "preklad": "And we wish to trust that the said causes, as you state them, will never be proved at law, but that we acted in those matters no otherwise than befitted us. Should you nevertheless reject this our more than full offer of law and in spite of it attempt to harm us or ours, everyone would surely understand that this was done against all justice, through no fault of ours and only from your own wilful resolve. Then, with God’s help and that of our lords and friends, we should have to defend ourselves manfully and offer steadfast resistance."
+  },
+  {
+   "preklad": "But we still wish to trust that you will consider these matters reasonably and be content that justice be done you by us at the said places. Given under the seal of our city on Saturday after St Ulrich in the year (14)82."
+  }
+ ],
+ "poznamky": [
+  "Text correction: chapter number ‘40%’ → ‘407’, ‘semeind’ → ‘gemeind’, ‘üuwers’ → ‘üwers’, ‘Unser süten’ → ‘ünser güten’, ‘ır’ → ‘ir’, ‘ins dann’ → ‘üns dann’ (by sense: we must defend ourselves), the year ‘(14)32’ → ‘(14)82’; stray characters ‘-’, ‘.’, ‘:’ removed. Completeness checked against lines 17972–18042.",
+  "Date (Tobler): Saturday after St Ulrich = 6 July 1482.",
+  "Hans Böckel was the ‘master’ of Strasbourg (Ammeister/Meister, the city’s chief magistrate) – identification of the office not from Tobler.",
+  "‘uf die wir … löblich gefriget und harkomen sind’ [?]: Strasbourg, as a free imperial city, appeals by its privileges to the court of these cities; translated freely.",
+  "‘ünsers gemeinen pundes’: apparently the Lower Union (Niedere Vereinigung) of Strasbourg, Basel and other Alsatian cities with the Confederates and the Duke of Austria of 1474 (identification not from Tobler). Wurmss = Worms."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

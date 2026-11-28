@@ -1,0 +1,59 @@
+{
+ "cislo": 9,
+ "odstavce": [
+  {
+   "preklad": "IX. Cristoforo da Bolla (Bullatus) to the Duke of Milan. Paris, 3 February 1475"
+  },
+  {
+   "preklad": "Most Illustrious and Most Excellent my Lord. Having for several days sought to learn the effect and substance of this confederation and understanding concluded between His Majesty the King and those communities and towns of Germany which are leagued and united together, that is Bern, the Swiss [Schwyz?], Fribourg, Basel, Zurich, Lucerne and some others [one line in cipher], [I find] that its principal articles are these. First, the said parties make this confederation and league together against the Duke of Burgundy, and it is to last for the lifetime of His Majesty the King; and this point was most difficult for His Majesty the King's envoys to obtain, because they, the Germans, would not make it except for 4 or 5 years."
+  },
+  {
+   "preklad": "Item, that the said men of the old and the new league are bound and obliged, at every request of His Majesty the King, to send of their people to all those places he pleases, against his enemies, whatever number shall be requested, from 30 downwards [?], at four and a half Rhenish florins a month per man, and the money is to be paid at Lyon or at Geneva; and the said men whom they must send to His Majesty the King on request are to be armed in three kinds: one third with long lances [pikes], another with hand-guns, and the other third with crossbows, His Majesty paying them with his own money, and not otherwise."
+  },
+  {
+   "preklad": "Item, that these Germans, at the beginning of the treaty of this league, were at their own expense, with six or eight thousand persons, to harass and make war on the Duke of Burgundy from the side of the County of Burgundy (as they have done), but that at the same time His Majesty the King was bound to send 400 lances of his own against Burgundy from the side of Champagne, to wage the war in common; and because His said Majesty has not been able to do this, these Germans have greatly grieved and complained of it."
+  },
+  {
+   "preklad": "Item, that should these Germans be in need of aid, and ask for the help and succour of His said Majesty, and should he be so occupied with his own wars that he could not send men, he is obliged to give them, or pay at Lyon or Geneva, every year in four instalments, 80,000 Rhenish florins."
+  },
+  {
+   "preklad": "Item, that His Majesty the King, in token of goodwill and affection towards them, is obliged every year to give them 20,000 francs in four instalments, paid at Lyon as above."
+  },
+  {
+   "preklad": "Item, that neither the one party nor the other shall make peace or truce with the Duke of Burgundy without first notifying the other, and with the inclusion of the other party. So Your Excellency will now judge whether these are articles between equal and equal, and in whose greater favour they are, etc.; and I inform you that they have been signed only by the envoys of both parties, and therefore this ambassador of His Majesty the King who has left to go to them carries His Majesty the King's ratification and the authentic instrument in His Majesty's name. Item, 10,000 francs for the two instalments of the 20,000 pension written above. But it is doubted that these Germans are firm in their purpose regarding the agreement, because the third article has not been observed by His Majesty the King."
+  },
+  {
+   "preklad": "In the said confederation they have reserved on their side His Holiness our lord the Pope and the Most Serene Emperor, and no others; and when at the beginning they entered Burgundy, they sent to declare war on the Duke of Burgundy for two reasons: the one, because the said Duke had made raids [corrane ?] in the County of Ferrette; the other, because he is engaged in offending the Empire, whose dignity they are obliged to defend and uphold as its vassals and protectors. And I have heard that just now they have burst into the country of Vales [Vaud], to make war on the lands of the Count of Romont, because he is in the service of the Duke of Burgundy."
+  },
+  {
+   "preklad": "His Majesty the Emperor is sending here to His Majesty the King two counts as ambassadors, which is taken as a sign that there is no hope nor negotiation of an agreement with the Duke of Burgundy; and likewise His Majesty the King is sending to Metz two of his honourable barons, Monseigneur de Nevers and Monseigneur de Châtillon, newly created Count of Étampes, to meet at the said place with other ambassadors of the aforesaid Emperor, to conclude and confirm together this league and understanding of theirs."
+  },
+  {
+   "preklad": "I commend myself humbly to Your Excellency."
+  },
+  {
+   "preklad": "Given at Paris, 3 February 1475. — And yet there is no great hope of the said league [between the Emperor and the King]."
+  },
+  {
+   "preklad": "Your Highness's humblest servant, Christophorus Bullatus."
+  },
+  {
+   "preklad": "On the back: To the Most Illustrious and Most Excellent lord, Lord Galeazzo Maria Sforza Visconti, Duke of Milan and of Genoa and of Cremona, my most honoured lord, etc."
+  },
+  {
+   "preklad": "(With seal.)"
+  }
+ ],
+ "poznamky": [
+  "Correction of the division: most of its original (from “non volevano farla…” to “Cum sigillo”) had slipped, after the page break, into poznamky_editora. The text was copied into the paragraphs (the poznamky_editora field left as it is), the running head “DES AMBASSADEURS MILANAIS- 23” removed and the articles of the treaty split into separate paragraphs. The editor's Italian note “Una linea in cifra” (one line in cipher) was inserted into the text in place of the asterisk.",
+  "OCR corrections: “Ill rao” > “Ill.mo”, “Atamani” > “Alamani”, “dieta” > “dicta”, “do' esseno” > “dove esseno”, “Ilano” > “Hano”, split words joined. “corrane” (perhaps “correrie”, raids) and “infiorano” (perhaps “intrarano”, they invaded) left as they are. [Note added in the English translation: “dove esseno” is probably “dovesseno” (= dovessero, ‘they were to’), which is how it is translated.]",
+  "“da 30 in giuso”: so the text reads (from 30 downwards); Gingins in his summary states that the Swiss are to supply up to 50,000 foot soldiers. The figure is kept as in the text; the sense is uncertain.",
+  "“paese de Vales”: Gingins refers this to Vaud – according to his note, the men of Bern and Fribourg occupied several castles of Romont's appanage at the beginning of January 1475 (Schilling).",
+  "Gingins: the documents on the league of Louis XI with the Swiss are printed in Lenglet-Dufresnoy's edition of Commynes, vol. III: the King's full power (2 August 1474), the Bernese declaration on the articles (2 October 1474), the Latin treaty with the eight cantons (26 October 1474), the French text with the ratification of Solothurn and Fribourg (10 January 1474 old style), the King's confirmation (2 January 1475), the distribution of the 20,000 livres of pensions (Bern, 5 April 1475; in addition to the 20,000 Rhenish florins of the treaty), the final ratification by the cantons (6 April 1475).",
+  "Gingins: the Swiss Confederation, then called the League of Upper Germany, comprised the eight old cantons and the towns of Solothurn and Fribourg. The Swiss invaded Franche-Comté at the end of October 1474 and besieged Héricourt (dispatch III). The declaration of war is dated 25 October 1474 and was delivered to Charles by a herald at the siege of Neuss (Schilling).",
+  "Gingins: the imperial envoys = the Count of Leiningen and Heinrich von Griesbach, the Emperor's steward. The negotiations led to the Treaty of Andernach between Frederick III and the plenipotentiaries of Louis XI of 31 December 1474 (dated 1475, because in the Empire the year was reckoned from Christmas).",
+  "Of interest: according to the dispatch, Swiss mercenaries in French service were to turn out armed in thirds: long lances [pikes], hand-guns and crossbows, for pay of 4½ Rhenish florins per man a month, paid at Lyon or at Geneva. The Swiss wanted the league for only 4–5 years; the King obtained its lasting for his lifetime."
+ ],
+ "shrnuti": "The Milanese envoy in Paris sets out the main articles of the league of Louis XI with the Swiss against Charles the Bold: duration for the King's lifetime, mercenaries on request at 4½ florins a month (one third pikes, one third hand-guns, one third crossbows), 80,000 florins a year in lieu of military aid, and a pension of 20,000 francs. The Swiss are angry that the King has not attacked from Champagne; the Emperor and the King are to negotiate an alliance at Metz.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

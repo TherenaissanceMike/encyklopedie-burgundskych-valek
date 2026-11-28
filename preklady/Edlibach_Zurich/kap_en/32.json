@@ -1,0 +1,17 @@
+{
+ "cislo": 32,
+ "odstavce": [
+  {
+   "preklad": "On the deed at Montbéliard."
+  },
+  {
+   "preklad": "Not long afterwards about two hundred Burgundians came to a village near Montbéliard and wished to plunder it. When this became known in Montbéliard, where about seventy German horsemen lay for the defence of the country, they rode out and divided into two bodies (huffen). One body rode towards the Burgundians and, by provoking them, led them round until it had brought them to the place that was most favourable to its own men and where they knew their advantage. There the foremost turned against the Burgundians and sounded a trumpet, and immediately thereupon the second detachment, which had been standing quietly aside in ambush, struck them as well. Thus they put the Burgundians to flight, drove most of them down over the rocks so that they fell to their deaths, and killed many. Over two hundred dead were left on the field [?]. Then the Germans returned home and none of them came to any harm. And hardly ever did eight days pass without their doing something similar."
+  }
+ ],
+ "poznamky": [
+  "OCR corrections: ‘volang’ → ‘vnlang’ (not long), ‘ij.’ → ‘ijᶜ’ (about 200), ‘lülscher’ → ‘tütscher’ (German), ‘junen am allerfücklichesten’ → ‘jnnen am allerfüglichesten’, ‘ad’ → ‘da’, ‘ob ij‘’ → ‘ob ijᶜ’, ‘keim’ → ‘keinem’.",
+  "[?] Numbers: over 200 dead from about 200 Burgundians is suspect; the superscripts of the numerals are damaged in the OCR; to be checked in the edition.",
+  "‘ritter’ here = horsemen (number and movement of cavalry), ‘zu lantwer’ = as a defence of the land, a garrison. ‘by sitz’ translated ‘aside’ [?]."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026, Usteri's edition, 1847); revised against the original by Claude Opus on 26 November 2026; not proofread by a human"
+}

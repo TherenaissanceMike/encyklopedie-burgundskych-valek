@@ -1,0 +1,30 @@
+{
+ "cislo": 63,
+ "nadpis": "How the Duke of Burgundy with a great army laid siege to Nancy once again",
+ "odstavce": [
+  {
+   "preklad": "While the Duke of Lorraine concluded his business with the Confederates and returned home, the Duke of Burgundy considered and thought that if he devised a ruse to draw the Confederates far away from their country, he would succeed. And so he again dared to harm the valiant Duke of Lorraine and resolved to lay siege once more to Nancy, with very large and powerful artillery and in his own person. He began to inflict such distress on the honest poor people in the town by hard shelling and assaults, and above all they suffered the greatest torment from hunger, for things had gone so far with them in the town that they had to eat horses, rats and other unclean animals; they also had very little wine or bread. Nevertheless, as honest people, they defended themselves so long and so stubbornly that in the end they thought they could no longer bear such distress. Even so they agreed among themselves and, at one end of the town, let a messenger down over the wall on a rope and sent him to their lord, the Duke of Lorraine, and invoked him for help. The Duke of Burgundy did not suppose that anyone had got out of the town so that help could come to them. Nevertheless he was not discouraged and tormented [?] the poor people with assaults, shelling and other pressure. He also threatened them daily that they must die and hang, and thought to frighten them so that they would beg him for mercy. But God, who never abandoned his own, gave them strength, so that in such great distress they held out for a month or three, until their deliverance. And it was a great miracle, for [the Duke] had so damaged the town's walls by bombardment that they set wine casks in front of them, and in some places they also stretched tents and other cloth, as was all seen when [the Confederates] got there. But he took the Confederates for beggars and did not think they would be ready so soon to seek him out as far away as they nevertheless did. Had the matter succeeded for him there, he would have been so bold as to try to march into the Sundgau and Alsace. For Hagenbach's death still lay on his mind, and day and night he pondered how he might get into that land again and destroy the poor people in Breisach and elsewhere. But he did not consider the matter well, for what he intended to do to the poor people was done to him, as will be heard."
+  }
+ ],
+ "poznamky_prekladu": [
+  "Page 228 is badly damaged and the OCR of the 1862 edition has lost most of the text here; the whole translation of this chapter rests on an uncertain reading of the manuscript – worth verifying.",
+  "‘ze pingen[?]’ = to torment (pinigen), reading uncertain.",
+  "According to other sources the second siege of Nancy began on 22 October 1476 (outside the transcription); Schilling's ‘a month or three’ is kept.",
+  "‘hagenbachs tot’ = the execution of the Burgundian bailiff (Landvogt) Peter von Hagenbach at Breisach (9 May 1474, outside the transcription)."
+ ],
+ "poznamky": [
+  {
+   "strana": 226,
+   "text": "l. 18 manuscript ‘vnder ein andern rättig’, in the OCR of the edition a gap instead of ‘rättig’; l. 25 manuscript ‘müst’, edition ‘müſtend’; l. 29 manuscript ‘alß’, edition ‘alſo’; l. 36 manuscript ‘alß ferr’, edition ‘alſo fer’; l. 43–44 manuscript ‘wan dz so er vermeint arme lüten zů zefügen’, garbled in the OCR of the edition (‘wann — er vermeint armen —’)"
+  },
+  {
+   "strana": 227,
+   "text": "page without text"
+  },
+  {
+   "strana": 228,
+   "text": "page without illumination, but badly damaged: the ink in the middle part has faded and the illumination from p. 229 shows through the text markedly. Read from strips with the background subtracted (blue channel). The OCR of the 1862 edition has lost most of this chapter (the rubric and first half of the text are missing, the text starts with the fragment ‘beſtimpt eim … ſoldner ein monadt’), so the beginning is read from the manuscript alone and there are many uncertain places"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation of our own transcription of manuscript S 23 fol. (25 November 2026); revised against the original transcription by Claude Opus on 26 November 2026; not proofread by a human"
+}

@@ -1,0 +1,37 @@
+{
+ "cislo": 104,
+ "nadpis": "Basel without fortifications, first snow; Charles's letter to the Count Palatine Frederick (December 1475)",
+ "odstavce": [
+  {
+   "preklad": "[440] I wondered greatly that the men of Strasbourg were battering down walls before the wall of their city and razing to the ground certain monasteries, namely St Mark's, St Catherine's, the Carthusians', St John's in Undis, the Carmelites' etc., whereas the men of Basel made no outworks at all, except that they placed their bombards in the towers and strengthened the city walls here and there. I had it from a certain citizen of Basel that the upper Confederates had forbidden them this and had advised the men of Basel to do this only: when they heard that the Burgundian meant to besiege them, they should let them know; then they would at once send eight thousand of their stoutest men into their city, who would give them help and aid until they themselves could come with all their might and dispose of the Burgundian altogether; in view of this they were not making outworks. And they act foolishly, for darts foreseen strike less."
+  },
+  {
+   "preklad": "[Dec. 20] On the eve of St Thomas a great snow fell, and only then did winter first set in, for before that there had been clear, fine weather for six whole weeks."
+  },
+  {
+   "preklad": "The illustrious prince, Lord Frederick, Count Palatine of the Rhine at Heidelberg, seeing that matters between the Duke of Burgundy and the allies of the Great League of Upper Germany were tending towards battle, sent his envoys to Nancy, where Duke Charles himself then was, since he possessed the whole duchy of Lorraine, so that they might try out ways by which he could be a mediator and reconcile them on both sides. He received them with respect, and at length gave them an answer and dismissed them thus, as below."
+  },
+  {
+   "preklad": "[Dec. 2] To the illustrious and mighty prince, Lord Frederick, Count Palatine etc."
+  },
+  {
+   "preklad": "Illustrious and mighty prince, kinsman, most dear as a brother. We have gladly heard your envoys, not so much on account of their embassy as out of regard for your person, to which we are most deeply attached and to which we give immense thanks [441] for having offered itself to undertake those things which it thinks expedient for us for the pacification of German affairs. On these matters it is fitting that you should plainly understand that the Emperor, not ignorant of whatever wrong he had plotted against us, at length sought peace and, having sought it, confirmed it; in this peace we included our confederates. But for those who throughout Germany are commonly called the allies (colligati) he made no mention, since he plainly recognises how unjustly they fell upon us and our subjects, who suspected nothing of the kind; and for the Swiss he sought a truce of some months, supposing that in the meantime they would make us full restitution. The King of the French, however, although he incited Sigismund, Duke of Austria, the Swiss themselves and very many other peoples of Upper Germany to fall away from their fealty and duty towards us, nevertheless never showed during the negotiations that he desired their cause to be safe. These things we frankly recall to you by the right of your friendship, since we do not suppose but know, nay firmly believe, that you have our honour and our security at heart just as if your own business were in hand; and indeed it is, since we hold you in a brother's place. Therefore we have answered your envoys that, once full restitution has first been made to us, we are ready to hear conditions of peace, and rather with your efforts and authority added than those of anyone else, since we trust you of our own accord as we trust ourselves; but should restitution be deferred, we could not, in keeping with our custom and our dignity, come to any agreements."
+  },
+  {
+   "preklad": "Illustrious and mighty prince, kinsman, most dear as a brother, may the supreme and great God preserve you auspiciously and happily. From our town of Nancy, the second day of December, in the year etc. 75."
+  },
+  {
+   "preklad": "Your kinsman, most dear as a brother, Charles, Duke of Burgundy."
+  }
+ ],
+ "poznamky_prekladu": [
+  "'[44 Mirabar' corrected to [440] from the source. Vischer refers to Strobel (III, 344) on the demolition of the Strasbourg monasteries. St John in Undis = the commandery of the Knights of St John at Strasbourg (outside the transcription). 'jacula provisa minus feriunt' is the same saying of St Gregory as in section 102.",
+  "[Dec. 20] The eve of St Thomas (21 December) = Wednesday 20 December 1475.",
+  "'confederatos de magna liga' (para. 3) is translated as allies, since it means the whole Great League, not only the Confederates.",
+  "[Dec. 2] The letter is dated at Nancy, 2 December 1475 (Saturday). Apparatus: the manuscript has 'Swetenses' (corrected by the editor to Switenses). 'mollitus' (= molitus, had plotted) and 'appeciit' (OCR 'appecüt') are left in Knebel's form.",
+  "Vischer: peace between the Emperor and Charles was concluded by plenipotentiaries on 17 November 1475 in the camp before Nancy (not before Neuss, as the Eidgenössische Abschiede wrongly state). In an additional article the Emperor undertook to settle Charles's claims to the county of Pfirt (Ferrette) within six months; otherwise both sides were to have a free hand.",
+  "Vischer: in the covering letter to the treaty of the nine-year truce (Soissons, 13 September 1475) Louis XI granted Charles the right to subjugate Pfirt and Alsace again; if the Bernese and their allies helped those lands, Charles might proceed against them without the King taking their part. Charles's words about the King of France therefore correspond to the facts.",
+  "Vischer: Strobel (III, 349) quotes this letter from Knebel's diary (which he wrongly ascribed to Niklaus Gerung, called Blauenstein), not from a Strasbourg manuscript, as Kirk supposed."
+ ],
+ "prelozil": "Claude Opus (AI), 26 November 2026, from the original (Vischer's transcription of the autograph, Basler Chroniken), with the Czech translation as an aid; not proofread by a human"
+}

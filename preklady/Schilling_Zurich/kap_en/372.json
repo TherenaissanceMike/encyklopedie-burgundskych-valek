@@ -1,0 +1,18 @@
+{
+ "cislo": 372,
+ "odstavce": [
+  {
+   "preklad": "372. How very many good comrades perished and lost their lives in the snow on the Gotthard."
+  },
+  {
+   "preklad": "And when they came to the Gotthard, some wilful people ran ahead, raised a clamour and would listen to no one, however strictly they were forbidden. Then a great, violent avalanche came rushing down from the mountain above, and beneath it, alas, many good comrades were caught and swept away. Some by God’s grace got out again, although they had lain in it overnight, and remained alive. This certainly had to happen by the special grace and mercy of almighty God, for without doubt they suffered great pain. Some also came out alive and died soon afterwards, but most of them, alas, remained dead in it, for many were found afterwards; and then each lamented those of his own whom he had lost. May merciful God grant them eternal rest."
+  }
+ ],
+ "poznamky": [
+  "Text correction: the heading had been split by a break (‘an dem Gothart _ / in dem scehne verdurbent…’); the second half of the heading had fallen into the text. Heading joined, ‘scehne’ → ‘schnee’ (OCR; the variant has ‘in dem schnew gar iemerlich’). The text and the concluding prayer were merged into one paragraph following the edition, and stray ‘.’ and ‘:’ removed.",
+  "Variants: heading ‘in dem schnew gar iemerlich verdurbent’ (very pitifully); ‘dannen gezogen’; ‘kament, die wurden’; ‘die dennocht über (nacht)’; ‘erbermden’; ‘on zwivel’.",
+  "Tobler: the avalanche struck the army on the return journey (Edlibach wrongly places it on the outward journey); on 21 December 1478 the details were already known in Locarno, and on 24 December Bern wrote that it was clearly said that its people had suffered great loss ‘on the Gotthard through the fall of avalanches’.",
+  "‘verzuckt’ = swept away, carried off (glossary: wegreissen). ‘schnelowinen’ = snow avalanche. The connection between the clamour and the fall of the avalanche is only hinted at in the text (interpretation not from Tobler)."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

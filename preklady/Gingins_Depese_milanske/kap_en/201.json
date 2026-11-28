@@ -1,0 +1,56 @@
+{
+ "cislo": 201,
+ "odstavce": [
+  {
+   "preklad": "CCI. Antonio d'Appiano to the Duke of Milan. Lausanne, 14 May 1476"
+  },
+  {
+   "preklad": "Most Illustrious and Most Excellent my Lord. (Omissis omittendis.) Monseigneur of Burgundy will not change his lodging this week; some say it does not seem [advisable] to the physicians, and Messer Guglielmo told me late yesterday evening that he has many matters to dispatch before he leaves. It is true that on Sunday morning Messer Bartolomeo gave him to drink a decoction of prepared water, which, he says, purged him very thoroughly several times of a certain melancholic matter, and that he had never held him to be properly clean except now."
+  },
+  {
+   "preklad": "Some Swiss having gone, under a pennon \"Francho\", as they call it, which in my fashion may be called a little banner, towards a castle called Murten, into a certain village, and Monseigneur de Romont having had warning and notice of it, he went with part of the troops who are with him to find them and put them to flight; some were killed, and four of them he had brought here to the said Monseigneur, so that he could question and examine them about their provisions and the measures they are taking and mean to keep to. Monseigneur de Viry came here with Monseigneur de Romont and spoke at length with Madame, and Monseigneur de la Chiapella was present there and no one else. When the two of them had left, I asked Madame whether Monseigneur de Viry had been to Fribourg; she replied no, but that he had indeed spoken with Monseigneur of Gruyère, who had told him that the Lord King of France was urging very strongly that these Germans should wage this war vigorously against Monseigneur of Burgundy, giving them hope, etc."
+  },
+  {
+   "preklad": "Speaking yesterday evening with Monseigneur Gulielmo, I asked him what conclusion Monseigneur de Contay had brought; he replied that he has not yet spoken to Monseigneur [the Duke], at which he is half put out, and he added: \"the Lord Mag° [?] sets no store by the King, nor should he, because he is too changeable.\" And speaking at length of many things in general, I asked what His Majesty has to say about Vaudémont; he replied: \"The King says that he has not meddled in it, nor does he meddle in it.\" From this it seems, after all, that he has reported something. I do not know what to think or believe."
+  },
+  {
+   "preklad": "The four Swiss brought here have said that, if Monseigneur of Burgundy draws near them, they are resolved to gather together and come to find him, and that they will be ten thousand persons. I believe they would have named a larger sum had it not been for fear."
+  },
+  {
+   "preklad": "Monseigneur of Turin took medicine this morning and sent to ask for me, saying that he could not leave the house for that reason. When I reached him he told me, with a very great show of gladness, that yesterday evening he had been fully and well dispatched with the conclusion he is to bring back to Your Excellency on Madame's part, and that this morning Messer Guglielmo Rocifort had likewise brought him the conclusion on this matter on behalf of Monseigneur of Burgundy; and having spoken with him at length on this matter, he [Rochefort] told him among other things that Pallomaro was a fool. And he begged me to inform Your Lordship that he would leave next Friday, the 17th. I told him that the better dispatched he came, the more it would please me; but I reminded him, as his partisan, not to come with words but with real effects, cutting off for the future these intrigues and trails (trame et piste) (sic). He said he would do so."
+  },
+  {
+   "preklad": "I commend myself to Your Highness."
+  },
+  {
+   "preklad": "From Lausanne, 14 May 1476."
+  },
+  {
+   "preklad": "Of the same Your Highness"
+  },
+  {
+   "preklad": "Signed: the most devoted little servant"
+  },
+  {
+   "preklad": "Antonius de Aplano."
+  },
+  {
+   "preklad": "On the back: To the Most Illustrious Prince and Most Excellent Lord, the Duke of Milan, etc."
+  },
+  {
+   "preklad": "(With seal)"
+  }
+ ],
+ "poznamky": [
+  "Correction of the division: the last two paragraphs were editor's notes 1 and 2 (missing from the poznamky_editora field); they have been removed from the paragraphs and their content is given below. OCR corrections: footnote numbers removed, \"Pranza\" → \"Franza\", \"corno\" → \"como\", \"mu cum\" → \"ma cum\".",
+  "Gingins: Guglielmo = Guillaume de Rochefort. Messer Bartolomeo = the physician of the Duchess of Savoy, who also treated Charles the Bold and during his illness enjoyed his full confidence. Sunday = 12 May 1476.",
+  "\"Penono Francho\": evidently a free pennon (German Freifähnlein), i.e. a volunteer expedition outside the official army.",
+  "Gingins: Murten belonged to the Count of Romont; from the beginning of the war it was held by the Bernese and the men of Fribourg, who entrusted its defence to Adrian von Bubenberg; the Swiss garrison probably made a sortie towards Payerne, which was held by Romont's men.",
+  "Gingins: Viry = Philibert de Viry, lord of Rosey. According to a letter of Count Louis of Gruyère to Fribourg of 6 May 1476, the two had met two days earlier at the castle of Vaulruz (Gingins: \"Vaurus\"); Viry proposed that the count should carry peace proposals to the men of Fribourg, and the count refused without the written consent of the Duke of Burgundy.",
+  "Gingins: the report of the King's urging corresponds to the letter of Louis XI to the Swiss from Lyon of 24 March 1476 (Knebel). Contay had returned from his second embassy to Louis XI at Lyon. Vaudémont = the surprise of Vaudémont in Lorraine. \"El S.re Mag°\" is unclear; Gingins understands \"Duke Charles, his master\".",
+  "Gingins: Monseigneur of Turin = Jean de Compey, Bishop of Turin, member of the Piedmontese regency council; he had come to Lausanne to report to the duchess on his embassy to Milan, and she sent him there again. Charles the Bold had no resident envoy in Milan, and so he sent his message through the bishop. Palomaro = Giovanni Palomaro, envoy of Ferdinand I of Naples. Friday 17 May 1476 agrees with the calendar.",
+  "Of interest: the captured Swiss state that 10,000 men will march against Charles; Appiano thinks that out of fear they gave a lower figure."
+ ],
+ "shrnuti": "Charles the Bold remains at Lausanne after his treatment. The Count of Romont routed a Swiss detachment near Murten and sent four prisoners to be questioned, according to whom the Swiss will march against the duke with 10,000 men; according to the Count of Gruyère, Louis XI is urging the Swiss on to war.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

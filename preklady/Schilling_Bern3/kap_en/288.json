@@ -1,0 +1,39 @@
+{
+ "cislo": 288,
+ "nadpis": "How the Duke of Burgundy took the castle of Vaumarcus (Famerckh [?]) and garrisoned it as needed with his best servants and men",
+ "odstavce": [
+  {
+   "preklad": "Afterwards the Duke of Burgundy took the castle of Vaumarcus (Famerki), intending to march by that way towards Neuchâtel and carry out his intended will. He also garrisoned this castle with his botnern [?] and trusty men, and furthermore with guns and other war materiel as required in every respect, and promised them on his princely faith and honour that he would relieve them as soon as they were attacked and as soon as he received or heard from them the agreed sign. When the said Duke of Burgundy had, alas, succeeded [in dealing with] the valiant men in Grandson and had killed them so shamefully, he rejoiced greatly in his pride and thought that no one could any longer withstand him. With his men he made many plans as to what he now meant to do and undertake further [?], for he supposed that the Bernese and the other Confederates and allies were so frightened and cast down by the affair of Grandson that he would meet no more resistance from them. And they held a whole series of councils among themselves."
+  },
+  {
+   "preklad": "Item: one counsel was that the Duke should pitch a mighty camp before Fribourg or Bern, display his might and strength and have his banners raised as well. Then there would be no resistance to him; and when he had taken one city, the other would be taken too, and there would be no more resistance from anyone."
+  },
+  {
+   "preklad": "Item: the second counsel was that he should pitch no camp, but march with his might and strength through the Confederates, and whatever he could take and win in the countryside or from small towns or castles otherwise, he should give it all over to fire and blood and leave no one alive. That would spread the report through all the German lands, and everyone would surrender to him."
+  },
+  {
+   "preklad": "Item: against this some advised that the Confederation is a narrow land, everywhere surrounded by mountains, and poor besides, and he could win little in it; his men would have to suffer great hunger and want. They thought that if he marched through the land and did no harm to anyone, everyone would surrender and offer no resistance. And so there were many other counsels and plans which were devised by them. Soon, however, it turned out otherwise, as follows below."
+  }
+ ],
+ "poznamky_prekladu": [
+  "“Famerckh[?]” (rubric) / “Famerki” (text) = Vaumarcus, a castle on the Neuchâtel shore of the lake between Grandson and Neuchâtel.",
+  "“botnern[?]” – reading and meaning uncertain (perhaps “besten”, best, cf. the heading “mit sinen besten dienern”); left in the original.",
+  "“wortzeichen” = agreed sign.",
+  "“fürwerthin[?]” – uncertain, perhaps “fürwert hin” = further, henceforth."
+ ],
+ "poznamky": [
+  {
+   "strana": 637,
+   "text": "Famerckh / Famerki = Vaumarcus (castle on Lake Neuchâtel)"
+  },
+  {
+   "strana": 638,
+   "text": "“botnern” – uncertain (perhaps “besten”?); “wortzeichen” = agreed sign"
+  },
+  {
+   "strana": 639,
+   "text": "“fürwerthin” – uncertain (perhaps “fürwert hin” = further)"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original by Claude Opus on 25 November 2026; not proofread by a human"
+}

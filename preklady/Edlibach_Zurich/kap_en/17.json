@@ -1,0 +1,19 @@
+{
+ "cislo": 17,
+ "odstavce": [
+  {
+   "preklad": "Here this book now tells how Hagenbach, called […], was captured at Breisach [?]. Read on."
+  },
+  {
+   "preklad": "In the same Lent of the year 1474, on Good Friday, Hagenbach the bailiff (Landvogt) went about openly at Breisach on the Rhine with his trumpeters and pipers and forced a priest to serve him a whole Mass, which was indeed contrary to the order of the universal Christian Church. When he then came from the church, he held a great feast with pipers. In the town there were many of his mercenaries, Welsch and German. And he told the Germans that he wished to have a ditch dug around the town and that all must work on it, women and men, young and old. But his intention was that, once all had gone out before the town to work on the ditch, he would shut them all out and keep the town only with the Welsch against all the allies."
+  }
+ ],
+ "poznamky": [
+  "OCR correction: ‘pfilfren’ → ‘pfiffren’, stray quotation marks removed (‘‘vasten’, ‘‘vnd’).",
+  "The heading is garbled in the OCR (‘der genant Nee zu RersaheR’). ‘RersaheR’ is most likely ‘Brisach’; the word after ‘genant’ cannot be determined; in the translation […] and [?]. To be verified in the manuscript.",
+  "Good Friday 1474 = 8 April 1474 (Easter 10 April). According to the liturgy no Mass is said on Good Friday, hence ‘contrary to the order of the Church’ (outside the text).",
+  "‘die stat … allen puntgnossen vorzubehalten’ I understand as ‘vor allen puntgnossen zu behalten’ (to keep against all allies).",
+  "Cf. Schilling chs 104–106 (the Welsch garrison at Breisach, Hagenbach’s plot and capture)."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026, Usteri's edition, 1847); revised against the original by Claude Opus on 26 November 2026; not proofread by a human"
+}

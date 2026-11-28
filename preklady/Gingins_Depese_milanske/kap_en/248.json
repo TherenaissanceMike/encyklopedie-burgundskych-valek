@@ -1,0 +1,42 @@
+{
+ "cislo": 248,
+ "odstavce": [
+  {
+   "preklad": "CCXLVIII. Antonio d'Appiano to the Duke of Milan. Gex, 22 June 1476 (evening)"
+  },
+  {
+   "preklad": "Most Illustrious and Most Excellent my Lord, commending myself always to the good grace of Your Sublimity. At this 22nd hour word has come to this Madame that yesterday, after dinner, Don Federico took leave of Monseigneur of Burgundy to return to King Ferrante, his father. Monseigneur of Burgundy and everyone were astonished that he had asked for leave without the least word ever having been heard of it by any way; and it was a still more astonishing thing that, immediately on taking leave, he mounted his horse without any delay, with all his people."
+  },
+  {
+   "preklad": "Monseigneur de La Marche, he too, left the camp yesterday to come to Your Lordship, and has written here that Don Federico has about 400 with him, and that from this leave-taking and so sudden a departure it is held that King Ferrante has an understanding with the King of France, etc."
+  },
+  {
+   "preklad": "From the town of Gex, 22 June 1476."
+  },
+  {
+   "preklad": "Most devoted little servant"
+  },
+  {
+   "preklad": "Signed: Antonius de Aplano."
+  },
+  {
+   "preklad": "On the back: To the Most Illustrious and Most Excellent Prince, Lord Galeazzo Maria Sforza Visconti, Duke of Milan, etc."
+  },
+  {
+   "preklad": "By the posts, in haste."
+  },
+  {
+   "preklad": "With seal."
+  }
+ ],
+ "poznamky": [
+  "Correction of the division: the end of the letter (signature, address, note on the post and the seal) had slipped into the editor's notes; it has been restored to the paragraphs, and the field poznamky_editora is left unchanged. Note numbers removed.",
+  "'22nd hour' in the Italian reckoning from sunset; according to Gingins's conversions in the following dispatches (16th hour = 1 p.m.), it corresponds to about 7 in the evening.",
+  "Gingins: Don Federico = Federico of Aragon, Prince of Taranto.",
+  "Gingins: Commynes (Book V, ch. 3): 'The said prince took leave of the said duke on the evening before the battle.'",
+  "Gingins: on the departure of Olivier de La Marche see no. 244; on Don Federico's recall, no. 243.",
+  "Of interest: the Prince of Taranto left the Burgundian camp on 21 June, the day before the battle, suddenly and with about 400 horse; on the same day Olivier de La Marche also left with his escort. The Burgundian army was thus weakened immediately before the battle."
+ ],
+ "shrnuti": "Don Federico, Prince of Taranto, unexpectedly took leave of Charles the Bold the day before the battle and left at once with some 400 horse, which is interpreted as an understanding between the King of Naples and France.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

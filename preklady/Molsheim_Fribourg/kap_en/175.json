@@ -1,0 +1,26 @@
+{
+ "cislo": 175,
+ "odstavce": [
+  {
+   "preklad": "175. Song of the battle of Murten."
+  },
+  {
+   "preklad": "[Now I return to the proper matter of these things, where I left it before, so that it may not be forgotten and may be set down in order according to my understanding.] When the Burgundian duke had taken such shameful flight from Murten, and had had to leave behind him and had lost his men, a mighty people from all lands, and besides all the goods he had with him in the camp, whether guns, gold, silver or other costly goods beyond telling, he came in his flight on the same day to Morges. There, without any doubt, and not undeservedly, he had little joy; he had himself shut up in a private chamber and bore himself so sorrowfully, in such great misery, that no one dared to come to him or approach him. Although the Duchess of Savoy came to him at once, she could not be admitted to his presence, for all joy in him was extinguished."
+  },
+  {
+   "preklad": "And when he left Morges with those of his people whom he still had with him, he contrived, with great treachery towards the Duchess of Savoy, to take the rightful lord of Savoy and her other children with him into Burgundy, in order to display his power and arrogance all the further. The duchess began to consider this and came to repent, and she meant to betake herself away from him with the children back to her own land and to slip away secretly. But this she could neither do nor bring about, for she was taken by force from her wagons by the Lombards whom the duke had appointed for the purpose, thrown without any mercy onto a horse and carried off into Burgundy, and some of her children with her. The eldest lord of Savoy, however, was secretly hidden by some of his valiant people, so that he was not carried away."
+  },
+  {
+   "preklad": "And the Duchess of Savoy was taken to a castle in Burgundy, where she lay captive for some time, until afterwards by cunning she secretly got away again. Then, on the way, she was stopped and waylaid by some foot soldiers from among the Confederates, and everything she had with her, whether jewels, clothes or other things, was taken. And so she received her just wages, which she had richly earned many times over in these affairs and wars at the hands of the two valiant cities of Bern [and Fribourg], [as you have well heard above]."
+  }
+ ],
+ "poznamky": [
+  "Text: under the heading “Ein lied …” Büchi does not print Molsheim's text of the song, but only refers to Schilling, chapters 311 and 312, and to vol. II, pp. 75–76; it is followed immediately by the prose account of the duke at Morges (in Schilling this is the end of chapter 312, after the songs). The song therefore has to be read in Schilling; whether the manuscript contains it would need to be checked in the manuscript. Manuscript A has no heading.",
+  "Text correction: markers and line numbers removed, as well as a stray note of Büchi's (“Für die Seelenruhe … ebenda 654.”) in the middle of the word “heim-lich” and an empty paragraph “*”; divided words joined (“heim-lich”, “er-löschen”, “ge-worfen”, “mänig-faltig”); OCR “tniner” → “miner”, “gftt” → “güt”, “miist” → “müst”, “körnen” → “komen”, “eitest” → “eltest”, “[a/s … hand\\” → “[als … hand]”. Paragraphs regrouped by sense rather than by the page break.",
+  "Büchi (on the song): it may be connected with the gift of 100 shillings by the people of Murten to a master who had composed a “Burgundian song”, or it may be Tüsch's song. The Fribourg council presented the poet Veit Weber with clothing worth 100 shillings for the fine songs in which he praised the town (first half of 1476), and the same amount again in 1480.",
+  "Büchi: Duchess Yolande was imprisoned in the castle of Rouvres near Dijon, from which she was freed on 2 October 1476 by Charles d’Amboise on behalf of Louis XI.",
+  "Variant S mocks the duchess: she received “the true reward from her Messiah and idol, the Duke of Burgundy”; it also describes the duke's grief at greater length, as he thought of the Confederates making merry in his camp.",
+  "Compared with Schilling: Molsheim omits the mention of the King of Naples at Morges; the duchess is waylaid by “foot soldiers from among the Confederates” (Schilling: “German foot soldiers”); she had earned her wages at the hands of “the two valiant cities of Bern [and Fribourg]” (Schilling: of the Bernese and their Confederates), and Schilling's sentence that she was the originator and instigator of all these wars is missing."
+ ],
+ "prelozil": "Claude Opus (AI), 26 November 2026, from the original (Büchi's edition, 1914), with the Czech translation as an aid; not proofread by a human"
+}

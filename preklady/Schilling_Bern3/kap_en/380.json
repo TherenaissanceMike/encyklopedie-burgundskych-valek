@@ -1,0 +1,59 @@
+{
+ "cislo": 380,
+ "nadpis": "The names of the prisoners are likewise partly recorded here",
+ "odstavce": [
+  {
+   "preklad": "First Sir Anthonig and Sir Badein, both bastards of Burgundy."
+  },
+  {
+   "preklad": "Next the rich Count of Nassau, son-in-law of the Margrave of Lower Baden, whose own captain came to Bern."
+  },
+  {
+   "preklad": "Next the lord of Samaris [?]."
+  },
+  {
+   "preklad": "Next the lord of Blâmont."
+  },
+  {
+   "preklad": "Next the lord of Croÿ."
+  },
+  {
+   "preklad": "Next Sir Iop [?] von Alabin, captain from Naples."
+  },
+  {
+   "preklad": "Next the lord of Thasana [?]."
+  },
+  {
+   "preklad": "Next the lord of Fontaine."
+  },
+  {
+   "preklad": "Next a mighty lord from Picardy."
+  },
+  {
+   "preklad": "Next the lord of Montensi [?]."
+  },
+  {
+   "preklad": "Next Hagenbach's son-in-law."
+  },
+  {
+   "preklad": "In addition also many other lords, counts, barons, knights and squires whose names I do not know."
+  }
+ ],
+ "poznamky_prekladu": [
+  "Anthonig = Anthony, the Great Bastard of Burgundy; Badein = Baldwin, likewise an illegitimate son of Philip the Good (outside the transcription).",
+  "The Count of Nassau = Engelbert II of Nassau (outside the transcription). “des recht houptman kam gen Bernn” – the sense is uncertain: perhaps his real captor (the one entitled to the ransom) came to Bern; translated literally.",
+  "“Samaris[?]”, “Iop[?] von Alabin”, “Thasana[?]”, “Montensi[?]” – uncertain readings, kept.",
+  "Hagenbach = presumably Peter von Hagenbach, Burgundian bailiff (Landvogt), executed in 1474 at Breisach (outside the transcription)."
+ ],
+ "poznamky": [
+  {
+   "strana": 860,
+   "text": "Anthony the Great Bastard and Baldwin, bastards of Burgundy, taken prisoner"
+  },
+  {
+   "strana": 861,
+   "text": "Engelbert of Nassau (son-in-law of the Margrave of Baden); Croij = Croÿ; “Iop von Alabin”, “Samaris”, “Thasana”, “Montensi” uncertain readings; son-in-law of Peter von Hagenbach"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original by Claude Opus on 25 November 2026; not proofread by a human"
+}

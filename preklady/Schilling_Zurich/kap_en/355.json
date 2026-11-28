@@ -1,0 +1,29 @@
+{
+ "cislo": 355,
+ "odstavce": [
+  {
+   "preklad": "355. How the Bernese bought grain in Strasbourg."
+  },
+  {
+   "preklad": "In the year when one counted from the birth of Christ one thousand four hundred and seventy-seven years, there was a great dearth of grain in the city of Bern and in all its lands and lordships. One mut of spelt cost two pounds and five shillings, one mut of hulled spelt five pounds, and a mut of rye four pounds. The rich and powerful, moreover, would not release their grain either in the city or in the countryside. It went so far that honest people from the Oberland, from the Haslital and elsewhere came more than once before the Bernese council and complained bitterly that they, their wives and their children were suffering great want. Some of them, and there were very many, had eaten no bread for two or three months and could not obtain grain for their money."
+  },
+  {
+   "preklad": "The councillors and burghers of Bern took this to heart and considered it. They sent two honest men, namely Heinrich Ditlinger of the Small Council and Diebolt Schilling of the Council of Two Hundred, to their good friends the people of Strasbourg, who were then in alliance with them and with the other Confederates, to buy a quantity of grain from them. This they also did. They bought in the city of Strasbourg a considerable quantity of grain, a good four and a half thousand Bernese mut of wheat and rye, and the money with which the grain was paid for they borrowed at interest in Strasbourg from honest people."
+  },
+  {
+   "preklad": "Very much had to be paid for the carriage of the grain, namely more than one Rhenish gulden for each Bernese mut from Strasbourg to Bern. With all the expenses connected with it, this came to a very large sum. The Bernese lost very much by it, because they sold the grain at a considerable discount, although in that time of dearth they could well have recovered the whole principal they had laid out. Nevertheless it was done for the common good and for the sake of the poor; the wise and powerful acted most honourably in this and considered it well, for they thereby sought the common benefit."
+  },
+  {
+   "preklad": "By God’s grace it succeeded so well and happily that soon afterwards grain became cheaper and the rich in town and country opened their granaries and could no longer keep them shut. The people of Strasbourg also showed the Bernese envoys who bought the grain great help and friendship in everything and remitted all the tolls for them. Likewise the bishop of Strasbourg remitted his share of the tolls, as did the men of Basel and others, which all together came to a very considerable sum; those lords and cities should never be forgotten for it. Moreover, all the grain was paid for within a short time with money from France, from the pension. Thereby the principal, the interest and everything that was owed in Strasbourg was paid off in full."
+  }
+ ],
+ "poznamky": [
+  "OCR corrections: footnote marks (‘korn!t)’, ‘sol.”)’) were removed, and a pasted fragment of the margin ‘St’ (‘umb den St zins’); ın → in, lüute → lüte, puntnuüss → puntnüss, sottes → gottes. Completeness checked against lines 12363–12495; nothing is missing.",
+  "Müt (mütt) = the Bernese hollow measure for grain; dinkel = spelt, kernen = hulled grain of spelt, rocken = rye (not from Tobler). ‘Gelt uf brechen’ = to borrow money (Tobler’s glossary: ufbrechen = aufnehmen), houptgüt = principal, capital (glossary). ‘Abslag’ = discount, reduction of price.",
+  "Variants: ‘galt drithalb pfund’ (two and a half pounds) instead of ‘zwei pfund fünf schilling’; in place of ‘wol bi fünfthalb tusent Bernmütten’ there is ‘ein merklich sum, me dann sechstusent’ (more than six thousand); according to the variant the remitted tolls came to ‘me dann tusent Rünscher güldin’.",
+  "Tobler: on 5 August 1477 the council ordered the monasteries to pray with masses and cross processions for good weather; on 19 September it ordered a mass for all souls and a procession round the graves because of the hard times, the weather and the state of the harvest. Ditlinger first tried to buy grain in Mulhouse (Rats-M. 2 September); on 5 September he received orders to go to Strasbourg with Schilling.",
+  "Tobler: the Bernese collected the grain from Basel with their own wagons. They asked Basel, Colmar, Sélestat, the Austrian bailiff and the bishop, and the city of Strasbourg for exemption from tolls; on 30 October and 1 November they gave thanks. Schilling recorded the resolution about it in his own hand in the council manual on 1 November.",
+  "Diebolt Schilling of the Council of Two Hundred is the chronicler himself (not from Tobler; it follows from Tobler’s remark on his autograph entry). Pension from France = the annual payments of King Louis XI to the Confederates (not from Tobler)."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

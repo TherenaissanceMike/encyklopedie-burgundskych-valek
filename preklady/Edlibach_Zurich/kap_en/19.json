@@ -1,0 +1,25 @@
+{
+ "cislo": 19,
+ "odstavce": [
+  {
+   "preklad": "How Duke Sigismund asked the Confederates to send him 200 men, and how in the meantime he recovered with them his entire land, which the Duke of Burgundy had held from him in pledge."
+  },
+  {
+   "preklad": "When Duke Sigismund learned, then, that the bailiff (Landvogt) Hagenbach had been captured, he asked all the Confederates to send him 200 armed men. This was not refused him but willingly granted, and the above-named Duke Sigismund gave those 200 men good pay. They came to the Duke of Austria at Basel while the bailiff was still lying in prison. There he gave them equipment and wished to have red crosses sewn on them. The foot soldiers of the Confederates would not allow this and said that their forebears had very often and many times fared well with white crosses. So they made them white and red stripes around the sleeves as a sign. They marched under the pennons of my lords and other Confederates and so took the land, and the whole district swore allegiance again to the above-said Duke of Austria. All this happened while the bailiff lay in prison and was alive."
+  },
+  {
+   "preklad": "The book tells how the Burgundians came with 800 horses to Altkirch and Dannemarie and did much harm there."
+  },
+  {
+   "preklad": "[…] with 7,000 [?] horses to Dannemarie, which lies near Altkirch, they laid waste everything that was in the village, burned the church and part of the village and poured out the Holy Sacrament on the ground. In particular they burned one man and two women in the church tower, threw small half-year-old children into trees and left them to die so. They dragged off many men and women with many children and imprisoned them in a cellar in the small town called Saint-Hippolyte [?]."
+  }
+ ],
+ "poznamky": [
+  "OCR correction: ‘ij,’/‘ij®’/‘ije’ → ‘ijᶜ’ (200), ‘erütz’ → ‘crütz’, ‘lantzschafflt’ → ‘lantzschafft’, ‘junen’ → ‘jnnen’, ‘viij»’ → ‘viijᶜ’, ‘de kilchen’ → ‘die kilchen’, ‘vod’ → ‘vnd’, ‘vl die boüm’ → ‘uf die böum’, ‘ul man’ → ‘uil man’, ‘ja einnen’ → ‘jn einnen’. Usteri’s note ‘(Vorstellung.)’ (here the manuscript has an illustration) and the remnants ‘.ı,.’ omitted. ‘(wol. cop.)’ is Usteri’s addition ‘wol’ from the copy, retained in the text.",
+  "The second sub-heading (the Burgundians at Altkirch) is a separate heading which the division did not recognise.",
+  "The last paragraph begins in the middle of a sentence (‘vij m pferitt…’); the beginning is evidently missing already in the edition (below the illustration). The number ‘vij m’ (7,000?) does not agree with the heading (viijᶜ = 800); in the translation I keep the number of the text, with [?]. To be verified in the manuscript.",
+  "White and red stripes on the sleeves: a compromise between the Austrian red cross and the Swiss white one. Cf. Schilling ch. 135 (at Héricourt the red crosses were laid aside) and ch. 108 (the duke reoccupied his towns).",
+  "Tamerkilch = Dannemarie (German Dammerkirch). Cf. Schilling ch. 119; Tobler places the plundering of Dannemarie there on 19 August 1474. ‘santpulit’ = perhaps Saint-Hippolyte on the Doubs (outside the text) [?]."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026, Usteri's edition, 1847); revised against the original by Claude Opus on 26 November 2026; not proofread by a human"
+}

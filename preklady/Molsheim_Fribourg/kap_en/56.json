@@ -1,0 +1,19 @@
+{
+ "cislo": 56,
+ "odstavce": [
+  {
+   "preklad": "56. How the castle of Illens was taken."
+  },
+  {
+   "preklad": "On the Wednesday before the feast of the Holy Three Kings, in the year 1475, the castle of Illens was taken into the hands of both cities, Bern and Fribourg. And this was done by a few foot soldiers who had been assigned to it, for that castle was in the keeping [?] of the lord of Irlor, who was a councillor and servant of the Duke of Burgundy [and this was done by my lords of Fribourg, namely by Hensli Vögilly, captain, and Tschan Mestraul with their horsemen and equipment; for my lords of Bern had there in their name only Hans Wanner and Henzman von Künried]."
+  }
+ ],
+ "poznamky": [
+  "Text corrections: the reference “Schilling 0. 147.” (= Schilling C. 147, added to the schilling fields) and the beginning of the text (“Uff Mit(wuchen) … zü beder”) had got stuck into the heading; the beginning has been moved into the text paragraph. Note markers removed (“*)”, “-)”, “3 )”, “ä”); OCR: “Fern” → “Bern”.",
+  "Square brackets [ ] are taken over from Büchi's edition; according to his apparatus they mark passages missing in some of the manuscripts (often in D and N); in the case of “Friburg” they are often Fribourg additions.",
+  "Date: the Wednesday before the Three Kings 1475 = 4 January 1475. Compared with Schilling (chap. 147): Schilling has “the Wednesday after the Three Kings” (11 January), Molsheim “the Wednesday before”; according to Tobler the castle had already fallen on 2 January, and on 4 January the victors drew up its inventory. Molsheim additionally names the Fribourg commanders (captain Hensli Vögilly, Tschan Mestraul) with the Fribourg horsemen and stresses that Bern had only two men there; Schilling on the other hand writes that the lord of Illens was a cunning man and that the castle was later demolished.",
+  "Büchi: at the handover 32 inhabitants of the castle and lordship swore allegiance to the new lords; “Plaffeyen” [?] also belonged to Illens. Illens was at first a condominium of Bern and Fribourg; by the treaty of 13 June 1484 it fell to Fribourg; the Fribourger Peterman Morsel was appointed the first castellan. Jean Mettrau (Mestral) was a Fribourg councillor from 14 June 1474, master of the ordnance (Zeugmeister) during the Burgundian Wars and afterwards castellan at Montagny; even before the capture he had been sent secretly to Illens to the castellan (treasurer's accounts 1474/II: 1 day, 2 horses, 3 shillings). On their return the Bernese were entertained by the men of Fribourg at the inn on the Sense. (These notes of Büchi's had got stuck into the text of chap. 57 during the splitting.)",
+  "Variants: B “durch die fromme, veste stat Friburg”; in manuscript G a later hand noted in the margin that Metral was also called Ammann and that the foremost was Peter Gottrauw, “der daz schloss hat ingenommen”; S: Henzman von “Cünenryed, dozümal grossweibel ze Bern” (then chief bailiff (Grossweibel) of Bern). “Irlor” is apparently a corruption of Irlens/Illens [?]; “ze versprechen stünd” = he held it and was answerable for it. “min herrn” = my lords, i.e. the Fribourg council."
+ ],
+ "prelozil": "Claude Opus (AI), 26 November 2026, from the original (Büchi's edition, 1914), with the Czech translation as an aid; not proofread by a human"
+}

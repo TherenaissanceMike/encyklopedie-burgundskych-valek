@@ -1,0 +1,29 @@
+{
+ "cislo": 188,
+ "odstavce": [
+  {
+   "preklad": "188. How the Bernese sent a further two and a half thousand men with their banner to Blamont."
+  },
+  {
+   "preklad": "When the men of Strasbourg again set up their great gun called the ‘Ostrich’ at the rear of the town of Blamont, they began to work and had to fire from very far, from the wood down across the broad ditch into the town. This helped greatly and struck great fear into those in the town. For within a few days some from the town of Blamont asked to speak with the captains from Bern and the others. They were glad of this and appointed men to hear what they wished to put to them or to ask."
+  },
+  {
+   "preklad": "They said, then, that their lord of Blamont, who had been with them in the town, had died of the plague, and so had other people, and that very many more still lay sick of the same illness. At this they were alarmed and lost heart, especially the Lombards who were inside and greatly feared such sickness. And although they had a good town and castle and believed they could hold them for a long time yet, if they were allowed to depart with their goods and the people in the town were left in possession of theirs, they would surrender both town and castle; for they had clearly realised that their lords and superiors had abandoned them and that they had no hope of relief."
+  },
+  {
+   "preklad": "When they learned this from them, everyone was glad, for there was no hope that it could be taken by assault, since the town and castle were very good and the strongest in all Burgundy. They therefore gave them this answer: that they had come here with the intention of compelling them and taking it by the sword, for they had such power before the town, and still so many men were coming up behind them from Bern, Solothurn and other allies, that they need not and would not fear the Duke of Burgundy or anyone else. Nevertheless they were willing, in accordance with their request, to show them mercy and let them depart with their goods, on condition that they surrender the town and castle wholly into their hands, so that they might deal with them as they pleased, for so much great harm and wilfulness had been done to them and their people from there that they wished to have them entirely [?]. Yet they would let everyone go, men, women and children, with their goods, and do no harm to anyone; otherwise they would not receive them to mercy."
+  },
+  {
+   "preklad": "They gave them this answer in clear terms, so that afterwards they could not say that they had been given fair words and then acted otherwise or not kept their word."
+  }
+ ],
+ "poznamky": [
+  "Textual correction: the OCR cut off the text of the chapter in mid-sentence (‘…das man si nötigen’); the end of the chapter, up to the heading of ch. 189, was supplied from the raw OCR (Tobler I, 260). The last sentence is separated as a paragraph. Further ‘buüchsen’ → ‘büchsen’, ‘sı’ → ‘si’.",
+  "Hidden chapter (only in the Bern manuscript): at l. 28, p. 259 (‘Und do man das von inen vernam…’) Tobler gives the variant ‘Titel: Die antwurt, so die von Bern und ander ir verwanten denen von Blomont uf ir anbringen gabent’ (The answer which the Bernese and their allies gave to the men of Blamont to their proposal). The text is not divided; the JSON follows Tobler’s numbering.",
+  "Bern variant of the heading: ‘Das man mit den grossen büchsen an der stat und slos Blomont aber anving vast arbeiten und werken’ (How they began again to work hard with the great guns on the town and castle of Blamont). The heading in Tobler’s text, about the dispatch of the banner, therefore fits the content of the chapter only in part; the dispatch of the 2,500 men itself is described in chs. 185 and 187.",
+  "Tobler: the Zurich exemplar (Z) has a gap from ‘in semlicher meinung darkomen’ to ‘und fürten mit inen ir werinen und hab’ (ch. 189); Tobler filled it from the copy Msc. A. 54/55 in the Zurich City Library.",
+  "‘der struss’ = the great Strasbourg gun, the ‘Ostrich’ (see ch. 183). ‘lidlichen’ = entirely (Tobler, glossary). ‘überein haben’ [?]: überein = wholly, entirely (Tobler, glossary); the sense of the sentence is probably ‘wish to have them wholly in their power’.",
+  "Further Bern variants: ‘gros’; ‘der bi inen in der stat’; ‘getrüwten vor iederman’ (that they would hold it against anyone); ‘das man es mit dem sturme het mögen gewinnen’."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

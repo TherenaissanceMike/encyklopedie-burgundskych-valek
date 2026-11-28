@@ -1,0 +1,44 @@
+{
+ "cislo": 28,
+ "nadpis": "Charles's gabelle, storms, plague, the cock with an egg, Neuss and Porrentruy (June–August 1474)",
+ "odstavce": [
+  {
+   "preklad": "…conquer. But whether such a truce will be accepted by the Confederates is not known."
+  },
+  {
+   "preklad": "The Duke of Burgundy proclaimed and imposed a tallage in the lower parts, and such an exaction that on whatever was sold or bought the fifth penny was to be paid to the duke as gabelle; and they were nonetheless to perform the services due and go on campaigns against his adversaries at their own expense. And such is the outcry there that one of these days God will look upon it and deliver them from the bondage of Pharaoh; for he is worse than Pharaoh, since Pharaoh raged against others, but he against his own."
+  },
+  {
+   "preklad": "[104] [Juni 29] In the year etc. 74, on the day of the holy apostles Peter and Paul, there was a very great storm, which arose near Zurich, where sixteen people sailing on the lake were drowned. And the hail, passing over Säckingen, went on as far as Munich in Bavaria; and in the city of Augsburg, where the Emperor Frederick, Duke of Austria, then was and was holding his court, the wind was so strong that it lifted the roof of the tower of the church where St Ulrich is buried more than two cubits and hurled it onto the roof of the church, or rather of the monastery of the same, of the Order of St Benedict; with this impact the vault or gable above fell in and killed and buried 35 people. It also tore up very many buildings and trees from the ground."
+  },
+  {
+   "preklad": "[Juli 15] On the day of St Margaret the virgin too, in Basel and outside in the neighbourhood, there was such great hail in many villages that it utterly laid waste both vines and crops; some of the stones that fell were the size of an egg, others the size of a walnut."
+  },
+  {
+   "preklad": "At the same time there was a great pestilence everywhere round about in Alsace, so that people died almost suddenly. And this happened because for the past two years the weather had been very hot and choler was generated in people, and in the preceding autumn a very fiery and very strong wine had grown; people drank of it and were inflamed with choler, so that whoever was inflamed by it was finished off in a single day."
+  },
+  {
+   "preklad": "[Juli 31] On the last day of the month of July Sir Lutold von Bärenfels, who was then staying at Thann, wrote to Sir Johann von Bärenfels and the citizens of Basel that the Lord Duke of Burgundy had a great army of both horse and foot beyond the defile (clausura) of Saint-Amarin near Remiremont (Rumelsperg) and intended to invade that land and recover what he had lost, or at least to lay waste the whole land. This was announced to the holy League, the upper and the lower, and what will happen is awaited from day to day."
+  },
+  {
+   "preklad": "[105] Of the cock that laid an egg. [Aug. 4] In the year of the Lord 1474, on Thursday the fourth day of the month of August, there was in the city of Basel a certain cock eleven years old, which laid an egg, and produced a long egg. This cock was handed over to the executioner together with the egg, and when first its head had been cut off and then it had been gutted, two more eggs were found in it; these were all burnt together near the executioner's house on the Kohlenberg (in monte Carbonum), in the presence of many men and women."
+  },
+  {
+   "preklad": "[Aug. 15] In the same year, about the feast of the Assumption of the Virgin Mary, the Lord Ruprecht, Duke of Bavaria, Archbishop of Cologne, who had been deposed, together with the Duke of Burgundy laid siege to the town of Neuss in the diocese of Cologne. Against them the city of Cologne with the chapter and with the Landgraves of Hesse, Thuringia and Meissen and the lord [Bishop] of Münster in Westphalia set themselves in opposition to the aforesaid. On both sides they had great armies, and fighting each other daily, many were killed on both sides."
+  },
+  {
+   "preklad": "At the same time the Duke of Burgundy had another army of Lombards, Picards and English, of about six thousand most able horsemen, in Upper Burgundy; these [Aug. 15] on the day of the Assumption of Mary pitched their camp around and near the town and castle of Porrentruy, on account of which our lord Johann, Bishop of Basel, had written to the Confederates of the holy League to come to his aid."
+  }
+ ],
+ "poznamky_prekladu": [
+  "Para. 1 completes the sentence on Charles's truce with Louis XI (section 27). Apparatus: MS ‘expedicionis’; the word ‘Pharaone’ is written very carelessly (p with the abbreviation for ‘pro’).",
+  "[Juni 29] SS Peter and Paul = 29 June 1474; the marginal date is cut off in the OCR (‘Juni 2’). Apparatus: Knebel first wrote ‘60 homines’, struck it out and wrote ‘35’; the OCR took the number 35 for a line number and dropped it; restored from the apparatus. Vischer: the Nuremberg annals record that the storm at Augsburg ‘killed the parish priest and some 34 people’. Secona = Säckingen (Vischer).",
+  "[Juli 15] The margin in the OCR reads ‘yui ı5’, taken as Juli 15. St Margaret was kept in different dioceses on 13, 15 or 20 July; to be checked in the edition. ‘nux gallica’ = walnut.",
+  "The plague (para. 5): Knebel explains it by humoral theory – heat and strong wine inflamed the choler (colera). Apparatus: the manuscript has ‘eo incenso’, corrected by Vischer to ‘ea incensus’.",
+  "[Juli 31] Lutold and Johann (Hans) von Berenfels (Bärenfels). Rumelsperg = Remiremont (Vischer); the words ‘prope Rumelsperg’ stand in the margin without a reference mark. Clausura sancti Amarini = the defile in the Thur valley at Saint-Amarin. ‘Sancta liga, superi et inferi’ = the Confederates (upper) and the Lower Union. The glossary has no term for ‘sacra/sancta liga’; translated as ‘the holy League’.",
+  "The cock with the egg (para. 7): the heading ‘De gallo qui ovavit’ stands as a heading in the manuscript; ‘1065]’ corrected to [105]. Mons Carbonum = the Kohlenberg in Basel, where the executioner lived (not in the transcription); Vischer refers to Osenbrüggen (trials of animals). Apparatus: before ‘quidam’ a struck-out ‘repertus’.",
+  "[Aug. 15] The Assumption of the Virgin Mary (the margin in the OCR reads ‘Anais’). Vischer: the siege of Neuss had already begun on 29 July 1474. ‘Nüsinense’ adjusted to Nüsiense, ‘dioces? Coloniens??’ → diocesi Coloniensi.",
+  "For re-enactors: the Burgundian army at Porrentruy – Lombards, Picards and English, about 6,000 horsemen (Knebel's figure)."
+ ],
+ "prelozil": "Claude Opus (AI), 26 November 2026, from the original (Vischer's transcription of the autograph, Basler Chroniken), with the Czech translation as an aid; not proofread by a human"
+}

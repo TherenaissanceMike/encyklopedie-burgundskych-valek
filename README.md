@@ -20,6 +20,8 @@ Dobové kroniky, deníky, sněmovní záznamy a depeše k burgundským válkám 
 | Jean Molinet, *Chroniques* (francouzsky) | | J.-A. Buchon, Paris 1827 | `preklady/Molinet_Chroniques/kap/` (39 kapitol) |
 | Depeše milánských vyslanců (Panigarola, Appiano, Petrasanta…; italsky) | Milán, Archivio di Stato | F. de Gingins-La Sarra, Paris–Genève 1858 | `preklady/Gingins_Depese_milanske/kap/` (287 depeší 1473–1477, čísla podle edice) |
 
+U každého pramene je vedle `kap/` (český překlad) i `kap_en/` s anglickým překladem. Web má přepínač jazyka CZ/EN; texty pramenů načítá po částech ze složky `rejstrik_data/`.
+
 Překlady vytvořila AI (Claude) z tištěných edic, Bern 3 a Luzerner Schilling z vlastního přepisu rukopisu. Prošly první korekturou, **proti rukopisům zatím ověřené nejsou**. Nejistá místa jsou označena `[?]`. Závazné odborné termíny jsou v `TERMINY.md`.
 
 Iluminace se načítají přímo z digitálních knihoven [e-codices](https://www.e-codices.ch) a [e-manuscripta](https://www.e-manuscripta.ch).

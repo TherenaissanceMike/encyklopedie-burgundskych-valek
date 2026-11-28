@@ -1,0 +1,33 @@
+{
+ "cislo": 227,
+ "nadpis": "Thierstein evacuates his castles, a tax dispute in Basel, the Prince of Orange; end of the diary (July 1479)",
+ "odstavce": [
+  {
+   "preklad": "At the same time Herr Oswald von Thierstein emptied his castles of Thierstein and Pfeffingen, and also sold the timber that he had seasoning there; what he intends is not known. And he moved all his goods away to strangers, and what he could not move, he sold. And the people of Basel fear that, since he is marshal of the Lord Duke of Lorraine, he may one of these days set himself against the people of Basel again, as he has done many times before."
+  },
+  {
+   "preklad": "[230] The people of Basel laid heavy burdens of exactions and taxes (stürae) upon their citizens and subjects, because they had incurred great expenses and had also borne great burdens in the past wars; these lasted until the Sunday which was the feast of St Ulrich. And since on that same day, according to the course of the year, the citizens were to swear obedience to the councillors, discord arose among the citizens, who were unwilling to take the oath as the councillors had dictated it, and above all on that point, namely that whatever burden [the councillors] laid upon them they were to undergo and bear. They alleged that they were burdened in everything, and the more [they paid], the less there was in the treasury; but the officials were growing in riches, and above all the chief guildmaster (magister zunftarum), Heinrich Rieher, who a short time ago had come to Basel naked and poor from the little town of Sulz, and had already acquired for himself a costly house (curia) on the Petersberg (mons Sancti Petri), and besides had bought fifty florins a year from the council of Basel for a thousand florins, and otherwise kept great state. The other officials did the same, they said, and were all growing rich while the commonalty was growing poor. When the councillors heard this, they made a virtue of necessity: they dropped that clause and remitted several of the burdens, and so they were reconciled."
+  },
+  {
+   "preklad": "[Juli 4] On St Ulrich's day, at the first hour in the morning, the moon began to be eclipsed, and it lasted for almost three hours."
+  },
+  {
+   "preklad": "[Juli 4] On the same [day] the Lord Rudolf, Margrave of Rötteln, seized . . . . von Baldeck for the offence which he and his servants had lately committed at Binzen, where he meant to destroy and lay waste the crops, to have his way with the peasants' wives and to treat the peasants in boorish fashion; as a result of which three of his men were killed and several wounded."
+  },
+  {
+   "preklad": "[Juli 4] On the same day there was the church-ale (festum dedicacionis) at Oberwil, where many peasants gathered from every side. And when they were drunk, some good-for-nothings from Leimen rose up, and five men were killed and some others wounded, and Johann Korman, a butcher of Basel, had his right arm cut off."
+  },
+  {
+   "preklad": "[Juli 5] On the Monday after Ulrich . . . . the Prince of Orange invited the lords of the chapter of Basel and the lords of the council to dinner and gave a notable banquet; and he swore [an oath] to the city as a resident, and that for as long as he was in Basel he would hire no soldier in the city of Basel, even if he were a foreigner. [Here Knebel's diary ends.]"
+  }
+ ],
+ "poznamky_prekladu": [
+  "Vischer: on 9 November 1479 Emperor Frederick announced that he had granted in fief to the brothers Oswald and Wilhelm von Thierstein the ruined castle of Hohkönigsburg (Hohenkünigsperg) and had allowed them to rebuild it; it was then, therefore, that the magnificent rebuilding of the Hohkönigsburg began. This explains the evacuation of Thierstein and Pfeffingen.",
+  "[Juli 4] St Ulrich = Sunday 4 July 1479; on that day the citizens by custom swore to the new council (Vischer: the new council took office on 30 June). Vischer: the extraordinary taxes approved in September 1475 were still being levied; 50 fl. a year for 1,000 fl. (5 per cent) was then the usual rate of interest at Basel in purchases of annuities; on 18 August 1479 the council reduced the 'stüre margkzall' and the 'fronvastengelt'. The 'magister zunftarum' Rieher was the chief guildmaster (cf. section 222). Apparatus: the manuscript has 'dominicum'.",
+  "Vischer: at Baldeck the manuscript leaves a gap for the name, probably Johannes [Hans] von Baldeck. Binzen lies about two hours' journey north of Basel. Oberwil (episcopal) and Leimen (Austrian) lie in the Birsig valley (Leimental) south of Basel.",
+  "[Juli 5] = Monday 5 July 1479. A gap is left for the name. Vischer: already in June the council had discussed what to present to the Prince. At the diet of Lucerne on 12 July the French envoy complained that the Prince of Orange and the Burgundians were gathering a force at Basel against the King; Basel justified itself and was willing to revoke the safe-conduct. On 16 August the Prince informed the council from Ensisheim of the victory at Guinegate.",
+  "Check of the ending: Knebel's text ends with the words 'eciam si extraneus esset' (Vischer's edition III, p. 271). In the source OCR there follows only the end of Vischer's note, scanning noise and then the section 'Beilagen' (Rüsch's description of the Burgundian Wars). The remnants of the note and the noise ('Engsem dem Rathe den Sieg von Guinegate…', '5.16. Für den Namen ist eine Lücke gelassen') have been removed from the text; the text of the appendices is not in this section.",
+  "OCR: 'Fadem' → Eadem, 'floreras' → florenis, 'abseisum' → abscisum; the marginal dates 'Juli 4/5' converted to brackets."
+ ],
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Vischer's transcription of the autograph, Basler Chroniken), with the Czech translation as an aid; not proofread by a human"
+}

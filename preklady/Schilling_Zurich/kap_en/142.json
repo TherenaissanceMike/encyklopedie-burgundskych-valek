@@ -1,0 +1,24 @@
+{
+ "cislo": 142,
+ "odstavce": [
+  {
+   "preklad": "142. Letter of defiance of the Margrave of Brandenburg to the Duke of Burgundy."
+  },
+  {
+   "preklad": "We, Albrecht, Margrave of Brandenburg and Elector, make known to you, the high-born prince Charles, Duke of Burgundy, that the most serene, most mighty and invincible prince and lord, Lord Frederick, Roman Emperor, at all times augmenter of the Empire, King of Hungary, Dalmatia, Croatia etc., Duke of Austria, Styria etc., our most gracious lord, has summoned us in writing and by word of mouth and, under the obligations by which we are bound to his grace, has commanded us to give him help and support against you and also against your helpers and allies."
+  },
+  {
+   "preklad": "And since we are an elector of the Holy Empire and bound to it, it does not become us to oppose his grace in this, but rather, as a member of the Holy Empire, to stand by his grace. We have therefore set out in person, with some of our people, to the aid of his imperial grace and the Holy Empire and joined his grace, to help oppose and defend against your undertaking. And should you, yours and your allies suffer harm thereby, we wish to be your enemies in that harm, and herewith we have our electoral honour fenced about, for ourselves and ours, for our helpers and allies; and in this we place ourselves within the peace and feud (unfriden) of our most gracious lord, the Roman Emperor."
+  },
+  {
+   "preklad": "Sealed with our seal, given as above etc."
+  }
+ ],
+ "poznamky": [
+  "Structure: ch. 142 (the letter of defiance of Albrecht Achilles of Brandenburg) was originally in the same file as ch. 141, because ch. 142 is missing from kapitoly.json (the range of ch. 141 ends only before ch. 143). Ch. 142 is cleaned and translated here from the paragraph ‘142. Des marggrafen…’; it is now in a separate file. Notes p1–p2 also concern ch. 141.",
+  "Date: the Saturday after the feast of the Holy Three Kings (6 January) = 7 January 1475, Andernach (Tobler; the OCR ‘17. Jan.’ is a run-together ‘1) 7. Jan.’). Ch. 142 is dated ‘ut supra’, i.e. the same. The regnal years fit: Roman king since 1440 (35th), emperor since 1452 (23rd), King of Hungary since 1459 (17th); the Bernese variant wrongly has ‘keiserthüms im 25.’.",
+  "Textual correction: ‘ete.’ → ‘etc.’, ‘von ns’ → ‘von üns’, ‘‘des’ → ‘des’, ‘züu’ → ‘zü’, ‘Unser’ → ‘ünser’, ‘uns/unser’ → ‘üns/ünser’, final ‘142.’ and a dash in the heading removed; in ch. 142 ‘uch’ → ‘üch’, ‘unuüberwintlichest’ → ‘unüberwintlichest’, ‘üinsern’ → ‘ünsern’, ‘gnedisesten’ → ‘gnedigesten’. The heading of ch. 142 separated as its own paragraph.",
+  "Ch. 142: ‘ziechen üns des in … friden und unfriden’ = our war and peace follow the Emperor’s, i.e. the margrave will both defy and make peace together with the Emperor."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

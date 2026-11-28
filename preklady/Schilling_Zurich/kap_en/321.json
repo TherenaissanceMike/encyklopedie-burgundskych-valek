@@ -1,0 +1,33 @@
+{
+ "cislo": 321,
+ "odstavce": [
+  {
+   "preklad": "321. How the Duke of Lorraine came to Bern and laid before them his great distress and need."
+  },
+  {
+   "preklad": "On the Monday before St Catherine’s day of the said year [14]76, the illustrious prince and lord, Lord Reinhart, Duke of Lorraine, came in person to Bern. With tears in his eyes he complained most earnestly before the Small Council and the Council of Two Hundred. He said that when he had reconquered his duchy of Lorraine and freed it from the power of the Duke of Burgundy, he had garrisoned his city of Nancy with very steadfast and brave men, knights and squires from German and Welsch lands. He had promised them, pledged most solemnly and sworn, that he would never abandon them until death and would, with God’s help, manfully relieve them."
+  },
+  {
+   "preklad": "But in the meantime the Duke of Burgundy, as a hater of the whole German nation, had again entered his duchy of Lorraine with power and all his strength and encamped mightily before Nancy. He wished to destroy the brave people inside and to show his arrogance, as he had done before. Reinhart therefore asked the Bernese to come to his aid in this great anguish and distress and to help relieve his own native land and especially the honest people in Nancy. Let them also remember the loyal help which he had given them and the other Confederates at Murten in the battle, with his own body and with all his strength, and would always gladly give them and never part from them. As far as he was able, he would gladly pay wages and conduct himself as was fitting. For if relief did not come within the short time he had given and fixed for his people, they must all die and perish of hunger, since they had already begun to eat horses and other inhuman food, and he too would have to become faithless and perjured towards them. All this he said in many sorrowful words, which went to the heart of many an honest man so that, from compassion, his eyes overflowed."
+  },
+  {
+   "preklad": "The Bernese gave him a very kind answer: they would gladly, in his honour, send a leading embassy to Lucerne, summon all the Confederates there and call a diet, and would act so that he could be content with them. And so it was done. At that diet in Lucerne the Bernese advised and promised that they would not abandon the duke, and that whatever the other Confederates did, they would do too. Most of the Confederates were indeed unwilling and, because of the cold weather, wished to stay at home, but the Bernese nevertheless sent out a considerable force."
+  },
+  {
+   "preklad": "A further diet was then appointed at Lucerne, where each was to promise help and give a full answer. At that diet the Bernese promised again, but the others of the Forest Cantons (Waldstätte) maintained that it was quite unsuitable for them to march away with their people in such winter weather. Thereupon the Duke of Lorraine’s councillors again urged the Confederates so earnestly and urgently, and offered wages, namely four gold florins a month to each man, that they should commit themselves no further than to let their people go, those who wished to; and this was granted by them."
+  },
+  {
+   "preklad": "The Bernese immediately wrote to all their lordships, towns, lands and territories that whoever wished to march for pay to the Duke of Lorraine might do so, and that it was their good will and wish that the honest people in Nancy should be relieved."
+  }
+ ],
+ "poznamky": [
+  "OCR correction: at the beginning of the 3rd paragraph a variant of the heading from another manuscript had been pasted in (‘Hienach vindet man vor dem strit vor Nanse … am’), and the 2nd paragraph ended with a residue ‘1.’. The variant was removed and the text joined (‘den er inen und andern Eidgnossen vor Murten …’). Further, in the heading celagt → clagt, and herzielichen → herzclichen, Tuütschen → Tütschen, fromen.lut → fromen lüt, aber,züsagten → aber züsagten were corrected.",
+  "Heading variant (another manuscript): ‘Hienach vindet man vor dem strit vor Nanse, darin der herzog von Burgunn erslagen wart und wie der herzog von Lothringen am ersten gen Bern kam und inen sin anligende not claget.’ Before the paragraph ‘Daruf des herzogen von Lothringen räte …’ this manuscript has a separate heading: ‘Das des herzogen von Lothringen räte gemein Eidgnossen zem dritten mal mit weinenden ougen umb hilf vermanten’. In Tobler’s text this is not a separate chapter, so we do not separate it.",
+  "The Monday before St Catherine = 18 November 1476 (Tobler). The date cannot be verified, because the council minutes from 15 October 1476 to 11 February 1477 are missing. According to Edlibach the duke visited all the cantons of the Confederation.",
+  "Tobler: Nancy capitulated on 6 October and René entered the city the next day. The news was in Bern on 12 October. Charles had begun the siege of Nancy as early as 22 October.",
+  "Diets in Lucerne: the first on 28 November (Absch. II, 630). According to Etterlin the duke repeated his plea there ‘mit weinenden ougen’. The second diet was on 4 December. The cold was given as a reason by Schwyz, Unterwalden and Glarus (Tobler).",
+  "Reinhart = René II of Lorraine. ‘Räten und zweihunderten’ = Small Council and Council of Two Hundred (Great Council), not in Tobler. Variant: ‘raten und burgern’. Waltstette = the Forest Cantons (the original cantons).",
+  "Eating of horses in besieged Nancy: Tobler refers to chs 324 and 330."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

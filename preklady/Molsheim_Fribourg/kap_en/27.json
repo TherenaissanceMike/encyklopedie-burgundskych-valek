@@ -1,0 +1,21 @@
+{
+ "cislo": 27,
+ "odstavce": [
+  {
+   "preklad": "27. How the imperial cities around Lake Constance and in Swabia behaved so unhelpfully [that is, without willingness to help] towards the Confederates in their great need."
+  },
+  {
+   "preklad": "28. How the upper towns on the Rhine, Rheinfelden, Laufenburg, Säckingen and Waldshut, secretly came to an understanding with the Confederates, brought their pressing need before the Duke of Austria and asked for his counsel."
+  },
+  {
+   "preklad": "29. How the two bishops of Strasbourg and Basel, together with the towns, asked the Confederates to enter into a friendly union."
+  }
+ ],
+ "poznamky": [
+  "Hidden headings: paragraphs 1 and 2 are the headings of chaps. 28 and 29, translated as subheadings. Their references (“Vi 1. Schilling 0. 93.”, “Vgl. Schilling U. 94.”) moved from the text to schilling_odkaz and the schilling field filled in.",
+  "OCR correction: “,5” and “%” (line numbers) removed, “sanipt” → “sampt” (mitsampt), “körnen” → “komen”.",
+  "Büchi printed only the heading; the text of the chapter corresponds to Schilling (Schilling, chaps. 92, 93 and 94; this also applies to chaps. 28 and 29) and is not printed in the edition.",
+  "The upper (forest) towns on the Rhine: Rheinfelden, Laufenburg, Säckingen and Waldshut, Austrian towns held in pledge by Charles the Bold."
+ ],
+ "prelozil": "Claude Opus (AI), 26 November 2026, from the original (Büchi's edition, 1914), with the Czech translation as an aid; not proofread by a human"
+}

@@ -1,0 +1,39 @@
+{
+ "cislo": 125,
+ "odstavce": [
+  {
+   "preklad": "CXXV. Francesco Petrasanta to the Duke of Milan. Turin, 8 March 1476"
+  },
+  {
+   "preklad": "Most Illustrious and Most Excellent my Lord."
+  },
+  {
+   "preklad": "The enclosed is the copy of a letter which the Protonotary of Romagnano showed me, and which a cousin of his at Geneva wrote to him. And since it contains other things besides what pertains to the rout of the Duke of Burgundy, I thought fit to send the copy of it to Your Highness, to whom I humbly commend myself."
+  },
+  {
+   "preklad": "Turin, 8 March 1476."
+  },
+  {
+   "preklad": "Signed: Most devoted little servant"
+  },
+  {
+   "preklad": "Franciscus Petrasancta."
+  },
+  {
+   "preklad": "On the back: To the Most Illustrious Prince and Most Excellent Lord, Lord Galeazzo Maria Sforza Visconti, Duke of Milan, etc."
+  },
+  {
+   "preklad": "(With seal.)"
+  },
+  {
+   "preklad": "Into the hands of the Magnificent d. Cicco, quickly, quickly, quickly."
+  }
+ ],
+ "poznamky": [
+  "Paragraph division corrected: the salutation 'Illustrissimo et Excellentissimo Signore mio.' had slipped to the end of the editor's summary and has been moved into the paragraphs. OCR corrections: 'Firmai' > 'Firmat', 'IlI mo', 'E m0'; a note number removed.",
+  "Gingins: the enclosed letter is that of the canon Antonio of Romagnano to his cousin, the protonotary Amedeo of Romagnano, from Geneva, 5 March 1476 (no. CXIX).",
+  "'d. Cicco' is most probably Cicco Simonetta, secretary of the Duke of Milan (Gingins does not identify him)."
+ ],
+ "shrnuti": "Petrasanta sends the Duke a copy of the Geneva letter of the canon of Romagnano about the defeat of Charles the Bold at Grandson, because it also contains further news.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

@@ -1,0 +1,42 @@
+{
+ "cislo": 390,
+ "nadpis": "How the above-mentioned foot soldiers marched with their club banner to Fribourg",
+ "odstavce": [
+  {
+   "preklad": "The above-mentioned foot soldiers marched the next day, Tuesday, to Fribourg and waited there for those of Unterwalden and Zug; from Glarus no one came. And when they had assembled, they were still not even two thousand. And their purpose was to exact the ransom from Geneva. This was made known to the people of Geneva; they sent to them their wise envoys, both clerical and lay, to negotiate with them so that no great distress should arise. In addition wise envoys of the Bernese and of other cities and lands also came to them, and these envoys laboured in all manner of ways day and night. At first all this achieved nothing, although it was not the fault of the people of Geneva; they [the foot soldiers] still wished to exact the ransom themselves and also made great demands, as is set out in more detail in some other chronicles."
+  },
+  {
+   "preklad": "Thereupon it was finally agreed that the people of Geneva should pay, on the ransom, eight thousand gold écus by the next Easter and give eight hostages for it, who were to be distributed among the Confederates, namely to Uri, Schwyz, Unterwalden and Zug, and in addition give each [of the expedition] a gulden (“rumisch guldin” [?]) for his expenses. And for the remaining 16,000 gold écus they were also to give security by letters and hostages and to pay them at reasonable terms. And that money was to be delivered in the name of the whole Confederation to Uri and to no other place."
+  },
+  {
+   "preklad": "So those people let themselves be persuaded, and thereupon several of them were appointed to go to Geneva to receive the money and the hostages. They brought back with them for the whole ransom of 24,000 gold écus the costly jewels of the Duchess of Savoy, namely a golden cross, a golden crown, a golden necklace, besides other gold, silver plate and ready money, which was worth more than the whole of the money together. All this was carried off to Uri. With the jewels there also rode envoys of the Duchess of Savoy and of the people of Geneva to Lucerne, to beg the Confederates not to alienate the jewels until the appointed terms. But afterwards those same jewels all came to Bern; the Bernese, and with them the men of Fribourg, out of loyalty provided and lent that money."
+  }
+ ],
+ "poznamky_prekladu": [
+  "The next day, Tuesday = 25 February 1477 (Julian calendar).",
+  "The next Easter = 6 April 1477.",
+  "“iren rumisch guldin” – transcribed without [?], but the meaning is uncertain: perhaps “rinisch” = Rhenish, or a Roman gulden (ducat); kept in the original with [?].",
+  "The sum 8,000 + 16,000 = 24,000 gold écus is consistent; in chapter 385 the remainder is given in Rhenish gulden (currency discrepancy, kept).",
+  "The Duchess of Savoy = Yolande of France, regent of Savoy (outside the transcription).",
+  "Last sentence: the jewels came to Bern because Bern with Fribourg had provided and lent the money (the ransom) for Geneva."
+ ],
+ "poznamky": [
+  {
+   "strana": 883,
+   "text": "“kolben paner” = banner with a club (mace), the emblem of the “torechten lebens” campaign (Saubannerzug)"
+  },
+  {
+   "strana": 884,
+   "text": "the aim was to exact the “brantschatz” (ransom / compensation) from Geneva; on Tuesday (probably 25 February 1477)"
+  },
+  {
+   "strana": 885,
+   "text": "agreement with Geneva: by Easter 8,000 écus, 8 hostages divided among Uri, Schwyz, Unterwalden and Zug, a Rhenish gulden for each participant (“iren rumisch[?] guldin” – reading uncertain) for expenses; the remaining 16,000 écus to be secured by letters and hostages; the money to be delivered in the name of the Confederates to Uri"
+  },
+  {
+   "strana": 886,
+   "text": "as pledge for the whole ransom of 24,000 écus the jewels of the Duchess of Savoy (golden cross, golden crown, golden necklace, gold, silver plate, cash) were taken to Uri; in the end they came to Bern, which lent the money together with Fribourg"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original by Claude Opus on 25 November 2026; not proofread by a human"
+}

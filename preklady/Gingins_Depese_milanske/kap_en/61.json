@@ -1,0 +1,36 @@
+{
+ "cislo": 61,
+ "odstavce": [
+  {
+   "preklad": "LXI. Baldassare da Como, Captain of the Lugano valley, to the Duke of Milan. Lugano, 11 July 1475"
+  },
+  {
+   "preklad": "Most Illustrious and Most Excellent Prince and Lord, my most singular Lord. Beyond the news I wrote to Your Excellency in these past days of having heard concerning the war of the Illustrious Duke of Burgundy, I report anew that I have heard from a young man of the city of Metz, which borders on the Duchy of Lorraine, who is going to Bologna to study, that the said Duke is certainly still in the field before the city of Neuss, and that His Majesty the King of France has sent 14,000 men to the aid of the Most Serene Emperor, whom he himself saw pass through the said city of Metz on their way to the camp of His Serenity and against the said Duke. And that the said Majesty has also sent 80,000 men against His Majesty the King of England, so that he may not send help to the said Duke, and continues also to keep the field in Picardy. And that he heard at Basel that the Swiss of the League, of whom he says he met about trey mylia [three thousand?] on the road, mean to go into the field towards Burgundy, and they will be about 30,000. Nonetheless the said Duke will not depart from his enterprise, and he is very strong in men and has an abundance of victuals, according to what I have heard from persons of his aforesaid city who have been in the said army. Of the truce for three days which, several days ago now, it was said the said Duke had made with the Emperor, he affirms it to have been true, and that during this truce the Emperor supplied the said city of Neuss with victuals, and sent 4,000 men into it and brought out as many of those who were there. So, of what I have been able to learn, it seemed good to me to give notice to Your Most Illustrious Lordship, to whom I continually commend myself."
+  },
+  {
+   "preklad": "From Lugano, 11 July 1475."
+  },
+  {
+   "preklad": "Of the same Your Excellency, devoted servant"
+  },
+  {
+   "preklad": "Baldassare da Como, Captain of the Lugano valley."
+  },
+  {
+   "preklad": "Endorsed: To the Most Illustrious and Most Excellent Prince and Lord, Lord Galeazzo Maria Sforza Visconti, Duke of Milan, etc."
+  },
+  {
+   "preklad": "(With seal.)"
+  }
+ ],
+ "poznamky": [
+  "Correction of the division: Gingins's note on Metz, which had slipped in between the paragraphs of the original, removed; the two parts of the address joined; note numbers removed (in \"30 m5\" the 5 is a note number).",
+  "\"di quali dice haverne trovato per camino circha trey mylia\": I take \"mylia\" as thousands (migliaia); Gingins reads \"three miles (lieues) from Basel\". Uncertain.",
+  "Gingins: the siege of Neuss was lifted on 13 June, but the Burgundian army remained encamped in the vicinity until 27 June.",
+  "Gingins: according to the chronicle of Louis XI the King left the Admiral in Picardy with part of the army and himself marched with the other part into Normandy against the English; the army that passed through Metz was the corps of the Lord of Craon, which went to besiege Thionville.",
+  "Gingins: the Swiss army numbered 5,000–6,000 men at most and is the same one of which Henri de Neuchâtel writes on 22 June (Gingins n° LVI, here no. 56). In his summary Gingins states that 3,000 men entered Neuss; the text has 4 m (4,000).",
+  "Of interest: an example of how numbers grew in the retelling: 30,000 Swiss, 80,000 French against the English, 14,000 French in aid of the Emperor."
+ ],
+ "shrnuti": "The Captain of Lugano passes on the news of a student from Metz: the Duke of Burgundy is still in the field before Neuss, the King of France is sending armies to help the Emperor and against the English, the Swiss are said to be marching on Burgundy with 30,000 men, and during a three-day truce the Emperor supplied Neuss and exchanged its garrison.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

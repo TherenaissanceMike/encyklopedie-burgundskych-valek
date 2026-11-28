@@ -1,0 +1,29 @@
+{
+ "cislo": 20,
+ "nadpis": "How a young boy was drowned in Lucerne and came back to life and lived a long time afterwards",
+ "odstavce": [
+  {
+   "preklad": "In that year my lords of Lucerne arrested a young boy who had so offended by theft that he was to be executed by the rope. But at the request of his friends, and also on account of his youth, he was granted the mercy that he should be drowned. When he was thrown into the water at Lucerne by the Wyenstein, they let him float slowly down under the houses. There the executioner pulled him out, cut his bonds and left him lying. Then the city servants took him and laid him in a coffin. Young boys looked into it, “ben” [?], amid lamentation, and saw that he was after all moving his mouth and was alive. They said so so loudly that the women broke open the coffin and looked. They found him still alive, and so they took him, carried him to the hospital and poured the water out of him, so that in the end he came to himself again. He lived a long time afterwards, became an honest man, took a wife and had fine [?] children."
+  }
+ ],
+ "poznamky_prekladu": [
+  "“Jn dem selben jar”: from the context the year 1473 (outside the transcription).",
+  "“am wyenstein”: a place in Lucerne by the river Reuss, not identified; “vnder die hüser” = under the houses standing over the water.",
+  "Drowning was a milder punishment than hanging, imposed especially on juveniles and women.",
+  "“nachrichter” = executioner; “statt knecht” = city servants (bailiffs), not military foot soldiers.",
+  "“boum” = coffin (Totenbaum, a hollowed-out trunk).",
+  "“ben by eine[m] clagk”: “ben” is unclear (as in the edition); left in the original with [?].",
+  "“macht hübsche[?] kind”: the reading is uncertain, the edition garbled as “habe kind”."
+ ],
+ "poznamky": [
+  {
+   "strana": 162,
+   "text": "lines 16–17 the edition omits “kam” and for “macht hübsche[?] kind” has the garbled “habe kind”; line 10 “ben” (= Bahn/bänk?) as in the edition, unclear"
+  },
+  {
+   "strana": 163,
+   "text": "the 1862 edition has the mark “Fol. 81.” here"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation of our own transcription of manuscript S 23 fol. (25 November 2026); revised against the original transcription by Claude Opus on 26 November 2026; not proofread by a human"
+}

@@ -1,0 +1,82 @@
+{
+ "cislo": 39,
+ "nadpis": "Deployment of the Burgundian army before Neuss, a sortie by the men of Cologne (October 1474)",
+ "odstavce": [
+  {
+   "preklad": "… captain at Zutphen; he has under him 800 on horseback and 600 on foot."
+  },
+  {
+   "preklad": "Item, at the Toll Gate (Zollporten) lies Sir Reyner von Broichhusen, and he has the same people whom Sir Bernhart von Gilgenberg, called von Ramstein, used to have; and they are 700 on horseback and 300 on foot."
+  },
+  {
+   "preklad": "Item, before the Lower Gate and the Rhine Gate lie the Lombards, and they have under them, horse and foot together, a good 3000; and they are a very sorry rabble."
+  },
+  {
+   "preklad": "Item, on the Werd lie the lords of Monfort and Sir Jost von Allein; they have under them 1200 on horseback and 600 on foot."
+  },
+  {
+   "preklad": "Item, on the Hamm [?] lie the English, and they are strong and have under them, horse and foot, a good 2000; and they are also the proudest and most warlike in their station [?]."
+  },
+  {
+   "preklad": "Total 13,200 men. [145] Item, those who are dead and captured are to be deducted from this sum written above, and there is no doubt a considerable number of them too. These people written above are reckoned fit for battle; and of the busserer [?], and of waggoners, cooks (garebreder), pedlars, chamber servants and other folk that run to and fro, there is a considerable number."
+  },
+  {
+   "preklad": "Item, of the horses written above, 2000 have been sent out of the army into monasteries, towns [?] and districts (plegen) for the sake of fodder."
+  },
+  {
+   "preklad": "Item, know that it is so strictly forbidden, on pain of life, that whenever an alarm arises in one division, be it by day or by night, none of the others may break up from its place; for every man must guard his own division."
+  },
+  {
+   "preklad": "Item, those written above are reckoned at 13,000 men; but it is held for certain that, with the dead and captured [deducted], there are not over 10,000 men in the army."
+  },
+  {
+   "preklad": "Item, there are besides the master gunners with their men; they make a good 200."
+  },
+  {
+   "preklad": "Item, there are in the army about 1000 women."
+  },
+  {
+   "preklad": "Item, of priests, clerks and mere chamber servants there are many; they make about 400."
+  },
+  {
+   "preklad": "Dear lord brother-in-law, I know for certain that the Duke has written to all his lands and towns to send him men; and besides that he wants to have from [146] Flanders, Brabant, Holland and Zeeland the women’s jewels of gold and silver, and from the guilds (ampten) [their plate], be it silver trumpets [?] or silver bowls, cans and jugs."
+  },
+  {
+   "preklad": "Item, they will give him none of it. Then, if our lord the Emperor and our gracious lords the Electors come, they mean to resist him themselves."
+  },
+  {
+   "preklad": "Item, likewise the Duke of Jülich and of Berg is said to be going to withdraw from the Duke of Burgundy as soon as our most gracious lord the Emperor comes; otherwise the Duke of Jülich dare not set himself against him."
+  },
+  {
+   "preklad": "Also know that on the Wednesday before Sts Simon and Jude’s day [Oct. 26], in the afternoon at vespers time, the Duke of Burgundy in his own person, with 4000 horse and 2000 on foot, was before Cologne, nearer than a short mile, and made a show there."
+  },
+  {
+   "preklad": "Item, against this we at Cologne had a thousand on horseback and 4000 on foot. And so our burghers and mercenaries wanted to fight the enemy; so the enemy took themselves off and did not wait long. Yet our horsemen (reysigen) exchanged fire (ein geschütze gefürt) with the enemy, and our horsemen had the good fortune to bring down [147] a Lombard who wore a harness of the very best make from top to bottom, like a great prince, and his horse likewise armoured and barded."
+  },
+  {
+   "preklad": "Item, that same captain sits at Cologne in the stocks and will no doubt have to confess who he is."
+  },
+  {
+   "preklad": "Item, I understand nothing else than that the good men in the town of Neuss are still, by God’s help, of good heart and hope to hold off the enemy well, provided help and assistance come to them. Item, know it for the whole truth: should our gracious lord the Emperor and our gracious lords the Electors come, which we all most heartily hope, then without any doubt all the folk from the land of Berg and from Westphalia, whoever could carry staff and pole, would come to the help of his great Majesty, the princes and the town of Neuss; and with God’s help one should surely slay and overthrow the Duke of Burgundy."
+  },
+  {
+   "preklad": "Item, his own people hate him and would be glad if he were slain."
+  },
+  {
+   "preklad": "Item, Ghent and other free towns are fortifying themselves strongly with bulwarks and will no longer be taxed. He wants to have five stüfer (stüber) from every person who has gone to the sacrament. That they will not give; they would sooner stake all their lands on it."
+  },
+  {
+   "preklad": "[148] Item, know that the Duke would gladly be away from Neuss with half his honour. Ah God! The star is shining on all the German princes in the German lands at this time; if they would take it to heart and have pity, and not put off these matters nor drag them out too long, that would bring honour and good to all Germans."
+  }
+ ],
+ "poznamky_prekladu": [
+  "Vischer: Baldwin of Lannoy; Wierstraat has “lord at Zutphen”, the Koelhoff Chronicle, like our text, “capitein”; both add that his people were mostly from Liège. Reyner von Broichhusen (in Wierstraat Reymar); the remark about the people of Bernhart von Gilgenberg is only in Knebel. Jost von Allein = Josse de Lalaing. The remark about the “sorry rabble” of the Lombards is also in the Koelhoff Chronicle, not in Wierstraat.",
+  "OCR correction: “uff dem kiammen” read as “uff dem Hammen” [?] (the Hammfeld before the Hamm Gate, cf. Vischer’s note to section 38); “achtet 2 man” = a line number, removed; “wu Item”, “5ze hilff”, “sound”, “3;halben” = line numbers run together, removed; “Reyner:” without the colon. [146], [147], [148] converted from the OCR. [Added in the English: the second OCR (Google) reads “liammen”, which likewise points to “Hammen”.]",
+  "Vischer: the word “stried” is corrupt; Wierstraat has “in cloistere, stede und plege umb voderungen willen” (into monasteries, towns and districts for the sake of fodder); “plege” = an administrative district. The paragraph on the ban on leaving one’s place during an alarm is neither in Wierstraat nor in the Koelhoff Chronicle, perhaps an addition by the Cologne writer. “busserer” unclear [?].",
+  "Vischer: instead of “by 1000” women Wierstraat and Koelhoff have “about 1500”; according to the memoirs of Wilwolt von Schaumburg the Duke had over 4000 “common women” in the army. “blöser kemerling” = mere chamber servants (Wierstraat: “bloisser kemerlinck”).",
+  "[Oct. 26] The Wednesday before Sts Simon and Jude (Friday 28 October) = 26 October 1474. Apparatus: “vor” is missing in the manuscript; Vischer supplied it because Simon and Jude falls on a Friday. Apparatus: Knebel first wrote “einen schützen”, then struck it out and wrote “geschütze”; “ein geschütze gefürt” = exchanged fire.",
+  "“harnesch … von allem vorteil” = armour of the best make; “verdeckt” = barded (with a horse-cover), per the glossary “barded horses”. “stüfer” = stüber, a Netherlandish coin. “silber trumpen” perhaps silver trumpets or cups [?].",
+  "Total strength of the army according to the report: 13,200 fighting men (after deducting losses, an estimated 10,000 at most), 200 gunners with their assistants, 1000 women, 400 priests, clerks and chamber servants, plus the train."
+ ],
+ "prelozil": "Claude Opus (AI), 26 November 2026, from the original (Vischer's transcription of the autograph, Basler Chroniken), with the Czech translation as an aid; not proofread by a human"
+}

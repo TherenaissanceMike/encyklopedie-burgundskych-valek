@@ -1,0 +1,20 @@
+{
+ "cislo": 31,
+ "odstavce": [
+  {
+   "preklad": "On the deed of the men of Héricourt."
+  },
+  {
+   "preklad": "Then about one hundred and twenty foot soldiers marched out from the castle of Héricourt into Burgundy to bring back some booty. When they had marched over four miles into the country, they came late in the evening, quite unexpectedly, to a village in which about two hundred English and Burgundians were quartered. They therefore drew back from the village and hid through the night until early morning. Then they drew up in order, ran into the village with a common shout and killed over a hundred men there, Burgundians and English; they also gained there a great many valuable riding horses,"
+  },
+  {
+   "preklad": "took great booty, plundered the village and returned home without any damage. Such things were done often and many times by those who lay in Héricourt."
+  }
+ ],
+ "poznamky": [
+  "OCR corrections: ‘bin e vod xx’ → ‘bin c vnd xx’ (about 120), ‘bin ij engelschen’ → ‘ijᶜ’ (about 200; the OCR lost Usteri's superscript), ‘ob ec’ → ‘ob c’ (over 100), ‘ja meinung eiwz’ → ‘jn meinung etwz’, ‘vod’ → ‘vnd’, ‘blündrentend’ → ‘blündrottend’. The numbers are a reconstruction from damaged OCR and must be checked in the edition or the manuscript [?].",
+  "‘engelschen’ = the English, i.e. English mercenaries in the service of Charles the Bold (from outside the text).",
+  "Héricourt was held by the Confederates as a garrison after the battle of Héricourt in November 1474 (from outside the text)."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026, Usteri's edition, 1847); revised against the original by Claude Opus on 26 November 2026; not proofread by a human"
+}

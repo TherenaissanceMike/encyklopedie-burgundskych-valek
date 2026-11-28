@@ -1,0 +1,35 @@
+{
+ "cislo": 91,
+ "odstavce": [
+  {
+   "preklad": "XCI. Giovanni de Mugiascha, syndic at Biasca, to the Duke of Milan. Biasca, 21 November 1475"
+  },
+  {
+   "preklad": "Jesus Christ. — Most Illustrious and Magnanimous Prince. After the second letter sent to me by Your Lordship, dated at Galliate on 3 November of the present month, [I made], as quickly as I could, this report on how matters stand in the parts of Germany and Savoy, and also of the bishopric of the Valais, both as to the plague and as to other pressing matters; concerning which I again sent a writing of mine to the Lord Commissary of Bellinzona, for him to forward to Your aforesaid Lordship; so that, both through that writing and by other means, I think Your Lordship is fully and well informed. Notwithstanding the foregoing, I most recently advise Your Lordship that these men of the Leventina, under an oath taken among themselves to disclose nothing during the present week, have made a levy and selection of eight hundred men; for what purpose I have not been able to learn for the present. Moreover, these Germans of the league of the Confederates have gone back home; and they must very shortly [?] cross out again with their army into the field to face the great army which the Illustrious Duke of Burgundy is sending against them, and whom they sent to defy; and whom they now greatly fear because of the peace he has obtained from the Most Serene Emperor and the truce made, as is said, with the great, most Christian and Most Serene King of the French. And they fear Your Lordship on this side and on that of Savoy, together with the help of friends, etc. They are also afraid because they are short of money to keep up the war any longer, and because in their parts they have a great dearth and do not well know what to do. But if Your Lordship merely imposed a ban on grain to them towards these parts and elsewhere, and sent some troops to Bellinzona, doing nothing else, they would not know how to hold out. I advise Your Lordship that they bear ill will towards Your Lordship and your subjects: if they saw an opportunity in their favour, they would certainly not hold back [?] from doing harm to Your Lordship, to whom I most humbly commend myself, and commend myself. For I think it would be good likewise to make a secret selection and levy of the men of Bellinzona and of these parts, and to keep it secret, under pain of property and life, forbidding them to speak with anyone not of Your Lordship's dominion. No more for the present. These Germans rejoice greatly at the harm they have done to persons in the parts of Savoy. May the Most High, Almighty God ever with felicity increase and multiply Your Lordship and your dominion in good estate."
+  },
+  {
+   "preklad": "From Biasca, the 21st day of the month of November 1475."
+  },
+  {
+   "preklad": "By the most faithful servant of the same Your Lordship"
+  },
+  {
+   "preklad": "Signed: Johannes de Mugiascha, fiscal syndic and notary, with every due recommendation and due reverence."
+  },
+  {
+   "preklad": "On the back: To the Most Illustrious Prince and Most Excellent my most dread lord, the Lord Duke of Milan, etc. In Milan or elsewhere, quickly, quickly."
+  },
+  {
+   "preklad": "(With seal.)"
+  }
+ ],
+ "poznamky": [
+  "Latin letter. Correction of the division: the end of the address ('dissimo dno duci Mediolani etc.'), the note 'In Mediolano vel alibi citto citto' and '(Cum sigillo.)' had slipped into the editor's notes; they have been restored to the paragraphs (the field poznamky_editora is unchanged). OCR corrections: 'babitam' = habitam, 'alimi' = aliud, 'U. Y.' = D. V., 'Mugiasciia' = Mugiascha, 'reverenda' = reverentia.",
+  "'D. V.' (Dominatio Vestra) is translated 'Your Lordship'; 'cerna' = selection of men for military service; 'sub pena heris et vite' = under pain of money (aeris) and of life. 'si viderent partitum … non certe se fingerent' is translated freely. The English reads 'nupperime opportent … retransire' as 'they must very shortly cross out again' (the Czech has 'nedávno', recently).",
+  "Gingins: the men of the Leventina are the inhabitants of the Leventina valley (Ticino), subjects of the small Swiss cantons. 'Liga confederatorum' = the league of the eight old cantons. Abiasca = Biasca, Riviera district in Ticino.",
+  "Gingins: the Bernese and their allies declared war on the Count of Romont on 14 October 1475, invaded the Vaud and committed every excess of plunder and murder there (Schilling, Chronicle of the Burgundian War, pp. 224 ff.).",
+  "Of interest: a view from the Milanese border: the Leventina secretly levied 800 men, the Swiss went home after their campaign in the Vaud, and they suffer from a shortage of money and from dearth; the syndic advises stopping the supply of grain to them from Lombardy."
+ ],
+ "shrnuti": "The syndic of Biasca reports that the men of the Leventina have secretly levied 800 men and that the Swiss have gone home. They fear Burgundy, which has made peace with the Emperor and a truce with France, they lack money and suffer from dearth; he advises banning grain exports to them and reinforcing Bellinzona.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

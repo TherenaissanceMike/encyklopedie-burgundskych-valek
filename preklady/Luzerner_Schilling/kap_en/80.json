@@ -1,0 +1,30 @@
+{
+ "cislo": 80,
+ "nadpis": "How treason arose [?] in Lucerne through one named Peter am Stalden of Entlebuch and through some from Unterwalden, precisely in the matter of the civic right",
+ "odstavce": [
+  {
+   "preklad": "In the said matter of the civic right, and before it was over, a most strange thing occurred. It happened because the man you are about to hear of was urgently persuaded and convinced, on account of the civic right, that the three lands would outwit my lords of Lucerne, and that once they had taken the city, if he helped them, he would become very powerful, etc. It came about thus: in the middle of the time of the civic right [dispute] my lords were informed by some honest people from among their men of Entlebuch and from others - as also emerged from true and credible testimony - that a treason was being prepared in the city and that one man was to carry it out. He was from Escholzmatt in the land of Entlebuch and had always been regarded by everyone as an honourable and valiant man. His name was Peter am Stalden. He had also often shown his manhood in the troubles of my lords of Lucerne, had valiantly staked life and limb and suffered great wounds in doing so. In the land of Entlebuch he was very powerful and would gladly have been more powerful still. And so, at the devil's prompting, out of wicked pride and from the wicked inducement of those who were not well disposed towards my lords of Lucerne but meant to make a village of the praiseworthy city of Lucerne, he set about playing an evil game. At this my lords of Lucerne were harshly and grievously dismayed, on account of his family, his children and other matters, for no one would have expected it of him. But my lords of Lucerne acted as honest and wise people should: they kept the matter as secret as they could, did not wish to seize him at once, but investigated the matter and for a long time secretly gathered, until after the whole business of the civic right, testimony as to where and what he had said everywhere at drinking bouts (ürtinen) and otherwise, and what he had boasted of; no one who heard it was pleased with it. Even so he was listened to attentively and was further egged on with words, so that there might be good cause and sufficient testimony."
+  }
+ ],
+ "poznamky_prekladu": [
+  "\"erhůb[?]\" in the rubric - an uncertain reading of the transcription; the [?] is carried over to \"arose\". A later hand added to the rubric \"mit fryburg vnd soloturn\".",
+  "Chronological inconsistency: the text says that the investigation lasted \"until after the whole business of the civic right\" (i.e. after the Covenant of Stans, 1481), but ch. 81 places the arrest of Peter am Stalden in 1478; according to the literature he was executed in November 1478 (outside the transcription). Kept as in the text.",
+  "\"in ürtinen\" - Ürte = expenses, a communal drinking bout at an inn; translated \"at drinking bouts\".",
+  "Lines 1-12 of p. 257 were read with support from the 1862 edition (faded text)."
+ ],
+ "poznamky": [
+  {
+   "strana": 257,
+   "text": "lines 1-12 read with support from the 1862 edition (text very faded); rubric in the edition garbled (\"eren r ee ſich zuo Lucern\", \"Enlibuoch\"); line 7 manuscript \"wo er jnen\", edition \"wa er inen\"; line 21 manuscript \"vnd alß durch\", edition \"vnd alſo durch\"; line 36 manuscript \"gnugsam\", edition \"genuogſam\""
+  },
+  {
+   "strana": 258,
+   "text": "picture for the chapter from p. 257"
+  },
+  {
+   "strana": 259,
+   "text": "the 1862 edition has the mark \"Fol. 128.\" here; text heavily affected by show-through from the other side of the leaf"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation of our own transcription of manuscript S 23 fol. (25 November 2026); revised against the original transcription by Claude Opus on 26 November 2026; not proofread by a human"
+}

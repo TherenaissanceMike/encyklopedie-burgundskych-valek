@@ -1,0 +1,36 @@
+{
+ "cislo": 203,
+ "nadpis": "No. 824 Lucerne, 4 December 1475 – diet at Neuchâtel, Schnelbog, fish weirs on the Reuss, oath for Constance, mocking song in Mellingen, parish of Mellingen",
+ "odstavce": [
+  {
+   "preklad": "**No. 824 – Lucerne, 4 Dec. 1475** (Monday after St Andrew's). Staatsarchiv Luzern: Luzerner Abschiede B. 51."
+  },
+  {
+   "preklad": "Envoys: Zurich – Felix Keller. Bern – Anton Archer, standard-bearer (Venner). Lucerne – Schultheiss Rust; Peter Tammann; Hans Feer. Uri – Hans zum Brunnen. Schwyz – Ammann Jacob. Unterwalden – Erni in der Halden. Zug – Ammann Schell."
+  },
+  {
+   "preklad": "a. On the next Tuesday before St Thomas's Day (19 December) [the envoys] are to be at Lucerne, on account of the Duke of Burgundy and of the diet at Neuchâtel. b. Concerning the poor man whom the young Schnelbog wounded, and for whom the old Schnelbog is to pay the innkeeper and the barber-surgeon (Scherer) according to the judgement of the Confederates, it is decided today: Zurich is to speak with Waldmann, that he abandon his undertaking and direct the old Schnelbog, upon his oath, to pay the innkeeper and the barber-surgeon at once, as was resolved, “for my lords do not wish Waldmann or Mutschli of Bremgarten to take precedence with their debts, but that the poor fellow (knecht), the innkeeper and the physician should be paid before all else”. The matter is therefore to be written to Zurich, asking it to hold Waldmann to this."
+  },
+  {
+   "preklad": "c. Since, according to the judgement (Bekanntniß) at Baden, a third of the water of the Reuss is to stand open, but Rudolf Sidler complains that Richener has obstructed the river bed with fish weirs (verfachet) and blocked it with stones to such an extent that not a third of it has remained open, and that he, Sidler, has in consequence been wrecked and lost his fish, the Vögte of Baden and of the Waggenthal and an envoy of Zug are to be at Bremgarten on the Thursday before St Thomas (14 December); both parties, Sidler and Richener, are to appear before them and the matter is to be examined. If Richener is found to be at fault, he is to make good his loss to Sidler and pay the Confederates their fine as prescribed by the judgement in the book at Baden; if they do not find him at fault, they are to act according to the circumstances. When this matter has been disposed of, the two Vögte and the envoy of Zug are to travel the water of the Reuss down to the Limmatspitze and everywhere open up a third, according to the terms of the Confederates' judgement in the book at Baden. If anyone has obstructed the water beyond a third, they are to punish him according to the terms of the said judgement. Whoever feels aggrieved by this may appear before the Confederates' envoys at Lucerne and await their decision."
+  },
+  {
+   "preklad": "d. Our lord of Constance is to be written to: since he has taken the towns and castles in the Confederation into oath, he is to send a copy of the oath to the Vogt of Baden; nevertheless the Vogt of Baden is also to administer the oath to them, as has been the custom of old and is well known to him."
+  },
+  {
+   "preklad": "e. “Item, concerning the two blacksmith's journeymen who are imprisoned at Mellingen because they sang: ‘When Ammann Reding dies, many a cow will become a widow’, in that it is hostile that they sang this, as the Vogt of Baden has reported, and he asks how he is to deal with them in this matter, everyone is to refer it home and give a full answer at the aforesaid diet at Lucerne.”"
+  },
+  {
+   "preklad": "f. The Vogt of Baden is to confer the people's priesthood (Leutpriesterei) of Mellingen on Herr Caspar (Reistlin), and he is to be presented to the Elect at Constance. The costs incurred by the man of Stallikon, on whom the benefice had previously been conferred, Herr Caspar is to defray. If the two cannot agree on the amount"
+  }
+ ],
+ "poznamky": [
+  "No. 824: St Andrew, 30 Nov. 1475 = Thursday; the Monday after it = 4 Dec. – correct. St Thomas, 21 Dec. 1475 = Thursday; the Tuesday before it = 19 Dec., the Thursday before it = 14 Dec. – correct.",
+  "Item b.: follows on from Nos. 811 d and 813 b (Schnelbog). Waldmann = Hans Waldmann, Zurich bailiff in the Freie Ämter (not in the text); Waldmann and Mutschli apparently wished to have their claims against Schnelbog satisfied first. “Scherer” = barber-surgeon.",
+  "Item c.: “verfachen” = to obstruct a river with fish weirs (Fache); “Bekanntniß/Erkanntniß” = judicial ruling. Waggenthal (normalised in the Czech to “Wagenthal”) – the Freie Ämter in the Aargau. Limmatspitz – the confluence of the Reuss and the Limmat near Vogelsang (not in the text). Rudolf Sidler – fisherman/boatman [?].",
+  "Item e.: a mocking song about the Schwyz Landammann Ital Reding (not in the text) – an allusion to the derogatory nickname of the Swiss as “Kuhmäuler/Kuhschweizer” (the accusation of intercourse with cattle). An expression of tensions in the county of Baden.",
+  "Item f.: the priest of Staldikon from No. 814 h (ch. 196) is here called “von Stallikon”. “dem Erwählten” = the bishop-elect of Constance, Otto von Sonnenberg (not in the text).",
+  "OCR corrected against the scan: Archer, Feer, zum Brunnen, Schell, 19. December, artzat, the fish-weir text of item c., 14. December, Limmatspitze, the whole of items d.–f."
+ ],
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Segesser's edition, OCR corrected against the scan), with the Czech translation as an aid; not proofread by a human"
+}

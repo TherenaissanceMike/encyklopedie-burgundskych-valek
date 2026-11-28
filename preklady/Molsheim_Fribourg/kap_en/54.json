@@ -1,0 +1,22 @@
+{
+ "cislo": 54,
+ "odstavce": [
+  {
+   "preklad": "54. How those lying in Héricourt asked for peace and surrendered the castle and the town."
+  },
+  {
+   "preklad": "And when they now came back to the camp before Héricourt, they began again to bombard the castle and town with powerful artillery and with trenches and other means. The enemy who were in the town and in the castle defended themselves and also did their best with their artillery, of which they had a great deal, and harmed [?] a good many people. And when on the next day they learned how it had gone with their men, [they took fright and] had a truce cried and asked to speak with the Confederates and the others who lay before them. This was done, and after much talk and deliberation the matter was in the end settled thus: the enemy who were in the town or on the castle – of whom, apart from the foot soldiers, there were some 60 Picards, very well equipped and on horseback – were allowed to withdraw with their belongings and were given an escort for one mile of the way. And so the castle and town of Héricourt were handed over to the Prince of Austria as a principal author (houptsecher) of the war, and garrisoned by him with mercenaries, who afterwards did the Burgundians great harm from there and killed many of them."
+  },
+  {
+   "preklad": "Item, after the deed before Héricourt had taken place, the little town of Saint-Hippolyte (Sant Politen) was also plundered by the Picards and Burgundians who then held the little town, and the prisoners from the Sundgau [whom Stephan von Hagenbach had previously captured, carried off with him from the Sundgau and put in prison there] were all burned together with the town. And so they departed shamefully and dishonourably."
+  }
+ ],
+ "poznamky": [
+  "Text corrections: full stop in the heading (“Wie die. so” → “Wie die, so”); line numbers and the page header removed (“io”, “i5”, “w”, “25”, “1475 43” in the middle of the word “ge-fangen”), as well as note markers; OCR: “kam/vieng” → “kam, vieng”, “Hessen/Hess” → “liessen/liess”, “lestem” → “lesten”, “geriist” → “gerüst”, “halt” → “hatt”, “sehantlich” → “schantlich”.",
+  "Square brackets [ ] are taken over from Büchi's edition; according to his apparatus they mark passages missing in some of the manuscripts (often in D and N); in the case of “Friburg” they are often Fribourg additions.",
+  "Büchi on the surrender of Héricourt refers to Freiburger Missiven 16, the Lucerne Bekanntnusbuch 65, Amiet, Knebel and the Zürcher Chronik 261; on the burning of Saint-Hippolyte to Knebel I, 127 (this note of Büchi's is mistakenly placed with chap. 56 in the JSON). Manuscript B has instead of “60 Bickarden” “Lamparter, Bickarter und ouch ettlich Tütschen”. Büchi (on chap. 52): the garrison had 300 horsemen and 40 foot under Stephan von Hagenbach.",
+  "Compared with Schilling (chap. 134): Schilling has the news of the defeat only “on the Wednesday night” (16 November) and the capitulation the next morning, the departure of some 350 men and their being led across the battlefield; Molsheim has “on the next day”, 60 mounted Picards besides the foot soldiers, and an escort for one mile. Wholly additional in Molsheim is the plundering and burning of Saint-Hippolyte together with the prisoners from the Sundgau.",
+  "“Sant Politen” = Saint-Hippolyte on the Doubs (identification not from Büchi). “houptsecher” = principal party to the dispute (Tobler: Urheber, originator). [?] “wüsten etwe vil lüten”: from “wüesten” = to harm, lay waste; rendered “harmed” (cf. Schilling chap. 134: wounded)."
+ ],
+ "prelozil": "Claude Opus (AI), 26 November 2026, from the original (Büchi's edition, 1914), with the Czech translation as an aid; not proofread by a human"
+}

@@ -1,0 +1,30 @@
+{
+ "cislo": 44,
+ "nadpis": "What the Lady of Savoy surrendered to the Duke of Burgundy when he came back from Neuss, in defiance of the Confederates: her land",
+ "odstavce": [
+  {
+   "preklad": "In the year since Christ's birth one thousand four hundred and seventy-six, when the town and castle of Grandson had been occupied against the Duke of Burgundy by the noble, steadfast, prudent and wise Schultheissen, councillors, citizens and communities of the towns of Bern and Fribourg and of some other praiseworthy cantons of the Confederation, and when the same Duke of Burgundy had come back from Neuss, the Lady of Savoy surrendered to him the land of Vaud. In doing so she complained to him how she had lost her land, and that the Bernese and the men of Fribourg with their helpers had conquered it, had partly destroyed and burned it besides, and had harshly burdened some people with ransom, and so on. He took this to heart, and likewise the death of Hagenbach and the affair at Héricourt. He began to consider and ponder how he would avenge it. He had with him many foot soldiers from among the Confederates. To the Lady of Savoy's complaint he promised his protection and help, at which she was greatly pleased and believed that she and her people were delivered. Thereupon he gathered a great army, marched straight to Grandson and laid himself before it with his whole force. With his guns he did great damage to the honest people inside, and pressed hard upon them, likewise with assaults and the hostile distress of a siege. He kept this up for five or six days in a row. Meanwhile the German foot soldiers from the Confederates who were with him kept making themselves heard and spoke much with those in the castle, begging them to surrender. But they always refused, for they hoped to be relieved. And when the Duke of Burgundy kept assaulting and firing at the castle without pause, day and night, those inside nevertheless devised a way to let their lords and authorities know. When the Bernese heard this, they wrote in haste to all the cantons of the valiant Confederation and begged them to come to their aid, so that their people might be relieved. They also summoned them to allied aid, so that they should show earnestness and diligence in the matter. Their earnest request, summons and petition was then faithfully heeded, and everyone made ready quickly so that help could come to those in Grandson. Everyone marched by the shortest way to Neuchâtel. There too came the well-equipped contingent of Duke Sigismund of Austria and of the Lower Towns, staunchly, to join the Confederates, and all gathered in one body."
+  }
+ ],
+ "poznamky_prekladu": [
+  "The year 1476 according to the text (“tuset vierhundert lxxvi”).",
+  "“zetratz” = in defiance (the 1862 edition wrongly reads “zetrag”); the edition’s heading has “vmgab”, the manuscript “jngab”.",
+  "“jn der waat” = in Vaud (Waadt); added in another hand at the end of the line in the manuscript.",
+  "“elicurt” = Héricourt (battle of Héricourt, 13 November 1474; outside the transcription). Hagenbach was executed on 9 May 1474 at Breisach (outside the transcription).",
+  "“fünff oder sächs tag” – retained as in the text; according to other sources the siege of Grandson lasted from about 19 to 28 February 1476 (outside the transcription; discrepancy).",
+  "“wälschen nüwenburg” = Neuchâtel (Welsch Neuenburg, as opposed to Neuenburg am Rhein).",
+  "“der nidern stetten zůg” = the contingent of the Lower Towns, that is, of the towns of the Lower Union (Strasbourg, Basel, Colmar, Schlettstadt and others; outside the transcription).",
+  "“manen” = to summon to allied aid (under the alliances)."
+ ],
+ "poznamky": [
+  {
+   "strana": 193,
+   "text": "heading: edition “Wie … vmgab den Eitgnoſſen zetrag ir land”, manuscript “Was … jngab den eitgnossen zetratz jr land”; line 8 “jn der waat” added in another hand at the end of the line over the margin (not in the edition); line 2 edition “aß Orenſon die lun” (misreading)"
+  },
+  {
+   "strana": 194,
+   "text": "the 1862 edition has the mark “Fol. 96 b.” here"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation of our own transcription of manuscript S 23 fol. (25 November 2026); revised against the original transcription by Claude Opus on 26 November 2026; not proofread by a human"
+}

@@ -1,0 +1,37 @@
+{
+ "cislo": 150,
+ "nadpis": "The diet at Fribourg, rumours from Innsbruck, René wins Lunéville and Épinal (July 1476)",
+ "odstavce": [
+  {
+   "preklad": "of Leiningen, with two other Lorraine knights, to the same diet."
+  },
+  {
+   "preklad": "At the same time: the upper Confederates had formerly made a treaty and had an understanding with the Lord King of France that he should hand over to the Confederates every year ten thousand crowns (scuta); but if they went on campaign without him, so that he himself had no one in the field, as has now happened near Murten, then the Lord King should hand over 80 thousand crowns to the said Confederates; and so he has now handed over 80 thousand to them at that diet."
+  },
+  {
+   "preklad": "It is said that some citizens and nobles from Upper Burgundy too are to come to that diet."
+  },
+  {
+   "preklad": "[Juli 26] [42] On St Anne's Day Sir Hermann von Eptingen, knight, arrived from Innsbruck and reported how the Lord Sigismund has now found a gold mine from which he has . . . . . . pounds of gold every month; and that he has dismissed Herr Count Oswald von Thierstein, the bailiff (Landvogt), because he committed many errors here in the country by introducing innovations, at Freiburg as well as at Neuenburg and Ensisheim, and that, because he captured Laucher of Basel, he is in ill favour. The lord appointed Herr Alwig von Sulz bailiff. And Count Oswald himself is said to have received a great sum of money from the Lord Sigismund for which he did not render account, but kept it for himself."
+  },
+  {
+   "preklad": "The Lord Reinhard, Duke of Lorraine, with the help of the Lord Bishop of Strasbourg, won Lenstat in Lorraine, but lost many there when they assaulted the town and the castle."
+  },
+  {
+   "preklad": "The people of Épinal too, being called upon to render him obedience, thought that the Duke of Lorraine had been killed in the battle of Murten; since the Duke of Burgundy had written this to them as well, and since he deceives people with roguery and lies, they believed it to be true. So they said to the messengers: »We will not obey unless we see our lord Reinhard.« The messengers therefore returned to the Lord Reinhard, Duke of Lorraine, and reported the answer they had had from the people of Épinal. He at once took to horse with his men and went to Épinal, staying, however, close by, and sent ahead a certain servant called Henslin Narre, who pretended to be a fool, yet was a great traitor. When he had come near the gates, he called out and gave those of the people of Épinal who were keeping watch to understand who he was, and who had bidden him [come], and where the Duke was. Having received this information, they joyfully received the lord and let him in secretly; and those whom the Duke of Burgundy had sent, Lombards, Picards and some others, they killed; the rest, two hundred in number, they captured and put in the public prison. And so, leaving as many of his men as sufficed to guard the city, he at once moved to Rumlisperg that same night, in the morning came to Thann, and at night about two o'clock entered Basel, since he was hastening to go to the diet [42b] of Fribourg to be held [Juli 25] on St James's Day and there to take counsel with the Confederates as to what it would be expedient for him to do next."
+  },
+  {
+   "preklad": "At that time the Lord Emperor called upon the Lord Duke Sigismund to honour and hold Herr Otto von Sonnenberg as Bishop of Constance and to cast out the man of Freiberg and all his adherents, according to the form of the letters, under the penalty contained and expressed in them. The Lord Duke, having taken the counsel of his vassals, answered that, since once before, in the Brixen affair, against our most holy lord Pope Pius and against Johannes de Cusa, he had fallen into great tribulations and expense, and since it belongs to the Pope to provide the chur-"
+  }
+ ],
+ "poznamky_prekladu": [
+  "Dates: [Juli 26] St Anne (Friday 26 July 1476). [Juli 25] St James, margin in the OCR 'Juli 2'.",
+  "Vischer on para. 2: the agreement with France is the treaty of 26 October 1474 and 2 January 1475. The annual payment was not 10,000 crowns (scuta, écus) but 20,000 francs. The French envoys at the diet merely declared that the King would faithfully keep what the bond obliged him to. That he paid out 80,000 is therefore a rumour.",
+  "Apparatus: after 'habeat' Knebel left a gap for the figure (the yield of the gold mine). Vischer: Oswald von Thierstein is still bailiff on 26 August (see sections 152 and 153); at the beginning of October he was replaced by Wilhelm von Rappoltstein. On 21 December Oswald is marshal and supreme captain of the Duke of Lorraine. The report of his dismissal on 26 July is thus premature. Friburgum and Nüwenburg are here Freiburg im Breisgau and Neuenburg am Rhein.",
+  "Vischer: Lenstat = Lunéville. The Chronique de Lorraine too speaks of its capture after an assault with heavy losses to the besiegers, though according to it the siege began only on 14 August. 'Trufa' = roguery, deceit.",
+  "Vischer: the Chronique de Lorraine places the handing over of Épinal to René only on 8 September. Knebel's sequence (Épinal, Remiremont, Thann, Basel in the night before 25 July) is at odds with this. 'quis eum heissen' is German 'who had bidden him', inserted into the Latin. Rumlisperg = Remiremont (outside the transcription).",
+  "Vischer: Knebel wrongly writes 'Johannes' de Cusa; it is Nicholas of Cusa, Bishop of Brixen from 1450. The dispute with Sigismund, in which Pius II even excommunicated the Duke, lasted from 1457 to 1464.",
+  "OCR correction: at the end of para. 7 a remnant of Vischer's note on Lunéville had been pasted in ('und grossen Verlusten der Belagerer, doch beginnt nach ihr die Belagerung erst am 14. August'); it has been removed. The paragraph on Lunéville and Épinal has been divided in two. The section ends in the middle of the word 'eccle-[siis]' and continues in section 151."
+ ],
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Vischer's transcription of the autograph, Basler Chroniken), with the Czech translation as an aid; not proofread by a human"
+}

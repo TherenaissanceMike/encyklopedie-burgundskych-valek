@@ -1,0 +1,33 @@
+{
+ "cislo": 23,
+ "odstavce": [
+  {
+   "preklad": "XXIII. Giacomo Galeotto to the Duke of Milan. In the camp before Neuss, 17 March 1475"
+  },
+  {
+   "preklad": "Most Illustrious Prince and Most Excellent Lord, my most respected lord. To the good grace of Your Most Illustrious Lordship I humbly and continually commend myself. I have received the most singular contentment and pleasure from the good league and confederation contracted between Your Most Illustrious Lordship and the Most Excellent Duke of Burgundy; and it seems to me that Your Most Illustrious Lordship has chosen a good part in contracting such a fraternity, for this Most Excellent Prince is most worthy and most valiant, and Your Most Illustrious Lordship will always remain well content with it. To whose good grace I once more humbly commend myself, begging it, if I can serve it in anything, to be pleased to command me, for I am its devoted and affectionate servant."
+  },
+  {
+   "preklad": "From the ducal camp of Burgundy before Neuss, 17 March 1475."
+  },
+  {
+   "preklad": "Of the same Your Illustrious Lordship"
+  },
+  {
+   "preklad": "humble servant"
+  },
+  {
+   "preklad": "Subscribed: Jacobo Galig . . . ."
+  },
+  {
+   "preklad": "On the back: To the Most Illustrious Prince and Most Excellent Lord the Duke of Milan, etc., most respected, etc."
+  }
+ ],
+ "poznamky": [
+  "Gingins: Giacomo Galeotto (Galigioto, Galiot), a brave and able Neapolitan condottiere, commanded part of Charles the Bold's Italian troops at Neuss. He passed from the service of John of Anjou, Duke of Calabria, to Charles and served him faithfully until his death at Nancy, where he himself was taken prisoner; he then served Charles VIII and fell at the battle of Saint-Aubin-du-Cormier on 28 July 1488. Not to be confused with Jacques Ricard de Genouillac, called Galiot.",
+  "Paragraph correction: Gingins's note on Galeotto had been mechanically placed as the last paragraph of the original; it has been removed from `odstavce` (it remains in this note).",
+  "OCR corrections: ‘Excellent 1110’ → Excellent mo, divided words joined; the signature is cut off in the edition (‘Galig . . . .’)."
+ ],
+ "shrnuti": "The Neapolitan condottiere Giacomo Galeotto, commander of the Italian companies in the Burgundian camp before Neuss, congratulates the Duke of Milan on his alliance with Charles the Bold and offers him his services.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

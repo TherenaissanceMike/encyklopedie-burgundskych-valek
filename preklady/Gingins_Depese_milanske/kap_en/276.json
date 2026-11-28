@@ -1,0 +1,40 @@
+{
+ "cislo": 276,
+ "odstavce": [
+  {
+   "preklad": "CCLXXVI. Ambrogio (Ambrosino) de Magy to the Duke of Milan. Lyon, 17 August 1476"
+  },
+  {
+   "preklad": "Jesus."
+  },
+  {
+   "preklad": "Most Illustrious and Most Excellent Prince. In recent days I wrote by Lorenzo Belitro, courier, what news there was here, and now by this [letter] Your Lordship [is] advised of whatever new occurs. Here it is said that His Majesty the King and Monseigneur of Burgundy are to meet to talk together, and it is said that they will come to a good agreement. Monseigneur the Admiral has arrived at Fribourg, and it is said that they would not let him enter the town except with about 16 horse, and the rest he left in Savoy. And according to what I have heard from some notable citizens of Geneva, when the said Admiral presented the letters of His Majesty the King to the Germans and told them that they should do what was contained in the said letters, it seems that they answered him 'that His Majesty the King may write whatever he pleases, and that they too will do whatever they please'; and up to this hour there is no agreement whatever. From Lorraine it is said that the Duke of Lorraine has laid siege to Nancy, having taken all the rest, and it is said that the Germans are giving him 10,000 men in his support, so that it is feared.... Nevertheless it is said that Monseigneur of Burgundy is sending Monseigneur the Bastard there with many troops to relieve it; if he goes there, there will be work to do for one side or the other [?]. Should I learn anything else, Your Excellency will be advised of it, to whom I [humbly] commend myself."
+  },
+  {
+   "preklad": "Your Lordship's servant"
+  },
+  {
+   "preklad": "Signed: Ambrosino de Magy."
+  },
+  {
+   "preklad": "On the back: To the Most Illustrious Prince and Most Excellent Lord Galeazzo Maria"
+  },
+  {
+   "preklad": "Sforza Visconti, Duke of Milan."
+  },
+  {
+   "preklad": "(With seal.)"
+  }
+ ],
+ "poznamky": [
+  "Division corrected: the opening invocation 'Yhesus.' had slipped to the end of the editor's summary; it has been added as paragraph 1. OCR corrections: 'Rorgognia', 'Rastardo', 'Savoy a', 'Excell 3' > 'Excell.a', 'Cim sigillo'; note numbers removed; '.mente' supplied as '[humil]mente'.",
+  "'andandovi gli serra che farie per qualche una dele parte': the sense is uncertain (perhaps: once he gets there, it will go hard for one of the sides).",
+  "Gingins: the signature and address show that the writer was an unofficial and secret informant of the Duke of Milan at Lyon.",
+  "Gingins: the Admiral = Louis, Bastard of Bourbon, Admiral of France and envoy of Louis XI to the conference at Fribourg, opened on 25 July 1476 and lasting 22 days. In his summary Gingins speaks of 'about fifteen' horse; the original has about 16.",
+  "Gingins: Rodt attributes this bold answer to the Bernese envoy.",
+  "Gingins: the report was premature; Duke René was not besieging Nancy but Lunéville (from 14 August).",
+  "Of interest: at Fribourg the Swiss brushed off the French Admiral with the words that the King may write what he likes and they will do what they like."
+ ],
+ "shrnuti": "A secret informant at Lyon reports talk of a meeting between Louis XI and Charles the Bold, and that at Fribourg the Swiss refused to be guided by the French King's letters brought by the Admiral. Duke René is said to have besieged Nancy with 10,000 Germans, and Charles is sending the Grand Bastard to its relief.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

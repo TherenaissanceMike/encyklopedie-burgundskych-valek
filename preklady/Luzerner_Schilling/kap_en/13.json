@@ -1,0 +1,26 @@
+{
+ "cislo": 13,
+ "nadpis": "On the comet that was called the peacock's tail or the broom",
+ "odstavce": [
+  {
+   "preklad": "After all these things, in the year since the birth of Christ 1472 [?], in January, a comet appeared in the west and finally in the north, with long black streaks, entirely “sweyssig” [?]. And while this star had not yet vanished, another was seen in the east with fiery streaks like a broom; some said it was a peacock’s tail. After such heavenly signs there came a very hot summer, in such a way that all the land was so dry and parched that few crops grew that year. A great plague also followed in all the German lands. Likewise many and various wars and uprisings arose in the German and Welsch lands, so that hardly ever before had such quarrels and adversities been heard of, as will be heard further on."
+  }
+ ],
+ "poznamky_prekladu": [
+  "The year is cramped and hard to read in the manuscript (the edition and a marginal note have 1472), hence [?]. A great comet of January 1472 is attested elsewhere (outside the transcription).",
+  "“gantz sweyssig[?]”: an unclear word, perhaps “schweifig” (with a tail); left in the original with [?].",
+  "“rüten” = broom, rod; both names (peacock’s tail, broom) are popular names for a comet.",
+  "The very hot and dry summer is known especially from 1473 (outside the transcription)."
+ ],
+ "poznamky": [
+  {
+   "strana": 155,
+   "text": "the numeral of the year is cramped and hard to read in the manuscript (edition “m cccc vnd lxxij”, marginal note 1472)"
+  },
+  {
+   "strana": 156,
+   "text": "the 1862 edition has the mark “Fol. 77 b.” here"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation of our own transcription of manuscript S 23 fol. (25 November 2026); revised against the original transcription by Claude Opus on 26 November 2026; not proofread by a human"
+}

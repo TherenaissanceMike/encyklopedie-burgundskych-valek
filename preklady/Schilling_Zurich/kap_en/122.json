@@ -1,0 +1,22 @@
+{
+ "cislo": 122,
+ "odstavce": [
+  {
+   "preklad": "122. How the town of Montbéliard was received by the Bernese and the men of Solothurn into the alliance in the name of the common Confederates."
+  },
+  {
+   "preklad": "At the same diet in Lucerne the Bernese and the men of Solothurn put it to the common Confederates that the town of Montbéliard, which belonged to Count Heinrich von Wirtenberg, whom the Duke of Burgundy held prisoner, also wished to enter the alliance and to live with the Germans, for they had many and various pressures from the Burgundians to submit to them. And when it was considered at the same diet that Montbéliard lay so well for the Confederates and for all the German lands and was the true key of the land, the Bernese and the men of Solothurn were charged and given power to receive that town in the name of the common Confederates into the Lower Union, to confirm it with letters and seals and, in case of need, to station mercenaries there. And should it be necessary, they were willing to help deliver them with life and property and never to abandon them."
+  },
+  {
+   "preklad": "Thus the people of Montbéliard also came into the alliance, which served the Bernese and the common Confederates well many times, as stated further on."
+  }
+ ],
+ "poznamky": [
+  "Text: ‘Muümpelgart’ → ‘Mümpelgart’, ‘und’ mit’ → ‘und mit’. In the heading in kapitoly.json there is a stray bracket (‘wart.)’), the remains of a note reference.",
+  "Tobler: Schilling’s report is inaccurate. The reception of Montbéliard was discussed on 10 August, 6 and 17 September 1474 without resolution. As Bern did not win over all the Confederates, it tried with Zurich; when that failed, a ten-year alliance between Bern, Solothurn and Montbéliard came into being on 24 October 1474. Nothing is known of any ‘commission’ from the Confederates.",
+  "Count Heinrich von Wirtenberg = Henry of Württemberg, lord of Montbéliard; Charles the Bold had him taken prisoner in 1474.",
+  "‘in die nuwe vereinung’ = into the new (Lower) union against Burgundy.",
+  "Variant (probably the Bernese manuscript): ‘in namen gemeiner Eidgnossen ouch in die einung’."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

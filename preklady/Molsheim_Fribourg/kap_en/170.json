@@ -1,0 +1,24 @@
+{
+ "cislo": 170,
+ "odstavce": [
+  {
+   "preklad": "170. How news reached the Bernese at Gümmenen of how the assault had turned out."
+  },
+  {
+   "preklad": "This news, of how the Duke of Burgundy had stormed Murten so fiercely, soon reached Gümmenen at the bridge, where the Bernese [and the men of Fribourg] lay. Then there arose a very great murmuring among the common people, and everyone would gladly have marched to Murten to relieve the valiant people who were besieged in Murten. For most of them had someone lying there in Murten: one his father, another his brother, a third his nearest kinsman. The wise, however, would not allow this; they held and said that nothing should be begun, no march made and nothing done without the Confederates. [It was also the Confederates' request and desire that they and the other allies should be waited for.] Meanwhile some of the Confederates arrived, namely the men of Unterwalden and Entlebuch with their banners, and offered their services most amicably. They were sent at once from Bern out to Gümmenen. And so, together with them, the army marched from Gümmenen as far as Ulmiz. There they encamped in the surrounding country, in the open field and in the woods. And at once letters were written to the men of Fribourg that they too should come up with all speed, together with the garrison of a thousand men whom the Confederates had placed in their town; likewise to the men of Solothurn and Biel, who lay with their banners at Aarberg; and besides to all the Confederates and allies,"
+  },
+  {
+   "preklad": "that they should make their way here with all speed, for there must be no [waiting] or delay in the matter, on account of those valiant people and comrades in Murten who were being pressed night and day without ceasing by so great a power and force. This was also well understood from their last letter: that they asked for help and relief, for they were in sore need of it."
+  }
+ ],
+ "poznamky": [
+  "Text: line numbers, note markers and the running head removed; at the end of para. [1] the text of Büchi's note 4 (on the Bernese council minutes and the Biel muster roll) removed, its content is given below. “GUminen” → “Güminen”, “kette” → “hette”, “Dos” → “Das”, “geicalt” → “gewalt”, “also man” → “als man”.",
+  "Square brackets mark passages that Büchi brackets in his edition (evidently Molsheim's additions to Schilling, mostly Fribourg material); the brackets are kept in the translation as well.",
+  "“man sölte an die Eydgnossen nütz anfachen”: “an” here means “without” (ohne).",
+  "Factual inconsistency: according to the first sentence the Bernese [and the men of Fribourg] are lying at Gümmenen, yet a little further on the men of Fribourg are only being written to, asking them to come up. Büchi (on chapter 167): on 18 June Fribourg called out its banner with 1,000 men, and on 19 June it marched with the garrison via Laupen to Ulmiz.",
+  "Ulmitz = Ulmiz, a village south of Murten; Arberg = Aarberg; Bieln = Biel/Bienne.",
+  "Büchi: see the letter of Peter Roth of 19 June and Fries 414. That the garrison (Zusatz) from Fribourg really did march out is stated explicitly by Fries, and most probably the other allies who had assembled there did so too. On the men of Solothurn and Biel see the Bernese council minutes of 19 June; the Biel muster roll gives 242 names, of whom 128 returned home after the battle of Murten.",
+  "Compared with Schilling: Molsheim adds the men of Fribourg to the Bernese at Gümmenen and spells out whom each man had in Murten (father, brother, kinsman). He omits Schilling's night voyages across the lake carrying men and provisions into Murten, and Bubenberg's letters. The arrival of the men of Unterwalden and Entlebuch and the move to Ulmiz are taken from Schilling, chapter 293."
+ ],
+ "prelozil": "Claude Opus (AI), 26 November 2026, from the original (Büchi's edition, 1914), with the Czech translation as an aid; not proofread by a human"
+}

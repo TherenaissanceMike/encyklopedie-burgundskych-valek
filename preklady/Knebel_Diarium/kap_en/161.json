@@ -1,0 +1,34 @@
+{
+ "cislo": 161,
+ "nadpis": "Nancy surrendered to René; Knebel travels to Strasbourg over the hospital priest's suit (October 1476)",
+ "odstavce": [
+  {
+   "preklad": "The Burgundian would gladly withdraw if he could, and he makes a virtue of necessity, seeking peace through the mediation of the Pope and the Emperor, who formerly supplied him with their men and their money. Now that those men have been killed and the money lost, they interpose themselves, no longer for the common good or for the commonwealth, but so that the Duke himself may escape the hands of the Confederates and return home with a little honour."
+  },
+  {
+   "preklad": "[25b] Herr Johannes Helmich de Bercka, doctor of decrees, canon of St Peter’s, formerly ordinary morning lecturer in the old law, who is now in Cologne and a canon of St . . . ., wrote to a certain doctor of Basel that the lordship of Holland, whose capital city is Haarlem, had withdrawn from obedience to the Duke of Burgundy on account of his tyranny and impiety, and had entered into a confederation with the Frisians and other maritime cities of Saxony."
+  },
+  {
+   "preklad": "[Oct. 8] On the Tuesday before the feast of St Denis the Burgundians marched out of Nancy, 400 horsemen and 600 foot soldiers; and after their departure the inhabitants of the city, priests and common people, came with relics of the saints and in clerical vestments and reverently received the Lord René (Reinardus), Duke of Lorraine, as their natural lord, and led him [into] the city. For joy and gladness they sounded trumpets and lit fires in the streets, leading dances. The Burgundian has his camp near Dole with 11,000, horsemen and foot soldiers together; but the Lord René (Reinerus), Duke of Lorraine, intends to attack him in his camp with his men this very week. May God prosper his journey and put that Burgundian under his feet."
+  },
+  {
+   "preklad": "[Oct. 17] On the Thursday after St Gall, the day following, battle was proclaimed between the Duke of Lorraine and the Duke of Burgundy. May God give the victory to our side. And for the next day a procession was proclaimed in Basel, [Oct. 18] namely on St Luke’s Day, when Brother Nicolaus, Bishop of Tripoli, celebrated High Mass in the church of Basel."
+  },
+  {
+   "preklad": "[26] [Oct. 18] On St Luke’s Day I and Johannes Saltzman, notary of the court of Basel, went to Strasbourg by carriage. There was a certain perverse priest who had once been parish priest in the hospital of Basel. He asserted that, moved by zeal and piety, when he had seen the goods of the hospital being squandered by Johannes Langental, the procurator of the hospital, he had charged him with much theft, and he also accused certain notable citizens of Basel who were supposed to be his accomplices. Whereupon the same master of the hospital took the said priest, Michael Lutram, to law before the Official of Basel for certain injuries. And at length it came to this: since the same parish priest Michael persisted in these slanders and could not prove them, he was imprisoned and remained in prison for 25 weeks, and finally swore an oath of truce (exulcio) that he would not avenge this imprisonment, nor obtain release from it in the aforesaid matters by papal or any other authority. Released on these terms, he lost no time in going to the Pope and obtained an apostolic brief under the Fisherman’s Ring addressed to the Official of Strasbourg, Johannes Simler, who, issuing a fresh citation with inhibition, summoned the vicar of Basel, Burkhard Hanfstengel by name, Johannes Munderstat and Johannes Saltzman, his stepson, notaries of the court of Basel, and Johannes Langental, master of the hospital, to witness the oath being relaxed for him, so that he might bring an action over the imprisonment and other things, etc. At the entreaty both of the vicar and of the other principals and of some members of the council, I went to Strasbourg to pursue this case."
+  },
+  {
+   "preklad": "While I was there, namely in Strasbourg, those who had been at the siege of Nancy obtained [?], of whom a great part"
+  }
+ ],
+ "poznamky_prekladu": [
+  "Vischer: Johannes Helmich de Bercka – see vol. II, p. 219, n. 1; Knebel left a gap for the saint’s name. Here Knebel correctly places Haarlem in Holland (cf. section 155, where it stands ‘in Brabant’). The alliance of Holland with the Frisians and the maritime cities is Knebel’s report from the letter; Vischer refers to p. 49 of the edition (section 155).",
+  "[Oct. 8] Tuesday before St Denis (Wednesday 9 Oct.) = 8 Oct. 1476; cf. section 160, where a messenger reports the taking of the city on Monday 7 Oct. ‘Reinardus’ / ‘Reinerus’ = René II of Lorraine. The figures 400 and 600 are in the text, as is 11,000.",
+  "‘prope Dolam’: Dole lies in the Franche-Comté. Vischer: Charles stood near Toul on 11 and 12 Oct., so this is perhaps a confusion of Toul (Tullum) and Dole; Dole has been kept in the translation. The reading ‘careriis’ (streets, French carrières) has been kept.",
+  "[Oct. 17] Thursday after St Gall (Wednesday 16 Oct.) = 17 Oct.; [Oct. 18] St Luke (Friday), OCR of the margin ‘0ct. is’. Vischer: Brother Nicolaus = Nikolaus Friesen, Bishop of Tripoli, suffragan bishop of Basel.",
+  "Vischer: ‘exulcio’ = Urfehde (the oath by which a released prisoner swore not to take revenge). On 16 Oct. the council wrote to the Bishop of Strasbourg in this matter; Vischer infers that Knebel may have been the bearer of the letter, although he does not mention it.",
+  "OCR: the number in ‘ad 25 septimanas’ has been restored; the automatic division had deleted it as a line number (checked in the source); ‘31vi’ → ivi, Hanf»stengel → Hanfstengel, dissispari → dissipari, Basienses / Basslienst / Basshiensis → Basilienses / Basiliensi / Basiliensis, induniis → induviis, indietum → indictum, vietoriam → victoriam, ‘[2?]’ → [25b]. Apparatus: ‘in’ is missing in the manuscript and has been supplied as [in]. The remnant of Vischer’s note on Nikolaus Friesen has been removed from the last paragraph.",
+  "The section ends in mid-sentence (‘quorum magna pars’) and continues in section 162. Without the continuation the sense of ‘obtinuerunt’, which has no object, is unclear."
+ ],
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Vischer's transcription of the autograph, Basler Chroniken), with the Czech translation as an aid; not proofread by a human"
+}

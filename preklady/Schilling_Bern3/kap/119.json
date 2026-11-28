@@ -88,7 +88,12 @@
    "text": "245 X (pozdější foliace, pravý horní roh); poslední sloka písně, pak prázdné místo pro obrázek (prosvítá text z rubu) a nová kapitola"
   }
  ],
- "poznamky": [],
+ "poznamky": [
+  {
+   "strana": 245,
+   "text": "podpis autora písně v poslední sloce nejistý („hat vit weber gedicht“ – snad Veit Weber, známý autor písní z burgundských válek)"
+  }
+ ],
  "nadpis_preklad": "Zde následuje píseň, která byla složena o věčném míru a o narovnání",
  "poznamky_prekladu": [
   "Píseň přeložena po slokách, bez rýmu, verše odděleny „ / “; členění veršů podle Schillingových virgulí, místy podle smyslu.",

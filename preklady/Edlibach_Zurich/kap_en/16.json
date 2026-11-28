@@ -1,0 +1,29 @@
+{
+ "cislo": 16,
+ "odstavce": [
+  {
+   "preklad": "When Duke Sigismund came to Zurich and then travelled to Einsiedeln, and many councillors with him."
+  },
+  {
+   "preklad": "On Good Friday of the above-mentioned year 1474, after the perpetual peace had been concluded and confirmed at Constance, as stated above, Duke Sigismund came to Zurich early, before Mass, and heard High Mass in the Fraumünster. After Mass my lords of Zurich came and received him very honourably and handsomely at the Einsiedeln Court, where he took lodging in that place with 40 horses. They honoured him very much with gifts and provided him with everything that he and his people needed. Very many nobles came with him, and there were always two nobles to one servant [?]. Namely, with him in Zurich were Margrave Charles of Lower Baden, Sir Marquard von Schellenberg, Sir Hiltbrant Rasp, Sir Hermann von Götzfelden and many other nobles whom I cannot name. That Friday, then, he stayed quietly in Zurich."
+  },
+  {
+   "preklad": "Then on Easter Day his princely grace travelled from Zurich up the lake to Our Lady at Einsiedeln. There the men of Einsiedeln received him with all the relics of the saints, very solemnly and handsomely, on the Brühl (meadow), and all his people too, and likewise my lords of Zurich whom the council had appointed to travel with him. That holy day he thus stayed quietly with Our Lady, and the men of Schwyz and all the ‘forest people’ (Waldleute) also gave him a gift of honour."
+  },
+  {
+   "preklad": "On the Monday after, his princely grace travelled from Einsiedeln back to Zurich by the lake. Many people from all the parishes then came sailing in equipped boats, circled the prince on the Lake of Zurich one boat after another, and then welcomed him very solemnly and handsomely, which gave him great delight and pleasure. He also gave every boat, however many there were, 2 Rhenish gulden. So they brought him with them to Zurich, where he stayed overnight. The next day, Tuesday, his princely grace left Zurich for Winterthur, and with him many Zurich burghers who gave him escort. And my lords paid for everything he had consumed with them in the city of Zurich, down to the last penny."
+  },
+  {
+   "preklad": "In the said year 1474 Sir Hermann von Breitenlandenberg, Bishop of Constance, died, and by a majority of votes Count Otto von Sonnenberg was elected. The other (candidate) was Doctor Ludwig von Freiburg, parish priest at Echingen [?], who contested the bishopric with Sonnenberg [?]. It cost the Constance chapter much money, but Sonnenberg kept the bishopric."
+  }
+ ],
+ "poznamky": [
+  "Usteri gives ‘(Einritt des Herzogs in Curych.)’ – the manuscript has an illustration of the duke’s entry into Zurich.",
+  "Textual correction: paragraphs split by a page break have been joined; Usteri’s note (that the margrave’s Christian name, added afterwards, is missing in the copy) and the marks ‘*)’, the remnants ‘Ri’ and ‘Maui’ have been removed. The last paragraph is the author’s later addition about the bishopric of Constance, which Usteri prints as a footnote; retained as a separate paragraph. OCR: ‘Vif’ → ‘Vff’, ‘vod’ → ‘vnd’, ‘jun’ → ‘jnn’, ‘eissidlerhoff’ → ‘einsidlerhoff’, ‘von ordnotend’ → ‘vnd ordnotend’, ‘schellenberg ,’ → ‘schellenberg,’, ‘hinjn’zu’ → ‘hinjn zu’, ‘vif dem zürichse’ → ‘uff dem zürichse’, ‘ward reid’ → ‘reid’, ‘vil{der’ → ‘vil der’, ‘m min’ → ‘min’, ‘wintteriur’ → ‘wintertur’, ‘verrzertt’ → ‘verzertt’, ‘her.herman’ → ‘her herman’, ‘bischofl’ → ‘bischoff’, ‘granff’ → ‘graff’, ‘mereren band’ → ‘mereren hand’, ‘tockter’ → ‘doctor’, ‘bistumm- an’ → ‘bistumm an’.",
+  "Dates (calculation outside the text): Easter 1474 = 10 April; Good Friday (‘der stille frittag’) = 8 April, Easter Sunday 10 April, Monday 11 April, Tuesday 12 April 1474.",
+  "‘zwen edler nun ein knecht’ [?] – literally ‘two nobles, nun, one servant’; perhaps ‘to one servant’ or ‘always two nobles and one servant’. Margrave Charles of Lower Baden = Charles I of Baden (d. 1475, outside the text). The other names are retained as in the source.",
+  "Einsiedlerhof = the court of the monastery of Einsiedeln in Zurich (cf. ch. 6). ‘brüll’ (Brühl) = the meadow in front of the monastery at Einsiedeln. ‘waldlüt’ = the inhabitants of the Einsiedeln district, the ‘Waldstatt Einsiedeln’ (outside the text). ‘kilchhörinen’ = parishes (here on the Lake of Zurich). ‘geleitt’ = honorary escort.",
+  "The bishopric of Constance: Hermann von Breitenlandenberg d. 1474; the dispute between Otto von Sonnenberg and Ludwig von Freiberg lasted until 1480 (outside the text). ‘der uel (üel) … an’ – Usteri reads ‘üel’; I understand it as ‘fiel … an’ = attacked, laid claim [?]. ‘echingen’ [?] – perhaps Ehingen."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026, Usteri's edition, 1847); revised against the original by Claude Opus on 26 November 2026; not proofread by a human"
+}

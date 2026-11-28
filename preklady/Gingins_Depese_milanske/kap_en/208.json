@@ -1,0 +1,30 @@
+{
+ "cislo": 208,
+ "odstavce": [
+  {
+   "preklad": "CCVIII. Declaration of Charles, Duke of Burgundy, issued to the Duke of Milan on peace with the Emperor, given in the camp at Lausanne, 26 May 1476"
+  },
+  {
+   "preklad": "(Copy.)"
+  },
+  {
+   "preklad": "Charles, by the grace of God Duke of Burgundy, etc. To all who shall see these presents, greeting."
+  },
+  {
+   "preklad": "The peace which we have in these days concluded, confirmed and proclaimed as perpetual with His Imperial Majesty we shall strive with all our strength, as is fitting, to observe; just as we hope, nay believe beyond any doubt, that the Most Serene Emperor himself will do towards us and our allies (confederati). Among the number of these allies the Most Illustrious Duke of Milan, our most dear brother and kinsman, holds by no means the last place. And since we have included him (cum hoc) in the peace on our side, as he is indeed included, we declare by these presents that he enjoys the said peace no otherwise than we ourselves, provided that he approves and ratifies it. Upon receiving his approval and ratification, we shall cause it to be accepted [?] by the Emperor by means of a public instrument."
+  },
+  {
+   "preklad": "Given in our camp near the Lake of Lausanne, 26 May in the year of the Lord one thousand four hundred and seventy-six."
+  },
+  {
+   "preklad": "The signature, the endorsement and the seal are missing."
+  }
+ ],
+ "poznamky": [
+  "Correction of the division: the Latin original stood entirely in obsah_editora and the editor's French summary in the nadpis field; the original has been moved into the paragraphs (greeting and text proper), the French summary into obsah_editora, and the nadpis, misto_datum and rok fields have been corrected.",
+  "OCR corrections: \"gratta\" → \"gratia\", \"Btirgondie\" → \"Burgondie\", \"perpetuane\" → \"perpetuam\", \"ftrmavimus\" → \"firmavimus\", \"ilium\" → \"illum\", \"public o\" → \"publico\", hyphenated words. Left as they stand: \"cum hoc\" (in sense \"eum\", him), \"quod\" and \"fruitur\"; translated according to the sense. In the last sentence \"accepturi faciemus\" is rendered as if \"acceptari faciemus\" (we shall cause to be accepted).",
+  "Gingins: the declaration answers the request in the Duke of Milan's letter to Charles of 11 May 1476 (Gingins no. CXCVIII, here likewise no. 198). The Lake of Lausanne = Lake Geneva. The last sentence is an Italian note by the copyist."
+ ],
+ "shrnuti": "Charles the Bold declares that he has included the Duke of Milan in the perpetual peace recently concluded with Emperor Frederick III, and that the duke will enjoy it as soon as he approves and ratifies it; he also promises to obtain the Emperor's public confirmation.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

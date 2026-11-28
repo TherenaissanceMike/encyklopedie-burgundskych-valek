@@ -1,0 +1,26 @@
+{
+ "cislo": 206,
+ "odstavce": [
+  {
+   "preklad": "206. How the Bernese declared war on the Count of Romont."
+  },
+  {
+   "preklad": "To the illustrious, right noble prince and lord, Lord Jacques of Savoy, Count of Romont, or to his lieutenants and officials, we, the Schultheiss, council and commune of the city of Bern, make known the following: We have not yet forgotten with what zeal, affection and esteem we were favourably inclined towards the advantage and comfort of your lordship and land, so that we always warded off their harm no otherwise than our own. This kindness of ours, however, has been repaid with no small ingratitude, which went so far that in the regions of your lands our envoys, and those of the prudent, our dearest brethren, the Schultheiss, councils and commune of Fribourg, were captured and murdered by your people."
+  },
+  {
+   "preklad": "Afterwards this scandal spread into such hatred and discord that our armed men, who were moving in the said land without harming anyone, suffered at the hands of your officials and your own people murders and damage to life and goods. And so that this fury might be seen without cease, your lordship has taken from them, although they did not deserve it and were inclined to no offence, all human trade and sustenance, to their disgrace and above all to ours, who would have deserved from your lordship quite another gratitude had our services been in the least considered. Since it is therefore by natural right to repel wilfulness and drive out force with force, we are compelled, although our mind wished something quite different, to rise to protect and defend our land, to repel such violence and to use all and any means of protection, defence and aid that belong to those who have been provoked, attacked and whom someone has sought to oppress."
+  },
+  {
+   "preklad": "And so that your lordship may know this clearly, we make it known to it by this present letter, on behalf of it and all its adherents against us, and for ourselves and ours. Given under our seal on 24 October [14]75."
+  }
+ ],
+ "poznamky": [
+  "Tobler prints the letter from the Bern book of outgoing letters (Teutsch Missiven C, 576) and gives in the variants the Zurich (Z) and Bern (B) manuscripts of the chronicle.",
+  "‘irn landen’, ‘durch die irn’: the main text speaks of ‘your lordship’ in the third person (its lands, its people); Z and B have directly ‘üwern landen’, ‘durch die üwern’, ‘durch üwer amptlüte’. Translated as ‘your lands / by your people’.",
+  "Z and B: ‘köuf und narungen’ (trade and sustenance), ‘zü ganzer smach’; the sentence ‘die von üwer herschaft … ertrüg’ is missing in Z and B. The end of the letter in Z and B contains the usual formula: ‘und wir wellen ouch für üns, alle die ünsern und gewanten ünser ere hiemit völliclichen bewart haben’ (we wish hereby to have our honour, and that of all ours and our allies, fully safeguarded), B in addition ‘und gnüg abgeseit’ (and sufficiently declared). Compare chapter 126.",
+  "The date of 24 October 1475 is later than the Bernese march-out of 14 October (chapter 208), although chapters 205 and 208 place the declaration of war before the march; Tobler does not comment on this. It may be a misprint or OCR error for 14 October (not in Tobler, unverified).",
+  "‘underzütrucken understandnen’ = those whom someone has sought to oppress; ‘bewägen’ = to consider (glossary); ‘ertrüg’ = would yield, we would deserve. Formulae translated according to the sense.",
+  "‘dürchlüchgen’ kept as in the edition (= durchlüchtigen, illustrious). ‘Reymond’ = Romont. Correction: ‘zii smach’ → ‘zü smach’ (OCR)."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

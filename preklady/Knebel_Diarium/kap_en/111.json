@@ -1,0 +1,40 @@
+{
+ "cislo": 111,
+ "nadpis": "The fall of Grandson, a procession in Basel, distrust of Sigismund and the Sundgau nobility (February 1476)",
+ "odstavce": [
+  {
+   "preklad": "[…] for that campaign; their captain is to be the noble Johannes von Hallwil, who has taken part in many wars in Hungary. And from every side people are flocking to that campaign, which [Merz 1] [459] is to begin on the first day of March, which is the Friday after Ash Wednesday; so it has been proclaimed, unless it is put off for two or three days on account of those continually arriving. But that will hardly happen, because of those [who] are in the castle of Grandson, who are terribly attacked every day by the enemy. There is that villain and tyrant, the Burgundian, who has countless bombards and guns, with which he batters the castle without ceasing, [his men] storming at it from all around; he has also pitched a strong camp and fortified it with ditches and wagons."
+  },
+  {
+   "preklad": "[Febr. 25] [21] On Sunday last he stormed the little town of Grandson most violently; many of his own people fell dead there, and of the Bernese a hundred and fifty; the rest betook themselves into the castle, which they are holding until help reaches them. Being almost in despair and not knowing whether help and protection would come to them, they let two of their men down over the wall on ropes. These with great difficulty got past the nine guard-posts that he has on the lake, on the plain and in the mountains; had they not known the language, they would have been killed. Coming to Neuchâtel (Nuwenburg), they told the Bernese of their [comrades'] situation and in turn gave them the signals which [the garrison] had promised them, so that [the garrison] might see whether the Bernese were in the field and willing to defend them. On the first night [the Bernese] made two large fires on the mountains of Erlach, on the second three and on the third four; by these [the garrison] were informed that help was coming to them; and they, cheered once more, also gave them a signal that they were ready to fight."
+  },
+  {
+   "preklad": "The city of Basel had at that time eleven hundred men [in the field], whom it provisioned (liberavit) with food and money, and every day it gave 40 florins (fl.) as wages for the horses bringing up provisions, three shillings (s.) for each horse."
+  },
+  {
+   "preklad": "[Febr. 29] [460] On the Thursday after Ash Wednesday a procession of the clergy and people was made from the church of Basel to the Friars Minor, to St Leonhard, to Gnadental (Vallis Gracie) and to St Peter's, where [the Bishop of] Tripoli sang a Mass of the Blessed Virgin Mary. There the men remained with great solemnity, while the women went to the Preachers; and a fine sermon (collacio) was given to the people by Herr Nikolaus, Bishop of Tripoli, suffragan of the Lord [Bishop] of Basel; and when the indulgences had been proclaimed they all returned together to the church of Basel, and there, the blessing having been given, the people went home."
+  },
+  {
+   "preklad": "All the princes of all Christendom are hostile to that League; they all have their eyes on that duke, who is striving to break up that League and subject it to himself. And should he prevail, which God forbid and avert, they would kill everyone, men and women with their little ones. He would spare no age, just as he did in the castle of Grandson, where he cut off the feet and hands of children lying in their cradles. No tyrant is to be compared with him."
+  },
+  {
+   "preklad": "[Febr. 28] On Ash Wednesday the Duke of Burgundy made an assault against those who were in Grandson. Those within, however, placed their hope in being able to escape if they went out together and defended themselves, and so to break through the enemy's columns by force of arms; but they could not prevail against the multitude of the enemy and were taken prisoner. One of them escaped and told the Bernese what had happened. And so he gained a very strong castle, and advancing from there he moved his camp near the castle of Vaumarcus (Famerckü), where he is said to have pitched his camp on the plain, with his tents and his defences, in the vernacular a wagenburg, and there he means to await battle."
+  },
+  {
+   "preklad": "[Merz 2] [461] On the Saturday before Invocavit Sunday Valentin von Neuenstein, captain of the Basel mercenaries, came from Duke Sigismund with Johannes Stumpf de Attisi [?] of Innsbruck. They said that [the duke] had known nothing of that affair until a week ago; and yet Count Oswald of Thierstein had gone to him four or more weeks before, to consult about that business. There is falsehood in them: he pretends not to know, in a place so near, where no secret is hidden from anyone at all."
+  },
+  {
+   "preklad": "All the nobles of the Sundgau are villains, watching only for the outcome of the campaign that has been undertaken, so that, should the Swiss succumb, they would then all side with the Burgundian and be at hand against those of the League; for they are not willingly subject to them and would rather endure the harsh rule of the Burgundian than live under those cities of the League in all peace and tranquillity. So great is their perversity, pride and wickedness, since through the desert of their own conduct they are poor and are not permitted to rob strangers, or even inhabitants and burghers, whom they forced […]"
+  }
+ ],
+ "poznamky_prekladu": [
+  "Structure: the underlying OCR contains pp. 350–351 of the edition twice (the scan duplicated them), so paragraphs 0–12 were partly doubled. The duplicate (the second copy from ‘ad illam expedicionem…’ to ‘…suffraganeum’) has been removed and the text kept once. The actual pages of the edition are 350–351, not 333–335 as in `nadpis`. The section ends in mid-sentence (‘quibus coegerunt’). The continuation (p. 352 ‘civitates contra eos se colligare…’) is in ch. 112, supplied from the second scan of the edition (Google).",
+  "Dates: [Merz 1] 1 March 1476 = Friday after Ash Wednesday (28 February); [Febr. 28] Ash Wednesday; [Febr. 29] the Thursday after it; [Merz 2] the Saturday before Invocavit Sunday (3 March). Beside ‘Die dominico proxime preterito’ the edition's margin has ‘Febr. 25 [21]’: by Knebel's reckoning this would be Sunday 25 February; Vischer gives in brackets the actual date of the assault on the town, 21 February (cf. ch. 110).",
+  "Vischer: on Hans von Hallwil see C. Brunner, Argovia VI, 206 f. ‘liberare’ here means to provision (verproviantieren). Vallis Gracie = Gnadental, a convent of Poor Clares in the Spalenvorstadt. Nicholas, Bishop of Tripoli, was the auxiliary bishop of Basel.",
+  "Vischer: the castle of Grandson fell into Burgundian hands by capitulation (see p. 362 of the edition), not by the capture of the garrison during a sortie, as Knebel writes. That Charles then had the garrison (some 400 men) hanged and drowned is known from other sources (not in the transcription). Famerckü = Vaumarcus, on the road from Grandson to Neuchâtel.",
+  "Losses: Knebel writes of 150 Bernese fallen in the little town of Grandson. Buxtorf remarked on this that so high a loss is not recorded elsewhere. The report of children in Grandson with their hands and feet cut off is Knebel's own (without confirmation in Vischer).",
+  "OCR corrections: ‘gu.’ = [qui] (Apparatus: qui omitted in the manuscript, perhaps deliberately); ‘Basskensium’ = Basiliensium; ‘Merz 2’ and the line number ‘2:’ stuck in after the name ‘Valentinus’ removed; ‘forcia’, ‘curribus’, ‘dederunt’, ‘diebus’ corrected. Apparatus: ‘perversitas’ is in the manuscript rather the abbreviation for ‘proversitas’; ‘cunes’ and ‘tentorie’ are manuscript readings.",
+  "‘Johannes Stumpf de Attisi’: ‘Attisi’ is perhaps Athesis = the Adige (Etsch), i.e. ‘Stumpf on the Etsch’ [?], uncertain."
+ ],
+ "prelozil": "Claude Opus (AI), 26 November 2026, from the original (Vischer's transcription of the autograph, Basler Chroniken), with the Czech translation as an aid; not proofread by a human"
+}

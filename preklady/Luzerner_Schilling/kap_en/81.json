@@ -1,0 +1,27 @@
+{
+ "cislo": 81,
+ "nadpis": "How Peter am Stalden was summoned to Lucerne on the strength of testimony obtained, and then taken prisoner",
+ "odstavce": [
+  {
+   "preklad": "And when my lords of Lucerne thought the testimony sufficient, and there was so much of it that far less would have sufficed, my lords arranged through the bailiff of Entlebuch, who was Standard-bearer Fanckhuser, that he should ride to Entlebuch and bring Peter am Stalden to their city, not as a prisoner but otherwise, out of regard for honour [?] and for his family. This was also done around St Bartholomew's day in the year [14]78. And as he expected nothing evil, but that he would make merry with my lords, as soon as he came to Lucerne he was seized and at once taken to the Water Tower. At this he was greatly alarmed and began to think the matter over; and although not equally [?] […], he nevertheless knew very well what awaited him."
+  }
+ ],
+ "poznamky_prekladu": [
+  "\"vmb sant bartholomeus tag jm lxxviij jar\" = around 24 August 1478; a later hand wrote \"1478\" in the margin.",
+  "\"fenrich\" = standard-bearer (ensign); Fanckhuser was then bailiff of Entlebuch.",
+  "\"vmb eren[?]\" - an uncertain reading of the transcription.",
+  "The end of the paragraph is damaged: \"wie wol er jm nit glich[?] […] wust er doch\" - after the uncertain \"glich\" there is an illegible place; the sense is apparently \"although he did not admit it to himself...\"; the translation is left incomplete.",
+  "wasserturn = the Water Tower (Wasserturm) in Lucerne, a prison and archive."
+ ],
+ "poznamky": [
+  {
+   "strana": 259,
+   "text": "line 7 of the 1862 edition has an asterisk at the beginning of the line (\"* vnd ſins geſchlächtz\"), manuscript \"vmb eren[?] vnd sins geschlächtz\"; line 14 edition garbled (\"nit glich au wuſt\"); line 4 manuscript \"ze entlibůch\", edition \"zuo Entlibuoch\""
+  },
+  {
+   "strana": 260,
+   "text": "page without illumination; the illumination from the other side of the leaf shows through (p. 261 / 262). The text ends at about 4/5 of the height of the page. Blue strokes in the text are transcribed as \"/\"."
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation of our own transcription of manuscript S 23 fol. (25 November 2026); revised against the original transcription by Claude Opus on 26 November 2026; not proofread by a human"
+}

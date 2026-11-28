@@ -1,0 +1,37 @@
+{
+ "cislo": 89,
+ "odstavce": [
+  {
+   "preklad": "LXXXIX. Giovanni Pietro Panigarola to the Duke of Milan. Camp at Nancy, 28 October 1475"
+  },
+  {
+   "preklad": "My Most Illustrious Lord. This Most Excellent Prince is writing the enclosed [letter] to Your Lordship in favour of one Niccolò Scarampo, squad leader (capo di squadra) in the company of Messer Troilo, who seems to him an able soldier, and whom he loves because, he says, he was a Sforzesco [a follower of the Sforza]. It appears that Your Lordship has confiscated his goods in Alessandria for disobedience, because he went, as he says, to set the bombards against a castle in the Asti country without Your leave."
+  },
+  {
+   "preklad": "He told me that he begs Your Lordship to be pleased to hold the said Niccolò recommended, by restoring the said goods to him for the living of his wife and children, who are very poor, if this can be done with Your full contentment and pleasure. I answered that I did not understand the matter, but that for such disobedience he deserved worse, as His Lordship too would do if one of his own men committed such an act. Nevertheless I would inform Your Lordship of it, and so he charged me to write. May you deign now to reply. To whom I commend myself."
+  },
+  {
+   "preklad": "From the camp before Nancy, 28 October 1475."
+  },
+  {
+   "preklad": "Signed: Servant"
+  },
+  {
+   "preklad": "Johannes Petrus."
+  },
+  {
+   "preklad": "Superscription: To the Most Illustrious Prince, etc., Lord Galeazzo Maria Sforza Visconti, Duke of Milan, etc."
+  },
+  {
+   "preklad": "With seal."
+  }
+ ],
+ "poznamky": [
+  "OCR corrections: ‘Qesto’ = Questo, ‘boli’ = fioli (children), ‘Curri’ = Cum; note numbers removed.",
+  "Gingins: the Duke of Burgundy began the siege of Nancy in person on 24 October 1475. Johannes Petrus is Giovanni Pietro Panigarola, the Milanese ambassador to the Duke of Burgundy.",
+  "In his summary Gingins understands Panigarola’s answer the other way round (that the Duke would punish more mildly); the text says that for such disobedience Scarampo would deserve an even worse punishment, and that Charles himself would act so.",
+  "‘Messer Troylo’ is most probably the Italian condottiere in Burgundian service Troilo da Rossano (Troilo da Muro); the edition does not identify him."
+ ],
+ "shrnuti": "Charles the Bold intercedes with the Duke of Milan for Niccolò Scarampo, a squad leader in Troilo’s company, whose goods in Alessandria had been confiscated for disobedience. Panigarola told the Duke that Scarampo deserved even worse, but passes on the intercession.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

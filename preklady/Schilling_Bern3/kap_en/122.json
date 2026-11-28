@@ -1,0 +1,37 @@
+{
+ "cislo": 122,
+ "nadpis": "The friendly alliance which the king concluded with the Confederates, and how he pledged himself to them in all good faith to pay twenty thousand francs annually [?] for the duration of his life",
+ "odstavce": [
+  {
+   "preklad": "We, Louis, by the grace of God King of France, make known to all who shall see this letter, and confess by it: Whereas we have long been inclined, in sincere favour and full love, towards the provident, valiant and wise burgomasters, Schultheisses, officials (Ammänner), councillors and whole communities of the old great Union of the Upper German Lands, namely Zurich, Bern, Lucerne, Uri, Schwyz, Unterwalden, Zug and Glarus, our especial dearest friends, and still are, and whereas friendly agreements had also already earlier arisen between us and them, we have now further specified and brought those same agreements, according to the course of events, to a closer friendship and trust, for the quiet and peace of us all, so that each party may rely the more securely on its lands, people and dependencies, protect them from those who would disturb us or them, and ward off all disorderly arbitrariness and violence. And therefore we, the said king, with the lords of the above-named union, together with the towns of Fribourg and Solothurn, who are to be included and wholly remain in all matters written above and below, have so specified, agreed and accepted, as is further written clearly and expressly below."
+  },
+  {
+   "preklad": "First, that we and all and each of ours, of whatever rank, estate or standing, and the lords of the union and all and each of theirs, likewise of whatever rank, estate or standing, shall from now on be friendly, good, faithful friends and allies to one another and call themselves so, and shall maintain and cultivate such friendly dealings as will be to the honour, benefit and advantage of all and each party, and which give effect to the other agreements made between us mentioned above and specify them expressly and further."
+  },
+  {
+   "preklad": "Second, that we, the said king, have and wish, now and henceforth, to render and give the lords of the aforesaid union, with the towns of Fribourg and Solothurn, in all and each of their wars against the Duke of Burgundy, whether the same duke undertakes it against them himself or through others, or the lords of the union against him, aid and support at our cost, as often and as much as shall be needed, as shall be further specified below."
+  },
+  {
+   "preklad": "Third, should we, the king now named, request the above-named lords of the union for help for our wars against those who wilfully attack us in our kingdom or lands, or who would disturb or molest the Duke of Lorraine, our kinsman and ally, then the same lords of the union shall, at our summons, help us with a considerable number of men, namely such as shall be possible for them, yet without neglecting the protection and guarding of their own lands. And we shall give each of them, for a month, counting the year at twelve months, four and a half Rhenish gulden, beginning from the day on which they depart from home. And when we wish to have such help, we shall send the pay for one month in advance, before all else, to Bern, and for a further two months arrange that it be paid at Lyons or Geneva, so that they are paid for three months. But on the part of the lords of the Confederates we except and reserve our Holy Father the Pope, the Holy Roman Empire and all and each with whom they have, up to this day, alliances, treaties and pledges by letters or seals. Should, however, the lords of the union at the same time have a war in their own lands, so that they could not give us such help, they shall not be bound to it at that time."
+  },
+  {
+   "preklad": "Fourth, we, the above-named king, shall give and pay to the above-named lords of the union with the towns of Fribourg and Solothurn, as long as we live, every year at the city of Lyons, to each town and land two thousand francs."
+  },
+  {
+   "preklad": "Fifth, should it happen that the lords of the union, in their wars against the Duke of Burgundy, if he did damage in their lands and lordships, or in the lands of those who have now entered into the union with them, called upon us for help and support, and we could not render it to them with our army because of our other wars, then we shall give to the same lords of the union, as long as such wars openly continue in their lands or in the lands of those who are their allies, as stated above, or as long as they stand in the land of the Duke of Burgundy with military [?] attacks and damage and maintain such enterprises [?] by force [?], every quarter, and arrange payment at our above-named city of Lyons, of twenty thousand Rhenish gulden, in addition to the above-mentioned twenty thousand francs, which shall nevertheless fall to them."
+  },
+  {
+   "preklad": "Finally, should we, the said king, and the lords of the union conclude peace or a truce with the Duke of Burgundy or with other enemies of either party, which either party may do, but so that we are informed of it beforehand by the lords of the Confederates, then the party concluding the peace or truce shall expressly include the other party in it, receive and embrace it, without any deceit [?], and honestly and faithfully keep to all this and remain in it royally. In witness whereof we have had this letter sealed with our great royal pendant seal and given it to the lords of the union as testimony and firm confirmation of all the above matters, for we too have received, in the same sense, form and manner, a letter well provided with the seals of them all. Given on the tenth of March, in the year etc. [14]74."
+  }
+ ],
+ "poznamky_prekladu": [
+  "‘Jerlichen[?]’ in the heading: the [?] comes from the transcription. The heading states 20,000 francs a year; article 4 fixes 2,000 francs for each town and land (8 cantons + Fribourg and Solothurn = 20,000); the figures are kept as in the text.",
+  "The charter is dated ‘decima marcij anno lxxiiij’ = 10 March 1474 according to the text; the alliance with Louis XI is usually dated to autumn 1474 / spring 1475 (the French year began at Easter, so March ‘1474’ might correspond to 1475); a discrepancy given for information only, outside the transcription, unverified.",
+  "‘fünfthalben rinschen guldin’ = four and a half Rhenish gulden per man per month.",
+  "Article 5: ‘mit hersen[?] angriffungen’, ‘vnderschaften[?]’, ‘vesten[?]’: readings uncertain, translated according to the sense with [?]; to be checked in the manuscript.",
+  "‘alle generde[?]’ = probably ‘alle geverde’ (all deceit), the usual formula ‘without deceit’.",
+  "‘Burgermeistern / Schultheissen Ammannen / Räten’ = burgomasters, Schultheisses, officials (Ammänner), councillors; ‘alter grosser punt ober tütschen landen’ = the old great Union of the Upper German Lands (the official name of the Confederation)."
+ ],
+ "poznamky": [],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original by Claude Opus on 25 November 2026; not proofread by a human"
+}

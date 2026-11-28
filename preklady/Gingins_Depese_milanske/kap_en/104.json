@@ -1,0 +1,28 @@
+{
+ "cislo": 104,
+ "odstavce": [
+  {
+   "preklad": "CIV. The Duke of Milan to the Bishop of Parma, his envoy in Rome. Pavia, 16 February 1476"
+  },
+  {
+   "preklad": "(Copy.) To Messer Sa[cramoro?], Bishop of Parma."
+  },
+  {
+   "preklad": "By our other letters, sent with the courier (cavalcata) preceding this one, we informed you of what we knew of affairs beyond the mountains: both of the Duke of Burgundy's coming to Besançon, and then [?] of how the King of France is betaking himself to Lyon so that they may come together in conference, and of the great threats being made against the Italians, and of the scheme to hold a Council. Since then we have received many and various reports, from which we cannot yet draw out the simple truth; and since we have sent the three ambassadors into Burgundy to that Lord, and the two others in the company of the Lady of Savoy, who left Susa yesterday, is to pass by Vigilanza [?] and today will cross the mountains, we expect to receive good certainty and clarity about every development, and so we shall, through you, inform His Holiness Our Lord of it."
+  },
+  {
+   "preklad": "Pavia, 16 February 1476."
+  },
+  {
+   "preklad": "The signature, the endorsement and the seal are missing."
+  }
+ ],
+ "poznamky": [
+  "Correction of the paragraph division: “(Copia.) D. Sa. Episcopo Parmensi.” (the mark of a copy and the address) had slipped to the end of obsah_editora; moved into the paragraphs. Paragraphs split by a page break joined; “Be de Franza” = Re de Franza.",
+  "“D. Sa.” is most likely an abbreviation of the bishop's name: the Bishop of Parma and Milanese envoy in Rome at the time was Sacramoro Sacramori (da Rimini); the edition does not say so, and the identification is uncertain.",
+  "Unclear passages: “ad.corno del Re de Franza” (perhaps “and how the King of France…”), “Vigilanza” (a place on the route from Susa over the Mont Cenis, unidentified), “secavamo” (most likely “sapevamo”, we knew).",
+  "Gingins: Louis XI's ordinance convoking a council of the French Church dates from January 1475 old style (i.e. 1476). According to Gingins's summary, the Duchess left Susa on 15 February."
+ ],
+ "shrnuti": "The Duke of Milan tells his envoy in Rome that the reports of Charles the Bold at Besançon, of a planned meeting with Louis XI at Lyon and of the King's threats against the Italians cannot yet be verified. He reports that the Duchess of Savoy is just crossing the Alps and promises further news for the Pope.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

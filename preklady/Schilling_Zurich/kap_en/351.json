@@ -1,0 +1,39 @@
+{
+ "cislo": 351,
+ "odstavce": [
+  {
+   "preklad": "351. Of the great diet at Zurich, where a settlement and reconciliation was reached with the Burgundians over the past wars."
+  },
+  {
+   "preklad": "When the said envoys of the Confederates, sent to the king and to the Lady of Burgundy, had returned, a further diet was appointed and summoned to Zurich for the day of the Three Holy Kings in the year one thousand four hundred and seventy-eight. It was expected that Duke Sigismund of Austria would come there in person, and lodgings were ordered for him. He did not come, however, although wine and other things had already been brought there for him. But there came in great numbers the noble counsellors of the French king, the archbishop of Besançon with very many spiritual and temporal lords from Burgundy, the noble envoys and counsellors of our lord the emperor, of the said duke of Austria, also of Duke Maximilian and of other princes and lords; besides these, the illustrious prince Lord Reinhart, duke of Lorraine, in person, then both bishops of Constance, the confirmed and the elected, also the worshipful Lord Jost von Sillinen, bishop of Grenoble, and many other lords, counts, barons, knights and squires."
+  },
+  {
+   "preklad": "In particular there came the noble envoys of the common Confederates from the cities and lands, and with them their allies and associates of the Lower Union, the counsellors of princes, lords and cities; from other parts, too, of the German and Welsch lands very many people came, so that it was judged that for long times and years no greater or nobler diet had been held at Zurich or elsewhere in the Confederation, as could be seen at first glance. For everyone was curious, people were weary of war, and every honest and honourable man would gladly have had peace. But all sorts of folk and wilful men also came there, from among the Confederates and from elsewhere, to whom peace and reconciliation were not welcome and who would gladly have sown evil seed there so that peace might not be reached. Their purpose did not succeed, but there was much unrest with them before they could be quietened. The Bernese, however, forbade all their people in the city and in the countryside, on pain of a fine of ten pounds, to ride or go to Zurich while the diet lasted, unless sent there by them, so that peace might the sooner be reached."
+  },
+  {
+   "preklad": "Thus matters were begun in God’s name. After many words and the imploring entreaties which the Burgundians made without ceasing, and especially when they adjured and implored the Confederates of the cities and lands and their associates most urgently and deeply, they left and gave into their hands the County of Upper Burgundy, on the terms that in return the Burgundians should pay and discharge to the Confederates one hundred and fifty thousand Rhenish gulden at fixed dates and terms, as the letters drawn up about it attest."
+  },
+  {
+   "preklad": "This was greatly against the mind of the king’s envoys, and grieved them. They maintained that the land had previously been made over to the king and given into his hands for one hundred thousand Rhenish gulden, and that the common Confederates had given him a letter and a diet recess (abscheid) for it. They therefore begged and admonished the Confederates to leave the king in this cession. If the Confederates wanted more money, as much as the Burgundians had promised, or even more, they would give it to them too, and with it the best frontier strongholds, which would serve the Confederates, so that they need have no care or fear of the king; and they offered much more besides, for which the king’s envoys had full powers towards the Confederates."
+  },
+  {
+   "preklad": "All this was of no avail, for the Burgundians kept insisting firmly on their position and maintained that otherwise it would mean utter ruin for them all, young and old. The county was therefore left to them nevertheless for a sum of money, as stated above. Only the men of Lucerne left and would not give their consent, but wished to abide by the diet recess (abscheid) made in their city, by which the land had been given to the king. Moreover, because of these wars a peace was also concluded between Burgundy and the Confederates and their allies, as stated below; to this too the men of Lucerne would not consent."
+  },
+  {
+   "preklad": "The Burgundians also maintained and said openly that they would be strong and powerful enough against the king, if only the Confederates would not allow any of their people to march against them [the Burgundians]. But it turned out quite differently, for the king seized the whole of that land and brought it into his own hands by the sword and otherwise, as will be heard further on."
+  }
+ ],
+ "poznamky": [
+  "The day of the Three Holy Kings = 6 January 1478; the diet lasted from 6 to 28 January 1478 (Tobler).",
+  "According to Knebel, Duke Sigismund got only as far as Bregenz and returned to Innsbruck (Tobler). On 20 December 1477 Bern granted a safe-conduct to the Burgundians travelling to Zurich.",
+  "Both bishops of Constance: after the death of Bishop Hermann von Breitenlandenberg (20 September 1474) the see was disputed between Ludwig von Freiberg, confirmed by the pope (“bestät”), and Otto von Sonnenberg, elected by the chapter (“erwelt”) (Tobler).",
+  "Reinhart, duke of Lorraine = René II of Lorraine (not in Tobler). Jost von Sillinen = Jost von Silinen, at that time administrator of Grenoble (Tobler at chapter 348).",
+  "The Bernese prohibition on travelling to Zurich on pain of a 10-pound fine: according to Tobler nothing about it was found in the Bernese records.",
+  "The instrument for the cession of Upper Burgundy for 150,000 gulden is dated 24 January 1478; the peace instrument follows in chapter 352 (Tobler).",
+  "“nüwe vereinung” = the Lower Union (not in Tobler).",
+  "Variant: chapter 351 is missing in the variant manuscript.",
+  "OCR corrections: “und betragen wart”, which the OCR had shifted to the beginning of the first paragraph, was restored to the heading (both the nadpis field and paragraph 0); “küungs”, “Ruünsch”, “uübergeben” and superfluous punctuation corrected; paragraph division follows the edition (new paragraph from “Also hat man”).",
+  "Completeness check: the raw range of lines 11042–11192 is entirely present in the text."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

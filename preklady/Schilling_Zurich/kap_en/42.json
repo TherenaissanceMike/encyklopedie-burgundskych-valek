@@ -1,0 +1,22 @@
+{
+ "cislo": 42,
+ "odstavce": [
+  {
+   "preklad": "42. How the Bishop of Basel, the Margrave of Röteln and others came to Bern because of this matter and loyally took pains over it."
+  },
+  {
+   "preklad": "On account of such talk, which was going about and spreading everywhere, that there was a quarrel and schism in the city of Bern, there came to Bern the worshipful and high-born princes and lords: Lord Johann, by God’s grace Bishop of Basel, who was of the family of Venningen, and Lord Rudolf, Margrave of Hochberg, Count of Neuchâtel, Lord of Röteln and Sausenburg, governor of Luxembourg, etc., who had a perpetual right of citizenship (burgrecht) with the city of Bern; together with the envoys of the honourable towns of Basel, Fribourg, Solothurn, Biel and others, as loyal lords and friends, who were most sincerely sorry for such quarrels and discord. They asked the Small Council and the Council of Two Hundred of Bern to entrust the matter to them and [to allow them] to seek some other good means in it, so that peace and concord might be kept; and this with very many friendly words and offers, so that everyone could well see that the matter lay very close to their hearts."
+  },
+  {
+   "preklad": "The councils and burghers thanked them warmly for this, read out to them the ordinances and statutes that had been issued and explained to them why they had been issued and enacted, and that it was not possible or permissible to withdraw from them with honour once they had been sworn. And so they were sent away from Bern on good terms at that time, although they did not leave gladly and would rather have seen their advice followed."
+  }
+ ],
+ "poznamky": [
+  "Persons: Johann von Venningen, Bishop of Basel 1458–1478 (dates not in Tobler). Margrave Rudolf of Hochberg – Tobler (note to ch. 34): Count of Neuchâtel, Lord of Röteln, Sausenburg and Badenweiler, a burgess of Bern since 1458. Tobler does not specify here his office as governor of Luxembourg (for the Duke of Burgundy).",
+  "Places: Welsch Nuwenburg = Neuchâtel, Röteln = Rötteln, Susenburg = Sausenburg, Lützelburg = Luxembourg, Biel = Biel/Bienne.",
+  "‘räte und zweihundert’ = the Small Council and the Great Council of Two Hundred, the Bernese bodies. ‘erenhalb’ = for the sake of honour.",
+  "Bernese variants: ‘Darumb da nü semlich wort allenthalben’, ‘min herr von Basel’, ‘denen von Bern’, ‘Basel, Sol., Frib.’, ‘und einikeite’, ‘mit gar früntlichen worten und erbietens, das dennocht menglich’, ‘si ungern’, ‘und lieber … hette’ is missing.",
+  "Text correction: ‘°’ removed, ‘Luützelburg’ → ‘Lützelburg’, ‘getrüuw’ → ‘getrüw’, ‘nıt’ → ‘nit’."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

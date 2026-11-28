@@ -1,0 +1,44 @@
+{
+ "cislo": 25,
+ "odstavce": [
+  {
+   "preklad": "XXV. Gerardo [Cerruti] to the Duke of Milan. Geneva, 19 March 1475"
+  },
+  {
+   "preklad": "Of Neuss. — On the rumours that have gone about, that the Duke of Burgundy could have it if he were willing to spare all the persons, and that he would not consent unless he had three, or else five, of his enemies at his discretion, Lord Philip said that this might very well be, for the Duke is a lord who, where he sets his mind, is often very persevering and does not bend easily. Here in Geneva they make it now lost, now not lost; but I should think Your Highness has the certain news of it by the direct road."
+  },
+  {
+   "preklad": "In Geneva I find that the Germans of the Great League, since I left Bern, have gone out to the number of four thousand to the damage of the Burgundians, to rob and lay waste, in order to disturb the Duke of Burgundy, and also from greed of gain. Against the Savoyards nothing new has been done, except that it is found that some petty castellan has sallied out and, if some Savoyard came in his way, has taken something from him. The Bernese say that it is not by their commission and will, and that these are petty castellans who cannot be brought to order. Yet they make no other provision against them. That country of Vaud is in fear of it, as Madama has been informed by a letter of the Governor, and they have little hope of agreement. We shall see what the orators write. In any case [?] I know that the Bernese took account of your exhortations, but we must reckon that the King is urging them on. It seems to many, with whom I agree, that the affair of Neuss must give a great verdict. If the Duke did not obtain it, the Germans would grow hotter for the enterprise; and some hold that they would have less courage and would keep more within their own bounds. This, I believe, will be clearer to Your Excellency. The term of the truce is indeed [near?], and therefore it cannot be but that it will soon be seen how things are to turn out; and you have Cristoforo da Bolla, who will make it all, or at least the greater part, quite clear to you. I can speak only from common talk, and by conjecture without foundation."
+  },
+  {
+   "preklad": "(Omissis omittendis.)"
+  },
+  {
+   "preklad": "Given at Geneva, 19 March 1475."
+  },
+  {
+   "preklad": "Most devoted little servant Ger ...."
+  },
+  {
+   "preklad": "On the back: To the Most Illustrious and Most Excellent Lord the Duke of Milan. Through Antonio de Appiano."
+  },
+  {
+   "preklad": "Postscript. It is clearly understood that none of the Bernese, nor of their league, has gone out to the damage of the Burgundians, but it is indeed said that they have called up a great many men. And even this is not held very certain, as in the letters."
+  }
+ ],
+ "poznamky": [
+  "Gingins: Lord Philip = Philip of Savoy, Count of Bresse, from whom Cerruti had just returned to Geneva. (This editor's note had been mechanically placed as the last paragraph of the original; it has been removed from `odstavce`.)",
+  "Gingins: from the beginning of March to mid-April 1475 the Bernese and their confederates, together with the Austrian garrisons of Pfirt (Ferrette) and Héricourt, made three incursions into Upper Burgundy, laid waste 20 miles of country, drove off almost 3,000 head of cattle and killed more than 2,000 people (according to J. von Müller).",
+  "Gingins on the ‘sallying out of the petty castellans’: another band of Swiss, with the Bernese garrison of Erlach (Cerlier) on Lake Biel, marched at the beginning of March from Neuchâtel as far as Grandson and drove off 1,500 head of cattle from the inhabitants.",
+  "Gingins: the King = Louis XI, who paid the Swiss for the war against Burgundy. Cristoforo da Bolla = the Milanese envoy to the King of France.",
+  "Gingins spells the writer's surname ‘Cerniti’ in the heading and ‘Cerruti’ elsewhere; the translation uses Cerruti. In the signature the name is cut off in the edition (‘Ger ....’).",
+  "‘Castellanolo / Castellanoti’ = petty castellans, commanders of border castles and garrisons; translated ‘petty castellan(s)’.",
+  "‘Bene e el termino de la tregua’: sense uncertain; according to Gingins it refers to the Burgundian–French truce, which ‘will soon expire’.",
+  "‘(Omissis omittendis)’ is evidently a note on an omission in the manuscript or in the edition.",
+  "Contradiction: the main text reports an incursion of 4,000 Germans of the Great League into Burgundy, while the postscript asserts that none of the Bernese or of their league has gone out, but only that they have called up many men.",
+  "OCR corrections: ‘credere]’ → crederei, ‘Boia’ → Bolla (following the editor's note), footnote numbers removed, divided words joined; two lines of the address joined.",
+  "Of interest: Cerruti observes that at Neuss Charles demands not merely surrender but the handing over of 3–5 chief enemies at his discretion, and Philip of Bresse ascribes this to Charles's notorious obstinacy. He describes the Swiss incursions into Burgundy as plundering raids ‘from greed of gain’."
+ ],
+ "shrnuti": "From Geneva, Cerruti writes of rumours from Neuss, where Charles is said to insist on the surrender of several chief enemies, and of an incursion of 4,000 Swiss into Burgundy in search of plunder; petty garrisons of border castles also plunder Savoyard subjects, and Vaud is afraid. In his view the outcome at Neuss will decide how the Swiss behave; in a postscript he casts doubt on the Bernese incursion.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

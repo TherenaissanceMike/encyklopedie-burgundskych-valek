@@ -1,0 +1,25 @@
+{
+ "cislo": 110,
+ "odstavce": [
+  {
+   "preklad": "110. How the Prince of Austria came here into the country and how, with his consent, Hagenbach’s interrogation under torture began."
+  },
+  {
+   "preklad": "As soon as the Prince of Austria learned of his capture and of that news, he did not delay long and, on the counsel and wish of the Confederates’ envoys, without whom he would undertake nothing in this or in anything else, rode at once from Constance into the Breisgau and Sundgau with four hundred foot soldiers of the Confederates, who had been given to him in his pay and were stationed in some of his towns and castles. At the same time he sent his marshal and councillors to Hagenbach to hear him and then to examine him under torture for his crimes and bring him to trial. The prince then rode to Freiburg im Breisgau, and with him some of the Confederates’ envoys. This was because they feared that if the prince came in person to Breisach he would be so mild and merciful that Hagenbach would have been begged off from him by entreaty (aberbetten)."
+  },
+  {
+   "preklad": "The said von Hagenbach would also gladly have helped himself get away, which was not incomprehensible, for he well realised that a hard trial awaited him and that his lord of Burgundy could not help him. And more than once he negotiated with the people of Breisach to let him out of captivity: he would give them a very great fortune, release them from all the oaths and obligations by which they were bound to his lord of Burgundy and to him, and return their charters into their hands in exchange; and if he had taken anything from any of them wrongfully or otherwise, he would restore it all according to their will and wish. Moreover, he would swear himself into the town of Breisach [as a burgher], never leave it again, but transfer all his property to them and share good and ill with them until his death. The people of Breisach would not do this and saw through his deceit; they also understood well that if he got away in this manner he would cause a great deal more unrest."
+  },
+  {
+   "preklad": "None of this could help him, for by the prince’s order the said von Hagenbach was called to account by the councillors. And when they had him interrogated and questioned further under torture, he confessed to so many shameful and dishonourable things, beyond all that was already known and manifest about him – whether treason, murder or other things he had committed many years before – that, for the shame and disgrace of the human race, they did not dare make it all public, apart from what was manifest in any case. And even of that there was, alas, so much that by law he would fully have deserved a most ignominious death."
+  },
+  {
+   "preklad": "Was it not a great evil and treachery, to which he confessed, that all his plots aimed at betraying, ruinously, not only the Confederation but, if he could, the whole of Germany, old and young, and subjecting it to the Welsch tongue? Besides, he had broken his oath and honour in many things, as he confessed to it all and as was also proved, and as can still be found to this day in his deposition at Breisach. No, he was truly not worthy to bear the name of a German, and it was high time to separate him from them."
+  }
+ ],
+ "poznamky": [
+  "Structure: the file for ch. 109 originally also contained the whole of ch. 110 (‘Das der fürst von Oesterich harus in das land kam…’), which the OCR reads as ‘3 110.’ and whose heading was run together with the surrounding text, so that it is missing from kapitoly.json. Ch. 110 is now in a separate file; the notes on its content (interrogation, marshal, variants) remained in ch. 109, p2–p6.",
+  "OCR corrections: heading of 109 supplemented by the second line ‘slos sin süllent zü ewigen ziten.’, which had been attached to the text; ‘eeschrei’ → ‘geschrei’; ‘3 110.’, ‘=:’ and apostrophes (‘brief, ‘der) removed; **the missing beginning of ch. 110 supplied**, ‘Der fürst von Oesterich, als bald der sin gevengnüs und’ (it had strayed under the notes in the OCR); ‘Üostenz’ → ‘Costenz’; ‘Hagenhach’ → ‘Hagenbach’; ‘machen ?’ → ‘machen?’. Paragraphs newly divided according to sense."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

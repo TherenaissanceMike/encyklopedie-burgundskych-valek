@@ -1,0 +1,37 @@
+{
+ "cislo": 60,
+ "nadpis": "Reinforcements from Basel and Strasbourg for Neuss, a skirmish at Héricourt, a ruse at Girbaden (1475)",
+ "odstavce": [
+  {
+   "preklad": "a mill with a baking oven (furnus pinsalis), much wine of the best, with much flour and forty excellent salted oxen, [and] six great wagons made ready with bombards and other things needed for battle. Thus they departed in the name of the Lord."
+  },
+  {
+   "preklad": "[April 7] On Friday, the 7th day of April, the lords citizens of Basel hired two hundred and fifty mercenaries and appointed as captain Sir Johann von Bärenfels, a knight valiant in arms, making ready ships, which they loaded with wine, flour, meat and other necessities, to go to Cologne in aid of the Emperor."
+  },
+  {
+   "preklad": "A certain merchant who had just come from the Frankfurt fair told me that it was common report in those parts that, when the Duke of Burgundy had heard that our lord the Emperor was preparing for war against him, he held a great feast, proclaiming publicly that this affair would redound to the greatest honour of himself and his posterity, for which reason he had never in all the days of his life rejoiced more than now, because he had lived to see this: that he should have war with the head of the world, which none of his ancestors had done; and he gloried wonderfully in his malice."
+  },
+  {
+   "preklad": "[215] At that time the King of Naples, the commune of the Florentines, the Duke of Ferrara, the Marquis of Mantua [and] the commune of the Venetians, who sent him much money, and the Duke of Milan allied themselves with the Duke of Burgundy against the Emperor and the lords of the great and holy League of Germany. The Neapolitan sent his son with a large following to the Duke of Burgundy:"
+  },
+  {
+   "preklad": "[Merz 26] In Easter week just past, the Picards and Lombards who were at Granges in Burgundy came near the town of Héricourt, meaning to take booty there. When those who were inside saw them, they rode out on horseback, killed 25 of them and took forty prisoner. The rest of the scoundrels fled, and [those of Héricourt] took great spoil."
+  },
+  {
+   "preklad": "The people of Basel sent a hundred foot soldiers to Montbéliard for the protection of the country. So too did the Lord Sigismund, Duke of Austria, and the other allies (confederati); and we hope that before long the iniquity of these Burgundians will no longer hold sway but will be chastised. And whatever is now being done in those parts, none of it pleases the nobles, for they are unwilling subjects of our illustrious lord Sigismund and of the imperial cities, since they dare not plunder the poor and practise robbery; in their malice they would gladly be free, as their fathers and they themselves were before."
+  },
+  {
+   "preklad": "At that time a certain nobleman, Jakob von Hohenstein in Alsace, corrupted by avarice, together with other nobles promised the Duke of Burgundy to hand over his castles, namely Kagenfels [and] Girbaden, and other [places], namely imperial towns, to wit Upper and Lower Ehnheim (Obernai and Niedernai) and also Rosheim, and thereby to open him a way into the parts of Alsace; [the Bastard] gave him 10,000 florins for it. When the reverend father the Lord [219] Robert, Duke of Bavaria, Count Palatine, Bishop of Strasbourg, learnt of this, he sent secretly to the citizens of Strasbourg, who at once sent out their mercenaries; and these betook themselves by night into the wood near the castle of Girbaden, waiting to see whether anyone would come out in the morning, so that they might have an opportunity of getting in. In the morning, as they lay thus hidden in the wood, the carters came out, wanting to bring in timber. These they seized and held in the wood, and others put on their clothes and, loading the carts with timber, drove into the castle; and having killed the guards, they left the carts standing within the gates and, giving the signal to the others, went in, found that Jakob, seized him and bound him. Opening the coffers (claustra), they found [everything] as had been reported to the Lord Bishop; and taking the money, they occupied the castle and, leaving guards in it, led him off to the castle of Dachstein, where he is held in prison in chains. And when he was questioned as to who his other accomplices were, I hear that a good 30 nobles of that country were named, who hold with the Duke of Burgundy and with Duke Friedrich, Count Palatine of the Rhine, who, scoundrel that he is, since he cannot or dare not act against the Roman Empire by himself, secretly sets others to work. I hope that one of these days he will receive his due reward."
+  }
+ ],
+ "poznamky_prekladu": [
+  "Continuation of the list of the Strasbourg ships from ch. 59. Vischer: ‘furnus pinsalis’ = baking oven (cf. Middle High German phieseloven).",
+  "[April 7] Friday 7 April 1475. Vischer: the commander of this Basel contingent was not, as Knebel supposes here, Hans (Johann) von Bärenfels; see the report of the contingent's departure below (ch. 61, 11 April: Valentin von Neuenstein and Schütz of Waldshut). Apparatus: the manuscript has ‘necessarii’.",
+  "Para. 3 repeats almost word for word Charles's boastful speech from chs. 56–57 and 61; Vischer refers to these passages.",
+  "Vischer: the son of the King of Naples is Federico of Taranto; according to de Gingins he had 40–50 horses with him and came to Milan at the beginning of February. In place of ‘[cum?]’ the OCR has an illegible remnant (‘;; isch, TR’), supplied from the sense; to be checked in the manuscript. [Added in the English: the second OCR (Google) reads ‘cum multa gente’, which confirms the reading; the English therefore drops the query.] Note: according to Vischer, ‘Granse’ here is Grange (Granges-le-Bourg), not Grandson.",
+  "[Merz 26] Easter week 1475 = 26 March–1 April. Corrections: ‘Lomapnia bardi’ (remnant of a marginal date) = Lombardi, ‘isalias’ = alias.",
+  "Para. 7: the OCR source has ‘tradidit illi 10 milia florenorum’ and ‘bene 30 nobiles’; the splitting script had removed the numbers as line numbers, and they have been restored. The subject of ‘tradidit’ is not expressed in the text; according to ch. 59 it is the Bastard of Burgundy. Vischer: Kagenfels on Mont Sainte-Odile was held by the Hohensteins, like Girbaden, as a fief of the bishopric of Strasbourg; Niederehnheim (south-east of Obernai) was held in fief from the same by the Landsbergs. Apparatus: the manuscript has ‘Alsacio’.",
+  "The two versions of Jakob von Hohenstein's capture (ch. 59: at Obernai; here: by a ruse at Girbaden) contradict each other; Vischer gives both in his index. Friedrich, Count Palatine of the Rhine = Frederick I the Victorious (outside the transcription)."
+ ],
+ "prelozil": "Claude Opus (AI), 26 November 2026, from the original (Vischer's transcription of the autograph, Basler Chroniken), with the Czech translation as an aid; not proofread by a human"
+}

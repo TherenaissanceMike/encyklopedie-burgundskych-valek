@@ -1,0 +1,25 @@
+{
+ "cislo": 355,
+ "nadpis": "How the Duke of Burgundy fled from the battle of Murten to Morges, and how the Duchess of Savoy also came there",
+ "odstavce": [
+  {
+   "preklad": "I now return to the true matter and substance of these events, so that they may not be forgotten and may be set down in good order, one after another. When the Duke of Burgundy had thus taken such a shameful flight from before Murten, and had lost and left behind so great a number of his people from all lands, together with all his goods that he had in his camp, as well as his guns, gold, silver and other things beyond price, he came the same day as far as Morges. There he had, without doubt, as was entirely fitting, little joy. He shut himself up in a private chamber and behaved like a madman [?], so that no one dared to come to him or approach him. Although the Duchess of Savoy also came to him at once, all joy in him was nevertheless utterly extinguished. And he was so wholly beside himself that he would speak with no one. The Duchess achieved nothing with him, although she had been his adviser in everything, so that he would not even have any conversation with her. That was no wonder after the unspeakably great loss that had befallen him."
+  }
+ ],
+ "poznamky_prekladu": [
+  "Morse = Morges on Lake Geneva.",
+  "“teubrichen” is translated as “like a madman [?]” (from toben); the reading is uncertain.",
+  "The Duchess of Savoy = Yolande of France, regent of Savoy (outside the transcription)."
+ ],
+ "poznamky": [
+  {
+   "strana": 798,
+   "text": "Morse = Morges on Lake Geneva"
+  },
+  {
+   "strana": 799,
+   "text": "“teubrichen” = like a madman (toben); reading uncertain; Yolande of Savoy"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original by Claude Opus on 25 November 2026; not proofread by a human"
+}

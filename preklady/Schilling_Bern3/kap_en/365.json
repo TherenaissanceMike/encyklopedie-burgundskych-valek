@@ -1,0 +1,35 @@
+{
+ "cislo": 365,
+ "nadpis": "Here follows [the account] of the battle of Nancy, in which the Duke of Burgundy was killed, and of how the Duke of Lorraine first came to Bern and complained to them of his grievous distress",
+ "odstavce": [
+  {
+   "preklad": "On the Monday before St Catherine of the said year the above-named Duke of Lorraine came in person to Bern and very heartily, with tears in his eyes, complained before the Small Council and the Council of Two Hundred: when he had reconquered his duchy of Lorraine and wrested it from the power of the Duke of Burgundy, he had garrisoned his city of Nancy with very steadfast and valiant people, knights and squires from German and Welsch lands. To these he had promised, had most highly pledged and had sworn that he would never abandon them until death and would, with God's help, bravely relieve them."
+  },
+  {
+   "preklad": "Meanwhile the Duke of Burgundy, as enemy of the whole German nation, had again entered his duchy with might and all his strength and had pitched a mighty camp before Nancy, with the intention of bringing those valiant people inside too into distress and of showing his pride, as he had done before. He therefore asked the Bernese to come to his aid in this his great straits and distress and to help him relieve his own fatherland, and especially those valiant people in Nancy; and also to take into consideration the faithful help which he had given them and the other Confederates at Murten, in battle, in his own person with all his strength, and would always gladly give, and that he would never separate himself from them. He would also gladly pay wages according to his means and show himself in this as would be proper. For unless it should happen within the short time which he had given and appointed to his people, they must all die and perish of hunger; they had in fact already begun to eat horses and other inhuman food. And he would have to become faithless and perjured towards them. All this [he said] in so many woeful words that it went so to the heart of many an honest man that tears sprang from his eyes out of pity."
+  },
+  {
+   "preklad": "Thereupon the Bernese gave him a very kind answer: in his honour they would gladly send a leading embassy to Lucerne, summon and proclaim there a diet of all the Confederates, and conduct themselves so that he would be satisfied with them. This was also done. And at that diet in Lucerne the Bernese were the first to advise and promise not to abandon the Duke, and that whatever the other Confederates did, they would gladly do likewise."
+  },
+  {
+   "preklad": "And although most of the Confederates were unwilling and wished to stay at home because of the cold season, the Bernese nevertheless sent out a considerable force. Another diet was fixed at Lucerne, where each was to promise and give a full answer. At that diet the Bernese promised again, but the others of the Forest Cantons held that it was quite unsuitable for them to march out with their people in such winter weather."
+  }
+ ],
+ "poznamky_prekladu": [
+  "The Monday before St Catherine (25 November) 1476 = 18 November 1476.",
+  "“vor räten vnd burgern” = before the Small Council and the Great Council (Council of Two Hundred).",
+  "“Walt Stetten” = the Forest Cantons (Waldstätte): Uri, Schwyz, Unterwalden (and Lucerne) – outside the transcription.",
+  "The siege of Nancy by Charles the Bold lasted from 22 October 1476 (outside the transcription)."
+ ],
+ "poznamky": [
+  {
+   "strana": 833,
+   "text": "“mentag vor Sant Katherinen tag” 1476 = 18 November 1476 (St Catherine 25 November)"
+  },
+  {
+   "strana": 834,
+   "text": "the siege of Nancy (from October 1476); the garrison was already eating horses"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original by Claude Opus on 25 November 2026; not proofread by a human"
+}

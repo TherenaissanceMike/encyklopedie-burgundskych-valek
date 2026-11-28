@@ -1,0 +1,22 @@
+{
+ "cislo": 56,
+ "nadpis": "Here follows with how many horses the princes and lords rode into Regensburg",
+ "odstavce": [
+  {
+   "preklad": "Item, the Archbishop of Mainz, the Margrave of Brandenburg and the Duke of Mecklenburg arrived together with 1160 [?] horses. Item, the embassies of the towns with 365 [?] horses. Item, the legate with 65 horses. Item, Duke Wolfgang of Munich with 100 horses. Item, the Archbishop of Trier with 300 horses. Item, the Bishop of Eichstätt with 120 horses. Item, the Archbishop of Salzburg and [the Bishop] of Passau with 360 horses. Item, the Bishop of Trent with 100 horses. Item, the Bishop of Speyer with 50 horses. Item, the Bishop of Freising [?] with 30 horses. Item, the Bishop of Basel with 40 horses. Item, the Bishop of Augsburg with 40 horses. Item, the Bishop of Gurk with 18 horses. Item, the Bishop of Keysse [?] with 21 horses."
+  },
+  {
+   "preklad": "Temporal princes and lords"
+  },
+  {
+   "preklad": "Item, the emperor with his lords and servants and others who are with him, with 1800 horses. Item, Duke Louis with 1600 [?] horses. Item, Duke Albrecht of Munich with 400 horses. Item, Duke Otto and his brother with 415 [?] horses. Item, Count Eberhard of Württemberg with 265 horses. Item, the councillors of Burgundy with 20 horses. Item, the abbot of Waldsassen with 20 horses. Item, the envoys from Milan with 8 horses. Item, the Landgrave of Pfreimd [?] with 20 horses. Item, the councillors of the Duke of Saxony with 16 horses. Item, the envoys of Venice with 44 horses. Item, the Margrave of Baden and [the count] of Württemberg together with 335 horses. Item, the Landgrave of Hesse with 400 horses. Item, other lords, knights and squires with 3000 [?] horses. Besides these, many other persons, spiritual and temporal, men and women, of whom there were countless numbers."
+  }
+ ],
+ "poznamky_prekladu": [
+  "Numbers in the manuscript are in Roman numerals (e.g. xj^c lx = 1160, iij^m = 3000); in the translation they are converted to Arabic numerals; [?] has been carried over for uncertain readings. The dashes (————) are Schilling’s filler lines.",
+  "The total for the clergy (para. 1) according to the transcribed figures comes to 2769; in the margin of p. 130 stands a total of “1919” (discrepancy, left as it stands). The total for the temporal lords (para. 3) comes to 8343; in the margin of p. 131 stands “7543” (a difference of 800 – perhaps connected with the uncertain “xvj^c[?]”; discrepancy, left as it stands).",
+  "Identification of places (outside the transcription): Frysen[?] = Freising; Gurck = Gurk in Carinthia; keysse[?] = perhaps Chiemsee; Merckelburg = Mecklenburg; lantgraf von pfreim[?] = the Landgrave of Leuchtenberg, resident at Pfreimd; hertzog Ott = Otto II of Palatinate-Mosbach (?)."
+ ],
+ "poznamky": [],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original by Claude Opus on 25 November 2026; not proofread by a human"
+}

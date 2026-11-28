@@ -1,0 +1,78 @@
+{
+ "cislo": 216,
+ "nadpis": "This song was composed about the said campaign, when the army marched to Blamont",
+ "odstavce": [
+  {
+   "preklad": "The Lower Union is praiseworthy, / called the Great Union, / for the comfort of the Roman Empire / they marched into the Burgundian land, / there they took / towns and castles, / very soon they were burned, / they brought good artillery with them."
+  },
+  {
+   "preklad": "Strasbourg, I want to praise you, / you began it, / you hired in wise Bern / four hundred fighting men, / a thousand of them were sent to you, / most willingly, well prepared, / God grant that good fortune / may not be denied you."
+  },
+  {
+   "preklad": "Basel did not wish to stand aside / and also joined in, / from the Confederates / it hired five hundred men, / Colmar, Sélestat gladly, / Solothurn, Fribourg cheerfully, / for the honour of the bishop of Basel / Biel was at once ready."
+  },
+  {
+   "preklad": "They came into Burgundy, / with a hard assault / they took L'Isle, / it writhed like a worm, / they swam through the water, / then came fear and distress, / they could not escape, / many were struck down."
+  },
+  {
+   "preklad": "L'Isle was burned, / Welsch heri [?] was burned, / Cuntschattung [?] was scattered, / a castle called Annubi [?], / nan [?] – that was destroyed, / who ever heard of a swifter deed? / Granges was heard out / by wise counsel."
+  },
+  {
+   "preklad": "Granges was handed over / into the hands of [the lord] of Württemberg, / the army was seen pressing on / before Blamont in that land, / Strauss boomed many a time, / Ayer [?] and Ketterlin, / Remerin [?] very soon / went straight into the walls."
+  },
+  {
+   "preklad": "Blamont was a good stronghold, / such as I have scarcely ever seen, / built as well as could be, / like gold its upper roof, / its werne [?] and walls / were immeasurable, / sixteen finials duck [?] on the towers / and eighteen likewise."
+  },
+  {
+   "preklad": "On a stately hill / lay Blamont, castle and town, / many baskets so sweetly [?], / which the swarm [?] had made, / cheerfully they stormed the town, / many a man fell in doing so, / from there they had to withdraw, / the ladders were too short."
+  },
+  {
+   "preklad": "If we are to withdraw from here, / it would be eternal shame for us, / for the Lower Union so praiseworthy, / for the union in the German land. / Bern and Basel were sent for, / many cities and Solothurn, / with banners they came into the land, / they brought a great host."
+  },
+  {
+   "preklad": "Into Blamont, into the castle, / word came too / that a power so great, / the Bear, is in the field. / Now advise, bold lords, / how we are suffering want, / will they not wish to avenge the assault? / they will kill us all."
+  },
+  {
+   "preklad": "They soon surrendered the castle, / Blamont, that princely town, / they burned it with great din, / razed it entirely to the ground, / whoever saw it in princely splendour / is grieved by its great beauty, / that it is so piteously / broken into pieces."
+  },
+  {
+   "preklad": "From there they turned / into Burgundy in swift haste, / to the honour of the banner of the Empire, / well over seven and a half miles, / Grammont was taken, / many a man lay red in blood, / very quickly it was burned, / a hundred were struck down."
+  },
+  {
+   "preklad": "The one lord of the castle / was found in the tower, / him they led there with honour / to Bern, into the city. / Valant surrendered, / they went out naked, / thereby they saved their lives, / much good property was burned."
+  },
+  {
+   "preklad": "The Lower Union so praiseworthy / marched back into its land, / for the comfort of the Roman Empire, / called the Great Union, / they have good trust / in the imperial cities, / they will not regret it, / and it is a good purpose."
+  },
+  {
+   "preklad": "Twelve castles they took, / besides three towns so good, / he bears a Streichlin [?] staff, / he who sings it further, / Mary, help your child blosse [?], / let him take it up, / that the Great Union / may have a stürer [?] end."
+  },
+  {
+   "preklad": "Amen."
+  }
+ ],
+ "poznamky_prekladu": [
+  "The song is translated stanza by stanza without rhyme; verses are separated by “ / ”. “vereynung” translated according to the glossary as the Lower Union; “der grosse pund” = the Great Union (the Lower Union together with the Confederates).",
+  "Stanza 5: the names “welsch heri[?]”, “Cuntschattung[?]” (perhaps Châtillon or Couthenans?) and “Annubi[?]” + “nan” (perhaps part of the name) are uncertain.",
+  "Stanza 6: “Streuß”, “Ayer[?]”, “Ketterlin”, “Remerin[?]” = names of guns (Strauss, Ketterli of Ensisheim, perhaps Rennerin); Granges was handed over to the count of Württemberg (lord of Montbéliard – outside the transcription).",
+  "Stanza 7: “wernen[?]” perhaps = defensive works (Wehren); “duck[?]” unclear.",
+  "Stanza 8: “vil körb so süsticlichen[?] / das her gewircket hatt” – baskets (hives) with bees, cf. ch. 198; I take “her” as a swarm of bees, reading uncertain.",
+  "Stanza 10: “der ber” = the Bear, i.e. Bern.",
+  "Stanza 15: “er fůrt ein Streichlin[?] stangen / der zů mer es singen tůt” – perhaps an allusion to the author of the song; “blosse[?]” and “stürer[?]” unclear, the sense of the last verses uncertain."
+ ],
+ "poznamky": [
+  {
+   "strana": 455,
+   "text": "names in the 2nd stanza uncertain (“welsch heri”, “Cuntschattung” = perhaps Châtillon/Couthenans?, “Annubi”); “Streuß”, “Ayer”, “Ketterlin”, “Remerin” = names of guns (Strauss, “Ketterli” of Ensisheim, Rennerin?); Grangis handed over into the hands of the count of Württemberg (Montbéliard)"
+  },
+  {
+   "strana": 456,
+   "text": "“vil körb so süsticlichen” – baskets with bees (cf. p. 423), reading “süsticlichen” uncertain"
+  },
+  {
+   "strana": 457,
+   "text": "last stanza: “er fůrt ein Streichlin stangen / der zů mer es singen tůt” – perhaps an allusion to the author of the song (reading uncertain); “Gen Bern … den einen herren” = the captured bastard of Grammont"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original by Claude Opus on 25 November 2026; not proofread by a human"
+}

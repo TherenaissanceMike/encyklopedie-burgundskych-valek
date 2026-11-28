@@ -1,0 +1,33 @@
+{
+ "cislo": 139,
+ "nadpis": "The Bernese letter of admonition on the siege of Murten; the men of Basel take the field (June 1476)",
+ "odstavce": [
+  {
+   "preklad": "Most reverend prince, especially gracious lord, our willing service and whatever honour we are able to do be offered to your Grace at all times. We have before now many times made known to your Grace by our letters in what state of preparation, with what purpose and intent the Burgundian duke has hitherto been, and still is, against us, our hereditary land, all our associates (zugewandten) and the whole German nation; and in doing so we earnestly and urgently besought, admonished, entreated and required your Grace to be armed and on your guard, so that upon our further announcement – which we have spared and held back until this true emergency – you might come to us with all your might, as our earlier letters set out more fully. Accordingly we announce to your Grace truly, certainly and on our honour that yesterday, on the Sunday of the high Holy Trinity [Juni 9], at midday, our town of Murten and our men within it were invested with strong and with the whole Burgundian might, and thereafter swiftly, on the same day, completely besieged, and some 500 tents and huts were set up before it, and in such a way that neither they nor we can any longer exchange any message. Therefore it is altogether necessary and fitting for us, for the rescue of our men and for the good of the whole German nation, to meet the said duke and his might knightly and manfully, for which we too are fully armed and resolved with all our might. And so that this may be done the more forcefully and fruitfully, we beg and desire again as before [562] and admonish your princely Grace, by virtue of your and our sealed alliances, as highly and urgently as ever we should, can and may, to rise at once with your whole and entire might, as strong as it can be, and to come to us and our town without any delay, and to help avert the ruinous destruction of our lands and of worthy people. In like manner we have also admonished and required all our other Confederates, associates and allies among princes, lords and cities. May your Grace faithfully consider this as gravely as it deserves, and make no delay in it, for truly it can brook no longer waiting. Then, with the help of the eternal God, of your Grace and of our other Confederates, associates and allies, we will by knightly and manful resistance soon make an end, and rid ourselves all of our common chief enemy; and this we will requite to your Grace, wherever occasion arises, unsparing of our lives and goods, for all time and with our whole will."
+  },
+  {
+   "preklad": "[Juni 10] Given on the Monday before Corpus Christi, in the year [14]76."
+  },
+  {
+   "preklad": "Schultheiss and council of Bern."
+  },
+  {
+   "preklad": "[Juni 13] On Corpus Christi the lord of Württemberg and Frederick, Count Palatine of the Rhine, surrounded on all sides with their armed men the castle of Heidburg, which Count Oswald had recently taken and in which he had captured Thomas von Falkenstein."
+  },
+  {
+   "preklad": "[Juni 15] [563] On Saturday, which was the day of SS Vitus and Modestus, the men of Basel went out on campaign against the Burgundian, who at that time had occupied Murten and surrounded it on all sides with enemy troops; and the Duke of Burgundy with his Bastard and the son of the King of Aragon were with the army in person. And the men of Strasbourg, of Sélestat and the other imperial cities of the League of Upper Germany went out in force against the Duke of Burgundy."
+  },
+  {
+   "preklad": "Item, the Lord Duke of Lorraine also came to the aid of the Bernese against the Duke of Burgundy."
+  }
+ ],
+ "poznamky_prekladu": [
+  "Vischer: Bern sent an almost identical letter of admonition to the city of Basel (original in the Basel archive), to Colmar and to Strasbourg; below the text Vischer gives the variants of the letter to the city of Basel (the address ‘brotherly love’ instead of ‘your Grace’ etc., the date ‘mentag nach trinitatis’). Ochsenbein wrongly supposed that Knebel had abridged the letter; it is only Buxtorf’s edition that is abridged. Knebel copied the same letter again at the beginning of the next volume (ch. 140).",
+  "[Juni 9] Trinity Sunday = 9 June 1476. [Juni 10] Monday before Corpus Christi = 10 June. [Juni 13] Corpus Christi = 13 June. [Juni 15] SS Vitus and Modestus = Saturday 15 June 1476.",
+  "OCR corrections: ‘für-snemmens’ → fürnemmens (a line number had been pasted in), ‘mit-Jwi9 tagzyt’ → mittagzyt, ‘dormnoch’ → dornoch, ‘unserz’ → unsern (Vischer here adopts the archive reading, Knebel has ‘unserm’), ‘[se2]’ → [562], ‘extunc3’ → extunc. At the end of para. 5 the OCR has the characters ‘. ! .’ between ‘adjutorium’ and ‘Bernensibus’; they have been omitted and two paragraphs merged; to be checked in the manuscript whether this is a gap.",
+  "‘Zugewandte’ = associated allies of the Confederation (term missing from the glossary). ‘Berandt’ = surrounded, invested.",
+  "‘Lige superioris Almanie’ is understood here as the Lower Union (Strasbourg, Sélestat and other Alsatian imperial cities), as the brief prescribes. The son of the King of Aragon = probably Federico, Prince of Taranto, son of King Ferdinand of Naples (of Aragon) (not in the transcription). [Added in the English: the translation keeps the literal ‘League of Upper Germany’.]",
+  "With this paragraph vol. II of the Basler Chroniken ends (Knebel’s manuscript p. 563). Vischer: on the siege of Heidburg cf. ch. 136."
+ ],
+ "prelozil": "Claude Opus (AI), 26 November 2026, from the original (Vischer's transcription of the autograph, Basler Chroniken), with the Czech translation as an aid; not proofread by a human"
+}

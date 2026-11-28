@@ -1,0 +1,31 @@
+{
+ "cislo": 314,
+ "nadpis": "That the town of Vevey was also occupied and honourably taken by the said captain and the others",
+ "odstavce": [
+  {
+   "preklad": "And after this had thus come to pass and been done, the said captain and the others at once, at the same time, turned to Vevey and meant to take it too by assault. But there everyone fled in fear; yet at the Lausanne gate they caught up with ten men whom they stabbed, and thereby took the town and set fire to it too. Each took what he could carry, and then they marched through the land and exacted a ransom (Brandschatzung) of five thousand pounds from several lordships and fine villages. That money was then also paid to them in cash within a short time, and out of it each of the eight hundred men received as booty, over and above all costs and expenses, six pounds."
+  },
+  {
+   "preklad": "And when the Duke of Burgundy was now making every preparation at Lausanne and no one knew exactly where he would turn or what he meant to undertake, the Bernese and the men of Fribourg, and with them the men of Solothurn, who never abandoned the town of Bern in any need, nevertheless made ready. Everyone in their towns, lands and lordships had to sit fully prepared. Likewise they sent several times their foremost wise envoys to their Confederates from the cities and the rural lands, from one canton to the next, and told them of these matters. In particular they asked of them to know whether the valiant people who were in Murten, if it were besieged or in distress, could have and expect comfort and relief from them, since this war and these matters were after all against them all and also against the whole German nation, as they could well consider and weigh what was at stake in it for them all."
+  },
+  {
+   "preklad": "The Confederates at first replied that if the town of Bern, Fribourg or Laupen were besieged, they would gladly stake their lives and goods on it and help to relieve them with all their strength, as they were bound to do by the wording of the sworn alliances. But with Murten and the other towns in Vaud, and especially with anything that is not the property of the Bernese or the men of Fribourg and does not lie within their borders and districts, they wished to have nothing to do. And so they were then asked again and several letters were written to them, in which they were told in a friendly manner that the town of Murten had been bound to the Bernese by protection from of old, came from the Holy Empire and was in a perpetual alliance with them, and that they had afterwards also taken it by the sword and got it into their hands, and that therefore they could not and might not, with any propriety and honour, let it go from their hands, as is set out below."
+  }
+ ],
+ "poznamky_prekladu": [
+  "“Losann tor” = the Lausanne gate in Vevey. “brantschatzten” = exacted a ransom (Brandschatzung).",
+  "The sum of 5,000 pounds and the share of 6 pounds for each of the 800 men are kept as in the text.",
+  "“ze versprechen gewesen” = it had been bound to them by protection (versprechen = to defend, to protect)."
+ ],
+ "poznamky": [
+  {
+   "strana": 705,
+   "text": "tschachtlan (castellan) of Upper Simmental Niklaus zer Kinden [?]; 800 men, over 500 killed in La Tour-de-Peilz"
+  },
+  {
+   "strana": 707,
+   "text": "ransom of 5,000 pounds, 6 pounds for each of the 800 men"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original by Claude Opus on 25 November 2026; not proofread by a human"
+}

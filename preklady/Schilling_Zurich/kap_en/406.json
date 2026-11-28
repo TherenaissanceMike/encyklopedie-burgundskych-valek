@@ -1,0 +1,21 @@
+{
+ "cislo": 406,
+ "odstavce": [
+  {
+   "preklad": "406. How the men of Zurich summoned the Bernese and other Confederates."
+  },
+  {
+   "preklad": "To the prudent, honest, wise Schultheiss, Small Council and Council of Two Hundred of the city of Bern, our special good friends and faithful dear Confederates, we, the burgomaster, councils, guild masters and Great Council, the Council of Two Hundred of the city of Zurich, send our friendly, willing service and always beforehand all that we can in honour and good. We had our foremost embassy at your dear favour and had it explain what had befallen us from the men of Strasbourg and what we intended to do about it, and had you asked to have faithful regard for us. Afterwards we sat down over your and our sworn treaties of alliance, heard them and, according to their contents, on our oath judged that we have and may well summon your love to help us against the men of Strasbourg. We therefore summon your favour by this our open letter according to the wording and contents of your and our treaties of alliance – for we are at enmity with the men of Strasbourg and next Wednesday, in God’s name, intend to march out with the banner of our city to do them harm – that you come to our help without delay and be of assistance to us against them with body and property."
+  },
+  {
+   "preklad": "In witness whereof this letter is sealed with the secret seal of our city, openly impressed upon it. Given on Thursday after St Ulrich in the year (14)82."
+  }
+ ],
+ "poznamky": [
+  "Text correction: ‘färsichtigen’ → ‘fürsichtigen’, a stray character ‘‘’ was removed. Completeness checked against lines 17904–17971.",
+  "Dates (Tobler): ‘next Wednesday’ = 10 July 1482. According to Tobler, ‘Dornstag nach Ulrici’ must read ‘dornstag Ulrici’, i.e. Thursday on St Ulrich’s day = 4 July 1482 (Thursday after St Ulrich would only be 11 July, after the planned march-out).",
+  "‘die zweihundert’: the Great Council (the Two Hundred) in Bern and in Zurich. Tobler refers to Witte, p. 107 f.",
+  "The summons (manung) is a formal procedure under the treaties of alliance: the canton which feels attacked ‘admonishes’ its allies to help; the allies first judge whether the admonition is justified (cf. ch. 409)."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

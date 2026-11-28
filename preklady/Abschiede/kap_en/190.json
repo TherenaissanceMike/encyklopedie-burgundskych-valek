@@ -1,0 +1,34 @@
+{
+ "cislo": 190,
+ "nadpis": "end of No. 808 (Lucerne, 4 September 1475); No. 809 Leuk, 7 September 1475 – renewal of the treaty of friendship between the Valais and Bern",
+ "odstavce": [
+  {
+   "preklad": "write to the Prince of Austria, his councillors and von Freiberg that they should comply with the recess of Schaffhausen, so that the union may be kept all the more amicably. It is also intended to write to the people of Zell on the Untersee. Concerning the recommendation to Rome, it is to be referred home that the envoys are of the opinion that such a recommendation should be made as before; for if the matters could thereby be brought to rest, that would be better than if still further unrest were to arise from them. An answer on this is to be sent to Lucerne by next Tuesday (12 September). (“All the cantons have agreed, except Bern, as we here at Lucerne have letters from the cantons.”)"
+  },
+  {
+   "preklad": "**No. 809 – Leuk, 7 September 1475.** Staatsarchiv Bern."
+  },
+  {
+   "preklad": "Walther, by the grace of God Bishop of Sion, Prefect and Count in the Valais, on the one part, and the Schultheiss, the Councils and the Hundred of the city of Bern on the other, in consideration of the perilous times and of the neighbouring situation and friendship of their lands and people, renew the treaty of friendship concluded between the two parties twenty-nine years ago."
+  },
+  {
+   "preklad": "The bishop was present in person and had summoned to him envoys from all the Zehnden (districts), namely from Sion: Hans auf der Flüh, Johannes Asper, Matthäus Ayolphi, Heinrich Warnier, castellan there, Peter Meyer of Ver (Vex), Hans Jacobs, Hans Levoz, Hans Jamotz of Naas (Nax), Heimo Sylvestrez of Brens (Bramois), Jacob Glassier, Jans an der Eggen, Peter Clanyon and Ralet Hugen of Saviese (Savièse); from Siders (Sierre): Franciscus am Heingart, squire (Edelknecht), Egidius Ullen, Martin Venetz, castellan there, Johannes Munodi, Peter Barratz, Peter Bangnyordi, Johannes Alawis and Johannes Berthez; from Leuk: Joder Grand, Meyer there, Perrinus Oschier, Perrodus Fornier, Anton Perris, Perrodus Kraft, Joder Eschelier, Steffan in der Gassen, Anton Willemei, Steffan Heinrich, Hans Pilleti, physician; Perrin Jamoltin; Peter Mettier and Hans Schwarz; from Raron: Paulus Tusentzer, Steffan Andres, Mauritius am Port, Hans Woliker auf Deisch of Mörel; from Visp: Peter zu Riedmatten, castellan there; Franz am Heingarten, squire, Georg Meyer from the valley of Gason, Peter auf dem Büel of Stalden, Joder Kalbermatter; from Brig no one appeared, on account of the “dying” (Sterbet), but they wrote and commended the matter; from Deisch upwards (aufwärts): Anshelm auf der Egg, captain of the whole land, Michael Schampen, former captain, Hildbrand Haleparter, Wilhelm Grallen and Ammann Cunis."
+  },
+  {
+   "preklad": "On Bern's side there appeared as councillor-envoys with full powers: Sir Niclaus von Scharnachthal, knight (Ritter), Schultheiss; Thüring Friker, doctor of laws, town clerk; Urban von Mulern, former standard-bearer (Venner) and member of the Council."
+  },
+  {
+   "preklad": "Both contracting parties renew perpetual friendship and neighbourliness according to the content of the old alliance concluded twenty-nine years ago, as follows: each party is to give the other help against all oppression, injury and violence; and if one party were invaded or hard pressed in its land by foreign troops, the other is to keep a good watch on its behalf (gutes Aufsehen tragen), but is not bound to anything further. Should one party come to war with someone to whom the other was, before the date of this letter, so bound that it would have to give him help, it is to let the other party know and use all diligence to mediate the matter. If that fails, each is to do its duty. Should war arise"
+  }
+ ],
+ "poznamky": [
+  "End of No. 808: next Tuesday = 12 September 1475 (as given in the edition). The remark in brackets is an addition by the Lucerne clerk.",
+  "No. 809: Walther Supersaxo (Auf der Flüe), Bishop of Sion 1457–1482 (not in the text). The original alliance between Bern and the Valais twenty-nine years earlier = 1446 (not in the text: calculation). The treaty mattered for co-ordination against Savoy (the Valais defeated the Savoyards near Sion, at the Planta, on 13 November 1475) (not in the text).",
+  "“Räthe und Hundert” = the Small Council and the Hundred, an older designation of Bern's Great Council (otherwise “Rät und Burger”, the Council of Two Hundred) (not in the text). In the English rendered “the Councils and the Hundred”.",
+  "Zehnden = the political districts of the Valais (Sion, Sierre, Leuk, Raron, Visp, Brig, Goms). “von Deisch aufwärts” = Goms (above Deisch). [English translator: the scan reads “aufwärts”; the text field of the Czech file has “auswärts”, an OCR error.]",
+  "Places: Ver = Vex, Naas = Nax, Brens = Bramois, Saviese = Savièse, Siders = Sierre (not in the text); “Thal Gason” unidentified [?], perhaps the Saas valley or Ganter. [English translator: the scan reads “Ver”; the text field of the Czech file has “Vex”.]",
+  "“Meyer” (Leuk) = Meyer (maior), a seigneurial officer (vicedominus/maior); “Castellan” = castellan; “Edelknecht” = squire (per the glossary).",
+  "OCR corrected against the scan: line ends (Schult-, Zeitläufe, Jahren, anwesend und, Johannes, Hans Jacobs, Jans an der, Edelknecht, Bangnyordi, Oschier, Anton, Schwarz, Deisch von, Georg, von Brig ist, von Deisch, Althauptmann, bevoll-, Doctor der, Theile, neunundzwanzig, gegen allen, oder, verbunden, an-, Krieg)."
+ ],
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Segesser's edition, OCR corrected against the scan), with the Czech translation as an aid; not proofread by a human"
+}

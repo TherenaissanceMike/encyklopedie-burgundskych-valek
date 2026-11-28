@@ -1,0 +1,18 @@
+{
+ "cislo": 20,
+ "odstavce": [
+  {
+   "preklad": "How the men of Basel sent 500 men to Delle to defend against the Burgundians."
+  },
+  {
+   "preklad": "Then in the same year, on the Saturday before St Bartholomew’s day, the men of Basel sent 500 men to Delle and they lay there five weeks for the defence of the land. When the five weeks had passed, they marched home again and [the men of Basel] sent another 500 men there; these stayed there four weeks. In the meantime the enemy came riding up to them several times, but did not linger at all, and neither side did the other any harm. After four weeks these too marched home again."
+  }
+ ],
+ "poznamky": [
+  "OCR correction: ‘v*’/‘v°’ → ‘vᶜ’ (500), ‘brugunren’ → ‘brugunern’, ‘sattenrielt’ → ‘sattenriett’, ‘fünf!’ → ‘fünff’; the note mark removed. A paragraph split by the note has been joined.",
+  "Usteri’s note: the place is called Datten- or Tattenriet, not Sattenriet as Edlibach and his copyist write. Dattenried = Delle (outside the text).",
+  "The Saturday before St Bartholomew’s day (24 August) 1474 = 20 August 1474.",
+  "‘zu lantwer’ = for the defence of the land. ‘sy sumptend sich aber nützit’ = literally ‘they did not delay at all’; the subject is probably the enemy (they merely came and rode away again)."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026, Usteri's edition, 1847); revised against the original by Claude Opus on 26 November 2026; not proofread by a human"
+}

@@ -1,0 +1,40 @@
+{
+ "cislo": 379,
+ "nadpis": "The names of some lords who were killed in the battle of Nancy",
+ "odstavce": [
+  {
+   "preklad": "First the most mighty prince, Lord Charles, Duke of Burgundy."
+  },
+  {
+   "preklad": "Next a great territorial lord called the lord of Mienery [?]."
+  },
+  {
+   "preklad": "Next Sir Jacop Galiet, lord and count of Arragossen."
+  },
+  {
+   "preklad": "Next Sir Jacop Galmeit, count and captain from England."
+  },
+  {
+   "preklad": "Next Sir Fridrich von Fleck [?], captain of the Count Palatine."
+  },
+  {
+   "preklad": "In addition many other mighty lords, knights and squires whose names I do not know, for his true nobility was for the most part all killed with him."
+  }
+ ],
+ "poznamky_prekladu": [
+  "“von Mienery[?]” – uncertain reading (perhaps Miolans / Mingoval?), kept.",
+  "“Jacop Galiet … von Arragossen” = perhaps the condottiere Jacopo Galeota (outside the transcription); according to other sources Galeotto survived the battle – only a conjecture, the discrepancy not verified. “Arragossen” kept.",
+  "“Jacop Galmeit … von Engelant” – identification uncertain (an English captain); “Fridrich von Fleck[?]” uncertain reading. Why a captain of the Count Palatine fell on the Burgundian side does not follow from the text."
+ ],
+ "poznamky": [
+  {
+   "strana": 859,
+   "text": "“von Mienery” – uncertain reading (perhaps the lord of Miolans? / Mingoval?)"
+  },
+  {
+   "strana": 860,
+   "text": "“Jacop Galiet … von Arragossen” = Jacopo Galeotto; “Jacop Galmeit … von Engelant” = uncertain (an English captain, perhaps John Middleton?); “Fridrich von Fleck” uncertain (Friedrich von Flersheim?)"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original by Claude Opus on 25 November 2026; not proofread by a human"
+}

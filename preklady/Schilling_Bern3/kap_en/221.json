@@ -1,0 +1,34 @@
+{
+ "cislo": 221,
+ "nadpis": "How the Bernese wrote to the Marshal of Savoy about the duchess",
+ "odstavce": [
+  {
+   "preklad": "Our most earnest commendation first. Noble, well-born lord! When we think of the devoted affection of our forefathers for the illustrious house of Savoy, which we cannot explain otherwise than that they were very anxious to ally [?] and draw close to that house, we are compelled to wonder where that goodness of our forefathers has gone [?] and where it has vanished [?], that nothing of it remains that could bear witness to love, loyalty and friendly dealings. For when we consider with what desire and constancy that praiseworthy house of Savoy was inflamed towards our city, and likewise our strength towards that house, in times past [?], we must indeed acknowledge that it has now turned into another form. It is a strange thing which neither our forefathers nor we would ever have believed [?], had we not instruction of it with our own eyes and by real signs that cannot be refuted by speeches, and were it not now plainly before us. For in the course of the year many warnings went to the said illustrious house of Savoy, in which, on the basis of our alliances, we asked that the people of the Lombards be held back – the chief enemies of us, of all the German lands and most of all of the imperial majesty – and that the roads through the passes [?] of the mountains, which stand open to our forefathers for faithful protection no differently from their own walls, be closed to them. And after many promises by messengers and letters of the Duchess of Savoy, we clearly see what benefit that has brought us. Especially from what was most disgracefully undertaken last of all at Vevey against our men, to whom we never did harm; there it was well shown whether the Lombards made use of their passage to our injury or not. Moreover our men were showered with such insulting words, which sound [?] like a mixture of great confusion. Besides, just at this moment we learn from those who have seen it that the Lombards are marching day and night in great bands and under arms through the duchy of Savoy – to the insult first of the imperial majesty, then of other princes, lords and cities who belong to the Roman Empire as part of it – and that they are going by Mont-Cenis, Geneva and other places. This gives cause for the earlier hostilities and insults which we have suffered from the Lombards, their hosts [?], harbourers [?] and protectors in the duchy of Savoy, to be strengthened still further. This fills our mind with unspeakable sadness, when we see our good merits repaid with such wilfulness. And our common Confederates, who have very often admonished us to forestall it, often reproach us with it, so that it is truly burdensome to us and, in point of honour, unbearable, even if we might gladly have borne it. Since, then, no warnings have been of any use with the Duchess of Savoy, we do not wish to write to her any more, since we would thereby achieve ill will sooner than anything else. But we ask, beseech and call upon you, in whom we have always had and still have undoubted trust, that you – God willing – all the more, on the basis of our sworn alliances, take pains that our men receive immediate satisfaction from the people of Vevey for such insulting words, that the mountains be closed to our enemies, and that they be harboured or sent on at no place in the house of Savoy. So that we may at least in the end be somewhat more at ease, although the beginning and the course are not good. Should that not help, however, we shall be compelled very swiftly to report such wilfulness to the imperial majesty, who will then consider by what means such disobedience is to be removed. And as soon as we learn where our enemies are, or where they are given protection and refuge, we shall seek them out at once and punish those who harbour them for it. And many will surely join us who do not like such passage and the fact that our alliances are still so undeservedly broken [?]. Show yourself to us in this as friendly as we undoubtedly trust you, and we assure you that, should it happen, there will be no day in the future on which we would not repay such kindness with still greater devoted gratitude. We request your answer by this messenger. Given on the fourth day of March in the year [14]75."
+  }
+ ],
+ "poznamky_prekladu": [
+  "Addressee: the Count of Gruyère (Greyers), marshal of Savoy (outside the transcription: Louis of Gruyère).",
+  "The letter is written in an elaborate chancery style; translated according to the sense. Uncertain words from the transcription: “geschöcht” (to ally), “versunn” (has gone), “verslyunen” (has vanished), “vorgebläigeten” (in times past), “geloupkich” (believable), “Strůps der bergen” (passes), “betönen” (sound), “husër empfacher” (hosts, harbourers), “gelett” (broken).",
+  "“benügen[?]” and “nämen[?]” in the sentence about the passage of the Lombards are not rendered separately in the translation – the sense of the sentence is clear without them.",
+  "“quarta die marcij Anno lxxvto” = 4 March 1475. The letter thus precedes the campaign to Blamont; Schilling places it thematically."
+ ],
+ "poznamky": [
+  {
+   "strana": 465,
+   "text": "der Grave von Greyers = Count of Gruyère, marshal of Savoy; several words of the letter uncertain (“geschöcht”, “versunn”, “verslyunen”)"
+  },
+  {
+   "strana": 466,
+   "text": "the letter is written in a complicated chancery style; uncertain words: “vorgebläigeten”, “geloupkich”, “Strůps der bergen” (= passes), “betönen”"
+  },
+  {
+   "strana": 467,
+   "text": "Monsenis = Mont-Cenis (Alpine pass); several words uncertain"
+  },
+  {
+   "strana": 468,
+   "text": "date “quarta die marcij Anno lxxvto” = 4 March 1475 (the letter thus precedes the campaign to Blamont; Schilling places it thematically)"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original by Claude Opus on 25 November 2026; not proofread by a human"
+}

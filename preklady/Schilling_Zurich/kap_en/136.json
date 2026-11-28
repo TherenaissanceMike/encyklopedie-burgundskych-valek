@@ -1,0 +1,30 @@
+{
+ "cislo": 136,
+ "odstavce": [
+  {
+   "preklad": "136. How 18 Lombards, captured before Héricourt, were burnt and punished according to their deserts in the city of Basel by sentence and law."
+  },
+  {
+   "preklad": "Among those who were captured in the battle at Héricourt, as has been heard before, there were also some Lombards. They confessed to evil, inhuman heresy [?] which they had committed, and they were guilty of other, still greater crimes, namely the desecration of the holy, venerable sacraments and of other church property; they dishonoured and abused priests, virgins, women, women in childbed and others. For this reason eighteen of them were afterwards burnt in Basel as heretics by sentence and law, all on one pyre. This was laudable not only before Almighty God and our Christian faith, but also to the honour of all Germans and as proof that they are enemies of such heresy."
+  },
+  {
+   "preklad": "Not long afterwards, distinguished envoys of all the princes, cities and common Confederates who had been at Héricourt also met in diet at Lucerne to agree on the money taken from the booty and on the ransom for the prisoners, and how to divide it. This too was divided amicably according to the number of men each had, and other matters needed for the war were also discussed."
+  },
+  {
+   "preklad": "And because, as has been heard, in the battle at Héricourt some had pursued plunder more than the enemy, the Bernese and the others resolved unanimously at the same diet, and each was also given it in writing, as follows: so that no great harm should come of it in future, should it happen again – that is, so that friends should not kill one another over the booty and the enemy escape thereby, or so that the enemy, while the men are busy with plunder, should not meanwhile draw up their ranks again, slay honest men over the booty and take the field again, as has often happened in old and new times, and also so that it should not always be the foremost who take the blows and the hindmost, whether volunteers from the free companies (friheitbüben) or other useless people, who get the booty – whenever this happens in future, each of the princes, lords and cities and each Confederate shall, as soon as they encamp against the enemy or are about to fight or do battle with them, have all their men swear the oath which the Bernese swear in their wars and which says, among other things, that no one may plunder until the battle or fight is over. And besides this, whenever it happens, a certain number of men is to be assigned to the rearguard and ordered to swear on the saints that they will do nothing else than watch those, whether volunteers or other people, who begin to plunder before the fight is over. These they are to run through, and no one may prosecute them for it."
+  },
+  {
+   "preklad": "In future, in no war and on no campaign are any foreign or other volunteers (free companies) to be kept, and this is to be forbidden them. And wherever they are nonetheless caught plundering in the army, in the camp, in battle or fight, all of them are to be run through, for they are good for nothing but to carry off and steal from honest people what had been wrested from the enemy. And although later, as will partly be heard, this was not observed in some places and was much forgotten, care should nevertheless be taken that it be observed in future; this may bring us all great concord, good fortune, benefit and honour."
+  }
+ ],
+ "poznamky": [
+  "Dates (Tobler): the 18 Lombards were burnt in Basel on 24 December 1474 (Knebel and others). The diet at Lucerne: on 3 December Bern invited the Confederates for Thursday evening, 8 December 1474, because the bailiff (Landvogt) had sent the names of the prisoners; the Abschiede are silent about the diet, but the Bernese council manuals confirm it. The matter of the booty was settled in Basel on 13 December 1474.",
+  "Textual correction: ‘andersDarumb’ → ‘anders. Darumb’, ‘‘doch’ → ‘doch’, ‘das . wart’ → ‘das wart’, ‘luüten’ → ‘lüten’, ‘Krikort’ → ‘Erikort’, ‘dazwuüschent’ → ‘dazwüschent’, ‘lute/luten’ → ‘lüte/lüten’, ‘in : geschrift’ → ‘in geschrift’; note marks removed. The long paragraph divided at ‘Und als man davor gehört hat’.",
+  "Before the paragraph ‘Es kamend ouch…’ the Bernese manuscript has its own chapter heading: ‘Das der vorgenanten fürsten und stetten ouch gemeiner Eidgnossen räte und botten darnach gen Lutzern zusamen kamend’ (How the councils and envoys of the aforesaid princes and cities and of the common Confederates afterwards met at Lucerne). Further, in the Bernese version the prisoners were ‘gen Basel gefürt’ (taken to Basel), and it adds ‘und ander menigveltig ungehört übel volbracht’ (and committed much other unheard-of evil).",
+  "[?] ‘ketzerie’: literally heresy; in the Swiss German of the time the word often also meant sodomy, so this accusation may have been meant too. The text itself mentions the desecration of the sacraments and violence against women and priests.",
+  "Ransom and booty (bütgelt, schatzgelt) according to Knebel over 100,000 gulden. ‘durechten’ = to pursue (glossary), ‘urveche’ = unmolested, without retribution (glossary: urvech = unangefochten).",
+  "‘friheitbüben’ (free lads): volunteers and unruly runners without proper levy who marched with the army for the sake of plunder (glossary: friheiten = volunteers).",
+  "The Bernese oath (Tobler, after the Reiser oath in Bucher’s Regimentsbuch): whoever plunders or takes anything in battle before the battle is won forfeits ‘umb lib und güt an alle gnad’ (life and goods without mercy). Tobler also refers to a similar provision of the Sempach Letter (1393)."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

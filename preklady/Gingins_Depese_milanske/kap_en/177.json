@@ -1,0 +1,30 @@
+{
+ "cislo": 177,
+ "odstavce": [
+  {
+   "preklad": "CLXXVII. The President and Regency Council of Piedmont to the Duke of Milan. Turin, 19 April 1476"
+  },
+  {
+   "preklad": "Most Illustrious Prince and exalted Lord. A somewhat adverse and unexpected mishap has now befallen our troops sent to the Val d'Aosta. And since Your Highness has offered yourself for the protection of this country to such a degree that nothing more could be said, we beg, as far as lies in us, that Your Excellency deign to send there, to the Val d'Aosta, six hundred foot soldiers to join our men, as we fully trust in you, and as your envoy, the honourable [S.] Francesco Petrasanta, writes more at length. And may Your Highness command us whatever you wish us to do, for we are ready for everything to your honour, by the grace of Christ, who preserve Your Highness according to your wishes."
+  },
+  {
+   "preklad": "From Turin, the nineteenth day of April 1476."
+  },
+  {
+   "preklad": "Subscribed: Dezulcaciis [?]...."
+  },
+  {
+   "preklad": "On the back: To the Most Illustrious Prince and exalted Lord, the Lord Duke of Milan."
+  },
+  {
+   "preklad": "With seal."
+  }
+ ],
+ "poznamky": [
+  "The original (in Latin) stood entirely in the obsah_editora field of the data; moved into the paragraphs. OCR corrections: 'tuhitione' → 'tuitione', 'piene' → 'plene', divided words joined, vertical bars and apostrophes from the margin of the scan removed. 'X°' = Christo.",
+  "The signature 'Dezulcaciis....' is unclear (perhaps the council's secretary); kept with [?].",
+  "Gingins: see Petrasanta's dispatch of the same day (Gingins cites 'no. CLXXVI', here no. 176)."
+ ],
+ "shrnuti": "The regency council of Piedmont informs the Duke of Milan of an 'adverse and unexpected mishap' to its troops in the Val d'Aosta. It appeals to his offers of help and asks for 600 foot soldiers to defend the valley.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

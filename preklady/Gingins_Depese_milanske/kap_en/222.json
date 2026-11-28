@@ -1,0 +1,35 @@
+{
+ "cislo": 222,
+ "odstavce": [
+  {
+   "preklad": "CCXXII. Giovanni Ronco [commissary at Pallanza] to Giovanni Agostino da Vimercate, knight, commissary-general at Como. Pallanza on Lake Maggiore, 8 June 1475 [sic; 1476 in the letter]"
+  },
+  {
+   "preklad": "Magnificent and eminent Doctor and valiant Knight, my most honoured superior. Giving notice to Your Magnificence of what I have concerning the matter about which I wrote to Your Magnificence in recent days, I say that.... in recent days Troylo, captain of the Duke of Burgundy (sic), drew out of Filinborgo [Fribourg] six thousand persons of these Germans, who were all killed to a man, he pursuing them with his men-at-arms both in front and behind; and of the aforesaid troops no more than 300 persons died; and up to now the said Germans have already been smashed and routed three times. Furthermore, the said Germans have offered the aforesaid Duke to give him eighty thousand Rhenish florins and also to restore to him the whole baggage train which they had taken from him; but the aforesaid Duke would not accept, and rather is resolved to destroy them utterly, so that either they shall be his subjects or he would sooner leave them his dominion than fail to carry out his resolution against them, the Germans. Those of the Valais are at the passes and go raiding every day through the country of Savoy. I offer myself to Your Magnificence's pleasure, to whom I commend myself."
+  },
+  {
+   "preklad": "From Pallanza, 8 June 1476."
+  },
+  {
+   "preklad": "Johannes Ronco de Pallantia, ducal commissary, with greatest commendation."
+  },
+  {
+   "preklad": "On the back: To the Magnificent and eminent Doctor and valiant Knight, Lord Johannes Augustinus di Vicomercato, ducal councillor and commissary, etc., most worthy, my most honoured superior."
+  },
+  {
+   "preklad": "With seal."
+  }
+ ],
+ "poznamky": [
+  "The heading of the edition (and the field \"rok\") gives the year 1475, but the date of the letter and Gingins's index give 1476; the heading evidently contains a misprint. I have not changed the field \"rok\".",
+  "Gingins: This refers to the expedition of the Count of Romont, or of Captain Troilo, his lieutenant, of which the Chronicle of the Canons of Neuchâtel speaks: at the end of May the Duke sent 8,000 Burgundians under the command of the Count of Romont to pillage the surroundings of Murten.",
+  "Gingins: The inaccurate report of a Swiss peace offer (80,000 Rhenish florins and restitution of the Grandson booty) evidently relates to the negotiations conducted at Basel by the knight of Rechberg, the Emperor's envoy, for the restoration of peace (letter of Bern to Basel of 29 May 1476).",
+  "Gingins: \"Pallantia\" = Pallanza on the western shore of Lake Maggiore.",
+  "\"V. M.\" = Vostra Magnificentia, rendered \"Your Magnificence\" (the Czech has \"Vaše Milost\"). \"Cariazo\" = wagons, baggage train (here the Grandson booty).",
+  "OCR corrections: \"Magnifiée et exhimie\" → \"Magnifice et eximie\", \"provimi\" → \"proximi\", \"Atamani\" → \"Alamani\", \"Yalexio\" → \"Valexio\", \"Palìantia\" → \"Pallantia\"; note numbers removed.",
+  "Of interest: the report of 6,000 Germans killed for the loss of 300 Burgundians is evidently an exaggerated second-hand rumour; it shows how reports of the skirmishes around Murten and Fribourg spread in Lombardy.",
+  "The year in the field \"rok\" has been adjusted to 1476 according to the dating of the letter (the heading of the edition gives 1475)."
+ ],
+ "shrnuti": "The commissary at Pallanza passes on a rumour that the Burgundian captain Troilo drew 6,000 Germans out of Fribourg and killed them, and that Charles the Bold refused a Swiss offer of 80,000 florins and the return of the booty. The Valaisans hold the passes and plunder the Savoyard country.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

@@ -1,0 +1,29 @@
+{
+ "cislo": 1,
+ "odstavce": [
+  {
+   "preklad": "1. How the men of Schaffhausen were wantonly attacked with war by Sir Bilgrin von Heudorf."
+  },
+  {
+   "preklad": "At that time the men of Schaffhausen were also in alliance with all the Confederates. Sir Bilgerin von Heudorf laid claims over certain matters against them and also against their citizens, the von Fulach. In that matter they would always have been glad to submit to the law according to the terms of the said fifteen-year peace concluded at Constance."
+  },
+  {
+   "preklad": "That peace provided that the parties should keep the peace towards one another, that neither should attack the other with war or harm it until it expired, and that if either party had any claim against the other, it should seek justice according to its terms. But this was of no use to them, for the said Heudorf, who was a councillor and servant of the lordship [of Austria], dragged them contrary to all propriety around the imperial court and elsewhere, and would not keep the fifteen-year peace at all. On the contrary, by his unjust and wanton pretences and accusations he nevertheless brought them under the ban and penalty of the Holy Empire. In doing so he also sought improper pretexts against certain individual persons of the Confederation and its allies in order to attack them, and with the help and support of the lordship he used such violence against them and their people, by seizing them and otherwise, that the men of Schaffhausen could bear it no longer. They complained of it to all the Confederates so many times and so often, and summoned them so urgently according to the sworn alliances, that the Confederates took it to heart. They wrote to the Austrian prince, namely Duke Sigismund, and to others concerned, and pressed them more than once most earnestly. They kept asking that Sir Bilgrin and the others should desist from their wanton conduct against the men of Schaffhausen and be content with the fifteen-year peace and with other fair arrangements and the law, which the men of Schaffhausen had always offered them, so that [the Confederates] would not be compelled and driven to come to their aid according to the terms of their alliances."
+  },
+  {
+   "preklad": "None of this helped. On the contrary, they attacked the men of Schaffhausen more and more with robbery, arson and other acts of war. In addition they captured their former burgomaster, Hans am Stad, and led him away through the towns and castles of the Austrian prince, all without a declaration of hostilities, and also with the help and support of his officials, especially some from Villingen who had been assigned to him. This was plainly against the said peace. And they imposed a ransom on him of a considerable sum of money, namely eighteen hundred Rhenish gulden, which he also had to give and pay."
+  }
+ ],
+ "poznamky": [
+  "The heading of ch. 1 was not recognised by the OCR (the OCR has ‘Il.’). The chapter stands directly before the range of ch. 2: raw OCR of the source zdroje/tobler_bd01.txt ll. 603–697 (heading 603–604, text 607–682, variants 685–689, Tobler's notes 692–697), Tobler I, pp. 4–5. It is preceded by the end of the introduction (b), ll. 503–600, which does not belong to the chapter.",
+  "Tobler: the Zurich manuscript has a gap from the end of the introduction (‘von iren wegen’) to ch. 6 (‘ob es nachmalen darzu wurde komen’); the text here follows Msc. A 54, 55 of the Zurich Central Library. Compare Schilling's first chronicle ch. 47 and Tschachtlan ch. 34.",
+  "Tobler: the fifteen-year peace of 1 June 1461 (Abschiede II, 886–890); the alliance of Schaffhausen with Zurich, Bern, Lucerne, Schwyz, Zug and Glarus of 1 June 1454. On Bilgerin von Heudorf see G. v. Wyss in ADB XIII, 502–506.",
+  "Tobler on the peace provision: all foreign courts, ecclesiastical and secular, were excluded; justice was to be sought where the accused resides. Variant: ‘süchen an zimlichen enden; das mocht si aber nit verfachen’.",
+  "Tobler: Hans am Stad was taken through Austrian Villingen to Schauenburg castle in the Ortenau (Renchtal valley in Baden). Schilling's first chronicle and Tschachtlan say that the capture took place ‘with the help of the Austrian prince’.",
+  "‘die von Fulach’: presumably the Schaffhausen family von Fulach (outside Tobler; Tobler does not identify them).",
+  "‘ocht und pene des heiligen richs’ = imperial ban and penalty; ‘beschatzen’ = to force to pay a ransom; ‘unabgeseiter sachen’ = without a declaration of hostilities; ‘erschiessen’, ‘beschiessen’ = to help, to be of use (Tobler's glossary).",
+  "OCR corrections: ‘Il.’ → ‘1.’, ‘semachet’ → ‘gemachet’, ‘Eid-enosschaft’ → ‘Eidgnosschaft’, ‘krieg-lichen’ → ‘krieglichen’, ‘hünscher güldin’ → ‘rünscher güldin’ (Rhenish gulden, Tobler's glossary). Stray characters ‘;’ and ‘:’ and note references removed.",
+  "The manuscript page is not known; judging by the neighbouring anchors it lies between pp. 5 and 9 (outside Tobler), hence ‘rukopis_strana’: null."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

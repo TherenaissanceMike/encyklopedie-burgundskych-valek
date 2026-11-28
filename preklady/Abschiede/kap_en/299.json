@@ -1,0 +1,34 @@
+{
+ "cislo": 299,
+ "nadpis": "No. 884 Annecy, after 23 April 1477 – negotiations with Savoy: return of Vaud for 50,000 gulden, alliance, the Duchess’s dowry, Fribourg’s obligations, truce with Valais (beginning)",
+ "odstavce": [
+  {
+   "preklad": "**No. 884 – Annecy (“Nicie in Savoyen”), after 23 Apr. 1477** (in the week after St George’s). Staatsarchiv Luzern: Acten, Savoyen. Staatsarchiv Bern: Allgemeine Eidgenössische Abschiede A. 81. Staatsarchiv Zürich: Abschiede I. 12; Tschudische Sammlung I. 42."
+  },
+  {
+   "preklad": "a. Each envoy can report on the great honours with which the envoys of the Confederates were received by the Lady of Savoy and by the Bishop and the Count of Geneva, and likewise on the reason why the envoys saw fit, for the furtherance of the matter, to ride from Geneva to Annecy."
+  },
+  {
+   "preklad": "b. In accordance with the recess of Fribourg, the envoys took their stand on the position that the Duchess of Savoy should pay 50,000 gulden for the land of Vaud within five years, either all at once or in five annual payments of 10,000 gulden; once this payment had been made, that land was to revert to the House of Savoy. The Duchess, on the other hand, in view of the manifold need and distress of her house, asked that Vaud and everything that had been taken from the House of Savoy should be restored at once. In that case she, the Duchess, her son the Duke and her councillors, with the favour, knowledge and will of the Three Estates of the land, will give a sufficient bond to pay the said 50,000 gulden all at once within a year from next St John the Baptist’s Day. In the event of default, the land of Vaud is to fall for all time to the common Confederates, namely the ten cantons of Zurich, Bern, Lucerne, Uri, Schwyz, Unterwalden, Zug, Glarus, Fribourg and Solothurn. The envoys of the Confederates have taken this to bring before their lords; an answer is to be given on it at the diet which is to be attended for this purpose by both sides with full powers."
+  },
+  {
+   "preklad": "c. Concerning the alliance between the House of Savoy and the common Confederates, each envoy can report to his lords on the basis of the copy of it which he has. d. Each envoy likewise has a copy of the bond and security which the Duchess and her son, with the consent of the Three Estates, intend to give for the 50,000 gulden for the restoration of Vaud. e. Furthermore, the Duchess of Savoy asked that, should the Confederates be willing to conclude the alliance and the last-mentioned bond with her, they would also protect and hold in their care her dowry (Ehesteuer), which is assigned and secured on Vaud and the Chablais, 10,000 crowns (Schildkronen) a year for her lifetime."
+  },
+  {
+   "preklad": "f. Concerning those of Fribourg it has been agreed that the Lady of Savoy is to pay the interest falling due on St Urban’s Day next without cost to those of Fribourg; Bern, however, is to apply to Strasbourg for a postponement. Of the principal of 25,600 gulden, in which the town of Fribourg is bound for the House of Savoy and for which it has bound itself on that house’s behalf at Strasbourg and elsewhere, the Duchess is to pay those of Fribourg half and release them from it within a year, reckoned from St George’s Day, and the other half in the following year, all with the interest due and without cost to those of Fribourg. This the envoys intend to bring before the council of Fribourg, since the envoy of Fribourg himself had no mandate to consent to anything."
+  },
+  {
+   "preklad": "g. Concerning those of Valais it has been agreed that there is to be a truce and peace between Savoy, the Bishop of Sion and the whole land of Valais until Michaelmas next, so that free movement and traffic may be restored and no one is to harm another. Since Savoy, both for the conquered land and for damage, the destruction of castles, etc., makes a large claim for compen-"
+  }
+ ],
+ "poznamky": [
+  "The number 884, the date and the line ends/beginnings (nach, manig-facher, Savoyen, ver-schreiben, an, nämlich, bringen, Eid-genossen, So, will, auf, Lebenlang, von, wofür, ander-wärts, innert, alles, Rath, Derer, dem, freier, sowohl, Schadens-) supplied from the scan.",
+  "Principal of Fribourg’s obligation: the scan has “25,600 Gulden” (the OCR had 25,000) – following the image. The original says that Fribourg is bound “for” the House of Savoy (as surety at Strasbourg and elsewhere), not that it owes the money to Savoy; the Czech wording has been adjusted accordingly in EN.",
+  "The Duchess of Savoy = Yolande (Jolanta) of France, regent; her son = Duke Philibert I; the Bishop of Geneva = Jean-Louis of Savoy (not in the text).",
+  "Date: “in the week after St George’s” – St George, 23 April 1477 (a Wednesday); according to the note on p. 300 the alliance agreed at Annecy is dated 23 April.",
+  "St Urban = 25 May; St John the Baptist = 24 June; St Michael = 29 September.",
+  "Schildkronen = écus (crowns) – cf. the glossary “schilt (coin)” = écu; here rendered “crowns (Schildkronen)” [?].",
+  "The Three Estates of the land = the Estates of Savoy (Trois États) (not in the text)."
+ ],
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Segesser's edition, OCR corrected against the scan), with the Czech translation as an aid; not proofread by a human"
+}

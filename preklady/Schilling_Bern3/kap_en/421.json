@@ -1,0 +1,50 @@
+{
+ "cislo": 421,
+ "nadpis": "Here follows the number of people who were together at Chalon",
+ "odstavce": [
+  {
+   "preklad": "Item: the men of Zurich a thousand men; with horsemen they had over eleven hundred men."
+  },
+  {
+   "preklad": "Item: the Bernese a thousand men; with horsemen they had over twelve hundred men."
+  },
+  {
+   "preklad": "Item: the men of Lucerne eight hundred men; with horsemen they had more as well."
+  },
+  {
+   "preklad": "Item: Fribourg and Solothurn a thousand men; with their horsemen they had more as well [?]."
+  },
+  {
+   "preklad": "Item: the other cantons of the Confederation, namely Uri, Schwyz, Unterwalden, Zug and Glarus, with Rottweil, with St Gallen and from the rest of their territories (districts), had over two thousand men."
+  },
+  {
+   "preklad": "Item: the men of Biel a hundred and fifty men with their horsemen."
+  },
+  {
+   "preklad": "Besides, more than six thousand men of the Confederates and other Germans had already been with the King for pay."
+  },
+  {
+   "preklad": "And whatever has happened since then and is necessary to write down concerning the city of Bern, because of wars or other matters, I have begun in another, new chronicle and have not abandoned it, to the praise and honour of my gracious lords of Bern and their eternal descendants. May [God] keep them in his protection and never forsake them. Amen."
+  }
+ ],
+ "poznamky_prekladu": [
+  "\"anderes[?]\" (para. 4): uncertain reading.",
+  "The final paragraph is the explicit of the volume: Schilling refers to \"another, new chronicle\"; which chronicle is meant does not follow from the text. The text of the volume ends on p. 939, p. 940 is blank.",
+  "\"emptern\" = offices, i.e. the subject territories (districts) of the individual cantons."
+ ],
+ "poznamky": [
+  {
+   "strana": 938,
+   "text": "troop numbers at Chalon in 1480: Zurich 1,000 (with horsemen over 1,100), Bern 1,000 (with horsemen over 1,200), Lucerne 800, Fribourg and Solothurn 1,000, the other cantons with Rottweil and St Gallen over 2,000; \"anderes[?]\" uncertain"
+  },
+  {
+   "strana": 939,
+   "text": "Biel 150 men with horsemen; a further 6,000 and more Swiss and Germans were with the King for pay; END OF THE VOLUME (explicit): the chronicler (\"han ich\") states that he has recorded further events in another, new chronicle which he has begun – to the praise and honour of \"minen gnedigen herren von Bernn\"; Amen"
+  },
+  {
+   "strana": 940,
+   "text": "end of manuscript Mss.h.h.I.3 (the text ends with the explicit on p. 939)"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original by Claude Opus on 25 November 2026; not proofread by a human"
+}

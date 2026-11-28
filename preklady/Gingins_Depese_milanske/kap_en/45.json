@@ -1,0 +1,35 @@
+{
+ "cislo": 45,
+ "odstavce": [
+  {
+   "preklad": "XLV. Antonio d'Appiano to the Duke of Milan. Moncalieri, 24 May 1475"
+  },
+  {
+   "preklad": "Most Illustrious and Most Excellent Lord. — (Omissis omittendis [what is to be omitted being omitted].)"
+  },
+  {
+   "preklad": "Letters have come here from Savoy, written by various persons, which all say and confirm that the Lord of Burgundy has had Neuss."
+  },
+  {
+   "preklad": "From Moncalieri, 24 May 1475."
+  },
+  {
+   "preklad": "Of the same Your Highness,"
+  },
+  {
+   "preklad": "Signed: the most devoted little servant Antonius de Aplano."
+  },
+  {
+   "preklad": "On the back: To the Most Illustrious and Most Excellent Lord, Lord Galeazzo Maria Sforza, Duke of Milan, etc."
+  },
+  {
+   "preklad": "With seal."
+  }
+ ],
+ "poznamky": [
+  "The salutation and the note of omission (“Omissis omittendis”, an abridgement by the editor or the copyist) stood at the end of the French summary; they have been returned to the paragraphs.",
+  "Gingins: an error; Neuss had not been taken at that time. Gingins refers to the preceding dispatch as no. XLIV, which matches the numbering used here (XLV in the printed headings of the edition)."
+ ],
+ "shrnuti": "Letters from Savoy agree in asserting that Charles the Bold has taken Neuss; the report is mistaken.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

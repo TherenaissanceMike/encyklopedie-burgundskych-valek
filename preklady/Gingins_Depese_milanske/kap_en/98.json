@@ -1,0 +1,33 @@
+{
+ "cislo": 98,
+ "odstavce": [
+  {
+   "preklad": "XCVIII. Galeazzo Maria Sforza, Duke of Milan, to the Duke of Burgundy. Pavia, 5 February 1476"
+  },
+  {
+   "preklad": "(Copy.)"
+  },
+  {
+   "preklad": "To the Most Illustrious Lord Duke of Burgundy."
+  },
+  {
+   "preklad": "Pavia, 5 February 1476."
+  },
+  {
+   "preklad": "Most Illustrious Prince and Most Excellent Lord, our most honoured kinsman and brother. We are sending to Your Excellency the noble and eminent men Pietro Francesco Visconti and Giovanni, Marquis Pallavicini di Scipione, captains of men-at-arms (armorum ductores), and Messer Luca Grimaldi, doctor of both laws, our most dear counsellors and ambassadors, to visit you in our name and, besides, to set forth certain matters with which we have charged them. We therefore ask Your Highness to be pleased to give credence to the words of our said counsellors and ambassadors as to ourselves."
+  },
+  {
+   "preklad": "Galeazzo Maria Sforza Visconti, Duke of Milan, etc., Count of Pavia and Angera, and Lord of Genoa and Cremona."
+  },
+  {
+   "preklad": "Without endorsement or seal."
+  }
+ ],
+ "poznamky": [
+  "A dispatch with no original text in the machine division: the Latin letter of credence had slipped entirely into obsah_editora; it has been taken out of there, divided into paragraphs and translated. The French summary and Gingins's note on Corio have been left in obsah_editora. OCR corrections: '(pii' = qui, 'diotorum' = dictorum, 'Galeaz Marta' = Galeaz Maria, 'Papié' = Papie.",
+  "Gingins: the Milanese historian Bernardino Corio (part VI, p. 828, Padua ed. 1646) mentions this embassy and adds to those named the Bishop of Como, Branda da Castiglione, accredited to the Duchess of Savoy (see the following dispatch of 9 February, no. XCIX). According to Corio they were men of standing and were to strengthen the alliance of the two princes.",
+  "'armorum ductores' = condottieri, captains of men-at-arms; Gingins: 'capitaines d'armes'. 'I. U. doctor' = doctor of both (canon and civil) law."
+ ],
+ "shrnuti": "Letter of credence from Galeazzo Maria Sforza for three special envoys to Charles the Bold: Pietro Francesco Visconti, Marquis Giovanni Pallavicini di Scipione and Luca Grimaldi. The Duke asks Charles to believe them as he would himself.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

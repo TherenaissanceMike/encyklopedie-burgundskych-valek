@@ -1,0 +1,31 @@
+{
+ "cislo": 64,
+ "nadpis": "How the Duke of Lorraine, at the lament of the poor people in Nancy, called on the Confederates for help and begged them with tears in his eyes",
+ "odstavce": [
+  {
+   "preklad": "When the Duke of Lorraine heard [?] the lament of the poor people in the town of Nancy and understood the great distress of hunger, he hastened quickly, did as befits a valiant prince, and at once betook himself in person once more to Lucerne to a diet [simbem ?]. My lords of Lucerne announced it everywhere at once [?] for his benefit and appointed them a place [?]. And so the Duke appeared before the envoys of all the Confederates, begged them and with tears in his eyes called on them to come to the aid of him and his valiant honest people and to allow him foot soldiers for his ready pay. This he had in readiness in cash, for old King Louis of France, and also the master and council of Strasbourg, had promised to lend him such money, which they also did. And when the Confederates understood this and saw his [?] […] distress and great grief, and also […] that the King of France, likewise the men of Strasbourg [?] […] and others wished to help him, they too did not want […] what would hinder him, and thereupon they permitted [?] […] that whoever wished might go to his aid for his pay, but with appointed captains and standard-bearers. The pay was fixed for the common soldier at four and a half Rhenish gulden a month, and for the man on double pay at 9 Rhenish gulden. To carry out this campaign my lords of Lucerne appointed as captain Heinrich Tanman, their city standard-bearer, and as standard-bearer Ulrich Kunen [?], then a member of the Great Council. It was also resolved that they should assemble at Basel and that each should receive his month's pay there, as indeed happened. And so all the Confederates quickly set out with their proper pennons and each marched by the shortest road to Basel, as had been arranged. There they were well received and honourably entertained. The Duke of Lorraine was to have good fortune, for at Basel at that time, as will be heard further on, something happened because of which everyone thought that the Confederates and others would perish. But it is always good that no one but God alone should know things to come, and that he alone has power over man to kill or to bring to life. For if it often depended on men, then now and again one or more would come off badly, namely such as would perish through evil enmity, envy and hatred."
+  }
+ ],
+ "poznamky_prekladu": [
+  "‘zů[?] an simbem[?] tag’ – uncertain reading; from the context (‘Den selben … verkuntend’) it is a diet, perhaps ‘an sinem tag’ (at his diet). Also ‘jngendz[?]’ (perhaps ‘ilends’ = hastily) and ‘statt an[?] satztend’ (appointed a place and time) are uncertain; worth verifying in the manuscript.",
+  "Gaps […] in the manuscript (damaged, faded places) are kept; the sense of the sentence on permitting the recruitment is nonetheless clear.",
+  "Pay: common soldier 4½ Rhenish gulden a month, double pay (the better-armed man, ‘doppelsöldner’) 9 gulden (manuscript ‘viiij’). Compared with Bern 3: Bern 3 (ch. 366) gives four gulden a month per man.",
+  "‘der alt küng ludwig von franckerich’ = Louis XI (outside the transcription). ‘meister vnd rat von straßburg’ = master (chief city magistrate) and council.",
+  "Heinrich Tanman and Ulrich Kunen [?] (edition ‘Kuonen’) – names kept as in the manuscript."
+ ],
+ "poznamky": [
+  {
+   "strana": 228,
+   "text": "l. 23 manuscript ‘viiij rinsch guldin’ identical with the edition; l. 24–25 manuscript ‘heinrich tanman jr statt vennrich zů hoptman vnd ulrich kunen[?]’, in the OCR of the edition ‘Heinrich Tanman ir ſtatt vennrich … Kuonen, b d ratz’; l. 26 manuscript ‘vßschlag’, garbled in the OCR of the edition; l. 34 manuscript ‘ze allen zitte’, edition ‘zitten’; l. 39 manuscript ‘lüten so beschächend[?] etwan ein oder me’, garbled in the OCR of the edition (‘an den np berbeschuch aacbe ein oder me’)"
+  },
+  {
+   "strana": 229,
+   "text": "page without text"
+  },
+  {
+   "strana": 230,
+   "text": "page without illumination; text ends two thirds of the way down, at the bottom the illumination from the other side of the leaf (p. 231) shows through. The 1862 edition has the mark ‘Fol. 113 b.’ (rubric garbled in the OCR)"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation of our own transcription of manuscript S 23 fol. (25 November 2026); revised against the original transcription by Claude Opus on 26 November 2026; not proofread by a human"
+}

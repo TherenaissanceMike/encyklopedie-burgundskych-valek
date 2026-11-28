@@ -1,0 +1,152 @@
+{
+ "cislo": 127,
+ "odstavce": [
+  {
+   "preklad": "127. Here are listed by name the towns and castles that the valiant and steadfast cities of Bern, Fribourg, Solothurn and Lucerne, with some of the Confederates, took in chivalrous fashion, by the sword and hard assaults."
+  },
+  {
+   "preklad": "Murten, town and castle."
+  },
+  {
+   "preklad": "Cudrefin, town and castle."
+  },
+  {
+   "preklad": "Payerne (Betterlingen), town."
+  },
+  {
+   "preklad": "Estavayer (Stefies), town and castle, by storm."
+  },
+  {
+   "preklad": "Yverdon, town and castle."
+  },
+  {
+   "preklad": "Saint-Martin, castle."
+  },
+  {
+   "preklad": "Bioley (Byole), castle."
+  },
+  {
+   "preklad": "Font, town and castle."
+  },
+  {
+   "preklad": "Sainte-Croix (Das Heligcrütz), castle."
+  },
+  {
+   "preklad": "Les Clées (Eckle), town and castle, by storm."
+  },
+  {
+   "preklad": "La Mothe (La Motta), castle."
+  },
+  {
+   "preklad": "Champvent (Tschauwa), castle."
+  },
+  {
+   "preklad": "La Sarraz (Lasserra), town, and the castle taken outright [?]."
+  },
+  {
+   "preklad": "Montricher (Montrichier), castle."
+  },
+  {
+   "preklad": "Cossonay (Cuseney), town and castle."
+  },
+  {
+   "preklad": "Vuillerens (Vueillerin), castle."
+  },
+  {
+   "preklad": "Saint-Barthélemy (Sant Bartholome), castle."
+  },
+  {
+   "preklad": "Morge [?], town and castle."
+  },
+  {
+   "preklad": "Vufflens (Wufflens), castle."
+  },
+  {
+   "preklad": "Allaman (Aleman), castle."
+  },
+  {
+   "preklad": "Mont, the new castle."
+  },
+  {
+   "preklad": "Morges (Morse), town and castle."
+  },
+  {
+   "preklad": "Mont, the old castle."
+  },
+  {
+   "preklad": "Nyon (Eeus), town and castle."
+  },
+  {
+   "preklad": "Sant Jörgen, perhaps Saint-Cergue [?], castle."
+  },
+  {
+   "preklad": "Coppet, town and castle."
+  },
+  {
+   "preklad": "Bavois (Bayoge), castle."
+  },
+  {
+   "preklad": "Echallens (Tscherling), castle."
+  },
+  {
+   "preklad": "Belmont (Remond), castle."
+  },
+  {
+   "preklad": "Moudon (Milden), town and castle."
+  },
+  {
+   "preklad": "Rue (Ruw), town and castle."
+  },
+  {
+   "preklad": "Attalens (Ettaling), castle."
+  },
+  {
+   "preklad": "Bossonnens (Bessaling), castle."
+  },
+  {
+   "preklad": "Châtel-Saint-Denis (Tschattoe), castle."
+  },
+  {
+   "preklad": "Vaulruz (Waramun), castle."
+  },
+  {
+   "preklad": "Romont (Remund), town and castle."
+  },
+  {
+   "preklad": "Everdes (Ewerde), castle."
+  },
+  {
+   "preklad": "Vuippens (Wippingen), town."
+  },
+  {
+   "preklad": "Illens (Erling), castle."
+  },
+  {
+   "preklad": "Pont-en-Ogoz (Bont), town and castle."
+  },
+  {
+   "preklad": "Surpierre (Solapirra), castle."
+  },
+  {
+   "preklad": "Montagny (Montanach), town and castle."
+  },
+  {
+   "preklad": "Grandcour (Granckor), castle."
+  },
+  {
+   "preklad": "Cugy (Eysey), castle."
+  }
+ ],
+ "poznamky": [
+  "Text corrections: note markers and edition line numbers removed (“Mont, 7 ;”, “» Tschattoe”, “4 ) 10 Erling”, “Bont,°)”, “i 5 Eysey”), “iiberhoupt” → “überhoupt”, “niiw” → “nüw”; items that the OCR had run together into one line (Montrichier; Ruw and Ettaling; Ewerde; Erling; Solapirra to Eysey) have been split, so that each paragraph is one place. The list has 44 items, as in Schilling.",
+  "The poznamky_editora field is shifted: its first item belongs to the end of chap. 126 (arrival at Fribourg, entertainment of the Confederates), and Büchi’s notes on the second part of the list (Attalens to Cugy, p. 114 of the edition) are stored in the field of chap. 128.",
+  "Büchi, identifications and evidence: Remond = Belmont south of Yverdon; Eysey = Cugy (placed elsewhere in Schilling); Ettaling = Attalens (Attalens too had to pay a ransom); Waramun = Vaulruz; Ewerde = Everdes (Grätlingen); Wippingen = only Vuippens, which, like Everdes, was attached to Fribourg; Erling = most probably Illens; Solapirra = Surpierre, which surrendered to Bern and Fribourg; Granckor = Grandcour, which the Count of Gruyères sold to Philibert de Compey, lord of La Chapelle; La Motta belonged to Jean de Vergy; Eeus = Nyon.",
+  "Büchi, ransom (brandschatz) according to the Fribourg records: Cossonay 300 pounds, Vuillerens and Morge(s) likewise, Vufflens 100 pounds, Nyon 200 pounds and in addition plundered to the value of 4,200 florins; the toll collector was driven out of Nyon (letter of the administrator of Geneva of 21 December 1475). On 22 October 1475 Wilhelm Mayor took the oath as Fribourg’s captain in Pont.",
+  "[?] “Eeus”: so read both the OCR and the raw text; Büchi and Schilling (“Neus”) mean Nyon, and the variants have Nenis, Mons, Menss. Possibly an OCR error for “Neus”; left unchanged in the text.",
+  "[?] “Morge” and “Morse”: Büchi attaches his note on the ransom of Morges to “Morge”; “Morse” is elsewhere in Molsheim also Morges. Whether these are two different places cannot be decided from the edition (Tobler on Schilling: probably the same place). Mont new and old = according to Tobler Mont-le-Grand and Mont-le-Vieux above Rolle.",
+  "[?] “Sant Jörgen”: Schilling has “sant Sorgen” = Saint-Cergue (Tobler), variant D here “St. Sorgen”; Molsheim’s form might also point to Saint-George; Büchi does not identify the place.",
+  "[?] “überhoupt gewunnen” at La Sarraz: most probably “taken outright, at one stroke” (cf. Schilling’s “mit einem harten sturm überhoupt”); in manuscript A “Murversi” (Schilling’s Murnersi) is struck through after it.",
+  "Compared with Schilling: the heading expressly names the four cities of Bern, Fribourg, Solothurn and Lucerne (Schilling only “in the Vaud”); at Estavayer and Les Clées Molsheim adds “by storm”; in place of Schilling’s uncertain Murnersi there is simply Montricher; Morge is “town and castle” (Schilling castle only) and Vuippens “town”; Cugy comes only at the end of the list. Schilling’s closing paragraph about the song composed in honour of the men of Fribourg is omitted (Büchi: “ohne den letzten Absatz”)."
+ ],
+ "prelozil": "Claude Opus (AI), 26 November 2026, from the original (Büchi's edition, 1914), with the Czech translation as an aid; not proofread by a human"
+}

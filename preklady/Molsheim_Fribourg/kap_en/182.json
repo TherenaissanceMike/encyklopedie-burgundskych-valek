@@ -1,0 +1,22 @@
+{
+ "cislo": 182,
+ "odstavce": [
+  {
+   "preklad": "182. How the Duke of Lorraine marched with the Confederates to Nancy."
+  },
+  {
+   "preklad": "Item, in the year [14]77, on St Stephen's day, the holy first martyr, the Duke of Lorraine marched in person with the comrades of the Confederates who had gathered at Basel by the shortest way to Nancy, into his native land, to rescue it and to relieve his men who were besieged in Nancy by a great hostile power. For his men who were besieged in Nancy were suffering great want and lack of food, drink and other things, and therefore everyone marched all the more willingly, without delay and in great earnest."
+  },
+  {
+   "preklad": "The people of the Prince of Austria also came to him, and besides them the honourable cities of Strasbourg, Basel, Colmar and Sélestat with considerable reinforcements. And plenty of provisions were brought after them at a fair price. On the way they also had good lodgings and, wherever they came, they were well received and sent on their way. And when they came to Saint-Nicolas-de-Port, which the Duke of Burgundy had garrisoned with his men, they fell upon them and took the town quickly and at once, and stabbed to death more than a hundred of the enemy, on horse and on foot. And they began in the belief that the Duke of Burgundy would come and relieve his men; but this did not happen, and so he let his men be stabbed and destroyed."
+  }
+ ],
+ "poznamky": [
+  "Text correction: the line number „9o“ (= 20) removed from the heading; OCR „Luftringen“ → „Luttringen“, „haftend“ → „hattend“, „zfischub“ → „züschub“, „körnen“ → „komen“, „Hess“ → „liess“, „Bür- gün“ joined; note markers and line numbers removed.",
+  "Date: St Stephen's day = 26 December 1476 (Büchi). Molsheim writes „the 77th year“ because he counts the year from Christmas.",
+  "Büchi: cf. Tüsch, Brennwald, Bernoulli and Nicolaus. On the second paragraph (notes from p. 213 of the edition, missing from the field poznamky_editora): Strasbourg alone provided horsemen (the OCR reads „56 >“, number uncertain [?]) and 45 wagons of supplies (Knebel); according to Tüsch they killed 500 men at Saint-Nicolas-de-Port.",
+  "Variants: B, E, St. add that the honourable city of Strasbourg sent a particularly large contingent of horse and foot, many guns and a countless quantity of other equipment; B has „the Austrian horse“; D adds that the lodgings had been well ordered in advance.",
+  "Compared with Schilling (C. 324–325): Molsheim omits the mention of the New Union (the Lower Union); instead of Schilling's „but he did not dare to come“ he writes that the Duke of Burgundy let his men in Saint-Nicolas-de-Port be killed."
+ ],
+ "prelozil": "Claude Opus (AI), 26 November 2026, from the original (Büchi's edition, 1914), with the Czech translation as an aid; not proofread by a human"
+}

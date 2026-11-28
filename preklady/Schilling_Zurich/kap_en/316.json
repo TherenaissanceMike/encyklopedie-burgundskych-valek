@@ -1,0 +1,32 @@
+{
+ "cislo": 316,
+ "odstavce": [
+  {
+   "preklad": "316. The lords and envoys who were at the said diet in Fribourg."
+  },
+  {
+   "preklad": "First the Admiral, as chief councillor and servant, in the name of the Most Christian King of France, and with him many other lords, spiritual and secular. Further, in person the Bishop of Geneva, a Savoyard duke (that is, of the ducal house). Further, the illustrious prince Duke Reinhart of Lorraine in person. Further, the principal envoys of Duke Sigismund of Austria. Further, the principal envoys of the two bishops, of Strasbourg and of Basel. Further, the Count of Gruyères with his councillors and servants. Further, from the land of Savoy and from the three estates, several counts, and besides many knights, noblemen and others, spiritual and secular, learned and unlearned."
+  },
+  {
+   "preklad": "Further, from Vaud and from other places of the same land [?] also very many honourable people, spiritual and secular. Further, from the city of Geneva very principal envoys, of the nobility and others, spiritual and secular. Further, from Zurich Sir Heinrich Göldli and with him other principal councillors. Further, from Bern Sir Peterman von Wabern, knight, Schultheiss, Sir Adryan von Bübenberg, Sir Niclaus von Scharnachtal, Sir Wilhelm von Diespach, all knights; Master Thüring Fricker, doctor of laws, town clerk, Hans Kutler and Anthoni Archer, both standard-bearers (Venner)."
+  },
+  {
+   "preklad": "Further, from Lucerne Sir Caspar von Hertenstein and Sir Albin von Sillinen, knights, and Heinrich Hasfurter. Further, from Uri a principal embassy. Further, from Schwyz a principal embassy. Further, from Unterwalden a principal embassy. Further, from Zug a principal embassy. Further, from Glarus a principal embassy. Further, from Solothurn a principal embassy. Further, from Biel a principal embassy. Further, the principal envoys of the Count Palatine. Further, the principal envoys from Colmar, Sélestat and other towns of the new Union."
+  },
+  {
+   "preklad": "Further, the principal envoys of the bishop and the whole land of Valais, spiritual and secular, and many others whose names are not written here. In short: the diet began on St James’s day of the said year [14]76 and lasted 22 days in a row, and so many people gathered there that everything became dearer: wine, bread and all other things. Specifically, an old hen cost a full four plapparts and a young hen two plapparts, and yet not enough of them could be found or obtained."
+  }
+ ],
+ "poznamky": [
+  "OCR correction: ‘Denne der bischof von Jent,” ein ' wr von a in eigner persone’ → ‘Denne der bischof von Jenf, ein herzog von Saföy, in eigner persone’. Reconstructed according to the variant (‘der ein herzog von Saföy was, in eigner persone mit vil hern und dienern’). This is the Bishop of Geneva, John Louis of Savoy (not from Tobler).",
+  "‘derselben lant[?]’: the OCR has ‘derselben at’, the reading is uncertain. Other minor corrections: allereristenlichesten → allercristenlichesten, Jarzü → darzü.",
+  "Tobler: similar lists are given by Basler Chr. III, 466–468, Absch. II, 601 and Chmel, but all are incomplete. The names of five further French envoys, of Reinhart’s retinue, of the Austrian, Strasbourg and Basel envoys, and of the Savoyard, Vaud and Geneva delegates are found there.",
+  "‘den drin stetten’ = according to Tobler a rendering of the Italian ‘tre stati’, that is, the three Savoyard estates (not three towns).",
+  "Tobler gives the names of the envoys: Uri Hans Imhoff, Schwyz Ammann Dietrich, Unterwalden Ammann Heinzli, Zug Ammann Itten, Glarus bailiff Schidle, Solothurn Urs Steger and Hans vom Stall, Biel Peter Göuffi and Stephan Korn. For Valais there were eight, but their names are not known. The names of the Count Palatine’s envoys are missing.",
+  "Variants: in place of ‘ein treffenlich botschaft’ another manuscript has ‘zwen botten’ throughout; for Göldli it has ‘burgermeister’. After ‘noch haben’ it adds: ‘Doch was der tag nit übel angeleit, dann die sachen merenteils al gericht und betragen wurden, darumb man dann da was’ (the diet was nevertheless not in vain, since most of the matters were settled).",
+  "St James = 25 July 1476. Tobler: the diet lasted from 25 July to 16 August. The Bernese envoys arrived in Fribourg on 28 July.",
+  "‘Reinhart’ is René II of Lorraine. The Admiral of France at that time was Louis, the bastard of Bourbon (not from Tobler). ‘Nüwe vereinung’ is the Lower Union of the Alsatian towns and bishops (not from Tobler).",
+  "The plappart was a Basel silver coin; according to the table of terms, ‘groschen’."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

@@ -1,0 +1,24 @@
+{
+ "cislo": 350,
+ "odstavce": [
+  {
+   "preklad": "350. How Aarberg, town and castle, burned down together."
+  },
+  {
+   "preklad": "In the said year, on the feast of the Holy Cross in May, at about eight o’clock in the morning, when everyone was in church, a fire broke out in the house of the standard-bearer (Venner) Peter Cüntzi in Aarberg, and, alas, the town and the castle burned down together with everything in them, household goods and all other things. Many people were impoverished there, for no one came out of it [unscathed] [?]; only the church and the parson’s house were left standing. The bailiff (Landvogt) at Aarberg at that time was Hans von Grafenried; what he had in the castle was burned, but the Bernese afterwards contributed something to him, so that he was compensated for his loss."
+  },
+  {
+   "preklad": "The poor people there also received various kinds of help in grain, money, cloth, household goods and other things; and the city [of Bern?] likewise incurred very great damage and expense in rebuilding."
+  }
+ ],
+ "poznamky": [
+  "The feast of the Holy Cross in May (Invention of the Holy Cross) = 3 May 1477 (Tobler). Aarberg had already burned down in 1419 (Justinger).",
+  "Peter Cüntzi, standard-bearer (Venner) in Aarberg: OCR “Oüntzis” corrected according to Tobler’s index (“Cüntzi, Peter”).",
+  "[?] “dann nieman nit uskam”: literally “for no one came out/escaped”; the sense is probably that no one got away without loss (nothing was saved).",
+  "Tobler: the statement that the church remained standing is not correct; the Bernese letter of petition for Aarberg of 22 December 1479 (granted on 2 December) speaks of the castle and town as burned down “mit kilchen und allem”, the proceeds going to the building of the church of St Mary. A series of entries from 1477–1479 (timber, lime) relates to the building; a Bernese account of 1482 lists 465 pounds for building at Aarberg.",
+  "Variant: “wurden arm lüt do”; the end “buwen merglichen costen gehebt”.",
+  "OCR corrections: “Oüntzis” → “Cüntzis”, “lütendaselbs” → “lüten daselbs”, superfluous full stops and colons.",
+  "Completeness check: the raw range of lines 10948–11041 is entirely present in the text."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

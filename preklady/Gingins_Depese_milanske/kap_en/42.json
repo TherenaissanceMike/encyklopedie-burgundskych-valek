@@ -1,0 +1,39 @@
+{
+ "cislo": 42,
+ "odstavce": [
+  {
+   "preklad": "XLII. Johannes Irmy of Basel to the Duke of Milan. Basel, 16 March 1475"
+  },
+  {
+   "preklad": "Jesus Christ, Mary."
+  },
+  {
+   "preklad": "Most Illustrious and Most Serene Prince, gracious Lord. I inform Your Lordship that the Duke of Burgundy still holds fast before Neuss with great power, and about Ascension they made an assault [battallia] on the walls; this assault lasted about ten hours and could achieve nothing, for those of Neuss still hold out valiantly; but nevertheless, if relief did not come to them, they could not hold out any longer, etc. Item, the Duke of Burgundy has come so close [aprono (appresso)] to the town, and all around it, that no one can go in or come out; but those outside have found a way of sending writings in to them by bombards, which the Duke of Burgundy cannot prevent; but this seems to me to be little help, etc."
+  },
+  {
+   "preklad": "Item, on 6 May His Majesty the Emperor went out of Cologne in person and with great power, and has pitched camp close to the camp of the Duke of Burgundy; and every day still other lords and barons will come [vernano] to the aid of the Emperor; and it is said for certain that the Duke of Berg means to turn against the Duke of Burgundy. I pray God that He may grant us His holy peace. Amen. Nothing more for now, save that God Most High keep Your Lordship and all yours in long health and good estate. Amen."
+  },
+  {
+   "preklad": "Given at Basel, on the 16th day of the month of May 1475."
+  },
+  {
+   "preklad": "Johannes Irmy, faithful servant of your lordship."
+  },
+  {
+   "preklad": "On the back: To the Most Illustrious and Most Serene Prince, Lord Galeazzo Maria Sforza Visconti, Duke of Milan, etc., my most gracious lord."
+  },
+  {
+   "preklad": "With seal."
+  }
+ ],
+ "poznamky": [
+  "Date: the heading of the edition gives 16 March 1475, but in the text the letter is dated 16 May 1475 and speaks of events of 4 and 6 May; the heading is evidently in error.",
+  "The invocation “Jesus Christus Maria.” stood in the edition at the end of the French summary; it has been returned to the paragraphs. The parenthesis “(appresso)” is the editor's gloss on “aprono”.",
+  "Gingins: the assault at Ascension = 4 May 1475.",
+  "Gingins: the Duke of Berg is Gerhard VII, Duke of Jülich and Berg (died 1475). On 5 April 1475 the Emperor summoned him, under threat of the imperial ban, to join the imperial army; when his excuse (the threat from Burgundy) was not accepted, the summons was repeated on 25 April.",
+  "In his summary Gingins writes of messages tied to “traits d'arquebuse”, but the text speaks of “bombarde” (bombards, i.e. large siege guns).",
+  "Of interest: according to the Basel report, the assault on Neuss at Ascension lasted about ten hours; friends outside sent messages to the besieged by firing them over the walls."
+ ],
+ "shrnuti": "The Basel correspondent Johannes Irmy reports that the great assault on Neuss around Ascension failed after ten hours, that the town is closely invested and that news reaches it only by gunfire. On 6 May the Emperor marched out of Cologne, and the Duke of Berg may also turn his back on Charles.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

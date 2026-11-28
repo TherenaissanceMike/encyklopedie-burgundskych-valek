@@ -1,0 +1,35 @@
+{
+ "cislo": 90,
+ "odstavce": [
+  {
+   "preklad": "XC. Charles the Bold to the Duke of Milan. From his camp at Nancy, 30 October 1475"
+  },
+  {
+   "preklad": "(Copy of a letter which the Lord Duke of Burgundy writes to the Most Illustrious Lord Duke of Milan and of Genoa.)"
+  },
+  {
+   "preklad": "Most dear and most beloved brother. I commend myself to you. It is true that I have now taken and accepted a truce with the King for nine years to come, in the form and manner set out at length in a certain copy of that truce, which I have had given to your ambassador resident with me, who will inform you of it fully. In that truce I have included you both as Duke of Milan and as Duke of Genoa, if you wish to be included in it. On this you are bound to make your declaration by the first day of January next, which I gladly let you know, so that within the said time you may inform me whether you wish to be included in the aforesaid truce. And be assured, my brother, that I would not for anything have accepted the said truce had you not been fully included in it. And likewise [I mean] to include [you] in all the other agreements that I shall make, according to the tenor of the leagues (dighe) that exist between you and me; as I would likewise have done at Neuss, had any agreement been made there."
+  },
+  {
+   "preklad": "For the rest, I have heard what your aforesaid ambassador has told me concerning the men-at-arms that I had requested of you, wherefore I hold myself well content with you and thank you for the good disposition you have towards me, begging you to be pleased to keep them in readiness, so that I may make use of them wherever your said ambassador shall write and signify to you; to him I have declared my intention on this. As regards the coming of your brother to me, I am very glad of it and shall see him willingly; and he need not put off his coming on account of the passage, because Épinal and the other places through which he has to pass in this country of Lorraine are in my hands, so that he can pass as safely as through your own country; and the sooner the better, as I have told your said ambassador more fully. Praying our Lord God that He grant you what your heart desires."
+  },
+  {
+   "preklad": "Written in my quarters (lozamento) at Nancy on the penultimate day of October in the year 1475."
+  },
+  {
+   "preklad": "Signed: Charles."
+  },
+  {
+   "preklad": "The endorsement and the seal are missing."
+  }
+ ],
+ "poznamky": [
+  "Correction of the division: the continuation of the original (from ‘preso. Et similiter…’ to the signature and the note on the missing endorsement) had slipped into the editor’s notes together with the page header ‘25 k DÉPÊCHES’; it has been restored to the paragraphs (the poznamky_editora field left unchanged). OCR corrections: ‘aiegro’ = alegro, ‘a] quale’ = al quale; ‘dighe’ = leghe (leagues).",
+  "Gingins: the truce was concluded at Soleuvre on 13 September 1475 for nine years between the King of France and the Duke of Burgundy (the editor’s summary has 15 September).",
+  "Gingins: the convention between the Emperor and the Duke of Burgundy on raising the siege of Neuss (13 June) was turned into a definitive treaty only on 17 November 1475. On the troops Charles requested, see the dispatch of S. de Cianci of 21 August 1475 (no. LXXIV).",
+  "Gingins: the brother of the Duke of Milan is Sforza Maria, Duke of Bari, the second brother of Galeazzo Maria (see dispatch no. LVI). Épinal lies in the Vosges.",
+  "Of interest: Charles asks Milan to keep men-at-arms ready for his service; Galeazzo is included in the truce, with a deadline for his declaration of 1 January 1476."
+ ],
+ "shrnuti": "Charles the Bold informs Galeazzo Maria that he has included him in the nine-year truce with Louis XI, thanks him for his readiness to provide men-at-arms and asks him to keep them ready. He invites his brother and assures him that the road through conquered Lorraine is safe.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

@@ -1,0 +1,35 @@
+{
+ "cislo": 123,
+ "odstavce": [
+  {
+   "preklad": "CXXIII. The Duke of Burgundy to the Duchess of Savoy. Nozeroy, 7 March 1476"
+  },
+  {
+   "preklad": "Letter turned from French into Italian, addressed to the Most Illustrious Lady Duchess on behalf of the Most Illustrious Lord Duke of Burgundy, whose superscription is this, namely 'Madama'."
+  },
+  {
+   "preklad": "Madame, I commend myself to you as affectionately as I can. I have heard of your constant and re-comforted spirit, which is a most singular pleasure to me, for my fear of your grief made me more distressed than the thing that befell me. For which, with God's pleasure, good and swift remedy shall be found, considering that every day I find the mishap diminishing, and I have not lost a number of men worth reckoning; and this came about through a light skirmish, so that the main forces did not engage with one another nor fight, which I regret; for if the matter had been fought out, the victory would without difficulty have been mine. It has remained to neither the one side nor the other. But I hope that God is reserving it for you and for me. Wherefore, Madame, may it please you to keep your men together, for I mean to come to you, and I will not leave you in any danger, but will show you by deed and in effect that I mean to do all that you hope I shall do, and your hope shall not be frustrated. I assure you that you and I are powerful enough to resist all who would harm us, with the pleasure of God, who, Madame, have you in his blessed keeping."
+  },
+  {
+   "preklad": "Written at Nozeroy, 7 March 1476."
+  },
+  {
+   "preklad": "Madame, as I was about to sign this present letter, and considering your most singular and most perfect affection, I have resolved to come at once to you at Geneva with the men of my household, of my guard and of my ordinance, for I mean to pitch my camp on this side of Geneva and to make you so strong that we shall force our enemy to draw back. Therefore comfort and hearten your men, and likewise mine who are in your parts, so that they be not dismayed at anything, for there is no cause for it, by the grace of our Lord. I am leaving a good and large provision of men in my country on this side, who will follow me according to the progress of our enemies."
+  },
+  {
+   "preklad": "Signed: Your good [?] brother Charles."
+  },
+  {
+   "preklad": "The address on the back and the seal are missing."
+  }
+ ],
+ "poznamky": [
+  "Paragraph division corrected: the last paragraph was an editor's note (the Italian translation of this French letter was sent by the Milanese envoys to the Duke with the dispatch from Geneva of 9 March) and has been removed; the signature joined from two paragraphs. OCR corrections: 'mese- dorono', 'ef- fecto', 'g ratia'; note numbers removed. In the signature 'baie fratello' (perhaps 'bon' or 'bel'), translated with [?]. In the sentence 'il che me un singularissimo piacere' the verb ('è') is missing.",
+  "The text is a contemporary Italian translation of a lost French original; translated from the Italian.",
+  "'la gente de casa mia, de la mia guardia et de la mia ordinanza' = the men of the household (hôtel), the personal guard and the ordinance companies.",
+  "Gingins: the Duchess of Savoy had been staying at Geneva since 1 March. 'My men who are in your parts' = several corps detached from the Burgundian army before the defeat at Grandson, which remained in the Vaud under the Count of Romont. This letter and the following one to the Count of Romont were brought to Geneva on 8 March at 2 o'clock at night by Madame's rider (see the dispatch of the Bishop of Como of 9 March, no. CXXVII).",
+  "Of interest: Charles plays down the battle of Grandson as a 'light skirmish' in which the main forces never met at all; cf. his words to Panigarola (CXX) that 20,000 of his men fled before 10,000 Swiss."
+ ],
+ "shrnuti": "Charles the Bold assures Yolande of Savoy that Grandson was only a light skirmish without serious losses, and promises to come to her at Geneva at once with his household, guard and ordinance. He asks her to keep her men together.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

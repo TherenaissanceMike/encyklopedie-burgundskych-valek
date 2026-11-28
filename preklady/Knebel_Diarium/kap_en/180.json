@@ -1,0 +1,43 @@
+{
+ "cislo": 180,
+ "nadpis": "Settlement of the pay at 14,000 gulden, revolts in Guelders and Liège, new diets; an elegy on Charles (February 1477)",
+ "odstavce": [
+  {
+   "preklad": "-astical liberty, which had been granted and approved to them both by the most holy lords the bishops of the Roman see and by the divine kings and emperors of the Romans. They asked moreover a great thing of the city of Basel, about which I keep silent for the present until I am more fully informed."
+  },
+  {
+   "preklad": "The men of Basel, having taken counsel after the midday meal, answered through their protonotary, in the presence of the aforesaid envoys, [89b] the 13 articles laid against them; and on the side of the men of Basel stood the Lord Rudolf, Margrave of Rötteln, the men of Bern, Solothurn, Zurich, Schwyz (Switzeri) and Lucerne, while with the bishop and the lords of the chapter of Basel stood Oswald, Count of Thierstein, Sir Hermann von Eptingen, knight, and the communities of the Upper Confederates. And after the answer of the men of Basel all the Upper Confederates took it upon themselves to negotiate a peace between the lords the bishop and chapter on the one side and the citizens of Basel on the other."
+  },
+  {
+   "preklad": "Between the soldiers in the pay of the Upper Confederates on the one side and the Lord Duke of Lorraine on the other it was agreed that they should be handed pay of 14,000 florins (fl.), and that the lords the bishop and the cities of Strasbourg, Sélestat, Colmar and Basel should lend the money. Herr Oswald, Count of Thierstein, stood surety for the money and pledged Pfeffingen and Thierstein and his people, undertaking to pay by the next coming feast of Easter [Apr. 6]."
+  },
+  {
+   "preklad": "The men of Guelders captured the captain and governor of Lower Burgundy, threatening him with death unless he had their lord, the Duke of Guelders, whom that Duke of Burgundy had taken captive, restored to them."
+  },
+  {
+   "preklad": "The men of Liège have cast off their obedience to the Burgundians, kill as many Burgundians as they find, and are beginning to repair the walls, ramparts and towers of the city which that Burgundian destroyed and overthrew."
+  },
+  {
+   "preklad": "The Lord of Basel produced before the envoys of that League certain imperial privileges and, after the great complaint he had made against the citizens of Basel, touched upon one point concerning the oath, saying: ‘If you keep the oath which you swore to the church and chapter of Basel, you will see afterwards.’ This they [90] took ill, requiring him to retract it; this they are absolutely determined to have from him. Hearing this dispute, the Confederates interposed themselves as mediators and appointed them a diet for [Merz 23] the next Judica Sunday."
+  },
+  {
+   "preklad": "In the matter of the Burgundians, however, a diet is to be held in Basel on [Merz 2] the next coming Reminiscere Sunday, and they will then deliberate whether they wish [to make] one general expedition into Burgundy or not. And at the same diet the Duke of Lorraine is to show what he has had from the prisoners, and to render account of the bombards won from the Burgundian at Nancy, so that they may come to a common division among those who were there."
+  },
+  {
+   "preklad": "On the death of Charles, Duke of Burgundy, a certain good father sent me a poem for cakes at Shrovetide, in the manner which follows."
+  },
+  {
+   "preklad": "He has fallen lifeless who wished to subdue the stars of heaven / and the four climes of the earth. / What madness, Burgundian, seized your mind? / The people whom you cruelly tormented now entombs you. / Are you vanquished, you, that wonder of the world whom all things feared? / Behold, you lie on your back, pierced by a squire. / Compare, O, how great a part of the world you strove / to seize: [now] you are said to be enclosed in no place [?]. / I would dare to say it: divine vengeance had laid you low; / you are the shedder of the blood of countless men. / Long, perhaps, a rod, at last struck by that rod yourself, / you had been God's [rod]; you shall receive your due reward [?]."
+  }
+ ],
+ "poznamky_prekladu": [
+  "Dates: [Apr. 6] Easter 1477 = 6 April; [Merz 2] Reminiscere Sunday = 2 March; [Merz 23] Judica Sunday = 23 March 1477 (margin in the OCR ‘Merz 3’, the digit 2 having dropped out; supplied from the Sunday). Shrovetide (carnisprivium) 1477 culminated on 18 February; Ash Wednesday was 19 February.",
+  "Vischer: according to the diet's resolution, the Duke, and with him Count Oswald, urgently requested an interest-free advance of 14,000 florins with fixed dates for repayment and proper security. On 22 March the Basel council granted Oswald a safe-conduct for 14 days.",
+  "Vischer: the resolution mentions no diet to be held in Basel on 2 March. The Burgundians asked for an extension of the truce, which ran until 2 March, and the envoys declared that they had no full powers for this. The answer about the prisoners and the guns was to be given at the next diet. Vischer treated the dispute between the bishop and the city in a special appendix.",
+  "‘Switzeri’ in para. 2 stands in a list of places (Bern, Solothurn, Zurich, Switzeri, Lucerne), so Schwyz is meant. The ‘communitates superiorum confederatorum’ are most probably the rural cantons (Uri, Unterwalden, Zug, Glarus); to be checked. Margrave Rudolf of Rötteln is Rudolf of Hachberg, lord of Rötteln and Count of Neuchâtel (outside the transcription).",
+  "Duke of Guelders = Adolf of Egmond, whom Charles had held prisoner since 1471; Charles had Liège razed in 1468 (outside the transcription). ‘Lower Burgundy’ = the Netherlands.",
+  "The poem (para. 9) is translated separately in the section Songs and Poems (knebel-elegie-karel-1477), and is therefore not translated again here. [Adjusted in the English: in the English the verses are translated in full here as well.] The verses, which the OCR divided into eight paragraphs, have been merged into one and taken over in the corrected form from there. Apparatus: above ‘armigero’ the manuscript has ‘vel agricola, ut fertur’ (‘or by a peasant, as it is said’).",
+  "Corrections: Rotellens's → Rotelensis, omnesse → omnes se, tracistanda → tractanda, jramento → juramento, ‘[9o]’ → [90], ‘[ss?]’ read as [89b] (to be checked); line numbers (‘x’, ‘io’, ‘is’) removed."
+ ],
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Vischer's transcription of the autograph, Basler Chroniken), with the Czech translation as an aid; not proofread by a human"
+}

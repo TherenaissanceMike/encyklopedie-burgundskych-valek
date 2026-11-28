@@ -1,0 +1,25 @@
+{
+ "cislo": 21,
+ "nadpis": "Here Friedrich Vögeli was chosen captain, and a plot was forged against Hagenbach",
+ "odstavce": [
+  {
+   "preklad": "Moses was sent to Pharaoh to let the children of Israel go to the promised land, and was warned to do so. The king’s heart, however, was hardened, so that by force he refused to let the people go; for which reason in the end he and all his people were drowned in the sea. So it commonly befalls all who use their power against the will of God and against established law or Christian order. This also befell Sir Peter von Hagenbach. For when he had thus ruled arrogantly in his tyrannical power for over a year and thought he had the sword in his hand, some of the authorities and of the commune at Breisach bound themselves meanwhile, joined together by oath and honour, and promised one another that they would hold together, die together and survive together. Among them was one named Friedrich Vögeli, citizen of Breisach, a tailor, a manly and honest man; him they all chose as captain in this matter. This took place in Lent, when those honest people would rather have served God. They had to save themselves, however, and so unrest grew about their necks from it. It turned out well for them, but very badly for Hagenbach."
+  }
+ ],
+ "poznamky_prekladu": [
+  "The opening comparison of Moses and Pharaoh (Exodus 5–14) is partly omitted by the 1862 edition (see the transcription note); the manuscript has it in full.",
+  "“von dem gewalt vnd der gemeind”: translated “of the authorities and of the commune” (gewalt = ruling power, council).",
+  "“jn der vasten” = in Lent; Easter 1474 fell on 10 April (Julian calendar), so Lent began about 23 February 1474 (outside the transcription)."
+ ],
+ "poznamky": [
+  {
+   "strana": 163,
+   "text": "the 1862 edition omits the first two and a half lines of the text (from “Moyses ward zů dem küng pharo” to “vnd darumb”) and begins only at “darvmb das zetuonde gewarnet”; otherwise they agree"
+  },
+  {
+   "strana": 164,
+   "text": "the 1862 edition has the mark “Fol. 81 b.” here; at the top the foliation “lxxxi” from p. 163 shows through"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation of our own transcription of manuscript S 23 fol. (25 November 2026); revised against the original transcription by Claude Opus on 26 November 2026; not proofread by a human"
+}

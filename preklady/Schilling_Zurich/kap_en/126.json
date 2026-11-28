@@ -1,0 +1,24 @@
+{
+ "cislo": 126,
+ "odstavce": [
+  {
+   "preklad": "126. The letter of defiance by which all the Confederates jointly declared war on the Duke of Burgundy and on his lieutenants and agents."
+  },
+  {
+   "preklad": "To the illustrious, high-born prince and lord, Lord Charles, Duke of Burgundy, or to his lieutenants and agents, however they may be named and wherever they may reside, we, the burgomasters, Schultheisses, officials, councils and communities of the Great Union of the Upper German lands, namely Zurich, Bern, Lucerne, Uri, Schwyz, Unterwalden, Zug and Glarus, and in addition the two towns of Fribourg and Solothurn, make known the following: At the high and emphatic command and summons of the most illustrious, invincible and most mighty lord, Lord Frederick, Roman Emperor, our most gracious lord, whom as members of the Holy Empire we must obey in allegiance, and likewise of the illustrious, high-born prince and lord, Lord Sigismund, Duke of Austria, and of other princes, lords and towns who are allied with us by treaty and upon whom unjust violence and oppression, with many gross crimes, has been and daily is being inflicted, we hereby declare and make known to you and to all yours, however they may be named, our open hostility, for ourselves, for all ours and for those for whom we are bound to answer. And whatever may arise from this hostility from now on against you, your allies and helpers, whether by robbery, killing, seizure, arson, assault or damage, by day or by night, through us or our [allies and helpers, excepting no one], by this we wish to have our honour and that of all ours preserved. In testimony whereof, assembled now here at the diet in Lucerne, we have had this open letter sealed with the seal of us the Bernese, and so it is sealed; under it we all bind ourselves."
+  },
+  {
+   "preklad": "Given and done on the Tuesday before St Simon and Jude in the year 1474."
+  }
+ ],
+ "poznamky": [
+  "Date: the Tuesday before St Simon and Jude = 25 October 1474. The Latin text of the letter of defiance is printed in Eidg. Abschiede II, 515 (Tobler).",
+  "Tobler prints the text from the Bernese book of outgoing letters (Teutsch Missiven C, 313) and in the variants cites the Zurich (Z) and Bernese (B) manuscripts of the chronicle.",
+  "Gap in the text: the clause ‘durch uns oder unser und aller der unsern ere bewart haben’ is incomplete in the main text. The variant of Z and B reads ‘durch üns, die ünsern, ünser gewanten und helfer, nieman usgesündert; damit wellen wir ünser aller ere wol bewart haben’. In the translation it is supplied in square brackets according to it. It is a common formula of letters of defiance: whoever has properly declared war does not lose his honour for the damage he causes in it.",
+  "‘nam’ = forcible seizure (Tobler’s glossary), ‘die, so uns zü versprechen stand’ = those whom we are bound to represent and protect. The order of the titles and the formulae have been translated according to the sense.",
+  "‘The Great Union of the Upper German lands’ (der grosse pund obrer Tütschen landen) = the Confederation of the eight cantons; Fribourg and Solothurn are named separately as allied towns.",
+  "The Bernese manuscript, according to the variants: ‘Karolen’, ‘erzherzogen zü Oesterich’, ‘unzimlich gewalt’, ‘groben und uncristenlichen misshandeln’, at the end ‘am zinstag’.",
+  "Correction of the text: the end of the heading (‘an-walten mit einandern abseiten’) was moved from the first paragraph back into the heading; ‘Eidenossen’ → ‘Eidgnossen’, ‘vom Bern’ → ‘von Bern’ (OCR)."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

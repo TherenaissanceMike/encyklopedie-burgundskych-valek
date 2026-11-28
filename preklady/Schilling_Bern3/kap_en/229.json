@@ -1,0 +1,26 @@
+{
+ "cislo": 229,
+ "nadpis": "How the Bernese called on the Margrave of Röteln, their burgher",
+ "odstavce": [
+  {
+   "preklad": "To the highborn lord, Lord Rudolf, Margrave of Hochberg, Count of Neuchâtel, Lord of Röteln and Sausenberg, our especially gracious lord and faithful fellow burgher, we, the Schultheiss, council and burghers of the city of Bern, send our willing service. We make known to your Grace that the Count of Romont, by force and without having pursued any legal process, has had our burghers seized, murdered and thrown into prison, and has attempted much other wilfulness and wrong by assaulting our people. We are therefore compelled to stand against him and to save our people, and our lands and subjects. And since this directly serves the protection of our lands and people, we call upon your highborn Grace with the most earnest zeal, as urgently as we can, to equip your people at Landeron [?] and in the other places where they live, mounted and on foot, to march with our banner, help to free our honour, land, people and goods, and drive out the foreign people who are in those lands to the ruin of us all. For we have also declared our defiance and resistance to the Count of Romont, to which his pride has forced us. Given under our impressed seal on the Saturday before St Gall in the year [14]75."
+  }
+ ],
+ "poznamky_prekladu": [
+  "Rudolf von Hochberg, Margrave, Count of Neuchâtel (Nüwenburg), Lord of Röteln and Sausenberg (Susenburg), burgher of Bern (burgrecht).",
+  "\"zer lanndern[?]\" – reading uncertain; I propose the interpretation \"at Landeron\" = Le Landeron, a small town in the County of Neuchâtel (outside the transcription) – to be verified in the manuscript.",
+  "\"gegenwer\" translated as \"resistance\".",
+  "The Saturday before St Gall (16 October) 1475 = 14 October 1475 (Julian; 16 October 1475 fell on a Monday)."
+ ],
+ "poznamky": [
+  {
+   "strana": 488,
+   "text": "Rudolf von Hochberg, Margrave, Count of Neuchâtel (Nüwenburg), Lord of Röteln and Sausenberg (Susenburg), burgher of Bern"
+  },
+  {
+   "strana": 489,
+   "text": "\"zer lanndern\" – reading uncertain; the date \"Samstag vor Galli Anno lxxvto\" = 14 October 1475"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original by Claude Opus on 25 November 2026; not proofread by a human"
+}

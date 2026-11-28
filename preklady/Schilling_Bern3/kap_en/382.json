@@ -1,0 +1,73 @@
+{
+ "cislo": 382,
+ "nadpis": "Here is found, quite exactly, where the Dukes of Burgundy come from and descend",
+ "odstavce": [
+  {
+   "preklad": "Know that a king of France, whose name was John, had a wife called Lady Bona; she was a daughter of the King of Bohemia."
+  },
+  {
+   "preklad": "Of these two a son was born named Philip Landless. By his courage and obedience he spread his fame so far in France and in England that he was called Philip the Bold. Therefore King John of France, his father, handed over to him the duchy of Burgundy."
+  },
+  {
+   "preklad": "This Philip the Bold took as his wife Lady Margaret, Countess of Flanders and of Artois, and became lord of the lordships written down below, namely Limburg, Flanders, Artois, the County of Burgundy, Namur, Tribel [?] and Charolais, Count Palatine of Heynau [?], lord of Salins and of Marbus [?]. He also founded a Carthusian monastery at Disium [?], where he and his successors have their tombs."
+  },
+  {
+   "preklad": "Of the above-named Duke Philip the Bold and the Countess of Flanders Duke John was born. A long time after that, in the year fourteen hundred and four, the said Duke Philip died; after him his son Duke John inherited the duchy of Burgundy and in addition all the above-named lordships."
+  },
+  {
+   "preklad": "This Duke John took as his wife a Bavarian duchess named Lady Margaret. Of these two a son was born who was also called Philip. But Duke John ruled no more than fifteen years, for he was suddenly and treacherously betrayed and slain."
+  },
+  {
+   "preklad": "After this Duke John the Duke Philip now mentioned inherited, who fought valiantly against the English, the French, against the land of Bor [?] and Lorraine. He also avenged well the death of his father, Duke John, on King Charles of France, whom he overcame and humbled, and he also overcame the land of Ghent. He also crowned Edward, Duke of York, as king of England. He also sheltered Louis, now king of France, son of King Charles, by whom he had been driven out. When Duke Philip had now grown old, at 71 years, he died at Bruges in Flanders, namely in the year 1467, on the fifteenth day of June, and had ruled for 48 years. His wife was called Lady Isabel and was a daughter of the king of Portugal."
+  },
+  {
+   "preklad": "Of this above-named Philip and the queen of Portugal Duke Charles was born, their only heir, about whom this chronicle is for the most part written. His wife is also called Lady Margaret, queen of England. He inherited all these above-named lordships and also subdued the great land of Liège. He also undertook other great things against the German nation and especially against the Bernese and their other Confederates and allies of the great league of the Upper German lands, in which, however, he failed in the end, as has been set out many times above. He begot no legitimate son, but left behind only one daughter named Mary; after his death she was married to Duke Maximilian of Austria, son of the Roman Emperor."
+  }
+ ],
+ "poznamky_prekladu": [
+  "John II the Good and Bona (Jutta) of Luxembourg, daughter of John of Luxembourg, king of Bohemia (outside the transcription).",
+  "“Philippus on land” = Philip Landless (as the youngest son); “der türstig” = the Bold (le Hardi). He received Burgundy in 1363 (outside the transcription).",
+  "Margaret of Flanders (Margaret III of Male). Lemburg = Limburg; Karlois = Charolais; Heynau = perhaps Hainaut; “Tribel[?]” and “Marbus[?]” uncertain; “Disium[?]” = Dijon (the Charterhouse of Champmol). Many of the lordships listed were acquired only by his successors (outside the transcription).",
+  "Philip the Bold died in 1404 – correct. John the Fearless ruled 1404–1419 and was murdered on the bridge at Montereau (outside the transcription).",
+  "“Margreta” = Margaret of Bavaria (Straubing-Holland).",
+  "“land Bor[?]” – perhaps Bar (Barrois), uncertain. “Den tot sins vatters … gerochen an küng Karle” – Charles VII was not overcome; the reconciliation at Arras was in 1435 (discrepancy, outside the transcription). The coronation of Edward IV by Philip the Good is Schilling’s claim; Edward came to the throne in 1461 without Philip’s direct participation (discrepancy, outside the transcription). Louis (XI), as dauphin, stayed with Philip in 1456–1461.",
+  "Philip the Good died at Bruges on 15 June 1467 – correct; he was born in 1396, so aged 70, not 71 (discrepancy, outside the transcription); he ruled 48 years (1419–1467) – correct. Isabella of Portugal.",
+  "Charles was the only surviving son (outside the transcription). Margaret of York was a sister of the English king Edward IV, not a queen (discrepancy, kept). Mary of Burgundy married Maximilian, son of Emperor Frederick III, on 19 August 1477 (outside the transcription).",
+  "This genealogy was written in the chronicle during the lifetime of Louis XI (“Ludwigen yetz küng”)."
+ ],
+ "poznamky": [
+  {
+   "strana": 867,
+   "text": "John II the Good and Bona (Jutta) of Luxembourg, daughter of John of Luxembourg, king of Bohemia"
+  },
+  {
+   "strana": 867,
+   "text": "Philip “on land” (landless) = Philip the Bold (“der türstig”, le Hardi), received Burgundy from his father"
+  },
+  {
+   "strana": 867,
+   "text": "Margaret of Flanders; Lemburg = Limburg; “Tribel”, “Karlois” (Charolais), “Heynau” (Hainaut?), “Marbus” uncertain; Charterhouse at Champmol near Dijon (“Disium” = Dijon)"
+  },
+  {
+   "strana": 868,
+   "text": "John the Fearless; Philip the Bold died in 1404"
+  },
+  {
+   "strana": 868,
+   "text": "Margaret of Bavaria; John murdered in 1419 (Montereau) after 15 years of rule"
+  },
+  {
+   "strana": 868,
+   "text": "Philip the Good; “land Bor” uncertain (Bar?); Edward of York = Edward IV; Louis (XI) as dauphin in exile with Philip"
+  },
+  {
+   "strana": 869,
+   "text": "Philip the Good died at Bruges on 15 June 1467 aged 71, ruled 48 years; Isabella of Portugal"
+  },
+  {
+   "strana": 869,
+   "text": "Charles the Bold, Margaret of York; conquest of Liège; daughter Mary married to Maximilian of Habsburg (1477)"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original by Claude Opus on 25 November 2026; not proofread by a human"
+}

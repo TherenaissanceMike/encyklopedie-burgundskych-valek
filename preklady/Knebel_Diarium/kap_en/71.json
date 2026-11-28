@@ -1,0 +1,58 @@
+{
+ "cislo": 71,
+ "nadpis": "The return of the men of Basel from Savoy; news from Neuss; the Emperor's ordinance against brawls (May 1475)",
+ "odstavce": [
+  {
+   "preklad": "[Mai 11] [256] On Thursday, the octave of the Ascension of the Lord, which was the 11th day of the month of May, the men of Basel, both horsemen and foot soldiers, who had been sent into Upper Burgundy in aid of the Bernese and the other Confederates to block the roads by which the Lombards and Savoyards had their way into Upper Burgundy, and who had also taken four small towns together with their royal castles, namely Pontarlier, Grandson and Orbe, and carried off from there exceedingly great booty and had also garrisoned the said castles and small towns with their own men, returned to Basel with joy."
+  },
+  {
+   "preklad": "[Mai 11] On the same day Herr Wilhelm Textoris of Aachen, doctor of sacred theology, canon and preacher of the church of Basel, related that [Mai 10] the day before he had had letters from Aachen [saying] that our illustrious lord N., Duke of Berg, had made his obedience and adherence to our most serene lord the Emperor Frederick, and that he himself with his men is to come to the aid of the Emperor; and that through this adherence that Burgundian duke can no longer obtain victuals through or from his land; and that our lord the Emperor, with a great and very strong army, has pitched his camp facing and against the camp of the Duke of Burgundy, and that it is hoped that his campaign will soon be carried through."
+  },
+  {
+   "preklad": "Item, that our lord Maximilian has sent our lord the Emperor, his father, five thousand Bohemian men, most ready for action. Item, that the Lord [Bishop] of Paderborn [has sent] his men too, and [the Archbishop] of Magdeburg with his men is in person with our lord the Emperor. Item, that [the Bishop] of Münster, tum [?] one of the captains of the lord Emperor, and the Saxons and Frisians, Westphalians, Hessians, the men of Buchonia, Thuringians and Meisseners, all of them in great numbers, are on this campaign of the Emperor's against the most wicked Duke of Burgundy."
+  },
+  {
+   "preklad": "[257] There follows the schedule of the ordinance of our most serene lord the Emperor, to be observed henceforth in Cologne, of which mention is made in the letter of the Lord Official, as below: The Imperial Majesty wills that the matter of last night's riot (rumor) be examined, and that it be arranged with the captains whom the matter concerns that they seize those who are the beginners of the riot and hand them over to His Imperial Majesty's marshal."
+  },
+  {
+   "preklad": "Item, that the companies (rotten) of both parties pledge to the marshal in place of the Imperial Majesty that they will neither avenge the matter nor renew it, but will let it rest as the Imperial Majesty shall settle it."
+  },
+  {
+   "preklad": "Item, that henceforth no one shall start a riot, on pain of losing his life."
+  },
+  {
+   "preklad": "Item, should a riot nevertheless happen henceforth, which ought not to be, that no one shall run to the aid of another except those who are appointed for it, but each shall go to his lord or captain and there await the imperial command."
+  },
+  {
+   "preklad": "Item, whoever draws a knife or weapon: if he strikes a man dead, he shall pay for it with his life. Item, if he wounds a man, he shall lose his hand."
+  },
+  {
+   "preklad": "Item, if two or more brawl or come to blows with one another, they shall be seized and punished with imprisonment."
+  },
+  {
+   "preklad": "Item, abusive words to be punished likewise."
+  },
+  {
+   "preklad": "Item, that from now on no company shall go about in the streets any more, neither by day nor by night; but any who did so will be punished for it."
+  },
+  {
+   "preklad": "[258] Item, that none of the foot soldiers shall carry any weapon in the town any more; but whoever carried one should be punished for it."
+  },
+  {
+   "preklad": "Item, that from now on there shall also be no gaming; but whoever did so will also be punished for it."
+  },
+  {
+   "preklad": "Item, also that the city of Cologne appoint 400 men for this, who shall always be ready, should such an uproar happen henceforth, to run there and, together with the imperial marshal, undertake to put down such an uproar, and also to take those who thus started a riot into the Imperial Majesty's prison; and that none of those to whom the beginners of the riot belong shall take them up or venture to give them support."
+  }
+ ],
+ "poznamky_prekladu": [
+  "Dates: [Mai 11] the Thursday in the octave of the Ascension (4 May) = 11 May 1475, the day is given by the text itself; [Mai 10] 'yesterday'. The same report of the return of the men of Basel occurs once more in section 72 ('die jovis ante penthecosten').",
+  "Vischer: the four places taken include, besides Pontarlier, Grandson and Orbe, also Jougne (Knebel wrote about it on p. 218). On p. 234 (section 72) five castles are spoken of, because Échallens is also counted, in whose capture the men of Basel took no part. 'regalia castra' is translated literally as 'royal castles'.",
+  "'N. dux Montensis': Knebel does not know the name (N.); this is Duke Gerhard of Jülich-Berg (Vischer on p. 231, section 70).",
+  "Vischer: 'tum unus de capitaneis' does not suit Knebel's language; perhaps it should read 'cum suis, qui est unus …'. According to the Cologne chronicle the Bishop of Münster brought 16,000 men and 1700 wagons, according to Fugger 22,000 men from Lower Saxony, Westphalia and the maritime towns. Men of Buchonia (Buchenenses) = the inhabitants of Buchonia, the hill country between Hesse and Thuringia in which Fulda lies. Badeburnensis = the Bishop of Paderborn.",
+  "The schedule is the ordinance on the brawl of 22 April (see the letter in section 70). 'rotte' = company, a band of soldiers; 'anden noch äffren' = neither avenge nor renew; 'röffen' = to brawl (raufen); 'spil' = gaming (at dice, for money).",
+  "Vischer: the last sentence is corrupt; instead of 'oder rumor' (so in the manuscript) one should read 'der rumor', and for 'dem die anfanger' Knebel had first written 'den die'. Sense: no one to whose men the beginners of the riot belong shall take them up or help them.",
+  "Corrections: the marginal 'Mai 10' fused into the word 'Basiliensis' separated; 'veturus' → venturus; '[255]' before the paragraph on carrying weapons is OCR for [258]; '[25' → [256]."
+ ],
+ "prelozil": "Claude Opus (AI), 26 November 2026, from the original (Vischer's transcription of the autograph, Basler Chroniken), with the Czech translation as an aid; not proofread by a human"
+}

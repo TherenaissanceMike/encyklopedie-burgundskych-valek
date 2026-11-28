@@ -1,0 +1,24 @@
+{
+  "cislo": 111,
+  "odstavce": [
+    {
+      "preklad": "111. How the said Sir Peter von Hagenbach was tried at the public territorial court in the town of Breisach."
+    },
+    {
+      "preklad": "Therefore, on the next Monday after the feast of the Invention of the Holy Cross in May of the year 1474 since Christ’s birth, they brought that Hagenbach at Breisach before a public territorial court, which was composed of lords, nobles and the towns that had been summoned and appointed for it. Through spokesmen [prosecutors] they brought many matters and articles against him, to which he confessed and which were also well known of him. They also let him have an advocate, so that he might defend himself as needed. And his best answer was this: all that time his lord of Burgundy had been lord in the land and he in his name, and for whatever he had done he had full power as lord; and he believed that he need answer to no one for it, since he had done it all on the order of his lord, as he was willing to prove by him (his lord). In addition, many other strange excuses, which were of no use at all and did him no honour."
+    },
+    {
+      "preklad": "And after the complaint and the answer had been heard, together with his confession and the things he had confessed to and which were well known and manifest, he was condemned by sentence and judgment from life to death, on the condition that, as a criminal, he should be stripped of the rank of knight, of which he had not been worthy. This was also carried out by the prince’s herald after the sentence had been pronounced."
+    }
+  ],
+  "poznamky": [
+    "OCR corrections: ‘1ll’ → ‘111’, ‘cerütztag’ → ‘crütztag’, ‘gekürt’ → ‘gebürt’ (so everywhere else in the edition), ‘celag’ → ‘clag’; a full stop added after ‘wiste’ and the stray bracket after ‘verfürsprechet’ removed.",
+    "Date: the Monday after the Invention of the Cross (3 May) = 9 May 1474 (Tobler). Variant: ‘crütztag im meien, als man…’.",
+    "Tobler: the court was neither the Austrian court at Ensisheim nor the imperial territorial court at Rottweil, but an extraordinary court drawn from the circle of the Lower Union (niedere Vereinigung: Basel, Strasbourg, Colmar, Schlettstadt etc.).",
+    "Tobler: the advocate was at first a burgher of Breisach, replaced by the Basel assessor Hans Irmi; in the course of the proceedings he was given two further advocates from among the assessors for Colmar and Schlettstadt. ‘fürsprech’ = spokesman before the court (here both prosecutor and defender), ‘verfürsprechet’ = provided with an advocate.",
+    "Tobler: the insignia of knighthood were taken from him in the morning at the beginning of the trial by the Austrian herald Kaspar Hurter. For reenactors: degradation from knighthood preceded the execution – a condemned knight could not die as a knight.",
+    "Hagenbach’s defence (that he acted only on his lord’s order) is often cited in modern literature as an early case in which a court did not accept ‘superior orders’ as an excuse (the trial is sometimes called the first international tribunal); Schilling himself says only that the excuses were ‘of no use’.",
+    "‘inzug’ = excuse (Tobler); ‘unverfenglich’ = ineffective, of no avail; ‘veriechen’ = to confess."
+  ],
+  "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

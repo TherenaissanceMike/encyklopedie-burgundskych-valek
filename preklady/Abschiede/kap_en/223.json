@@ -1,0 +1,48 @@
+{
+ "cislo": 223,
+ "nadpis": "end of the inventory of the booty from Grandson; note: booty rolls (rodels) in the State Archives of Lucerne – numbers of men of the individual cantons at Grandson, wounded and costs, proceeds",
+ "odstavce": [
+  {
+   "preklad": "… galloped off [?] that day and the night, and the Duke in particular in a single flight from the outset as far as Nozeroy, which is about five German miles."
+  },
+  {
+   "preklad": "Item, he also had at the battle sixty thousand true horsemen, and the rest of his host was larger still. On the Confederates' side, however, there were in all no more than about eighteen thousand, as all this is clearly written in the chronicle. Yet more than 200 banners and pennons were won from the Duke, and those on the Confederates' side or party lost about fifty men.”"
+  },
+  {
+   "preklad": "Basler Öffnungsbuch V. 171: 1476, Tuesday after Cantate, diet at Lucerne “to deal with the booty”. See also the inventory of the booty in Schilling, Burgunderkrieg p. 295. — In the Staatsarchiv Luzern (Acten: Burgunderkrieg) the following further rolls and records concerning the booty, in a contemporary hand, are to be found:"
+  },
+  {
+   "preklad": "1. “This is the booty roll of the booty taken at Grandson, as everyone who was present there on behalf of lords, towns and Länder declared it here at Lucerne on Thursday after St George's Day (25 April) in the year etc. [14]76. Declared at the diet in mid-May.”"
+  },
+  {
+   "preklad": "This appears to be the immediate record, in the form of minutes, made by the booty masters; all the individual items of receipt are struck through as settled. The total is 6955½ gulden. Then follows what the individual cantons have “consumed” (verzehrt). The total is 164 gulden. Then “the sum of the men at Grandson”: Solothurn 901 men, “further” (i.e. in addition) 27 men, Schwyz 1181 men, Strasbourg 259 men, Fribourg 828 men, Biel 213 men, Basel 1200 men, the lord of Eptingen 8 men, Zurich 1701 men, the Abbot of St Gallen 146 men and 5 horses, the town of St Gallen 131 men, Colmar 35 men, Sélestat 26 men, both Unterwaldens 455 men, Lucerne 1861 men, Schaffhausen 106 men, Baden with the county 96 men, “further 3 men, further 11 volunteers (Friheit); item, further 99 men, they are neither counted nor paid — is paid”, Bremgarten and Mellingen 77 men, Zug 434 men, Bern and La Neuveville 7130 men, Delémont 51 men, Glarus, the Oberland, Thurgau and Gaster 780 men. Total 18,115 men."
+  },
+  {
+   "preklad": "Then follows a list of the wounded and of the costs incurred for them: “Item, those of Zurich have 7 wounded; the cost incurred for them is 12 gulden 16 shillings; is paid”; Schwyz 70 wounded, costs 96 gulden 7 shillings and a further 4 gulden; Bern has spent 686 pounds in heller 18 shillings on its own wounded and those of other cantons cared for there, and this has been paid out of the booty; Fribourg 22 wounded, 22 gulden costs; Uri 8 wounded, 14 gulden costs; Zug 12 wounded, 12 gulden 3 quarters costs; Basel 30 gulden costs for wounded; Solothurn 13 wounded, 20 gulden costs; Glarus 7 wounded, 18 gulden 1 quarter costs; the town of St Gallen 2 wounded, 7½ gulden costs; Obwalden and Nidwalden 5 wounded, 8 gulden costs; Lucerne 52 wounded, 90 gulden costs and a further 42 gulden to the barber-surgeon at Bern. All this is paid; some further items are still outstanding. — Finally, on the last leaf there is also the note: “Item, every hundred men shall receive 4 marks and 6 lot of silver; item, a thousand, 44 marks.” Further rolls (in the same place) contain detailed statements of what each individual man delivered into the booty, etc."
+  },
+  {
+   "preklad": "2. Another roll:"
+  },
+  {
+   "preklad": "“Item, those of Zurich have in cash and in debts owed 299 gulden. Those of Zurich have 1701 men, which comes in money to 616½ gulden 4 shillings 6 heller, and what is due to it beyond this, it has been paid."
+  },
+  {
+   "preklad": "Item, those of Bern have in cash and in debts owed 1530 gulden; further 10 gulden. Those of Bern have 7130 men, which comes to 2584 gulden 23 shillings. It is paid, in cash and by assignment on those of Solothurn."
+  },
+  {
+   "preklad": "Item, those of Schwyz have in cash and in debts owed 231 gulden 3 quarters. Those of Schwyz have 1181 men, which comes to 440 gulden 5 shillings. 245½ gulden remain owing to them. Costs and physician are paid."
+  }
+ ],
+ "poznamky": [
+  "Figures checked against the scan (OCR: Biel 218 → 213, 6955t/ → 6955½, 616>/ → 616½, 245»/ → 245½). The sheet number “75” at the foot and the running head omitted.",
+  "Nasorett = Nozeroy in the Free County of Burgundy (Franche-Comté), to which Charles the Bold withdrew after Grandson (not in the text). A German mile ≈ 7.4 km [?]. (English addition: “galloped off [?]” renders the uncertain “gestochen”, literally “spurred”, i.e. rode hard; the Czech has “fled”.)",
+  "Tuesday after Cantate Sunday 1476 = 14 May; Thursday after St George's Day = 25 April. “zu mittem Meyen” = in mid-May (diet of 15 May, No. 838).",
+  "Uri is missing from the list of men at Grandson (though it appears among the wounded with 8 men) – evidently an omission in the roll or counted elsewhere [?]. The sum of the figures given has not been checked; figures are not corrected.",
+  "Neuenstadt = La Neuveville on Lake Biel, an ally of Bern; Delsberg = Delémont; Gaster = the district by the Walensee; Eptingen – a noble family of Basel.",
+  "“Friheit” = a volunteer from the free companies (glossary: friheiten = volunteers).",
+  "Scherer = barber-surgeon.",
+  "Schilling, Burgunderkrieg = the edition of Diebold Schilling (Bernese chronicle of the Burgundian War) (not in the text).",
+  "Roll 2 continues on the next page (ch. 224)."
+ ],
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Segesser's edition, OCR corrected against the scan), with the Czech translation as an aid; not proofread by a human"
+}

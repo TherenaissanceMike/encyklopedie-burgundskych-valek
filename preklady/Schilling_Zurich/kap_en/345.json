@@ -1,0 +1,26 @@
+{
+ "cislo": 345,
+ "odstavce": [
+  {
+   "preklad": "345. How the bishop and the countrymen of Valais wrote to the Bernese very earnestly about this matter."
+  },
+  {
+   "preklad": "Most mighty, noble, valiant, prudent and wise, especially dear, good friends and faithful allies! Our friendly and willing services, and all the honour and good we are able to do, be always offered first of all and held ready by us for Your Prudence. Dear faithful allies, we hear that a pernicious ill will, schism and dispute has arisen between Your dear and good Friendship and your other allies on the one side and the noble, valiant Confederates of Yours and their allies on the other. To us and to our whole land this is, in all loyalty and heart, not welcome but a grief, and we pray almighty God, his dear mother and the whole heavenly host that such disputes may be forestalled and prevented. For if they went on, which we fear, it would be the cause of the ruin of us all and of the joy of our enemies, of whom there would then be many."
+  },
+  {
+   "preklad": "Therefore, especially dear, good friends and faithful allies, we beg you to use now the great reason which you have used from of old, and, if there is anything in these matters, to forestall it in the best way. In the same manner we are also writing to our allies, who, we hear, are at Fribourg, and to the council there. We earnestly beg you: should it seem to you in this matter that we or our land ought or could do something that would be of use, let us know of it by this messenger day and night. For whatever we could do to please, benefit and honour you and the whole Confederation, we and our whole land would gladly do with all willingness, with the help of almighty God, who preserve us all in peace and honour and keep us long under his protection."
+  },
+  {
+   "preklad": "Given at our castle of Majorie on the last day of February in the year (14)77."
+  }
+ ],
+ "poznamky": [
+  "Completeness: in the last paragraph the missing end of the dating ‘(14)77.’ was supplied from the raw OCR (the cleaned text ended with the word ‘anno’).",
+  "Date: the last day of February 1477 = 28 February 1477 (Tobler). Tobler points out that from the context the letter would seem to concern the burgrecht, but from the date the bishop is offering his services to settle the disturbances after the Foolish Life.",
+  "According to Tobler the chapter is entirely absent from MS B (the Bernese manuscript). The anchor to the manuscript page (875) therefore needs to be verified.",
+  "Majorie = the bishop’s castle at Sion; the Bishop of Sion was then Walter Supersaxo (both not in Tobler). Valais was not a canton of the Confederation but an ally, hence the address ‘puntgnossen’ (allies), whereas ‘Eidgnossen’ are the Confederates.",
+  "Titulature: ‘strengen’ (honourable knights) and ‘vesten’ (valiant, noble) are epithets of rank, translated freely as ‘noble, valiant’.",
+  "OCR correction: {nser/Ginser/(nsern/(ins → ünser/ünser/ünsern/üns, wer lieben → üwer lieben, ch → üch, dich bedücht → üch bedücht, miügent → mügent, remnant ‘in ;’."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

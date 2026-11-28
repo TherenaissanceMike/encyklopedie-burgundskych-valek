@@ -1,0 +1,65 @@
+{
+ "cislo": 344,
+ "nadpis": "continuation of No. 6 (Lucerne, 11 March 1478): Baden, Büren and Zurzach, Les Clées, Milan, division of the Geneva ransom, Württemberg, Randegg, Rheinau, King Matthias, St Gallen – Rhine Valley, booty from Grandson; table of the mercenaries at Morges",
+ "odstavce": [
+  {
+   "preklad": "… daughter until the day of the annual accounts (Jahrrechnung)."
+  },
+  {
+   "preklad": "d. Those of Büren and Zurzach are to treat the under-bailiff Hansli Welti as one of their own with regard to the wood-house (Holzhaus) [?] and other matters."
+  },
+  {
+   "preklad": "e. The bailiff of Les Clées and Sainte-Croix renders account: each of the ten cantons receives 10 gulden from it."
+  },
+  {
+   "preklad": "f. The Duchess of Milan excuses the absence of her embassy at the diet at Zurich and wishes to know with which princes the Confederates are in alliance (Einung). She is informed in writing both with whom they are already in alliance and who is seeking it."
+  },
+  {
+   "preklad": "g. The division of the Geneva ransom (Brandschatz) is carried out."
+  },
+  {
+   "preklad": "h. Count Heinrich of Württemberg is written to that he should see to it that the saddler of Sursee has his property restored to him. In doing so, mention is not to be omitted of the insolent words which the Count ungratefully used against some of our people."
+  },
+  {
+   "preklad": "i. Hans von Randegg at Diessenhofen is written to that he should pay Rudolf Storchenegger for the armour or appear with him before the court at Zurich."
+  },
+  {
+   "preklad": "k. Concerning the Schultheiss of Rheinau, the bailiff in the Thurgau is to make enquiries by the day of the annual accounts."
+  },
+  {
+   "preklad": "l. At this diet King Matthias of Hungary and Bohemia has thanked the Confederates in friendly terms for the safe-conduct granted and announced that he will send his embassy to negotiate an understanding or an alliance with all the Confederates."
+  },
+  {
+   "preklad": "m. The envoys who next come to St Gallen are to try to settle the tax dispute between St Gallen and the Rhine Valley amicably or to bring them to agree on a court of arbitration."
+  },
+  {
+   "preklad": "n. The envoy of Zug is to speak with Anton Geißberg so that he may lay before the lord of Austria the request that, in accordance with the Union, the letters with the Lower towns be drawn up."
+  },
+  {
+   "preklad": "o. On the evening of St George's Day (23 April) the envoys of all the Confederate cantons, and also those of the Lower Union which was before Grandson, are to appear at Lucerne with full powers to decide about the valuables of the booty."
+  },
+  {
+   "preklad": "p. The Duchess of Milan is written to, asking that she reconcile Heinzmann Kleger of Uznach with his adversary in the Valtellina or, in accordance with the provisions of the Capitulation (Capitulat), bring it about that the latter answers to him at law at Chum (Como)."
+  },
+  {
+   "preklad": "On g. L. A. S. B. 110: “The number of the mercenaries at Morges, and how the ransom of Geneva and Lausanne was divided according to ‘the number of the men who won it; and 1½ gulden was allotted to each person.’ They received:"
+  },
+  {
+   "preklad": "Zurich – 2,000 men, 3,200 gulden | Bern – 7,070 men, 11,262 gulden | Lucerne – 2,121 men, 3,392 gulden | Uri – 200 men, 330 gulden | Schwyz – 610 men, 975 gulden | Unterwalden – 240 men, 384 gulden | Zug – 250 men, 400 gulden | Glarus with the Oberland, Thurgau and Thurtal – 800 men, 1,280 gulden | Fribourg – 2,000 men, 3,200 gulden | Solothurn – 1,400 men, 2,240 gulden | Baden – 139 men, 230 gulden | Mellingen, Bremgarten, Waggenthal – 192 men, 261 gulden | Uri, Schwyz, Unterwalden in advance – 300 gulden | Total 17,022 men, 27,454 gulden"
+  },
+  {
+   "preklad": "“Item, the gold was valued as follows: Rhenish gulden and St Andrew's gulden with the cross as Rhenish gulden."
+  }
+ ],
+ "poznamky": [
+  "Line endings and the whole table transcribed from the image (the OCR figures were completely garbled). The check totals agree: 17,022 men and 27,454 gulden.",
+  "Discrepancy in the edition (not corrected; ‘1½’ confirmed on the scan): the allotments do not correspond to 1½ gulden per person (Zurich would then have 3,000, not 3,200; Bern 10,605, not 11,262). Most rows (Zurich, Lucerne, Schwyz, Unterwalden, Zug, Glarus, Fribourg, Solothurn) correspond exactly or almost exactly to 1.6 gulden per man – perhaps 1½ gulden of another currency [?]; Bern (11,312 at 1.6), Uri (320), Baden (222) and Mellingen etc. (307) diverge from this. EN: the Czech note (‘at 1½ gulden the other rows agree exactly’) corrected.",
+  "‘Söldner zur Morse’ = the men of the expedition to Morges (autumn 1476 / winter 1477), during which the Confederates extorted ransom from Geneva and Lausanne (not in the text).",
+  "Tag der Jahrrechnung = the annual audit of the common lordships (usually at Baden in summer). Büren and Zurzach (Aargau), Les Cles = Les Clées, heiliges Kreuz = Sainte-Croix (Vaud).",
+  "Herzogin von Mailand = Bona of Savoy, regent for Gian Galeazzo Sforza (not in the text). ‘Capitulat’ = the Milanese Capitulation (the Confederates' treaty with Milan, 1467/1477). Chum = Como, Veltlin = Valtellina.",
+  "St. Jörgentag = St George, 23 April 1478. Graf Heinrich von Württemberg = lord of Montbéliard (cf. No. 1 l).",
+  "Anton Geißberg – not further identified [?]. Niedere Städte = the towns of the Lower Union (Basel, Strasbourg, Colmar, Sélestat).",
+  "Sant Andres Gulden mit dem Krüz = the Burgundian gulden with the St Andrew's cross (not in the text)."
+ ],
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Segesser's edition, OCR corrected against the scan), with the Czech translation as an aid; not proofread by a human"
+}

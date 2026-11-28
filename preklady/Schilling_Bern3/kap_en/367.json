@@ -1,0 +1,29 @@
+{
+ "cislo": 367,
+ "nadpis": "How the Bernese sent the Duke of Lorraine a most honourable and fighting-fit force with a standard-bearer",
+ "odstavce": [
+  {
+   "preklad": "And so honourable and valiant people were at once dispatched with a pennon. As captains there were given and assigned to them Brandolf vom Stein and Bilian von Rümlingen. They set out from Bern on the Thursday before the holy day of Christmas of the said year and gathered in the city of Basel, where the other Confederates also came. They stayed there until there were over eight thousand from Bern and from the other cantons of the Confederates. Then each received for his wages [as an advance] two gulden."
+  },
+  {
+   "preklad": "A valiant man from Bern was also sent to Basel, Vrban von Mülren by name, who was then standard-bearer (Venner), to negotiate something with them and to help them arrange their affairs as well as possible. This von Mülron marched with them into Lorraine to the battle of his own free will and proved himself there a valiant Bernese, as his forefathers had done long years before in the city's need at the battle of Laupen and in other places, as is well found in the old chronicles."
+  }
+ ],
+ "poznamky_prekladu": [
+  "The Thursday before Christmas 1476 = 19 December 1476 (Christmas, 25 December, was a Wednesday).",
+  "The heading says “mit einem venner” (with a standard-bearer), the text “mit einem venli” (with a pennon) – kept as it stands.",
+  "“Bilian von Rümlingen” – perhaps Bilgeri von Rümlingen (uncertain reading, outside the transcription).",
+  "The name Mülren / Mülron varies in the text, kept. The battle of Laupen 1339 (outside the transcription)."
+ ],
+ "poznamky": [
+  {
+   "strana": 838,
+   "text": "“dornstag vor dem heiligen winacht tage” 1476 = 19 December 1476; “Bilian” = Bilgeri von Rümlingen (reading uncertain)"
+  },
+  {
+   "strana": 839,
+   "text": "assembly point at Basel, over 8,000 men, each received an advance of 2 gulden"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original by Claude Opus on 25 November 2026; not proofread by a human"
+}

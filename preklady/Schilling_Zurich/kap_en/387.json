@@ -1,0 +1,36 @@
+{
+ "cislo": 387,
+ "odstavce": [
+  {
+   "preklad": "387. Here follows how many people each town and place (canton) sent to the king and what was laid upon them."
+  },
+  {
+   "preklad": "Item, the men of Zurich a thousand men; with horsemen they had 1,100 men."
+  },
+  {
+   "preklad": "Item, the Bernese a thousand men; with horsemen they had over 1,200 men."
+  },
+  {
+   "preklad": "Item, the men of Lucerne 800 men; with their horsemen they had more as well."
+  },
+  {
+   "preklad": "Item, Fribourg and Solothurn a thousand men; with their horsemen they had more as well."
+  },
+  {
+   "preklad": "Item, the men of Biel a hundred and ten men, including horsemen."
+  },
+  {
+   "preklad": "Item, the other places of the Confederates, namely Uri, Schwyz, Unterwalden, Zug and Glarus, with Rottweil, St Gallen and [men] from their other offices [subject territories], had over two thousand men."
+  },
+  {
+   "preklad": "Besides this, about six thousand men from the Confederates and other Germans were already in the king’s pay before."
+  }
+ ],
+ "poznamky": [
+  "Text correction: stray ‘or’ (a line number) removed, ‘ven Bern’ → ‘von Bern’, ‘bi,sechstusent’ → ‘bi sechstusent’, ‘Tuütschen’ → ‘Tütschen’; items divided into paragraphs following the edition. Completeness checked against ll. 16202–16261.",
+  "Tobler: the size of the individual contingents was fixed at the diet of 29 July 1480 and Schilling’s figures agree with it (so does Anshelm). The sum of the main figures is about 6,000, that is, the six thousand men demanded (outside Tobler, calculation).",
+  "Bernese manuscript (B): heading ‘Hienach stat die zal der lüten, so zu Tschalun mit einandern gewesen sind’ (the number of people who were together at Chalon); for Zurich ‘me dann 1100’; for Fribourg and Solothurn ‘ouch anders me’; for Biel ‘anderthalbhundert man mit iren [reisigen]’ (150 men).",
+  "‘empter’ = offices, that is, the subject territories (ämter) of the places of the Confederation."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

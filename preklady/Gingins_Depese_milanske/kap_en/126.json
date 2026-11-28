@@ -1,0 +1,31 @@
+{
+ "cislo": 126,
+ "odstavce": [
+  {
+   "preklad": "CXXVI. The Duke of Burgundy to the Duchess of Savoy. Nozeroy, 8 March 1476"
+  },
+  {
+   "preklad": "(Letter of the Duke of Burgundy to the Most Illustrious Duchess of Savoy, translated from French into Italian, given on 8 March at Nozeroy.)"
+  },
+  {
+   "preklad": "Madame, I commend myself to you as affectionately as I can. Madame, in order to bring you succour, as I am bound to you, I had resolved to pitch my camp near Geneva, as I had written to you. But I have since had news that the enemy are threatening the town of Romont and intend to besiege it, and that, in order to make ready at once to do so, they have withdrawn towards their own country, purposing to come and destroy the said town, which is a barrier to your countries on one side; that would be a great mishap, from which you might receive irreparable harm. Wherefore it behoves me, for the good of your said country and the defence of your state, to set my camp in such a place that I may preserve the said town, which I shall do at God's pleasure. And so I shall leave here tomorrow and pitch the camp near Lausanne, of which I wished to give you notice, praying you that it may please you to order that all the timber and other materials and victuals necessary for the said camp be brought to the said town of Lausanne by the lake and by other ready ways; for I shall never cease until I have freed your country from the said enemies, with the help of God and of Monseigneur Saint George, who, Madame, have you in his worthy keeping."
+  },
+  {
+   "preklad": "Signed in the prince's own hand."
+  },
+  {
+   "preklad": "Your faithful [?] brother Charles."
+  },
+  {
+   "preklad": "Without the address on the back and the seal."
+  }
+ ],
+ "poznamky": [
+  "Paragraph division corrected: the Latin heading line had been split between the end of the editor's summary ('(Litere Ducis Burgundie ad Illustrissimam ducissam Sa-') and two fragments in the paragraphs ('baudie. … datæ die 8 martii' / 'Noxereti.)'); it has been put together into one paragraph. The signature joined from two paragraphs. OCR corrections: 'rieomando ad vai' > 'ricomando ad vui', 'dieta' > 'dicta' (3×), 'aiocaro' > 'alocaro', 'Ugnarne' > 'lignarne' (timber, Gingins: bois); note numbers removed. In the signature 'fiale' (perhaps 'fidele'), translated with [?].",
+  "The text is a contemporary Italian translation of a French letter.",
+  "Gingins: cf. the Duke's letter of the previous day (here dispatch CXXIII). Romont, a district town in the canton of Fribourg, six miles north of Lausanne, then Savoyard. Saint George was the patron of Duke Charles and of the Burgundian nobility.",
+  "Of interest: the day after the letter in which he promised a camp near Geneva, Charles changes his plan to Lausanne because of the threat of a Swiss siege of Romont; supplies for the camp (timber, victuals) are to come over Lake Geneva."
+ ],
+ "shrnuti": "Charles the Bold informs Yolande of Savoy that instead of near Geneva he will pitch his camp near Lausanne, because the Swiss are preparing to besiege Romont, the key to the lands of Savoy. He asks her to have timber and victuals brought to him over the lake and by other routes.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

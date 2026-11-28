@@ -1,0 +1,18 @@
+{
+ "cislo": 101,
+ "odstavce": [
+  {
+   "preklad": "101. How the two cities of Bern and Fribourg wrote to the Count of Gruyères on account of the Duchess of Savoy."
+  },
+  {
+   "preklad": "102. How the Count of Gruyères and other lords of Savoy came to Fribourg and Bern and sought to excuse the duchess with smooth words."
+  }
+ ],
+ "poznamky": [
+  "Text: paragraph [1] is the hidden heading of chapter 102. Under both headings Büchi does not print Molsheim’s text but only refers to Schilling (C. 201, and C. 201, paras. 2 and 3 respectively); the letter to the Count of Gruyères and the account of his visit must therefore be read in Schilling. Two paragraphs appended automatically, which were remnants of Büchi’s footnotes, have been removed.",
+  "Büchi: in manuscript A the letter is dated only “anno 1475”; the variants place it on 4 March 1475, Schilling on 12 November 1474 (the count was in Fribourg on 15 November 1474). Because of the mention of the insult at Vevey (March 1475) Büchi keeps the date 1475.",
+  "Büchi (on chapter 102): at the beginning of September 1475 the Count of Gruyères was at Valperga, perhaps to report on his mediation; at that time the Bernese and the men of Fribourg assured the duchess of their peaceable intentions. Count Francis of Gruyères died in May 1475 and was succeeded by his son Louis.",
+  "Compared with Schilling: in the headings the letter is written by both cities (in Schilling by the Bernese alone), and the lords of Savoy come to Fribourg as well as to Bern (in Schilling only to Bern)."
+ ],
+ "prelozil": "Claude Opus (AI), 26 November 2026, from the original (Büchi's edition, 1914), with the Czech translation as an aid; not proofread by a human"
+}

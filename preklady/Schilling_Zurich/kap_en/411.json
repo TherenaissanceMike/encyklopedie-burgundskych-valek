@@ -1,0 +1,25 @@
+{
+ "cislo": 411,
+ "odstavce": [
+  {
+   "preklad": "411. The names of the lords and envoys who attended the diets in all these affairs."
+  },
+  {
+   "preklad": "First the most noble Lord Rudolf, Margrave of Hochberg, Count of Neuchâtel (Welsch Neuenburg) etc., and his servants Hans von Griessen and Hans Heinrich von Baden. Then, for the Duke of Austria and the Duke of Lorraine, Count Oswald von Tierstein, bailiff (Landvogt), and Sir Peter zem Wiger, knight. Then, for the Bishop of Strasbourg, Bernhart zem Truben. Then, for the Bishop of Basel, Sir Friedrich von Rhein, knight, steward of the household (hofmeister), and Sir Hermann von Eptingen, knight. Then, for Bern, Sir Peterman von Wabern, knight, Bartholome Hüber and Ludwig Dittlinger, both standard-bearers (Venner)."
+  },
+  {
+   "preklad": "Then, for Lucerne, Sir Caspar von Hertenstein, knight, and Ludwig Kramer, master of works. Then, for Uri, Hans zem Brunnen, Landammann, and Hans im Hof. Then, for Schwyz, Uolrich ab Yberg and Cünrat Jacop, former Landammann. Then, for Unterwalden, Claus von Zuben, Landammann of Obwalden, and, for Nidwalden, Heinrich Winkelried. Then, for Zug, Hans Spiller, former Landammann, and Götz Amptz. Then, for Glarus, Heinrich Landolt and Wernher Rietler. Then, for Fribourg, Sir Rudolf von Wippingen, knight, former Schultheiss. Then, for Solothurn, Cünzman Vogt, Schultheiss."
+  },
+  {
+   "preklad": "Then, for St Gallen, Ludwig Vogelweider, burgomaster. Then, for Schaffhausen, Uolrich Trüllerey, new burgomaster. Then, for Basel, Heinrich Zeigler and Hans Irme. Then, for Colmar, Ludwig Kesselring, chief city burgomaster (Stettmeister). Then, for Sélestat, Hans Heilman, likewise chief city burgomaster. Then, for Strasbourg, Sir Hans von Kageneck, knight, former city burgomaster, Herr Peter Schott, guild master (Ammeister), Heinrich Habmacher and Jörg Berer, both guild masters. Then, for Zurich, Heinrich Röust, burgomaster, Sir Hans Waldman, knight, chief guild master, and Hans Tachelshofer, treasurer."
+  }
+ ],
+ "poznamky": [
+  "Tobler: this is the list of envoys present on 1 August 1482 at Baden (printed in Eidg. Abschiede III, 127 and in Anshelm I, 216); Bartholome Huber of Bern is missing from both.",
+  "OCR corrections: ‘Hochpersg’ → ‘Hochperg’ (Tobler’s index: Rudolf, Margrave of Baden-Hochberg-Röteln, Count of Neuenburg/Neuchâtel), ‘-Tierstein’ → ‘Tierstein’, ‘Eptingen I ritter’ → ‘Eptingen, ritter’, a stray string ‘Re’ was removed; the footnote marker ‘!)’ was removed from the heading.",
+  "Tobler: Bernhart zem Truben appears in the Basel chronicles as Bernhart zem Trübel; the Bishop of Basel from 1479 was Kaspar zu Rhein; there is much about the knight Friedrich von Rhein in Knebel.",
+  "Tobler: Hans zem Brunnen was Landammann of Uri in 1481 and 1482 (OCR ‘1432’); Cünrat Jacop Landammann of Schwyz in 1471, 1475, 1477 and other years; Claus von Zuben Landammann of Obwalden 1480–1482, 1488, 1494; Hans Spiller an envoy at the diets 1480–1493, Götz Amptz 1479–1499. On Heinrich Winkelried see H. von Liebenau and W. Oechsli (ADB XLIII, 446).",
+  "Titles: amman = Landammann (cantonal chief magistrate), venner = standard-bearer (Venner), buwmeister = master of works, stettmeister = city burgomaster, ammeister = guild master (Ammeister; the highest guild head of Strasbourg), seckelmeister = treasurer, alt = former."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

@@ -1,0 +1,25 @@
+{
+ "cislo": 103,
+ "odstavce": [
+  {
+   "preklad": "CIII. Instructions for P. F. Visconti, G. Pallavicino di Scipione and G. Grimaldi, extraordinary envoys of the Duke of Milan to the Duke of Burgundy. Pavia, 14 February 1476"
+  },
+  {
+   "preklad": "To Pietro Francesco Visconti, the noble G[iovanni] Pallavicino di Scipione and Messer Luca Grimaldi, ambassadors appointed to the Most Illustrious Duke of Burgundy. Pavia, 14 February 1476."
+  },
+  {
+   "preklad": "Since Giovanni Pietro Panigarola informs us at this moment that the King of France, through Monseigneur di Muros [?], his ambassador, has had it told to the Most Illustrious Duke of Burgundy that he means to betake himself to Lyon to confer with His Excellency, which will be within 10 or 15 days, and since it seems to us that it might happen that you would find yourselves present at such a meeting, we charge you that in that case you bear yourselves towards the said King of France with that due outward reverence which befits so great a King, taking care on no account to enter into dispute or contention with His Majesty, but to pass over things soberly and lightly, on the skin of the water, in generalities. And those things which can conveniently be passed over in silence will be all the dearer to us. Bear yourselves on such an occasion with that utmost prudence, modesty and propriety which befits such an act, and our singular union and indissoluble goodwill with His Excellency the Duke of Burgundy."
+  },
+  {
+   "preklad": "Lastly you will tell the Highness of that Lord that the constant threats which, as we are informed all day long from every side, the King of France is making, are what keep our mind in great suspense. And although it may be that the King of France makes them in order to make us hold back from giving aid and favour to His Excellency, nevertheless, whether feigned or true, coming as they do from such a King they call for particular consideration and precaution."
+  }
+ ],
+ "poznamky": [
+  "Correction of the paragraph division: the address and date of the instructions had slipped to the end of obsah_editora; moved into the paragraphs. OCR corrections: “filtrare” = intrare, “prudenti” = prudentia, “111.” = Ill.; footnote number removed.",
+  "The edition's heading has “G. Grimaldi”, the address in the text “Lucae Grimaldo” (Luca Grimaldi, see dispatch XCIX). “Mons. di Muros”, the French ambassador, is not identified in the edition.",
+  "“passarvine … sopra la pelle de laequa” = to pass over it on the skin (surface) of the water, i.e. only superficially, without going into depth.",
+  "Gingins: this meeting, which Louis XI was negotiating with the Duke of Burgundy, is mentioned by Commynes (book V, ch. 1), who however gives Auxerre, not Lyon, where the King did in fact arrive shortly afterwards; the meeting did not take place because of the events of the war."
+ ],
+ "shrnuti": "Galeazzo Maria instructs his envoys, should Louis XI meet Charles the Bold at Lyon, to treat the King with respect but not to be drawn into any discussion with him. They are to tell the Duke of Burgundy that the King's threats are causing Milan concern.",
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Gingins-La Sarra edition, 1858), with the Czech translation as an aid; not proofread by a human"
+}

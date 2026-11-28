@@ -1,0 +1,34 @@
+{
+ "cislo": 10,
+ "nadpis": "How Charles, Duke of Burgundy, seized the Duchess of Savoy and one of her sons; and how he was defeated and killed before the city of Nancy in Lorraine.",
+ "odstavce": [
+  {
+   "preklad": "When the Duke of Burgundy had been defeated for the second time by the Swiss before Murten, he meant to conduct his affairs by cunning, and undertook an expedition to seize the Duchess of Savoy and her children and take them to Burgundy. I was then at Geneva, and he commanded me on pain of losing my head to seize the Duchess of Savoy and her children and bring them to him; for on that day the said Duchess of Savoy was returning to Geneva. To obey my prince and lord I did as he commanded me, though against my heart, and I seized the Duchess of Savoy and her children right by the gate of Geneva. But the Duke of Savoy was stolen from me – for it was already two o'clock in the night – with the help of some people of our company who were subjects of the Duke of Savoy; and they surely did no more than their duty. And what I did in this I did to save my life, for the Duke, my lord, was such that he wished what he commanded to be done on pain of losing one's head. So I set out, carrying the Duchess of Savoy behind me [on horseback]; her two daughters followed her, and two or three other ladies of her court. We took the road over the mountains to reach Saint-Claude. The second son I had safely in my hands and had him carried by a gentleman, and I thought that I had the Duke of Savoy safe as well; but he had been stolen from me, as I have said. As soon as we had gone some distance, the Duchess's people, namely the lord of Menthon, had torches and lanterns brought and took the Duke of Savoy back to Geneva, at which they were greatly delighted."
+  },
+  {
+   "preklad": "And I, with the Duchess of Savoy and the little son who was not the Duke, crossed the mountains in the dark of night; we came to the place called Mijoux and from there to Saint-Claude."
+  },
+  {
+   "preklad": "And know that the Duke behaved very harshly towards the whole company, and most of all towards me; and I was in danger of my life there, because I had not brought the Duke of Savoy."
+  },
+  {
+   "preklad": "The Duke then departed for Murten [read: Moirans] and from there to Salins, without telling or commanding me anything. Nevertheless I led the Duchess of Savoy after him, and he ordered her to be taken to the castle of Rochefort; from there she was taken to Rouvres in the duchy of Burgundy. From that time I concerned myself neither with her nor with her affairs. Terms were then negotiated with the King of France that he should send for his sister, and this he did: he sent two hundred lances, which had an understanding [a secret arrangement] at the castle, and so the Duchess of Savoy was delivered from the hands of the lord of Burgundy."
+  },
+  {
+   "preklad": "At the time aforesaid the Earl of Warwick forced Edward, King of England, to leave the kingdom. [The King] landed in Zeeland, where the Duke of Burgundy went to visit him and supported him from his own means as best he could, as a brother should do for a brother in such a case. The Duke of York [sic], his brother, also landed there. The King of England was magnificently entertained by Messire Louis de Bruges, lord of Gruuthuse, and the King of England later gave him an earldom and richly rewarded him. King Edward was much loved in England; in the end he returned to his kingdom and drove the Earl of Warwick out of it. Thus in this volume I give an account of many things that happened over six or eight years. And so, in the manner stated above, peace was made between the King of France and the Duke, which caused very great joy in all their lands."
+  }
+ ],
+ "poznamky_prekladu": [],
+ "poznamky": [
+  "Correction of the text: notes of the edition from pp. 235–237 (\"1. Yolande de France…\", \"remarque plus loin… p. 197)\") had been mechanically mixed into paras. 1–3 (and 5). The text has been restored from the raw OCR; one continuous passage of La Marche (the seizure of the Duchess) is therefore divided among paras. 1–3, so that their number does not change. The missing notes of p. 235 and the completed note 6 of p. 236 have been added to poznamky_editora. Also corrected: \"ilestoit\" → \"il estoit\", \"Toutefïois\" → \"Touteffois\", \".à Rouvre\" → \"à Rouvre\", \"contrain dit\" → \"contraindit\".",
+  "Beaune: the event belongs to June 1476 (according to Appiano, the night of 27/28 June). After Murten Charles learned that Savoy was negotiating with Louis XI, and therefore resolved to seize the Duchess.",
+  "The Duchess of Savoy = Yolande of France, Duchess and regent of Savoy, sister of Louis XI. The Duke of Savoy = Philibert I, then eleven years old. The \"second son\" = Charles of Savoy (Duke from 1482).",
+  "Beaune: Philibert was rescued by Ludovico Taglianti of Ivrea (or rather by his tutor, the Count of Rivarola), who hid him in the corn by the roadside; the young prince James Louis was rescued by Louis de Villette. The lord of Menthon = Bernard de Menthon.",
+  "Mijoux (Fr. \"le My Jou\") – according to Beaune a hamlet in the commune of Lajoux (Jura) at the western end of the La Faucille pass, not to be confused with Mijoux near Gex.",
+  "Beaune: the Milanese envoy Appiano wrote from Geneva on 29 June 1476 that the young Duke's escape so enraged Charles that he was close to renouncing his faith and taking his own life.",
+  "\"Morat\" in para. 4 is, according to Beaune, an error for Moirans (a village near Saint-Claude); \"Murten\" is kept in the translation, with this note. Rouvres (Rouvres-en-Plaine) – a ducal castle near Dijon. Rochefort – a castle [?], not identified in the edition (probably Rochefort-sur-Nenon near Dole).",
+  "Para. 5 is a retrospect to the year 1470. Beaune: Edward IV landed at The Hague on 11 October 1470; Charles did not go to visit him in Holland or Zeeland, as La Marche writes, but met him only on 2 January 1471 at Aire. The Duke gave him 500 gold écus a month and later 50,000 florins for his return. Gruuthuse received the earldom of Winchester. Edward landed at Ravenspur on 14 March 1471 (then the battles of Barnet and Tewkesbury). \"Duke of York, his brother\" – so La Marche; the brother who went into exile with Edward was in fact Richard, Duke of Gloucester (the edition does not comment).",
+  "The \"peace\" at the end of para. 5 is evidently the nine-year truce of Soleuvre (1475), with which chapter VII deals (the editors' note on p. 234/1 about Soleuvre still belongs to the preceding chapter)."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (25 November 2026, Beaune–d'Arbaumont edition, 1885); revised against the original by Claude Opus on 26 November 2026; not proofread by a human"
+}

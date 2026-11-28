@@ -1,0 +1,20 @@
+{
+ "cislo": 331,
+ "odstavce": [
+  {
+   "preklad": "331. The names of the lords who were slain in the battle of Nancy."
+  },
+  {
+   "preklad": "First the most mighty and illustrious prince, Lord Charles (Carolus), Duke of Burgundy. Next a great, powerful territorial lord, called the Lord of Wieners. Next Sir Jacob Galiet, Lord of Arragoss. Next Sir Jacob Galmeit, captain from England. Next Sir Friderich von Flers, captain of the Count Palatine. Besides many other mighty lords, knights and squires whose names I do not know, for his true nobility was for the most part nearly all slain with him."
+  }
+ ],
+ "poznamky": [
+  "‘der von Wieners’ = probably Jean de Rubempré, Lord of Bièvres (Knebel ‘herre von Bivers’).",
+  "‘Jacob Galiet, herr von Arragoss’ = the Neapolitan Giacomo Galeotto, commander of the left wing of the cavalry. Tobler points out that in reality he did not fall at Nancy – he escaped across the Meurthe and died only in 1488. Variant: ‘ein herre und graf von Arragossen’.",
+  "‘Jacob Galmeit, capitän von Engellant’ – according to the editor of the Basel chronicles this is probably only Galeotto mistakenly repeated; the Basel sources mention a captured Englishman without a name. Variant: ‘graf und capitan’.",
+  "‘Friderich von Flers’ = Friedrich von Flersheim, captain of the Count Palatine (of the Rhine).",
+  "Variants: heading ‘Der herren namen zem teil’ (the names of the lords in part); ‘mechtiger’ is missing at the territorial lord.",
+  "Checked against the OCR: the names agree; ‘dürluchtig’ → ‘dürlüchtig’ corrected (after the variant)."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}

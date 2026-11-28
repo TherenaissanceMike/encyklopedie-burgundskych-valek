@@ -1,0 +1,35 @@
+{
+ "cislo": 281,
+ "nadpis": "How the Bernese wrote most amicably and urgently to the common imperial cities of the league in Swabia",
+ "odstavce": [
+  {
+   "preklad": "Our friendly and willing service and all that we can do in all matters in honour and loyalty, first. Especially dear, good and faithful friends! We do not doubt that you know how the Duke of Burgundy, relying on his power, has for a considerable time been hostile to the Holy Roman Empire and has come forward with such insolence that he has resolved to draw everything to himself by a cruel violent [?] act and deed. And so that this should be manifest to all our nation and his conduct be easily judged, he first acted at Neuss in such a manner that His Imperial Majesty, you, we and others, for the benefit of the said Empire and of our inherited tongue, were moved to resistance [?] and stood against him, as you are well informed. From the beginning a faithful inner love for our natural language and for the protection of the said Empire, to which we are considerably bound [?], moved us to this; and especially that we were assured in imperial letters of command that no peace or truce would be accepted unless we all who dwell in it were included. Nevertheless, together with other princes, lords and towns who are in a treaty league with our Confederates and ourselves, we have so far resisted the said Duke as a separate party [apart from the rest], and still resist him daily, not without great, heavy and unbearable costs. But we are burdened and assailed much more still by the fact that, with the consent of the Savoyards – of whom, because of their written obligation, we had until now expected no such thing [?] – he has come with all his force into the region of Waadt, which borders our land [?], intending to have a quarrel with no one but our allies and us, and to press upon us in life, honour and property. For he firmly hopes that, if he succeeded against us, no further resistance would then come from anyone of our tongue. The desire for the Roman crown gives his heart no rest until he attains it without hindrance, as you yourselves can weigh with your understanding [?]. And as our praiseworthy forefathers so honourably and chivalrously defended, maintained and won for us honour, property, people and land, and left them to us as an inheritance, so we – as the duty of natural law also obliges us, from which no one turns away [?] – have the intention, with the help of merciful God and our allies, to deliver this from violence, all the more since, as the nearest neighbours, we do not wish to let any shameful curtailment and subjection grow that would fall upon the Holy Empire, upon you and others, nor to burden you with it. But since the said Duke acts with great power and daily with many princes, lords and others further and harder, it befits not only us but all the valiant to resist this and to contribute considerably their help, assistance and support, so that by common strength one may proceed against him the more successfully. Therefore, in view of this and of the inherited loyalty, love and friendship that prevailed between your forefathers and ours, and on which we undoubtedly rely towards you and all your allies, we did not wish to keep from your fraternal love this matter, which you can weigh more deeply than we can set out in words. We earnestly ask, since our defence nevertheless affords you a respite and relief, that you kindly see to it that a considerable number of marksmen with hand guns, powder and other help come to us without delay, so that we may persevere in resistance. Then, with the help of the Almighty and of you, our Confederates and allies, we will stand against him so manfully, chivalrously and with hopeful minds that we trust in God that all of us together will shake off by hand [?] him, the destroyer of the German tongue, who longs to shed Christian blood; in this we will spare neither life, nor honour, nor property. In whatever way we can repay your fraternal love in all other and further matters, we shall gladly do so. And although we expect this and all honour from you, we nevertheless ask your kind answer by the messenger. Given on the Monday before St Valentine in the year [14]76."
+  },
+  {
+   "preklad": "To such a friendly letter the men of Nuremberg and the other cities of the league gave the Bernese a very feeble answer: that because of their poverty and neighbouring lands they could not manage it, and that they themselves had to bear considerable costs for mercenaries and other things; they would, however, take further counsel together and then reply. That reply never came, which caused great ill feeling."
+  }
+ ],
+ "poznamky_prekladu": [
+  "Date of the letter \"an mentag vor Valentini Anno lxxvjto\" = Monday 12 February 1476 (Julian calendar).",
+  "The letter is stylistically very convoluted (chancery German); translated according to the sense. Uncertain places: \"hantliche[r][?]\" (violent), \"verhoden\" (perhaps \"verheden\", to resistance), \"beyädet[?]\" (bound, the same uncertain word as on p. 383), \"berürnach[?]\" (perhaps \"berürende\", bordering), \"gemüde[?]\" (mind, understanding), \"sliffet\" (turns away), \"ab zů laden\" (to shake off, to sweep away).",
+  "\"fürderlichen se on verzug\": a verb has evidently dropped out of the manuscript (perhaps \"fürderlichen [zů schicken] on verzug\"); rendered \"to come to us without delay\".",
+  "\"gegenwer\" in the letter = resistance; \"büchsen Schützen\" = marksmen with guns (hand guns).",
+  "\"landschaft der Wätt\" = Waadt (Vaud).",
+  "\"dz wir in der keiserlichen maiestat gebots briefen gesichert wurden\": an allusion to the assurance during the war of Neuss (1474–1475) that the Emperor would not make peace without his allies; Frederick III nonetheless concluded one with Charles (outside the transcription)."
+ ],
+ "poznamky": [
+  {
+   "strana": 618,
+   "text": "\"verhoden\": perhaps \"verheden\" (to resistance); \"beyädet\": the same uncertain word as on p. 383; \"berürnach\": uncertain (perhaps \"berürende\")"
+  },
+  {
+   "strana": 619,
+   "text": "\"fürderlichen se on verzug\": a word was evidently omitted (perhaps \"fürderlichen [zů schicken] on verzug\")"
+  },
+  {
+   "strana": 620,
+   "text": "date \"mentag vor Valentini Anno lxxvjto\" = 12 February 1476"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original by Claude Opus on 25 November 2026; not proofread by a human"
+}

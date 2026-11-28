@@ -1,0 +1,31 @@
+{
+ "cislo": 87,
+ "nadpis": "Here my lords of Lucerne bought Werdenberg from the Counts von Musackx, ruled it for six years, and then gave it to one von Castelwart to buy. He became their burgher and finally fell at Dornach. Then [Werdenberg] passed to the lords von Höwen",
+ "odstavce": [
+  {
+   "preklad": "In the year fourteen hundred and eighty-six my lords of Lucerne bought from the counts von Musackx the castle, town and lordship of Werdenberg with its lands for twenty-two thousand gulden; a tax was levied in Lucerne for this and [the purchase price] was paid from it. They began to administer the lordship through bailiffs and installed as the first bailiff Volrich Veiss for two years, after him Hans Sunenberg for two years and for the last two years Hans Grepper, all of them from the council. There was also an illegitimate [son] of the von Musackx there, called Herr Caspar, a simple-minded priest; my lords gave him a benefice, which had also been agreed at the purchase. Meanwhile the man from Castelwart petitioned my lords of Lucerne to let him buy the lordship just as it had come to them, and to accept him as a burgher in the process. For many reasons my lords did so, for [the lordship] did not lie conveniently for them and was not to the liking of all the Confederates, although nobody could have forced my lords out of it. So they agreed and gave it to him, but on the terms that he and his heirs and those of the lordship were to be burghers [?] in Lucerne, and a great sum of money remained with him on it at interest. But he kept the right of citizenship badly, for in the Swabian War he marched against all the Confederates and fell at Dornach, and so Werdenberg passed to the young lords von Höwen as his heirs."
+  }
+ ],
+ "poznamky_prekladu": [
+  "“graffen von musackx” = the counts of Sax-Misox (outside the transcription); the name is kept as in the source. The year 1486 is also in the margin; according to other sources Lucerne bought Werdenberg as early as 1485 (outside the transcription, unverified, discrepancy left as it is).",
+  "“stür” translated “tax”; “bevogten” = to administer through bailiffs. The names of the bailiffs are kept as in the source.",
+  "“ein torechter priester” = a simple-minded (foolish) priest; “pfrůnd” = benefice.",
+  "“burg[er][?]” – the expansion is uncertain.",
+  "Schwabischer krieg = the Swabian War of 1499, the battle of Dornach on 22 July 1499 (outside the transcription). The rubric has “dornach”, the text “tornach”."
+ ],
+ "poznamky": [
+  {
+   "strana": 269,
+   "text": "space for the initial J left blank (not filled in), first four lines indented"
+  },
+  {
+   "strana": 269,
+   "text": "rubric: manuscript “dornach”, text below “tornach”; last line of the edition corrupt (“vnd alſo ge an die jungen heren von Höwen 80 ſin erben”), manuscript “vnd also wärdenberg an die jungen heren von höwen alß sin erben”."
+  },
+  {
+   "strana": 270,
+   "text": "the 1862 edition has the marker “Fol. 133 b.” here"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation of our own transcription of manuscript S 23 fol. (25 November 2026); revised against the original transcription by Claude Opus on 26 November 2026; not proofread by a human"
+}

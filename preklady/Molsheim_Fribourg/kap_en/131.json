@@ -1,0 +1,24 @@
+{
+ "cislo": 131,
+ "odstavce": [
+  {
+   "preklad": "131. How a great force of Lombards came over the Great St Bernard Pass and was cut down by the men of Valais."
+  },
+  {
+   "preklad": "Item, on the Wednesday of the Easter holidays in the year [14]76 a great host from Lombardy came over the Great St Bernard, wishing to march to the Duke of Burgundy; some of them had come out of service in Venice and wished to earn other pay, which they indeed soon received. The men of Valais learned of this, and others who had also been with them before, and they marched a good four German miles to meet them, attacked them manfully with a shout and struck dead over a thousand men of the Lombards, as the opposing side afterwards related. Besides this, many of them rode into the lake, and they too were all drowned. And the men of Valais won great booty in ready money, horses, clothes and other things. Moreover, as is said, [the Lombards] had not many good weapons, for they were many and thought that no one would dare to attack them."
+  },
+  {
+   "preklad": "Afterwards further attacks were made, and considerable damage done, by the men of Valais and other fresh comrades whom the Bernese sent them, with guns and artillery, and they always succeeded well."
+  }
+ ],
+ "poznamky": [
+  "OCR corrections: note markers (“’)”, “*”, “3 )”, “4 )”) and line numbers (“m”, “is”, “I”, “s»”) removed, “zii” → “zü”. The text is divided into two paragraphs following the edition (new paragraph at “Darnach so sind…”).",
+  "Reference to Schilling: both the “schilling” field and Büchi’s reference give C. 238, but in content the chapter corresponds to Schilling’s chap. 233 (the fight at Sembrancher; chap. 238 concerns the Margrave of Hachberg), and the following chap. 132 continues with “C. 233, Fortsetzung”. This is evidently an OCR error (238 for 233); the field has been left unchanged.",
+  "Date: Wednesday of the Easter holidays 1476 = 17 April 1476 (Büchi).",
+  "Büchi: Schilling gives 1,800 men, and Gundelfingen has the same number of horsemen; according to Gundelfingen the men of Valais first killed 30 men posted on guard. The men of Fribourg sent 10 men to the garrisons of Saint-Maurice and Conthey, and the bishop reimbursed them for this (Ochsenbein).",
+  "“der inen ouch bald wart” (other pay “which they indeed soon received”) is ironic: death is meant. “in den sew” = into the lake, most probably the small lake by the hospice on the Great St Bernard Pass (not in Büchi) [?]. “mit büchsen und geschütz”: translated generally as “with guns and artillery”.",
+  "Variant S adds that the Duchess of Savoy hoped the Duke of Burgundy would slay and drive out Bern, Fribourg and all the Confederates.",
+  "Compared with Schilling: “over a thousand” killed instead of 1,800; many were drowned in the lake, whereas in Schilling they perished in the snow; the Bernese send the men of Valais “fresh comrades” with guns and artillery (Schilling speaks only of the Bernese who were with them)."
+ ],
+ "prelozil": "Claude Opus (AI), 26 November 2026, from the original (Büchi's edition, 1914), with the Czech translation as an aid; not proofread by a human"
+}

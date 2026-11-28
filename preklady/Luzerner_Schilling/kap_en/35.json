@@ -1,0 +1,26 @@
+{
+ "cislo": 35,
+ "nadpis": "How my lords of Lucerne marched out at once on the letter of the Bernese and also of the men of Fribourg",
+ "odstavce": [
+  {
+   "preklad": "When this message came to Lucerne before my lords, and when the letters of the honest people and faithful guardians of Bern and of Fribourg had been laid before them, read and understood, my lords of Lucerne marched out at once and marched staunchly to their aid. The valiant men of Solothurn did the same, as did the worthy people of Basel. From the other cantons, however, no one came there at that time. This was not done in ill will, however, for there was not so much need of it and the expense could well be spared. And so they marched to Grandson [?], which indeed belonged to the Lady of Savoy. It was taken without any effort and garrisoned."
+  }
+ ],
+ "poznamky_prekladu": [
+  "“granson[?]”: the reading in the manuscript is uncertain; from the context (ch. 36) it is Grandson.",
+  "“jm bösen” = in ill will, from ill intent; Schilling excuses the absence of the other cantons.",
+  "“on alle not” = without difficulty, without fighting.",
+  "Compared with Bern 3: Bern 3 describes the capture of Grandson in detail and with an assault (ch. 168–171, end of April and 1 May 1475); Lucerne says that Grandson was taken “without any effort”."
+ ],
+ "poznamky": [
+  {
+   "strana": 182,
+   "text": "in the heading the 1862 edition reads “one vßzugend”, the manuscript clearly has “angendes vßzugend”; several words in ll. 2–8 have been traced over by a later hand in darker ink"
+  },
+  {
+   "strana": 183,
+   "text": "the 1862 edition has the mark “Fol. 91.” here"
+  }
+ ],
+ "prelozil": "Claude (AI), from the Czech translation of our own transcription of manuscript S 23 fol. (25 November 2026); revised against the original transcription by Claude Opus on 26 November 2026; not proofread by a human"
+}

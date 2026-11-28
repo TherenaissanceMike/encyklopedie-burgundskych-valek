@@ -1,0 +1,44 @@
+{
+ "cislo": 187,
+ "nadpis": "No. 804 Schaffhausen, 10 August 1475 – bishopric of Constance; No. 805 Bern, 14 August 1475 – receipt for 10,000 livres tournois; No. 806 Bern, 25 August 1475 – administration and defence of Orbe, Jougne and Grandson",
+ "odstavce": [
+  {
+   "preklad": "**No. 804 – Schaffhausen, 10 August 1475** (St Lawrence). Archiv Basel: Offnungsbuch, V. 138."
+  },
+  {
+   "preklad": "A diet was to be held here on account of the two bishops of Constance. — The acts are missing."
+  },
+  {
+   "preklad": "1475, 10 July. Ulm. Mandate of Emperor Frederick concerning the upholding of Count Otto von Sonnenberg in possession of the bishopric of Constance by virtue of the Concordats of the German nation, etc. etc. Staatsarchiv Luzern: Allgemeiner Abschiedeband B. 108."
+  },
+  {
+   "preklad": "**No. 805 – Bern, 14 August 1475.** Staatsarchiv Bern: Lateinisches Missivenbuch A. 395 b."
+  },
+  {
+   "preklad": "Bern gives a receipt, for itself and in the name of the Confederates in common, for 10,000 livres tournois paid to it by Johann Briçonnet, receiver-general of the King of France, by virtue of a cession by Duke Sigismund of Austria and in his name, on account of his French pension, for the help the Confederates gave him at Héricourt."
+  },
+  {
+   "preklad": "Compare ibid. 361 a. b., acts relating to this cession."
+  },
+  {
+   "preklad": "**No. 806 – Bern, 25 August 1475** (Friday after St Bartholomew). Staatsarchiv Bern: Deutsches Missivenbuch, C. 548."
+  },
+  {
+   "preklad": "a. Concerning the bailiff (Landvogt) at Orbe it has been decided that he shall remain, as was discussed before and as he has now also been put forward by the men of Fribourg. b. At Jönye (Jougne) captains are to be appointed by the four towns, and these are to designate from among themselves the chief captain, who is to act in all matters with their counsel. c. Each town is to send within eight days 90 mercenaries to the places where they belong, and if anyone needs to be relieved, that is to be done as well; for according to warnings that have come in this is necessary, especially as the lords of Bern are now withdrawing from the field."
+  },
+  {
+   "preklad": "d. The captains at the castles are to see that the necessary building work is carried out by the conquered people. If the lords of Orbe had formerly given anyone money for this purpose, such persons are to be held to fulfil the obligation they took on in that respect. If the mercenaries are employed on such work, they are to be paid a suitable wage for it. e. The captains are also to see to the proper receipt of the rents (Zinse), annuities (Gülten), etc., and to have the courts held."
+  },
+  {
+   "preklad": "f. The captains are to provide whatever serves the defence of the castles, whether it be pulling down the bulwarks at Grandson or having the guns mounted (fassen) there and in other places; should the guns be lacking in anything, the four towns are, as all need requires,"
+  }
+ ],
+ "poznamky": [
+  "No. 804: St Lawrence = 10 August 1475. The two bishops of Constance: Otto von Sonnenberg (elected by the chapter, supported by the Emperor) and Ludwig von Freiberg (provided by the pope, backed by Austria) (not in the text). [Corrected in the English: the Czech note reverses the roles. The original shows the Chapter and the Elect of Constance complaining against von Freiberg, the Emperor upholding Count Otto von Sonnenberg (p. 187, para. 2) and urging the pope to confirm him (p. 189, para. 6), and the Duke of Austria backing von Freiberg (p. 185, para. 1).]",
+  "No. 805: Jean Briçonnet, “receveur général” of the King of France (not in the text). The cession: Sigismund of Austria ceded to the Confederates part of his French pension as a reward for their help at Héricourt (13 November 1474).",
+  "No. 806: Friday after St Bartholomew = 25 August 1475. Four towns take part (Bern, Fribourg, Lucerne, Solothurn?) – Basel, which was the fifth in Nos. 800–801, is evidently absent here (not in the text, uncertain).",
+  "“Büchsen fassen” = to mount the barrels on carriages or stocks; translated “mounted” – interpretation [?]. “Bollwerke” = bulwarks (advanced bastions), per the glossary.",
+  "OCR corrected against the scan: the figure 90 Söldner (OCR “00”), Briçonnet, A. 395 b, C. 548, B. 108, “jetzt”, “Büchsen fassen”."
+ ],
+ "prelozil": "Claude Opus (AI), 27 November 2026, from the original (Segesser's edition, OCR corrected against the scan), with the Czech translation as an aid; not proofread by a human"
+}

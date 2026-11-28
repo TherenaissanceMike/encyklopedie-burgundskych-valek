@@ -1,0 +1,47 @@
+{
+ "cislo": 21,
+ "nadpis": "Here follows the song that was composed about this campaign",
+ "odstavce": [
+  {
+   "preklad": "Up with great clamour / and be you all brisk and merry / Bern, Solothurn, make haste / God grant us fortune and success / You valiant Confederates / you are to grasp this matter / as I have heard / do not abandon one another / as your forefathers did /"
+  },
+  {
+   "preklad": "Zurich, Bern / Lucerne, Solothurn / Uri, Schwyz / Unterwalden / Zug, Glarus, take heed / up with great clamour / the lordship has broken / what was agreed / remember it early and late / I believe it will be avenged / and that with wise counsel /"
+  },
+  {
+   "preklad": "You fox-like [?] lordship / you have done wrong / in acting so wickedly / against the Confederates / you rob the roads / and take from many what is theirs / this brings much heartfelt pain / you [?] pervert it / though it is meant to be a good friend /"
+  },
+  {
+   "preklad": "I believe it will be avenged / that great arrogance / the peace is broken / truly it will profit no one / the bear is awakened / deep from his den / [..] [?] with roaring [?] / he is ever undaunted / as I feel the truth /"
+  },
+  {
+   "preklad": "You hear him pipe and drum / today his resolve could be seen / he came into the Sundgau / Hésingue fared ill in it / Pratteln and Blotzheim [?] burned / Habsheim was struck by it / there Rixheim [?] very fine / Brunstatt had to be taken / Esch [?] and many a man saw it /"
+  },
+  {
+   "preklad": "Zillisheim was destroyed / and Froeningen was not spared either / Wattwiller was overpowered [?] / the castle called Sultwil [?] / Bollwiller was besieged / Hagenbach came to know [the bear] / Uffholtz was burned / fourteen towns and castles by name / which were well known /"
+  },
+  {
+   "preklad": "The bear marched with clamour / over the Ochsenfeld / up, you lordship all / and join battle [?] / as here on this plain / I will meet you / mark that well / you keep saying / that he will not dare come out here /"
+  },
+  {
+   "preklad": "Bern, Fribourg, Solothurn / marched there to Thann / they took heed of the mountain / their mind was set on the suburb / that they burned / at Thann it went hard with them / many a tender lady weeps / Hertzstein [?] was taken / and that very quickly /"
+  },
+  {
+   "preklad": "What Zurich and Schwyz with clamour / achieved on this campaign / Lucerne and all the others / that is greatly praiseworthy / all the Confederates truly / besieged the castle of Altkirch / and burned the greater part [?] [of the country] / chivalrously and openly / it is well known to many /"
+  },
+  {
+   "preklad": "Whoever sings us this song / wishes us all good / God grant that we prosper / keep us in Thy protection / Mary, pure Virgin / for Thy mercy's sake / grant us peace and protection / Thy dear child I have in mind / who has denied no one anything / Amen /"
+  }
+ ],
+ "poznamky_prekladu": [
+  "A song on the expedition into the Sundgau in the summer of 1468 (the Mulhouse war), translated stanza by stanza without rhyme; verses separated by \" / \". The bear (ber) = Bern (the heraldic animal).",
+  "Stanza 3: \"füchssrichen[?]\" – reading uncertain, perhaps \"fox-like, cunning\"; \"das bat[?] tůn ir verkeren\" – sense unclear.",
+  "Stanza 4: \"man sucht[?] [..]ett[?] dem brül[?]\" – the verse is largely illegible, not translated coherently.",
+  "Places (identification from outside the transcription): Hesingen = Hésingue, Brattellen = Pratteln (near Basel), Blotzen = perhaps Blotzheim, Habkessen = Habsheim, Richessen = perhaps Rixheim, Brunstat = Brunstatt, Esch = uncertain (perhaps Eschentzwiller), Zillissen = Zillisheim, Fronyngen = Froeningen, Wattwil = Wattwiller, Sultwil = uncertain (perhaps Soultz), Bolkwil = Bollwiller, Vffholtz = Uffholtz, Tann = Thann, Hertzstein = perhaps the castle of Hirtzenstein near Wattwiller, Altkilchen = Altkirch.",
+  "Stanza 5: \"überhöret\" rendered \"overpowered [?]\" (perhaps \"überhört\" = taken by surprise, or \"zerstört\").",
+  "Stanza 6: \"tůnd ein nider gelt[?]\" – sense unclear; freely \"join battle [?]\".",
+  "Stanza 8: \"den meretal[?]\" – perhaps \"mertal\" = the greater part (of the country); another reading would be a place name."
+ ],
+ "poznamky": [],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original by Claude Opus on 25 November 2026; not proofread by a human"
+}

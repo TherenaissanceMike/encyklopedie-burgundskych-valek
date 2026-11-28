@@ -1,0 +1,21 @@
+{
+ "cislo": 7,
+ "odstavce": [
+  {
+   "preklad": "7. How those two hundred soldiers plundered and burnt the fine village of Brunstatt."
+  },
+  {
+   "preklad": "After that the captains of the Bernese and the men of Solothurn agreed with the men of Mulhouse and one morning early marched to the village of Brunstatt – it was surrounded by a strong water moat – and arrived in such a way that no one noticed them except those in the castle and in the church tower, who shot at them. They nevertheless set to work, plundered the village together, attacked the churchyard and the tower and put such fear and distress into them that they surrendered. There were about twenty men there, and they were taken as prisoners to Mulhouse."
+  },
+  {
+   "preklad": "In the church and in the tower very many goods were also found, which people had put away there for safety; and in the village they also found much wine, which they likewise carried away with them. The next day they took the outer ward by the castle, took some wine there too, and burnt the whole village."
+  }
+ ],
+ "poznamky": [
+  "Dates: Brunstatt was plundered on the Monday before Corpus Christi = 13 June 1468, the outer ward on Tuesday 14 June (Mulhouse record, Cartulaire III, 236). The number of 20 prisoners is confirmed by a letter of Kaspar ze Rin of 18 June (Tobler).",
+  "Tobler: ‘kilchof’ is the reading of the Bern manuscript; ‘kilchdorf’ in the Zurich one is an error. Kilchof here is the fortified churchyard around the church (outside Tobler). ‘flöcken’ = to put away for safety (glossary).",
+  "Variants: the prisoners ‘fürtent si mit inen gevangen gen Mülhusen’; everything put away ‘das nament si alles’; the wine ‘fürtent si allen hinweg’; at the end ‘und fürten vil gütes von dannen und wart also das schön dorf ouch verbrant’.",
+  "OCR corrections: a fragment of a running head and line numbers removed (‘ot Fu „er Ne’), stray ‘:’ and ‘)’ (note reference) after ‘gelegen’; ‘oüch’ → ‘ouch’, ‘am’ slos’ → ‘am slos’, ‘Muüulhusen’ → ‘Mülhusen’."
+ ],
+ "prelozil": "Claude (AI), from the Czech translation (24 November 2026); revised against the original (Tobler's edition) by Claude Opus on 26 November 2026; not proofread by a human"
+}
