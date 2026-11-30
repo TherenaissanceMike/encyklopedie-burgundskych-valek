@@ -1,0 +1,24 @@
+{
+ "cislo": 3,
+ "shrnuti": "Duke Sigismund of Austria pledges the landgraviate of Alsace and the county of Ferrette (Pfirt) to Charles the Bold for 50,000 Rhenish gulden, because he cannot hold them in peace on account of the Swiss. The edition lists the pledged castles and towns, among them Laufenburg, Rheinfelden, Säckingen and Waldshut.",
+ "odstavce": [
+  {
+   "preklad": "The Treaty of Saint-Omer: the Austrian lands on the Upper Rhine pledged to Burgundy, 9 May 1469"
+  },
+  {
+   "preklad": "[Editor’s abstract] Duke Sigismund of Austria pledges to Duke Charles of Burgundy and Brabant a number of towns and castles (“cities, castles and towns”), some of them neighbouring the county of Burgundy, which “because of the insolence and rebellion of the Swiss and their adherents, our enemies” he could not “enjoy in peace”, for 50,000 Rhenish gulden, namely the landgraviate of Alsace and the county of Ferrette (Pfirt)"
+  },
+  {
+   "preklad": "and individually, each with its appurtenances: the castle and lordship of Ortemberg, the town of Berkcheim, the castle and town of Ensisheim, the castle of Ysenheim, the castle of Landser, the castle, town and lordship of Ferrette (Pheretarum), the castle, town and lordship of Altkirch, the castle, town and advocacy of Thann, the town of Sennheim with the village of Steinbach, the town of Masmünster, the town of Rotemberg with the place where the castle used to be, the castle, town and lordship of Blumberg, the castle, town and lordship of Beffort (Belfort), the castle site with the lordship and offices of Rosenfels, the castle, town and lordship of Thattenried, the place and town in which stood the castle of Rheinfelden called the Stone, with its lordships and appurtenances on this side of the Rhine and beyond, the town of Rheinfelden, the town of Säckingen, the town, castle and lordship of Laufenburg, the town of Waldshut and the castle of Hauenstein with its borough and the County of the Forest (the Black Forest)."
+  },
+  {
+   "preklad": "By a treaty of the same day Duke Sigismund allowed Charles the Bold also to redeem the pledges resting on the said towns and castles."
+  }
+ ],
+ "poznamky": [
+  "Edition: SSRQ AG I/6 (Die Stadtrechte von Laufenburg und Mellingen), Laufenburg no. 127, pp. 122–123 (editor’s abstract with Latin excerpts); original: Archives départementales de la Côte-d’Or, B 1049",
+  "The edition prints only a German abstract with Latin excerpts. The full text is printed elsewhere, e.g. in L. Stouff, Les origines de l’annexion de la Haute-Alsace à la Bourgogne (1901), II, pp. 99–103. The Rheinfelden volume (AG I/7, no. 154) refers to the same treaty.",
+  "The place names in the list are mostly left as in the charter; current names are given only where they are certain."
+ ],
+ "prelozil": "Transcribed from the page images of the SSRQ edition and translated by Claude (Anthropic), 2026-11-30; not yet proofread."
+}

@@ -1,0 +1,22 @@
+{
+ "cislo": 16,
+ "nadpis": "22b. Reiskosten und Hauptmannswahl in Freien Ämtern. 1475 Dezember 20. (Mitwochen vor Thome abostoli) Luzern",
+ "rok": 1475,
+ "edice": "SSRQ AG II/8 (Freie Ämter), č. 22b, s. 104; StALU, Absch. B 53 (regest: Eidg. Absch. II 575, č. 825h)",
+ "shrnuti": "Sněm Spříseženců se ptá, zda náklady na hejtmany ve Svobodných úřadech (Wagental) mají nést Spříseženci nebo samy úřady a zda si úřady mají volit vlastního hejtmana místo fojta. Odpověď se má dát na sněmu v Badenu.",
+ "odstavce": [
+  {
+   "text": "22b. Reiskosten und Hauptmannswahl in Freien Ämtern. 1475 Dezember 20. (Mitwochen vor Thome abostoli) Luzern",
+   "preklad": "Kdo platí výpravy a kdo volí hejtmana ve Svobodných úřadech, Luzern 20. prosince 1475"
+  },
+  {
+   "text": "[Aus dem Abschied:] Von des vogtz im Wagental und der im Wagental [oder Fryen Emptern] wegen von der reis und eins houptmans wegen heim bringen, wie man sich hinfür mit den houptlüten halten wel, wer den costen geben söl, es sig die Eidgnossen old die Empter, oder dz hinfür sy in Emptren ein houptman setzen und das ein vogt nit mer ir houptman sig. Darumb sol man antwurt geben uf dem tag zů Baden; […]",
+   "preklad": "[Ze sněmovního výnosu (abscheid):] Ohledně fojta ve Wagentalu a lidí ve Wagentalu [neboli ve Svobodných úřadech], pokud jde o výpravu a hejtmana, donést domů: jak se má napříště postupovat s hejtmany, kdo má platit náklady, zda Spříseženci nebo úřady, anebo zda mají napříště v úřadech ustanovit hejtmana sami, aby jejich hejtmanem už nebyl fojt. Odpověď se má dát na sněmu v Badenu; […]"
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ AG II/8 (Freie Ämter), č. 22b, s. 104; StALU, Absch. B 53 (regest: Eidg. Absch. II 575, č. 825h)",
+  "Slova „oder Fryen Emptern“ doplnila nad řádkem pozdější ruka. „Heim bringen“ znamená, že poslové mají věc předložit doma svým vládám. Den v týdnu souhlasí: 20. prosince 1475 byla středa. Edice otiskuje jen výňatek."
+ ],
+ "prelozil": "Přepis podle obrázků stran edice SSRQ a překlad: Claude (Anthropic), 2026-11-30; bez lidské korektury."
+}

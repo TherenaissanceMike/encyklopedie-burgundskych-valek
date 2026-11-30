@@ -1,0 +1,17 @@
+{
+ "cislo": 12,
+ "shrnuti": "A few weeks before Hagenbach’s fall the commune again swears loyalty to Burgundy, once more “by way of pledge”. If anyone should try to press them further, its members promise one another mutual help.",
+ "odstavce": [
+  {
+   "preklad": "Rheinfelden again swears to the Duke of Burgundy, 2 March 1474"
+  },
+  {
+   "preklad": "In the year etc. 74, on the Wednesday before St Fridolin’s day, the Schultheiss, council, the four and the six and the whole commune came to an agreement and swore bodily to God and the saints, with raised fingers and dictated words, to be loyal, obedient and at the service of our gracious lord of Burgundy by way of pledge, as they had sworn before, and, if anyone otherwise sought to press them further, to stand by and help one another faithfully and in this to obey the Schultheiss and council."
+  }
+ ],
+ "poznamky": [
+  "Edition: SSRQ AG I/7 (Das Stadtrecht von Rheinfelden), no. 175, p. 161; StA Rheinfelden, council minutes 1474",
+  "The volume’s electronic table of contents gives the title “Eid der Stadt gegen den Herzog von Burgund”. Here “gegen” means “to”: it is not an oath against the duke. The weekday is correct: 2 March 1474 was a Wednesday. Hagenbach was taken prisoner at Breisach in April and executed on 9 May 1474."
+ ],
+ "prelozil": "Transcribed from the page images of the SSRQ edition and translated by Claude (Anthropic), 2026-11-30; not yet proofread."
+}

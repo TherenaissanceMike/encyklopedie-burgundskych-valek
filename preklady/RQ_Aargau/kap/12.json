@@ -1,0 +1,22 @@
+{
+ "cislo": 12,
+ "nadpis": "175. Eid, den Rheinfelden dem Herzog von Burgund leistet. 1474 III. 2.",
+ "rok": 1474,
+ "edice": "SSRQ AG I/7 (Das Stadtrecht von Rheinfelden), č. 175, s. 161; StA Rheinfelden, radní protokol 1474",
+ "shrnuti": "Pár týdnů před pádem Hagenbacha obec znovu přísahá věrnost Burgundsku, opět „jako zástava“. Kdyby je chtěl někdo utlačovat dál, slibují si členové obce vzájemnou pomoc.",
+ "odstavce": [
+  {
+   "text": "175. Eid, den Rheinfelden dem Herzog von Burgund leistet. 1474 III. 2.",
+   "preklad": "Rheinfelden znovu přísahá burgundskému vévodovi, 2. března 1474"
+  },
+  {
+   "text": "Anno etc. LXXIIII vff mittwochen vor sant Fridlins tag sind schultheis, rat, vier vnd segs vnd die gantz gemeynd eyns worden vnd haben gesworen liplich zu got vnd den heiligen mit vffgehepten fingern vnd gelerten worten, vnserm gnedigen herren von Burgunn getruw, gehorsam vnd gewertig ze sin in phandswise, wie sy des vor gesworen haben, vnd, ob sy sust yemand wyter trengen wolte, eynander mit truwen bystand vnd hilff ze tund vnd schultheissen vnd rat darinn gehorsam ze sind.",
+   "preklad": "Roku atd. 74 ve středu před svatým Fridolínem se starosta, rada, čtyři a šest a celá obec dohodli a tělesně přísahali Bohu a svatým se zdviženými prsty a předříkanými slovy, že budou našemu milostivému pánu burgundskému věrni, poslušni a k službám jako zástava, jak to už dříve přísahali, a že kdyby je jinak chtěl někdo dále utlačovat, budou si navzájem věrně stát po boku a pomáhat a budou v tom poslušni starosty a rady."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ AG I/7 (Das Stadtrecht von Rheinfelden), č. 175, s. 161; StA Rheinfelden, radní protokol 1474",
+  "Elektronický obsah svazku uvádí název „Eid der Stadt gegen den Herzog von Burgund“. Slovo „gegen“ tu znamená „vůči“: nejde o přísahu proti vévodovi. Den v týdnu souhlasí: 2. března 1474 byla středa. Hagenbach byl zajat v Breisachu v dubnu a popraven 9. května 1474."
+ ],
+ "prelozil": "Přepis podle obrázků stran edice SSRQ a překlad: Claude (Anthropic), 2026-11-30; bez lidské korektury."
+}

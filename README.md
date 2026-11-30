@@ -20,8 +20,16 @@ Dobové kroniky, deníky, sněmovní záznamy a depeše k burgundským válkám 
 | Jean Molinet, *Chroniques* (francouzsky) | | J.-A. Buchon, Paris 1827 | `preklady/Molinet_Chroniques/kap/` (39 kapitol) |
 | Depeše milánských vyslanců (Panigarola, Appiano, Petrasanta…; italsky) | Milán, Archivio di Stato | F. de Gingins-La Sarra, Paris–Genève 1858 | `preklady/Gingins_Depese_milanske/kap/` (287 depeší 1473–1477, čísla podle edice) |
 | Právní prameny Bernu a Murtenu (přísahy, nařízení, soupisy, listiny) | Bern, Staatsarchiv; Murten, Stadtarchiv | Sammlung Schweizerischer Rechtsquellen BE I/1–2, BE I/11, FR I/1/1 | `preklady/SSRQ_pravni_prameny/kap/` (19 dokumentů 1470–1479) |
-| Luzernská nařízení a polní řád | Luzern, Staatsarchiv | Sammlung Schweizerischer Rechtsquellen LU I/3 (K. Wanner 2005) | `preklady/RQ_Luzern/kap/` (15 dokumentů 1468–1479) |
-| Prameny kantonu Fribourg | Fribourg, Staatsarchiv | Sammlung Schweizerischer Rechtsquellen FR I/2/9 (online), FR I/1/4 | `preklady/RQ_Fribourg/kap/` (5 dokumentů 1475–1478) |
+| Luzernská nařízení a polní řád | Luzern, Staatsarchiv | Sammlung Schweizerischer Rechtsquellen LU I/3 (K. Wanner 2005), LU II/3 | `preklady/RQ_Luzern/kap/` (16 dokumentů 1468–1480) |
+| Prameny kantonu Fribourg | Fribourg, Staatsarchiv | Sammlung Schweizerischer Rechtsquellen FR I/2/9 (online), FR I/1/4, FR I/1/3 | `preklady/RQ_Fribourg/kap/` (6 dokumentů 1475–1478) |
+| Nařízení města Biel | Biel, Stadtarchiv | Sammlung Schweizerischer Rechtsquellen BE I/13 | `preklady/RQ_Biel/kap/` (2 dokumenty 1475 a 1477) |
+| Prameny kantonu Zug | Zug, BAZug; Solothurn, Staatsarchiv | Sammlung Schweizerischer Rechtsquellen ZG 1.1 | `preklady/RQ_Zug/kap/` (2 dokumenty 1477) |
+| Prameny kantonu Aargau | městské archivy (Bremgarten, Brugg, Rheinfelden, Laufenburg, Lenzburg, Aarau), státní archivy Aargau a Luzern, Dijon | Sammlung Schweizerischer Rechtsquellen AG I/1, I/2.1, I/2.2, I/4, I/6, I/7, II/8, II/10 | `preklady/RQ_Aargau/kap/` (19 dokumentů 1465–1476) |
+| Prameny kantonu St. Gallen | Luzern, Staatsarchiv | Sammlung Schweizerischer Rechtsquellen SG III/4 (online), SG I/2/3 | `preklady/RQ_StGallen/kap/` (2 dokumenty 1475–1476) |
+| Prameny kantonu Thurgau | Bischofszell, Bürgerarchiv | Sammlung Schweizerischer Rechtsquellen TG II/2 | `preklady/RQ_Thurgau/kap/` (2 dokumenty 1475 a 1478) |
+| Prameny kantonu Vaud (latinsky) | obecní archivy Rossinière a Yverdon | Sammlung Schweizerischer Rechtsquellen VD B 2 | `preklady/RQ_Vaud/kap/` (2 dokumenty 1476 a 1480) |
+| Prameny kantonu Valais (německy a latinsky) | Bern, Staatsarchiv; opis ABS | Sammlung Schweizerischer Rechtsquellen BE II/1.1, VS II/2/1 | `preklady/RQ_Valais/kap/` (2 dokumenty 1475–1476) |
+| Prameny kantonu Ženeva (latinsky) | Ženeva, Archives d’État; Bern, Staatsarchiv | Sammlung Schweizerischer Rechtsquellen GE 2 | `preklady/RQ_Zeneva/kap/` (4 dokumenty 1477–1480) |
 
 U každého pramene je vedle `kap/` (český překlad) i `kap_en/` s anglickým překladem. Web má přepínač jazyka CZ/EN; texty pramenů načítá po částech ze složky `rejstrik_data/`.
 

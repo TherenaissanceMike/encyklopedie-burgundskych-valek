@@ -1,0 +1,23 @@
+{
+ "cislo": 11,
+ "shrnuti": "The town’s income has fallen, and campaign costs and the wedding of the Landvogt Hagenbach weigh on it. It owes more than 200 gulden and introduces, for one year, a weekly rappen from every person of an age to make the church offering. According to the editor’s note, the council recorded a whole list of Hagenbach’s misdeeds.",
+ "odstavce": [
+  {
+   "preklad": "Rheinfelden introduces a weekly levy because of campaign costs and Hagenbach’s wedding, 8 February 1474"
+  },
+  {
+   "preklad": "In the year etc. 74, on the Tuesday before St Valentine’s day, before the Schultheiss, council, guildmasters, the four and the six, consideration was given to the town’s accounts, the great and marked decline in the wine excise, tolls and other income, the great and burdensome campaign costs and the Landvogt’s wedding, and the decline in salt sales and other items, so that the town now owes more than 200 gulden, which it cannot pay but must levy a tax."
+  },
+  {
+   "preklad": "It was therefore unanimously resolved to take the weekly rappen henceforth for 1 year, every week, from every person of an age to make the church offering, and nonetheless to consider everyone according to his trade, costs, consumption and wealth, so that those who have some means must still contribute something more."
+  },
+  {
+   "preklad": "[Editor’s note] The council minutes contain a whole list of misdeeds that Peter von Hagenbach had committed as Landvogt; of the wedding they remark: “that he invited everyone to the wedding and levied hens from the poor people [subjects?].”"
+  }
+ ],
+ "poznamky": [
+  "Edition: SSRQ AG I/7 (Das Stadtrecht von Rheinfelden), no. 174, p. 161; StA Rheinfelden, council minutes 1474",
+  "The edition does not print the list of Hagenbach’s misdeeds; it is in the council minutes in the Stadtarchiv Rheinfelden. “The four and the six” are civic bodies. The weekday is correct: 8 February 1474 was a Tuesday."
+ ],
+ "prelozil": "Transcribed from the page images of the SSRQ edition and translated by Claude (Anthropic), 2026-11-30; not yet proofread."
+}

@@ -1,0 +1,49 @@
+{
+ "cislo": 1,
+ "shrnuti": "A few weeks before the invasion of Vaud, Bern, Bishop Walter of Sion and the tithings (Zenden) of Valais make a perpetual alliance. If the House of Savoy refused a legal settlement and war broke out, the other side must come to help with its full might, or as far as circumstances allow. Each is to protect what the other gains in the war, and neither may make a truce or peace without the other. Each may also recruit paid men in the other’s land.",
+ "odstavce": [
+  {
+   "preklad": "The alliance of Bern with the bishop and land of Valais against Savoy, Leuk, 7 September 1475"
+  },
+  {
+   "preklad": "We, Walter, by the grace of God Bishop of Sion, prefect and count in Valais, on the one part, and we, the Schultheiss, council and burghers of the town of Bern in Üchtland, on the other part, declare and make known to all who see this charter, read it or hear it read, that we have considered the manifold faithlessness of these troubled times and also the situation of our lands and people, which adjoin one another in many places, […]"
+  },
+  {
+   "preklad": "[…] we therefore appointed a day of meeting at Leuk and came together there. […] On this appointed day, after considerable discussion back and forth between our two parties, the following was finally agreed and concluded."
+  },
+  {
+   "preklad": "(1) First, that we, both parties, […] shall live together in friendly, faithful and perpetual friendship and neighbourliness, and neither party shall do the other any harm, trouble or injury to people or goods; rather we shall on both sides help, counsel and support one another, as the alliances formerly made between us clearly show in an article which reads word for word:"
+  },
+  {
+   "preklad": "“That the said parties shall each, according to its means, give the other help, favour and protection against all oppression, harm and violence.” And if it happens that either of our said parties is pressed, invaded or harmed in our lands and territories by foreign people, whoever they may be, each party shall keep faithful and good watch over the other and act as the aforementioned article lays down. Furthermore, neither party shall be bound or obliged to the other in anything against its good will, other than as the first-mentioned article lays down; and it shall also remain at that."
+  },
+  {
+   "preklad": "(2) But if it happens that either of our said parties goes to war with someone to whom the other party had been so closely bound before the date of this charter that honour obliged it to help and support them, the party owing such help shall first of all let the other know; nonetheless, before the matter comes to war, it shall use all diligence and earnestness to bring the disputes to a settlement. But if this cannot be, which God long avert, each party may do what its vow and honour bind it to, without deceit."
+  },
+  {
+   "preklad": "(3) And if it should happen that the illustrious House of Savoy came into dispute with us of Bern or our people, or we with it, which God long avert, and we then offered to submit to law before the aforesaid most reverend prince, his chapter at Sion or the people of his land (lantlüt), but the House of Savoy refused this and would not do it, persisting instead in its violence and arrogance, so that open war broke out between that house and us, which God forbid, then we may, and have the right to, summon the aforesaid lord of Sion and his land to give us help and support with their full might, or as much as they are able in their circumstances. When this happens, they shall uphold and protect us in our right, if it has not been settled in another way, and to this the lord of Sion and his land shall turn their faithful help and counsel."
+  },
+  {
+   "preklad": "(4) Likewise, if the said House of Savoy came into dispute with us, the oft-named Walter, Bishop of Sion, our chapter there or the land, or we with it, […] so that open war broke out between the House of Savoy and us, we may, and have the right to, summon the town of Bern, namely its Schultheiss and its small and great councils, to give us help and support with their full might, or as much as they are able in their circumstances, […]"
+  },
+  {
+   "preklad": "(5) And if it should come about that because of such matters and summons we on both sides entered open war with the House of Savoy and conquered anything by force of war, each party shall protect and uphold the other in this, and neither shall make a truce, peace or reconciliation without the other, but only with the knowledge and will of both parties; for both, as brothers, shall remain together in this in peace and war and act with one accord."
+  },
+  {
+   "preklad": "[…] (9) Likewise, if it happened that either of our parties was at war with someone and asked the other for men for its pay or as a favour, whatever men of the other party it is able to raise shall follow it, and they shall not be hindered, provided that the war is not against those with whom that party was previously allied."
+  },
+  {
+   "preklad": "[…] And so that this is not forgotten, we shall swear to this our perpetual alliance now at once and thereafter every ten years, always by our envoys on the day of St James the apostle, […] giving and receiving dictated oaths. […]"
+  },
+  {
+   "preklad": "[…] And in perpetual force and lasting witness of all this we, the first-named Walter, Bishop of Sion, have appended our seal to this charter, and we of Bern have likewise appended ours. For still greater force we, the dean and chapter of the church of Sion, and we, the aforesaid people of each and every tithing, namely of Sion, Sierre, Leuk, Raron, Visp, Brig (although, as stated above, we did not have our envoys at this meeting) and from Deisch upwards (Goms), have appended our customary seals to this charter, made in two identical copies. […] Done at Leuk on the seventh day of September, when one counted one thousand four hundred and seventy-five years from the birth of Christ."
+  }
+ ],
+ "poznamky": [
+  "Edition: SSRQ BE II/1.1, no. 18, pp. 43–49; Staatsarchiv Bern, Fach Wallis",
+  "The omissions […] are ours. We have left out part of the introduction, part of article 1, the list of envoys (Bern’s included Niklaus von Scharnachtal, the town clerk Thüring Fricker and Urban von Mülren), the matching conditions in article 4, articles 6–8 and 10–11 on arbitrators, courts, trade, the surrender of criminals and fugitives, and part of the conclusion. The text says that Brig sent no envoys because of the great mortality (“des sterbens halb”).",
+  "Some edges are cropped in the page images. We have supplied missing letters at line ends in square brackets. “Lantlüt” means the people of the Valais tithings (Zenden). We read “von Deischuff” as “von Deisch uff”, the area from Deisch upwards, the tithing of Goms (the Abschiede have “von Deisch aufwärts”).",
+  "The supplementary charter of 15 October 1475 is on p. 49 ff. of the edition, and is chapter 194 of the Abschiede source in this project."
+ ],
+ "prelozil": "Transcribed from the page images of the SSRQ edition and translated by Claude (Anthropic), 2026-11-30; not yet proofread."
+}

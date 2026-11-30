@@ -1,0 +1,22 @@
+{
+ "cislo": 2,
+ "nadpis": "497. Tagsatzung in Luzern. 1477 Mai 12.",
+ "rok": 1477,
+ "edice": "SSRQ ZG 1.1 (Die Rechtsquellen des Kantons Zug I), č. 497, s. 358 (jen regest editora); EA II, s. 675, č. 889a; originál: StASolothurn, Absch. 0.2",
+ "shrnuti": "Po smrti Karla Smělého se francouzský král zmocňuje Burgundska. Na sněmu v Luzernu se ukazuje, že lidé ze Zugu, a zvláště jejich obec, chtějí táhnout do Burgundska proti němu. Edice podává jen regest.",
+ "odstavce": [
+  {
+   "text": "497. Tagsatzung in Luzern. 1477 Mai 12.",
+   "preklad": "Zug chce táhnout do Burgundska proti francouzskému králi, sněm v Luzernu 12. května 1477"
+  },
+  {
+   "text": "[Regest] Tagsatzung in Luzern. Die von Zug, besonders die Gemeinde, sind Willens, gegen den König von Frankreich nach Burgund zu ziehen.",
+   "preklad": "[Regest editora] Sněm v Luzernu. Zugští, zvláště obec, chtějí táhnout do Burgundska proti francouzskému králi."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ ZG 1.1 (Die Rechtsquellen des Kantons Zug I), č. 497, s. 358 (jen regest editora); EA II, s. 675, č. 889a; originál: StASolothurn, Absch. 0.2",
+  "Regest nejmenuje krále (byl jím Ludvík XI.). První věta shrnutí o postupu krále vychází z obecně známých dějin, ne z regestu."
+ ],
+ "prelozil": "Přepis podle obrázků stran edice SSRQ a překlad: Claude (Anthropic), 2026-11-30; bez lidské korektury."
+}

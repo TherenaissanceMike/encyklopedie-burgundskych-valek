@@ -1,0 +1,43 @@
+{
+ "cislo": 10,
+ "shrnuti": "Charles the Bold’s commissioner Mongin Contault questions local officials about the duke’s rights in Rheinfelden. The inhabitants must serve him in war and open the gates at any time, and the surrounding villages (more than 40) would cart timber and stone to rebuild the ruined castle; but the rents in the town are pledged to its inhabitants without redemption. According to the receiver, Rheinfelden is an imperial town with extensive liberties.",
+ "odstavce": [
+  {
+   "preklad": "The Burgundian inquiry into Rheinfelden: military duties, the ruined castle and the Rhine bridge, 18 January 1473"
+  },
+  {
+   "preklad": "[On 18 January 1473 Peter Reich von Reichenstein, captain of the Forest Towns and the Black Forest, gives the Duke of Burgundy’s commissioner, maître Mongin Contault, the following information on the town of Rheinfelden:] … although in the said town of Rheinfelden my said lord has no revenue whatsoever, because very long ago, as he has always heard say, the emperor gave it in pledge to the Duke of Austria, and since then the dukes of Austria have pledged the rents belonging to them in the said town to its inhabitants, without redemption. And he says he knows that the revenues of the said lordship of Rheinfelden may amount each year to about a thousand Rhenish florins, because [?] for the past 25 years the said Rheinfelden and the lordship have been in pledge in the hands of Sir Marquart von Baldegg and afterwards in the hands of my lords of Basel…"
+  },
+  {
+   "preklad": "Asked what rights my said lord has in the said place of Rheinfelden, he says he has always heard as common knowledge that in Rheinfelden my said lord has the right that, when he is at war in the said country, the inhabitants of Rheinfelden are bound to serve him in his armies in that country; with what number of men he does not know. They are also bound to open the said town to him or his officers whenever and as often as he pleases, by day or by night; and in time of war my said lord may levy an aid [?] from them according to their means, and this has been the custom in the past."
+  },
+  {
+   "preklad": "Moreover, if my said lord wished to rebuild the castle of Rheinfelden, which has long been entirely ruined, the inhabitants of the lordship of Rheinfelden, that is, of the surrounding villages, which number more than 40 and the furthest of which lie within three German leagues of Rheinfelden, would be bound to bring and cart to the castle timber, stone and all other materials needed to rebuild and restore it. He knows this because he saw it so when the said accounts were rendered, and he does not know that the inhabitants of Rheinfelden are bound to it otherwise than by courtesy."
+  },
+  {
+   "preklad": "Asked what authority my said lord has in the town and lordship of Rheinfelden over criminals and otherwise, he says that in all cases whatsoever that occur in the town of Rheinfelden the hearing, punishment and correction belong to the provost (prévôt) of Rheinfelden, and all fines and confiscations that may arise in the town belong to the town."
+  },
+  {
+   "preklad": "He says further that at Rheinfelden there is a very fine bridge over the Rhine, on account of which my said lord takes all the toll rights, and the inhabitants take there one maille in Basel money, worth one obole tournois, from all merchants and others who pass over it, except churchmen, nobles and the prince’s officers."
+  },
+  {
+   "preklad": "Asked whether there are any woods with mast (pannage) belonging to my said lord by reason of the lordship of Rheinfelden, he says that quite near the gate of Rheinfelden, on this side of the Rhine, there is a wood called the Hart, about half a league long and a quarter of a league wide, which bears mast. The inhabitants of Rheinfelden say it is theirs, and he does not know whether it belongs to my said lord or not, except that, as he has heard, the castellan of Rheinfelden may put 30 pigs there for my said lord in mast time. Otherwise he does not know, for he has seen nothing about it in the Rheinfelden accounts, and he knows of no other wood there, for fuel or otherwise, than the aforesaid."
+  },
+  {
+   "preklad": "On the eighteenth day of January 1472, Marquard von Schönenberg (March de Schonneberg), squire, receiver of Rheinfelden, aged about fifty, questioned and examined by me, the said commissioner, with the said Laurens called in and present with me, about the rents, revenues and other rights of my said lord in the town, land and lordship of Rheinfelden, says that he does not know that my said lord the duke has, or that there belongs to him, any jurisdiction, high, middle or low, dues, rents, heritable property or other rights whatsoever in the said town of Rheinfelden."
+  },
+  {
+   "preklad": "He does say that it is quite well known in the town, in the surrounding countryside belonging to this lordship and elsewhere in the country of Ferrette that [the town] formerly and for a very long time belonged to the emperor, who by way of pledge put it into the hands of the then Duke of Austria. So the town is an imperial town and has been so privileged by the emperors and dukes of Austria that it has remained free and exempt in all things towards the dukes of Austria, except that the dukes of Austria had full obedience there to enter, stay and leave as they pleased. And my said lord the duke, through his predecessors, has the same right there."
+  },
+  {
+   "preklad": "All fines, confiscations and other rights are and belong to the town of Rheinfelden, without anyone else having any share in them. He says further that he does not know that the franchises and privileges of the people of Rheinfelden can be redeemed, but it seems to him, and he has always heard it said, that they are not subject to redemption, because it is an imperial town, as has been said."
+  }
+ ],
+ "poznamky": [
+  "Edition: SSRQ AG I/7 (Das Stadtrecht von Rheinfelden), no. 169, pp. 157–160; after L. Stouff, La description de plusieurs forteresses et seigneuries de Charles le Téméraire… par maître Mongin Contault (1902), p. 51 ff.",
+  "The second testimony is dated 18 January 1472 in the original. The Burgundian year then began only in spring (the editor refers to the Annunciation style, 25 March), so by our reckoning this is 18 January 1473. The bracketed opening is in the editor’s words.",
+  "“Faire ayde” here most probably means the aid which the duke may demand from the inhabitants in wartime; literally the text says the lord may “make aid” to them. The conjunction “pur ce que” (because) is also unclear here, as the edition omits the surrounding testimony; it may merely give the source of the witness’s knowledge. March de Baldek is probably Marquart von Baldegg of the homage of 1469, and March de Schonneberg the Marquard von Schönenberg also known to Knebel; the identifications are ours.",
+  "The castle is the Stein, on a rock in the Rhine, destroyed in the war fought by Basel and its allies in the 1440s (added from general literature, not in the text). Similar information on Laufenburg (SSRQ AG I/6, nos. 130 and 131, from 1471 and 1473) concerns tolls, fishing, woodland and fines and is therefore not included."
+ ],
+ "prelozil": "Transcribed from the page images of the SSRQ edition and translated by Claude (Anthropic), 2026-11-30; not yet proofread."
+}

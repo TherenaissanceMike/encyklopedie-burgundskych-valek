@@ -1,0 +1,20 @@
+{
+ "cislo": 2,
+ "shrnuti": "Between Grandson and Murten, some noble and common people in Thurgau tried to avoid the war because they were burghers of Wil or St Gallen. The Confederate diet decides that it does not wish to infringe the rights of the abbot or either town, but whoever lives in Thurgau and enjoys Confederate protection must also go to war with them. The edition gives only a regest.",
+ "odstavce": [
+  {
+   "preklad": "Burghers of Wil and St Gallen living in Thurgau must march with the Confederates, 24 April 1476"
+  },
+  {
+   "preklad": "[Editor’s regest] Confederate recess: Since some nobles and commoners in Thurgau are burghers of Wil and St Gallen and therefore think they need not go to war with the Confederates (against the Burgundians), it is resolved that there is no wish to infringe the rights of the Abbot of St Gallen or of the towns of Wil and St Gallen,"
+  },
+  {
+   "preklad": "but that all who are settled in Thurgau and enjoy the protection of the Confederates shall also march (“reisen”) together with the Confederates."
+  }
+ ],
+ "poznamky": [
+  "Edition: SSRQ SG I/2/3 (Wil), no. 80, p. 177 (editor’s regest only); StALU, TD 1, fol. 62v; regest: EA 2, no. 837v, p. 588",
+  "The words in round brackets, “gegen die Burgunder”, are in the editor’s regest. The weekday is correct: 24 April 1476 was a Wednesday."
+ ],
+ "prelozil": "Text from the SSRQ edition (Werdenberg: online transcript; Wil: editor’s regest), translated by Claude (Anthropic), 2026-11-30; not yet proofread."
+}

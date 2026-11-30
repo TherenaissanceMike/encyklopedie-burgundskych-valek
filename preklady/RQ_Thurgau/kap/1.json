@@ -1,0 +1,34 @@
+{
+ "cislo": 1,
+ "nadpis": "95. Domdekan und Domkapitel zu Konstanz in Sedisvakanz bestätigen Rat und Gemeinde zu Bischofszell, dass die Kriegssteuer […] für den Krieg in den Niederlanden gegen den Herzog von Burgund […] für sie keinen Abbruch oder Schaden für Freiheiten […] bedeuten würde. 1475 März 30",
+ "rok": 1475,
+ "edice": "SSRQ TG II/2 (Die Rechtsquellen von Bischofszell), č. 95, s. 185–186; originál: Bürgerarchiv Bischofszell, listina 234",
+ "shrnuti": "Císař Fridrich III. leží osobně v poli proti burgundskému vévodovi v Dolní zemi (na dolním Rýně) a svolává jezdce i pěší z celé říše. Kostnická kapitula, která za neobsazeného biskupství spravuje diecézi, na to vybrala daň i od Bischofszellu. Město se považovalo za osvobozené, a proto dostává potvrzení, že tato platba jeho svobodám neuškodí.",
+ "odstavce": [
+  {
+   "text": "95. Domdekan und Domkapitel zu Konstanz in Sedisvakanz bestätigen Rat und Gemeinde zu Bischofszell, dass die Kriegssteuer […] für den Krieg in den Niederlanden gegen den Herzog von Burgund […] für sie keinen Abbruch oder Schaden für Freiheiten […] bedeuten würde. 1475 März 30",
+   "preklad": "Bischofszell platí válečnou daň na císařovo tažení proti Karlu Smělému, 30. března 1475"
+  },
+  {
+   "text": "Wjr techan und capitel des stiffts zů Costenntz bekennen offenlich mit disem brief, nach dem wir dann diser zyt unnsers unbesetzten bischofflichen stůls halb das regiment an unnserm stifft jnnhaben und aber durch die kayserlichen mayesteet ain gemaine manung by den hochsten penen usgåt, raisig zůg zů rosß und zů füss jn das Niderlannd wider den hertzogen von Burgundj der kayserlichen mayestat, so daselbs mit den churfürsten, anndern fürsten, herren, stetten und zůgewannten des hailigen rychs personlich zů veld liggt, zůzeschicken,",
+   "preklad": "My, děkan a kapitula kostnické katedrály, veřejně vyznáváme touto listinou: protože v této době kvůli našemu neobsazenému biskupskému stolci vedeme správu našeho biskupství (stift), a protože Jeho císařské Veličenstvo pod nejvyššími tresty vydalo obecnou výzvu, aby se do Dolní země (Niderlannd) proti burgundskému vévodovi poslaly jízdní i pěší sbory císařskému Veličenstvu, které tam osobně leží v poli s kurfiřty, dalšími knížaty, pány, městy a příslušníky svaté říše,"
+  },
+  {
+   "text": "und aber wir von unnser und unnser schlosß, stett und zugewannten wegen jn denselben herzug auch geschickt und alle der stifft, schlosß, stett und zugewannten umb ettlich hilff und raisstur angelegt haben und aber unnser lieben getråwen die råt und gemaind zů Bischoffzell gemaint haben, dz sj für sollich beschwård und ufleggung von ainer stifft gefryet syen, wie dann die an jrselbs sin mag.",
+   "preklad": "a protože jsme na toto tažení také poslali [lidi] za sebe i za naše zámky, města a příslušníky a všem zámkům, městům a příslušníkům biskupství jsme uložili jistou pomoc a válečnou daň, a naši milí věrní, rada a obec v Bischofszellu, se domnívali, že je biskupství od takového zatížení a ukládání osvobodilo [?], ať už je to samo o sobě jakkoli,"
+  },
+  {
+   "text": "Also bekennen, versprechen und gereden wir jnen und jren nachkommen, dz jnen ditz hilf und rais stür, so sj unns diser zyt uff ditz kayserlich manung gegeben haben, an allen und yeden jren vorigen fryhaiten, gewonhaiten und herkommen dehain abbruch oder schaden geberen oder bringen sol jn dhein wys.",
+   "preklad": "vyznáváme, slibujeme a zavazujeme se proto jim i jejich nástupcům, že tato pomoc a válečná daň, kterou nám nyní na tuto císařskou výzvu odvedli, nemá na žádných jejich dosavadních svobodách, zvyklostech a obyčejích nijak způsobit ani přinést újmu nebo škodu."
+  },
+  {
+   "text": "Urkund ditz briefs mit unnserm anhangenden secret besigelt geben uff dornstag jn den ostern von Cristi geburt vierzehenhundert sibentzig und fünf jare.",
+   "preklad": "Na důkaz je tato listina zpečetěna naší zavěšenou sekretní pečetí a dána ve čtvrtek velikonočního týdne roku od narození Krista tisíc čtyři sta sedmdesát pět."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ TG II/2 (Die Rechtsquellen von Bischofszell), č. 95, s. 185–186; originál: Bürgerarchiv Bischofszell, listina 234",
+  "Jde o říšské tažení k Neussu, který Karel Smělý obléhal od července 1474 do června 1475 (listina Neuss nejmenuje). „Niderlannd“ je zde dolní Porýní, ne „Dolní země“ v Alsasku. „Stift“ překládáme jako biskupství; místo „von ainer stifft gefryet“ lze chápat i jako osvobození od břemen, která biskupství ukládá. Nadpis edice jsme zkrátili."
+ ],
+ "prelozil": "Přepis podle obrázků stran edice SSRQ a překlad: Claude (Anthropic), 2026-11-30; bez lidské korektury."
+}

@@ -1,0 +1,40 @@
+{
+ "cislo": 2,
+ "shrnuti": "The Savoyard view of the Confederate campaign: the bishop portrays them as robbers who burst into Vaud and Chablais from Fribourg, Bern, Solothurn, Lucerne and elsewhere, stormed towns, plundered, burned and killed, women included. He wanted to send the Genevans against them, but they refused to fight outside their territory. The bishop now confirms that they may be called to arms only to defend the city, its suburbs and its territory.",
+ "odstavce": [
+  {
+   "preklad": "Genevans need not fight outside their city: the bishop’s charter on the Confederate invasion of Vaud, 22 November 1477"
+  },
+  {
+   "preklad": "Jean-Louis of Savoy, protonotary of the Holy Roman Church, perpetual administrator of the church and bishopric of Geneva in spiritual and temporal matters, specially appointed by apostolic authority. Having taken up the government of the illustrious church of Geneva, entrusted to us by the apostolic see, we are constantly urged to show due care that the citizens, inhabitants and subjects of our district and city are not oppressed or burdened too heavily by hardships in temporal matters."
+  },
+  {
+   "preklad": "Since, then, not many days ago some robbers, marauders and invaders of the lands of the most illustrious lords the Duke of Savoy and the Count of Romont, our nephew and our brother by blood, had risen with violent armed hand in great number and in bands from certain leagues “Bergarum”, namely from Fribourg, Bern, Solothurn, Lucerne and some other Confederates, and, roaming here and there, especially through the county of Vaud and Chablais, but without just cause, had invaded notable and fortified [?] towns and, alas, given them over to pillage and fire, committing countless slaughters of innocent men and women,"
+  },
+  {
+   "preklad": "we then, having been reliably informed of this, wished to help repel such outrages with our citizens and the inhabitants of our city and its suburbs and of the whole district of our church, and called and urged the said subjects to arms, to go out against these robbers and invaders even far beyond the district and jurisdiction of our city and church, to oppose them with armed force and to resist such invaders as best they could;"
+  },
+  {
+   "preklad": "But these citizens, inhabitants of our said city and suburbs, and subjects of our church, said and maintained that, under common law and under a certain declaratory bull granted to them in a similar case by the most holy lord and our grandfather, lord Pope Felix, they were in no way bound to do so."
+  },
+  {
+   "preklad": "Having seen and heard this, and after deliberation on it and with the counsel and consent of the venerable chapter of our church, specially assembled for this, and having heard and understood what concerned the said military expeditions (cavalcatas) and other aforementioned burdens and what depended on them, we have with sure knowledge decreed, declared and ordained that these citizens and the inhabitants of our suburbs, and the people subject by reason of the jurisdiction of our church, are in no way bound to such expeditions and preparations in arms or to any exercise of arms for the defence of any place or person other than the city itself, our suburbs and the territory of our said city;"
+  },
+  {
+   "preklad": "and that neither we nor our successor bishops, by ourselves or by another in our name, jointly or separately, directly or indirectly, may by any penalty or coercion compel or constrain the said subjects of our jurisdiction and church to take up arms, prepare for battle or march out in arms, or issue them any such order. And if anyone should presume to do anything against this on any occasion or for any cause, we would strive, as far as we are able, to resist and prohibit it;"
+  },
+  {
+   "preklad": "We wish and long to protect and defend for ever our citizens and the inhabitants of the suburbs and within our jurisdiction and district in this our declaration and in the bull of our grandfather Pope Felix which was shown to us; we will not act, do or attempt anything against the above or any part of it, but on the word of a true administrator and prelate we will for ever keep each and all of the above and have it kept."
+  },
+  {
+   "preklad": "Given at Geneva, in the house of our well-beloved citizen, fellow godparent and councillor Aymon de Versonay, on the twenty-second of November in the year of the Lord one thousand four hundred and seventy-seven, under the round seal of our chamber and the hand sign of our beloved undersigned secretary Glaudius Viennesii, in witness of the above, in the presence there of the venerable and the noble men lord Pierre de Viry, canon of Geneva, Pierre de Chissé called le Conte, and the said Aymon de Versonay, our most beloved councillors attending to the above. Jean-Louis. For the lord administrator: the same G. Viennesii."
+  }
+ ],
+ "poznamky": [
+  "Edition: SSRQ GE 2 (Les sources du droit du canton de Genève II, 1461–1550), no. 276, pp. 52–54; original: Archives d’État de Genève, P. H. 705",
+  "The charter does not name the campaign. It describes it as happening “not many days ago” (a paucis citra diebus), yet it was issued only in November 1477. The description of the invasion of Vaud fits the campaign of October 1475 best, but the text alone is not enough to prove it, so this is only our assumption. The charter may have taken over an earlier wording.",
+  "The Duke of Savoy is Philibert I (the nephew), the Count of Romont is Jacques of Savoy (the brother) and Pope Felix V is Amadeus VIII of Savoy (the grandfather). The bull dates from 17 February 1448. The editor reads “crassatores” as “grassatores” and “patriam” as “patriarum”. The meaning of “Bergarum” and “suffultu” is uncertain; “ligis Bergarum” is left as in the source. “Pro maxime” and “pro posse, velle” are also printed thus, and the latter is unclear.",
+  "As late as 10 September 1481 Aymon de Versonay presented to the council the bishop’s letter exempting the citizens from marching out of the city in arms (editor’s note)."
+ ],
+ "prelozil": "Transcribed from the page images of the SSRQ edition and translated from Latin by Claude (Anthropic), 2026-11-30; not yet proofread."
+}

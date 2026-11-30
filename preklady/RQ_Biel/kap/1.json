@@ -1,0 +1,26 @@
+{
+ "cislo": 1,
+ "nadpis": "92. Ordnung des Fuhrwesens auf Kriegszügen. 1475 Oktober 15",
+ "rok": 1475,
+ "edice": "SSRQ BE I/13 (Biel), č. 92, s. 137–138; Stadtarchiv Biel, radní protokol RP 3, 26",
+ "shrnuti": "V týdnu tažení do Vaudu si Biel stěžuje na vysoké náklady na vozy a soumary pro „chudé město“. Knechtům na výpravě má město dát podle potřeby vozy a vozky a ze získaného majetku a kořisti dostanou druhové dvě třetiny a město třetinu na náklady.",
+ "odstavce": [
+  {
+   "text": "92. Ordnung des Fuhrwesens auf Kriegszügen. 1475 Oktober 15",
+   "preklad": "Bielské vozy a soumaři na výpravy: třetina kořisti městu, 15. října 1475"
+  },
+  {
+   "text": "Anno domini lxxvto die dominica vor Galli, der venr locumtenente, ist beschlossen durch mine herren rät und gemeind, dz angesechen, dz mit dem reisen, ouch mit wegnen und hodelrossen grossen costen uber unnser arme statt gat, umb dz nu der statt etwas an sölichen costen zestür muge werden,",
+   "preklad": "Léta Páně [14]75 v neděli před svatým Havlem, kdy byl místodržícím praporečník, moji páni, rada a obec, usnesli: protože naše chudé město má s výpravami, s vozy a soumary velké náklady, a aby město mohlo mít na tyto náklady nějaký příspěvek,"
+  },
+  {
+   "text": "so ist geräten und von minen herren räten und gemeind by den eiden beschlossen, dz wenn man knecht zů reis us schickt, dz man denen so[l] wegen und hodler geben nach notdurfft, und was die daussen gůtz erübrigen und büt gewünnen, dz der selben büt den gesellen söllent die zwey teil werden und der statt der dritteil gelangen an irn costen zestür, und dz sol man vondißhin also halten ån allen abbruch etc.",
+   "preklad": "uradili se a pod přísahami usnesli moji páni, rada a obec: když se na výpravu vysílají knechti, mají se jim podle potřeby dát vozy a vozkové nebo průvodci soumarů (hodler), a co tam na majetku získají (erübrigen) [?] a ukořistí, z té kořisti mají dvě části připadnout druhům a třetina městu jako příspěvek na jeho náklady. Toho se má odnynějška držet bez jakéhokoli omezování atd."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ BE I/13 (Biel), č. 92, s. 137–138; Stadtarchiv Biel, radní protokol RP 3, 26",
+  "„Hodelross“ je soumar, kůň pro náklad. „Hodler“ je nejspíš vozka nebo průvodce soumarů; přesný význam je nejistý. Slovo „sol“ doplnila edice („so[l]“). Den v týdnu souhlasí: 15. října 1475 byla neděle. Že šlo o tažení do Vaudu, zápis neříká; vycházíme jen z data."
+ ],
+ "prelozil": "Přepis podle obrázků stran edice SSRQ a překlad: Claude (Anthropic), 2026-11-30; bez lidské korektury."
+}

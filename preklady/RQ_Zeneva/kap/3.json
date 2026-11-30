@@ -1,0 +1,22 @@
+{
+ "cislo": 3,
+ "nadpis": "277. Gabelle sur les marchandises. C. G., 30 décembre 1477.",
+ "rok": 1477,
+ "edice": "SSRQ GE 2 (Les sources du droit du canton de Genève II, 1461–1550), č. 277, s. 54 (jen první usnesení); Registres du Conseil, sv. 8, fol. 59",
+ "shrnuti": "Ženevská obecná rada zavádí na čtyři roky dávku ze všeho zboží dováženého do města. Chce se tak vyprostit „z rukou Němců“, jak prameny ze savojské strany nazývají Spřísežence.",
+ "odstavce": [
+  {
+   "text": "277. Gabelle sur les marchandises. C. G., 30 décembre 1477.",
+   "preklad": "Ženeva zavádí mimořádné clo, aby se vyprostila „z rukou Němců“, 30. prosince 1477"
+  },
+  {
+   "text": "Fuit unanimiter consensum, conclusum et ordinatum quod fiat gabella seu imposicio super quibuscunque rebus intrantibus in dictam civitatem, per quatuor annos et non ultra, prout in lictera et taxa rerum et mercanciarum ipsis per me lecta et inde confecta, ut a manibus Alemanorum liberari possint etc.",
+   "preklad": "Jednomyslně bylo schváleno, usneseno a nařízeno, aby se na čtyři roky, a ne déle, vybírala gabela neboli dávka ze všech věcí přivážených do řečeného města, jak je uvedeno v listině a sazebníku věcí a zboží, který jsem jim přečetl a který byl o tom vyhotoven, aby se mohli vyprostit z rukou Němců atd."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ GE 2 (Les sources du droit du canton de Genève II, 1461–1550), č. 277, s. 54 (jen první usnesení); Registres du Conseil, sv. 8, fol. 59",
+  "Zkratka „C. G.“ v nadpisu znamená Conseil Général, obecnou radu. Usnesení neříká, o jaký závazek jde. Podle dalších pramenů se Ženeva roku 1475 zavázala zaplatit Spřísežencům vysoké výkupné, aby nevtáhli do města, a částka se splácela ještě řadu let (doplněno z obecně známé literatury, v textu to není). Edice otiskuje i sazby přijaté 4. a 8. ledna 1478 (s. 54–55), ty zde nejsou."
+ ],
+ "prelozil": "Přepis podle obrázků stran edice SSRQ a překlad z latiny: Claude (Anthropic), 2026-11-30; bez lidské korektury."
+}

@@ -1,0 +1,26 @@
+{
+ "cislo": 4,
+ "nadpis": "157. Rheinfelden huldigt dem Herzog von Burgund. 1469 VI. 28.",
+ "rok": 1469,
+ "edice": "SSRQ AG I/7 (Das Stadtrecht von Rheinfelden), č. 157, s. 151; StA Rheinfelden, radní protokol 1469",
+ "shrnuti": "Po smlouvě ze Saint-Omer přísahá město Rheinfelden věrnost Karlu Smělému a jeho poslům, markraběti Rudolfovi z Hochbergu a Petrovi z Hagenbachu. Vévoda Zikmund je při tom osobně a zprošťuje obyvatele dřívější přísahy.",
+ "odstavce": [
+  {
+   "text": "157. Rheinfelden huldigt dem Herzog von Burgund. 1469 VI. 28.",
+   "preklad": "Rheinfelden skládá hold burgundskému vévodovi, 28. června 1469"
+  },
+  {
+   "text": "Anno etc. LXIX vff mittwochen sant Peter vnd sant Paulus abent haben schultheis, rate vnd gantz gemeynde gehuldet vnd gesworen dem hertzogen von Burgund vnd siner botschafft marggraf Rudolffen von Hochperg, herren zu Rotelen etc., vnd her Peter von Hagenbach, ritter, marschalck,",
+   "preklad": "Roku atd. 69 ve středu, v předvečer svatého Petra a svatého Pavla, složili starosta, rada a celá obec hold a přísahu burgundskému vévodovi a jeho poselstvu, markraběti Rudolfovi z Hochbergu, pánu z Rötteln atd., a panu Petrovi z Hagenbachu, rytíři, maršálkovi."
+  },
+  {
+   "text": "vnd ist vnser gnediger herre hertzog Sigmund von Osterrich daby gewesen, der seyt die von Rinfelden irs vordern eyds ledig, vnd waren sin rete ouch daby: her Marquart von Baldeg, her Peter von Morsperg, her Caspar von Loubenberg, vnd ander vil guter lut vnd herren, grafen, fryen, rittern vnd knechten.",
+   "preklad": "A byl při tom náš milostivý pán vévoda Zikmund Rakouský, který Rheinfeldenské prohlásil za zproštěné jejich dřívější přísahy; a byli při tom i jeho radové: pan Marquart z Baldeggu, pan Petr z Morspergu, pan Kašpar z Loubenbergu a mnoho jiných dobrých lidí a pánů, hrabat, svobodných pánů, rytířů a panošů."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ AG I/7 (Das Stadtrecht von Rheinfelden), č. 157, s. 151; StA Rheinfelden, radní protokol 1469",
+  "Den v týdnu souhlasí: 28. června 1469 byla středa."
+ ],
+ "prelozil": "Přepis podle obrázků stran edice SSRQ a překlad: Claude (Anthropic), 2026-11-30; bez lidské korektury."
+}

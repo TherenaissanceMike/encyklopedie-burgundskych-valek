@@ -1,0 +1,31 @@
+{
+ "cislo": 13,
+ "nadpis": "132.–134. Niedere Vereinigung, Ewiger Bericht und der Eid der Stadt Laufenburg. 1474 IV. 4., VI. 11. und XII. 16.",
+ "rok": 1474,
+ "edice": "SSRQ AG I/6 (Die Stadtrechte von Laufenburg und Mellingen), Laufenburg č. 132–134, s. 128–129 (úryvky ze smluv a regest editora)",
+ "shrnuti": "Úryvky o městech Rheinfelden, Säckingen, Laufenburg a Waldshut: kde mají spojenci z Dolního spolku povinnost si pomáhat a co o městech stanoví Věčné narovnání. Muži z těchto měst, ze Schwarzwaldu a z panství Rheinfelden mají přísahat každých deset let, bude-li to požadováno, a města mají být Spřísežencům otevřena ve všech jejich nouzích. Laufenburg složil přísahu 16. prosince 1474.",
+ "odstavce": [
+  {
+   "text": "132.–134. Niedere Vereinigung, Ewiger Bericht und der Eid der Stadt Laufenburg. 1474 IV. 4., VI. 11. und XII. 16.",
+   "preklad": "Lesní města na Rýně ve smlouvách roku 1474 a přísaha Laufenburgu"
+  },
+  {
+   "text": "[132. Das zehnjährige Bündnis der Niedern Vereinigung und des Herzogs Sigmund von Österreich bestimmt hinsichtlich der Grenzen, innerhalb deren die Parteien einander zur Hilfe verbunden sind:] Und sind dicz die zirgkl und begriff, darinne wir einander in egemelter mosse hilff zu tůn pflichtig sin sollent, nemlich von Hogenwer vorst byß an den Plawen, und dozwüschent den gebirgen zu beden syten des Rynes zwüschen dem Swarzwald und der Virst, mitsambt den vier steten Rynfelden, Segkingen, Lowffenberg und Waldshut mit dem wald. [1474 IV. 4. Konstanz.]",
+   "preklad": "[132. Desetileté spojenectví Dolního spolku a vévody Zikmunda Rakouského stanoví o hranicích, v nichž jsou strany povinny si pomáhat:] A toto jsou okruhy a hranice, v nichž si máme být povinni uvedeným způsobem pomáhat, totiž od hagenauského [?] lesa až k Plawen a mezi pohořími na obou stranách Rýna, mezi Schwarzwaldem a Firstem (Vogézami), spolu se čtyřmi městy Rheinfeldenem, Säckingenem, Laufenburgem a Waldshutem s Lesem. [4. dubna 1474, Kostnice.]"
+  },
+  {
+   "text": "[133. Ewiger Bericht zwischen den Eidgenossen und Herzog Sigmund von Österreich. 1474 VI. 11. Senlis. Die Richtung enthält mit Beziehung auf Laufenburg und die übrigen Waldstädte folgende Stelle:] Vnd sunder, daz ouch mannspersonen in den stetten Rinfelden, Seckingen, Louffenberg vnd Waltzhut mit denen vff dem Swartzwald vnd denen, so zů der herrschafft Rinfelden gehörent, eid zu got vnd den heiligen sweren söllent, dz sy vnd ir nachkomen diß richtung getrüwlich halten wöllent vnd in vergangnen zechen jaren solich eide von inen, so das eruordert wirt, beschehen vnd getan werden. Vnd söllent ouch die genanten eidtgenossen nu vnd hienach offnung haben derselben vier stetten vnd slossen zu allen iren nöten.",
+   "preklad": "[133. Věčné narovnání mezi Spříseženci a vévodou Zikmundem Rakouským, 11. června 1474, Senlis. Narovnání obsahuje o Laufenburgu a ostatních Lesních městech toto místo:] A zvláště mají také muži v městech Rheinfeldenu, Säckingenu, Laufenburgu a Waldshutu spolu s těmi ze Schwarzwaldu a těmi, kdo patří k panství Rheinfelden, přísahat Bohu a svatým, že oni a jejich potomci chtějí toto narovnání věrně zachovávat, a vždy po uplynutí deseti let mají tuto přísahu složit, pokud to bude požadováno. A jmenovaní Spříseženci mají mít nyní i napříště ve všech svých nouzích právo na otevření těchto čtyř měst a hradů."
+  },
+  {
+   "text": "[134.] Die Stadt Laufenburg schwört den Bevollmächtigten Herzog Sigmunds, den ewigen bericht zwischen ihm und den Eidgenossen, wonach die Waldstädte den Eidgenossen offen sein sollen, zu halten. 1474 XII. 16.",
+   "preklad": "[134., regest editora] Město Laufenburg přísahá zmocněncům vévody Zikmunda, že bude zachovávat Věčné narovnání mezi ním a Spříseženci, podle kterého mají být Lesní města Spřísežencům otevřena. 16. prosince 1474."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ AG I/6 (Die Stadtrechte von Laufenburg und Mellingen), Laufenburg č. 132–134, s. 128–129 (úryvky ze smluv a regest editora)",
+  "Edice podává jen místa o Lesních městech a krátký regest. Č. 132 podle Urkundenbuch der Stadt Basel VIII, č. 462, č. 133 podle Eidgenössische Abschiede II, s. 913 nn., č. 134 podle Lichnowského. Stejné dvě smlouvy připomíná i rheinfeldenský svazek (AG I/7, č. 176 a 177).",
+  "„In vergangnen zechen jaren“ překládáme podle smyslu jako „vždy po uplynutí deseti let“. Místní jména „Hogenwer vorst“ a „Plawen“ ponecháváme v podobě pramene, určení prvního je nejisté."
+ ],
+ "prelozil": "Přepis podle obrázků stran edice SSRQ a překlad: Claude (Anthropic), 2026-11-30; bez lidské korektury."
+}

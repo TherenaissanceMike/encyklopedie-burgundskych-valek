@@ -1,0 +1,30 @@
+{
+ "cislo": 11,
+ "nadpis": "174. Der Wochenrappen. 1474 II. 8.",
+ "rok": 1474,
+ "edice": "SSRQ AG I/7 (Das Stadtrecht von Rheinfelden), č. 174, s. 161; StA Rheinfelden, radní protokol 1474",
+ "shrnuti": "Městu klesly příjmy a tíží ho náklady na výpravy i svatba zemského fojta Hagenbacha. Dluží přes 200 zlatých a zavádí na rok týdenní rappen od každého, kdo je ve věku dávat v kostele obětinu. Podle poznámky editora si rada zapsala celý seznam Hagenbachových přečinů.",
+ "odstavce": [
+  {
+   "text": "174. Der Wochenrappen. 1474 II. 8.",
+   "preklad": "Rheinfelden zavádí týdenní dávku kvůli válečným nákladům a Hagenbachově svatbě, 8. února 1474"
+  },
+  {
+   "text": "Anno etc. LXXIIII vff zinßtag vor sant Valentins tag vor schultheißen, rat, zunfftmeistern, vier vnd segsen ist betrachtet der stat rechnung vnd der groß mercklich abgang am wynvngelt, zollen vnd anderm vnd der groß vberlestig reißkost vnd des lantvogts brutlouff vnd abgang des saltzkouffs vnd anderer stucken, des die stat yetz ob cc gulden schuldig sind, die sy nit haben ze bezalen, sunder mußen stur anlegen,",
+   "preklad": "Roku atd. 74 v úterý před svatým Valentinem bylo před starostou, radou, cechmistry, čtyřmi a šesti uváženo městské vyúčtování, velký znatelný úbytek vinného ungeltu, cel a jiných příjmů, velké tíživé náklady na výpravy a svatba zemského fojta a pokles výnosu z prodeje soli a jiných položek, takže město nyní dluží přes 200 zlatých, které nemá čím zaplatit, nýbrž musí uložit daň."
+  },
+  {
+   "text": "also ist eynhelliclich erkant, dz sy wollen den wochenrappen von yeglichem opfferbaren menschen hinfur 1 jar all wochen nemen vnd nitdestermynder betrachten yederman nach sinem gewerb, kosten, gebruch vnd richtumb, damit die, so ettwas vermogen, dennoch ettwas zugeben mußen.",
+   "preklad": "Proto bylo jednomyslně rozhodnuto, že se odnynějška po jeden rok bude každý týden vybírat týdenní rappen od každého, kdo je ve věku dávat v kostele obětinu, a přesto se bude u každého přihlížet k jeho živnosti, nákladům, spotřebě a bohatství, aby ti, kdo něco mají, museli přesto něco přidat."
+  },
+  {
+   "text": "[Anm.] Das Ratsprotokoll enthält eine ganze Liste von Missetaten, die sich Peter von Hagenbach als Landvogt hatte zu schulden kommen lassen; wegen des Brautlaufs wird bemerkt: dz er vff den brutlouff yederman geladen vnd die armen lüte vmb hünr geschetzt hat.",
+   "preklad": "[Poznámka editora] Radní protokol obsahuje celý seznam přečinů, kterých se Petr z Hagenbachu jako zemský fojt dopustil. O svatbě se poznamenává: „že na svatbu pozval každého a na chudých lidech [poddaných?] vymáhal slepice.“"
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ AG I/7 (Das Stadtrecht von Rheinfelden), č. 174, s. 161; StA Rheinfelden, radní protokol 1474",
+  "Seznam Hagenbachových přečinů edice neotiskuje, je v radním protokolu ve Stadtarchivu Rheinfelden. „Čtyři a šest“ jsou městské sbory. Den v týdnu souhlasí: 8. února 1474 bylo úterý."
+ ],
+ "prelozil": "Přepis podle obrázků stran edice SSRQ a překlad: Claude (Anthropic), 2026-11-30; bez lidské korektury."
+}

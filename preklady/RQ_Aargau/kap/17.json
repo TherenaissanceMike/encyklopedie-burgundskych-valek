@@ -1,0 +1,26 @@
+{
+ "cislo": 17,
+ "nadpis": "45. [Zürich spricht zwischen Bremgarten und Lunkhofen wegen Reisen, Reißkosten, Steuern und Harnisch.] 1476 VI. 12.",
+ "rok": 1476,
+ "edice": "SSRQ AG I/4 (Die Stadtrechte von Bremgarten und Lenzburg), Bremgarten č. 45, s. 84–85 (výtah editora s citacemi); originál: Stadtarchiv Bremgarten, listina 448",
+ "shrnuti": "Deset dní před bitvou u Murtenu Curych rozhoduje, kdo v okolí Bremgartenu platí výpravy, daně a pořízení zbroje. Oberwil má platit s Lunkhofenem, ne s Bremgartenem. Když Lunkhofenští ukládají povinnost držet zbroj, smějí ji uložit i lidem z Oberwilu stejně jako sobě; Bremgartenští ne. Další svědectví mají rozhodnout, v jakém poměru mužů se táhlo.",
+ "odstavce": [
+  {
+   "text": "45. [Zürich spricht zwischen Bremgarten und Lunkhofen wegen Reisen, Reißkosten, Steuern und Harnisch.] 1476 VI. 12.",
+   "preklad": "Curych rozhoduje spor Bremgartenu a Lunkhofenu o výpravy, náklady a zbroj, 12. června 1476"
+  },
+  {
+   "text": "[Regest] Bürgermeister und Rat der Stadt Zürich sprechen zwischen Bremgarten und Lunkhofen «von reissens, reißcostens, stüren zegebent vnd harnesch vffzelegent wegen» gestützt auf die Kundschaften dahin, «das die von Oberwil mit inen den von Lunckhoffen stüren vnd reißcosten haben söllent vnd nit mit den von Bremgartten, vnd wenn die von Lunckhoffen harnesch vffzelegent habent, das sy denen von Oberwil den zehabent als inen selbs ouch ufflegen mögent vnd ouch nit die von Bremgartten, vnd das ouch die landtzügling, die an den enden in ünsern hochen gerichten sitzent, den von Lunckhoffen die halßstür helffen geben söllent».",
+   "preklad": "[Výtah editora] Purkmistr a rada města Curychu rozsuzují mezi Bremgartenem a Lunkhofenem „ohledně tažení, nákladů na výpravy, placení daní a ukládání zbroje“ na základě svědectví tak, že „Oberwilští mají mít daně a náklady na výpravy s Lunkhofenskými, a ne s Bremgartenskými, a když mají Lunkhofenští ukládat zbroj, že ji mohou uložit k držení Oberwilským stejně jako sami sobě, a ne Bremgartenští, a že také přistěhovalci (landtzügling), kteří v těch místech sídlí v obvodu našeho vyššího (hrdelního) soudnictví, mají Lunkhofenským pomáhat platit daň z hlavy (halßstür)“."
+  },
+  {
+   "text": "[Regest] Von weiterer Kundschaft hängt der Entscheid ab über die Frage, «das sy [die von Lunkhofen] also mit den von Bremgartten harkomen syent, das sy nun mit dem dritten man mit inen gereisset vnd reißcosten gehept habint vnd die von Bremgartten mit zweyen mannen dagegen».",
+   "preklad": "[Výtah editora] Na dalších svědectvích závisí rozhodnutí o otázce, zda „[Lunkhofenští] mají s Bremgartenskými takový obyčej, že s nimi táhli a nesli náklady na výpravy jen s třetím mužem a Bremgartenští naproti tomu se dvěma muži“."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ AG I/4 (Die Stadtrechte von Bremgarten und Lenzburg), Bremgarten č. 45, s. 84–85 (výtah editora s citacemi); originál: Stadtarchiv Bremgarten, listina 448",
+  "Edice podává německý výtah s doslovnými citacemi. Datum 12. června 1476 uvádí editor, plné znění datace neotiskuje. Bitva u Murtenu se odehrála 22. června 1476. Poměr v druhé části čteme jako jednoho muže z Lunkhofenu na dva z Bremgartenu."
+ ],
+ "prelozil": "Přepis podle obrázků stran edice SSRQ a překlad: Claude (Anthropic), 2026-11-30; bez lidské korektury."
+}

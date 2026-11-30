@@ -1,0 +1,17 @@
+{
+ "cislo": 2,
+ "shrnuti": "After the death of Charles the Bold, the king of France is taking over Burgundy. At the diet in Lucerne the people of Zug, and especially its commune, are found to be willing to march into Burgundy against him. The edition gives only a regest.",
+ "odstavce": [
+  {
+   "preklad": "Zug wants to march into Burgundy against the king of France, diet at Lucerne, 12 May 1477"
+  },
+  {
+   "preklad": "[Editor’s regest] Diet at Lucerne. The people of Zug, especially the commune, are willing to march into Burgundy against the king of France."
+  }
+ ],
+ "poznamky": [
+  "Edition: SSRQ ZG 1.1 (Die Rechtsquellen des Kantons Zug I), no. 497, p. 358 (editor’s regest only); EA II, p. 675, no. 889a; original: StASolothurn, Absch. 0.2",
+  "The regest does not name the king (Louis XI). The first sentence of the summary, on the king’s advance, comes from general history, not from the regest."
+ ],
+ "prelozil": "Transcribed from the page images of the SSRQ edition and translated by Claude (Anthropic), 2026-11-30; not yet proofread."
+}

@@ -1,0 +1,22 @@
+{
+ "cislo": 8,
+ "nadpis": "61. 1471. 18. VI. Vf zinstag nach vnsers herrn fronlichnams tag.",
+ "rok": 1471,
+ "edice": "SSRQ AG I/2.1 (Das Stadtrecht von Baden), č. 61, s. 111 (jen regest editora); Staatsarchiv Aargau, urbář hrabství Baden",
+ "shrnuti": "Městu Baden se ukládá, aby spolu s fojtem zakročovalo proti „běhajícím žoldnéřům“. Edice podává jen krátký regest.",
+ "odstavce": [
+  {
+   "text": "61. 1471. 18. VI. Vf zinstag nach vnsers herrn fronlichnams tag.",
+   "preklad": "Baden má zakročovat proti „běhajícím“ žoldnéřům, 18. června 1471"
+  },
+  {
+   "text": "[Regest] Die Stadt Baden hat neben dem Vogt gegen die „laufenden Reisknechte“ einzuschreiten.",
+   "preklad": "[Regest editora] Město Baden má vedle fojta zakročovat proti „běhajícím žoldnéřům“ (laufende Reisknechte)."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ AG I/2.1 (Das Stadtrecht von Baden), č. 61, s. 111 (jen regest editora); Staatsarchiv Aargau, urbář hrabství Baden",
+  "„Běhající“ žoldnéři jsou podle našeho výkladu muži, kteří bez svolení odcházejí do cizích válek. Plný text je otištěn v časopise Argovia III, s. 219; edice odkazuje i na Eidgenössische Abschiede II, s. 421 n. Den v týdnu souhlasí: 18. června 1471 bylo úterý."
+ ],
+ "prelozil": "Přepis podle obrázků stran edice SSRQ a překlad: Claude (Anthropic), 2026-11-30; bez lidské korektury."
+}

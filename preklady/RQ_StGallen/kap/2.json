@@ -1,0 +1,26 @@
+{
+ "cislo": 2,
+ "nadpis": "80. Reispflicht für Wiler Ausburger. 1476 April 24. (mitwuchen nach sant Jörgen tag). Luzern",
+ "rok": 1476,
+ "edice": "SSRQ SG I/2/3 (Wil), č. 80, s. 177 (jen regest editora); StALU, TD 1, fol. 62v; regest: EA 2, č. 837v, s. 588",
+ "shrnuti": "Mezi Grandsonem a Murtenem se někteří urození i neurození z Thurgau chtěli vyhnout válce s odkazem na to, že jsou měšťany Wilu nebo St. Gallenu. Sněm Spříseženců rozhoduje, že práva opata a obou měst nechce omezovat, ale kdo v Thurgau žije a užívá ochrany Spříseženců, musí s nimi také do pole. Edice podává jen regest.",
+ "odstavce": [
+  {
+   "text": "80. Reispflicht für Wiler Ausburger. 1476 April 24. (mitwuchen nach sant Jörgen tag). Luzern",
+   "preklad": "Měšťané Wilu a St. Gallenu žijící v Thurgau musí táhnout se Spříseženci, 24. dubna 1476"
+  },
+  {
+   "text": "[Regest] Eidgenössischer Abschied: Da einige Edle und Unedle im Thurgau Bürger zu Wil und zu St. Gallen sind und deshalb meinen, nicht mit den Eidgenossen (gegen die Burgunder) in den Krieg ziehen zu müssen, wird beschlossen, man wolle weder dem Abt von St. Gallen noch den Städten Wil und St. Gallen in ihre Rechte greifen,",
+   "preklad": "[Regest editora] Usnesení sněmu Spříseženců: Protože někteří urození i neurození v Thurgau jsou měšťany Wilu a St. Gallenu, a proto se domnívají, že nemusejí táhnout se Spříseženci do války (proti Burgunďanům), bylo usneseno, že Spříseženci nechtějí zasahovat do práv opata ze St. Gallenu ani měst Wilu a St. Gallenu,"
+  },
+  {
+   "text": "doch sollen alle, die im Thurgau niedergelassen sind und den Schutz der Eidgenossen geniessen, auch gemeinsam mit den Eidgenossen „reisen“.",
+   "preklad": "avšak všichni, kdo jsou v Thurgau usazeni a užívají ochrany Spříseženců, mají se Spříseženci také společně táhnout na výpravy („reisen“)."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ SG I/2/3 (Wil), č. 80, s. 177 (jen regest editora); StALU, TD 1, fol. 62v; regest: EA 2, č. 837v, s. 588",
+  "Slova v kulatých závorkách „gegen die Burgunder“ jsou v regestu editora. Den v týdnu souhlasí: 24. dubna 1476 byla středa."
+ ],
+ "prelozil": "Text podle edice SSRQ (Werdenberg: online přepis; Wil: regest editora) a překlad: Claude (Anthropic), 2026-11-30; bez lidské korektury."
+}

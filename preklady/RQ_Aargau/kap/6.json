@@ -1,0 +1,26 @@
+{
+ "cislo": 6,
+ "nadpis": "161. Rheinfelden schwört dem Peter von Hagenbach. 1469 XII. 28.",
+ "rok": 1469,
+ "edice": "SSRQ AG I/7 (Das Stadtrecht von Rheinfelden), č. 161, s. 153–154; StA Rheinfelden, radní protokol 1469",
+ "shrnuti": "Město přísahá Petru z Hagenbachu jako zemskému fojtovi Karla Smělého. Hagenbach před přísahou slíbil starostovi do ruky, že ponechá městu všechny svobody a zvyklosti.",
+ "odstavce": [
+  {
+   "text": "161. Rheinfelden schwört dem Peter von Hagenbach. 1469 XII. 28.",
+   "preklad": "Rheinfelden přísahá zemskému fojtovi Petru z Hagenbachu, 28. prosince 1469"
+  },
+  {
+   "text": "Anno etc. LXXmo vff der kyndlin tag haben schultheis, rat vnd die gantz gemeynde zu Rynfelden gesworen herrn Peter von Hagenbach, ritter, in namen vnd als einem landvogt des durchluchtigisten hochgebornen fürsten vnd herren, herren Karles, hertzogen zu Burgundyen etc., vnsers gnedigisten herren gehorsam vnd gewertig ze sinde aller glicher vnd zymlicher gebotten, getruwlich vnd vngeuarlich.",
+   "preklad": "Roku atd. 70 v den Mláďátek přísahali starosta, rada a celá obec v Rheinfeldenu panu Petrovi z Hagenbachu, rytíři, jménem a jako zemskému fojtovi nejosvícenějšího urozeného knížete a pána, pana Karla, vévody burgundského atd., našeho nejmilostivějšího pána, že budou poslušni a k službám ve všech slušných a přiměřených příkazech, věrně a bez lsti."
+  },
+  {
+   "text": "Vff den selben tag vnd vor dem eyde hat der obgenant her Peter glopt by siner truw in des schultheissen hand, vns by allen vnsern fryheiten, gnaden, herkomen vnd gewonheiten bliben ze laßen.",
+   "preklad": "Téhož dne a před přísahou slíbil jmenovaný pan Petr na svou čest do ruky starosty, že nás ponechá při všech našich svobodách, milostech, obyčejích a zvyklostech."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ AG I/7 (Das Stadtrecht von Rheinfelden), č. 161, s. 153–154; StA Rheinfelden, radní protokol 1469",
+  "Zápis má letopočet 70, ale leží v protokolu z roku 1469: nový rok se tehdy počítal od Vánoc, takže den Mláďátek (28. prosince) roku „1470“ je podle našeho kalendáře 28. prosince 1469. Tak datuje i edice."
+ ],
+ "prelozil": "Přepis podle obrázků stran edice SSRQ a překlad: Claude (Anthropic), 2026-11-30; bez lidské korektury."
+}

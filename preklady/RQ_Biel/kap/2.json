@@ -1,0 +1,35 @@
+{
+ "cislo": 2,
+ "nadpis": "98. Ordnung der Wagen und Zelte (für Kriegszüge). 1477 Juni 24",
+ "rok": 1477,
+ "edice": "SSRQ BE I/13 (Biel), č. 98, s. 142; Stadtarchiv Biel, CCXLVII 12 (Stadtbuch), 169",
+ "shrnuti": "Půl roku po Nancy Biel rozděluje vozy a stany mezi společnosti (Gesellschaften). Každá společnost vypálí svůj znak na vozy, na stany dá udělat štít a zavěsí je v novém domě v „burg“ [?]. Stany se mají ihned dát na slunce, aby neshnily.",
+ "odstavce": [
+  {
+   "text": "98. Ordnung der Wagen und Zelte (für Kriegszüge). 1477 Juni 24",
+   "preklad": "Bielské vozy a stany pro výpravy a kde je uložit, 24. června 1477"
+  },
+  {
+   "text": "Uff sannt Johanns tag baptiste anno lxxvijo ist durch min herren råt und burger geräten und beschlossen, dz was wegnen die geselschafften hant, söllent sy ouch behaben, und die ir wegen verkoufft hant, söllent die wider zů irn handen nemen und min herren die bessrung doran beschechen bezalen, und wele nit wegne hant, sol man ouch teillen, domit es glichlich zůgang;",
+   "preklad": "V den svatého Jana Křtitele roku [14]77 moji páni, rada a měšťané, uradili a usnesli: které vozy společnosti mají, ty si mají také ponechat; které své vozy prodaly, mají si je vzít zpět a mým pánům zaplatit úpravy, jež se na nich provedly; a těm, které vozy nemají, se mají také přidělit, aby se postupovalo stejně."
+  },
+  {
+   "text": "und sol ieckliche geselschafft ir zeichen an iren wagen brennen, und wenn dz hus in der burg gemacht wirt, sol man sy dar in tůn und sy min herren in eren han.",
+   "preklad": "Každá společnost má na svůj vůz vypálit svůj znak, a až bude v „burg“ [?] hotový dům, mají se vozy dát do něj a pro mé pány udržovat v dobrém stavu."
+  },
+  {
+   "text": "Zůglicher wise von der zelten wegen sol man glich teillen und iecklicher geselschafft nach marchzal geben, und sol ouch ieckliche gesellschafft irn schilt an die ire lassen machen und ouch in dz hus hencken.",
+   "preklad": "Stejně se mají rovným dílem rozdělit i stany a každé společnosti dát podle jejího podílu. Každá společnost má také dát na své stany udělat svůj štít a také je zavěsit v tom domě."
+  },
+  {
+   "text": "Und wenn man iro notdürfftig wirt, sol man ye nemmen, dero man bedarff, und sol man die zelten an die sunnen tůn angends und die schilt doruff machen, domit sy nit fulen.",
+   "preklad": "A až budou zapotřebí, má se vždy vzít tolik, kolik je nutné. Stany se mají ihned dát na slunce a udělat na ně štíty, aby neshnily."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ BE I/13 (Biel), č. 98, s. 142; Stadtarchiv Biel, CCXLVII 12 (Stadtbuch), 169",
+  "„Burg“ může být hrad i místní jméno po zaniklém hradu (naše doplnění, v textu to není). „Geselschafften“ jsou bielské společnosti (obdoba cechů). „Sy min herren in eren han“ lze chápat i tak, že vozy mají udržovat moji páni; věta je nejasná. Stručný obrat „die bessrung doran beschechen“ překládáme jako provedené opravy nebo vylepšení.",
+  "Zápis neříká, kde město stany získalo; souvislost s burgundskou kořistí z něj nevyplývá."
+ ],
+ "prelozil": "Přepis podle obrázků stran edice SSRQ a překlad: Claude (Anthropic), 2026-11-30; bez lidské korektury."
+}

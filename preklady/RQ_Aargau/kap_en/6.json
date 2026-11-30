@@ -1,0 +1,20 @@
+{
+ "cislo": 6,
+ "shrnuti": "The town swears to Peter von Hagenbach as Landvogt of Charles the Bold. Before the oath Hagenbach promised, with his hand in the Schultheiss’s, to leave the town all its liberties and customs.",
+ "odstavce": [
+  {
+   "preklad": "Rheinfelden swears to the Landvogt Peter von Hagenbach, 28 December 1469"
+  },
+  {
+   "preklad": "In the year etc. 70, on Holy Innocents’ day, the Schultheiss, council and the whole commune of Rheinfelden swore to Sir Peter von Hagenbach, knight, in the name of and as Landvogt of the most illustrious high-born prince and lord, lord Charles, Duke of Burgundy etc., our most gracious lord, to be obedient and ready to serve in all fair and reasonable commands, faithfully and without deceit."
+  },
+  {
+   "preklad": "On the same day and before the oath, the said Sir Peter promised on his word of honour, with his hand in the Schultheiss’s, to leave us with all our liberties, privileges, usages and customs."
+  }
+ ],
+ "poznamky": [
+  "Edition: SSRQ AG I/7 (Das Stadtrecht von Rheinfelden), no. 161, pp. 153–154; StA Rheinfelden, council minutes 1469",
+  "The entry gives the year 70 but stands in the minutes of 1469: the new year was then counted from Christmas, so Holy Innocents’ day (28 December) “1470” is 28 December 1469 by our reckoning. The edition dates it the same way."
+ ],
+ "prelozil": "Transcribed from the page images of the SSRQ edition and translated by Claude (Anthropic), 2026-11-30; not yet proofread."
+}

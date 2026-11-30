@@ -1,0 +1,27 @@
+{
+ "cislo": 9,
+ "nadpis": "269. Amt Merenschwand. Wer soll die Kosten für den Kriegszug nach Waldshut tragen, das Amt oder die kriegführende Stadt? 1471 September 27. Luzern",
+ "rok": 1471,
+ "edice": "SSRQ AG II/10 (Die Freien Ämter III: Meienberg und Merenschwand), č. 269, s. 468–469; StALU, RP 5A, fol. 318r",
+ "shrnuti": "Úřad Merenschwand chce z nové daně odečíst 300 zlatých, které ho stála poslední waldshutská válka. Luzernská rada slib uznává, ale doufá, že jí poddaní náklady nakonec darují; jinak je odečte. Je vidět, že část nákladů nejprve nesli poddaní.",
+ "odstavce": [
+  {
+   "text": "269. Amt Merenschwand. Wer soll die Kosten für den Kriegszug nach Waldshut tragen, das Amt oder die kriegführende Stadt? 1471 September 27. Luzern",
+   "preklad": "Merenschwand žádá náhradu nákladů na waldshutskou výpravu, Luzern 27. září 1471"
+  },
+  {
+   "text": "Stür zů Meriswand. Uff fritag vor sant Michelstag sind die von Meriswand für unns kommen und hand an uns begert, dz wir inen die iijc gulden reißcostens, den si in disem nechsten Waltzhuter krieg gehept, an dieser stúr, die wir nůzemal angeleit haben, abziechen wöllend. Als inen denn dz von uns zůgeseit sye, so wöllend si die stúr gern geben.",
+   "preklad": "Daň v Merenschwandu. V pátek před svatým Michalem před nás přišli lidé z Merenschwandu a žádali nás, abychom jim 300 zlatých nákladů na výpravu, které měli v této poslední waldshutské válce, odečetli z této daně, kterou jsme nyní uložili. Jak jim to prý od nás bylo přislíbeno, tak chtějí daň rádi dát."
+  },
+  {
+   "text": "Ist inen geantwurtett und mit inen gütlich gerett, dz si die stúr anlegent und gebent, als wir die angesechen haben. Was wir inen dann des reißcostens halb hant zůgeseit, dz wöllend wir inen ouch erberlich halten. Doch haben wir uns underrett, wenn si nů die stúr bezalent und die jarzal verkumpt, dz man den zů innen schicken und si bitten sol, dz si mynen herren solchen reißcosten schenckent. Ob aber si dz nit tůn wollend, so sol man inen doch den selben reißcosten abziechen.",
+   "preklad": "Bylo jim odpovězeno a přátelsky s nimi domluveno, že mají daň rozvrhnout a zaplatit, jak jsme ji stanovili. Co jsme jim pak přislíbili ohledně nákladů na výpravu, to jim chceme také poctivě dodržet. Dohodli jsme se však, že až daň zaplatí a uplyne stanovený počet let, má se k nim poslat a poprosit je, aby mým pánům tyto náklady na výpravu darovali. Kdyby to však učinit nechtěli, mají se jim přesto tyto náklady odečíst."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ AG II/10 (Die Freien Ämter III: Meienberg und Merenschwand), č. 269, s. 468–469; StALU, RP 5A, fol. 318r",
+  "Waldshutská válka proběhla roku 1468 a její následky vedly ke smlouvě ze Saint-Omer (1469). Den v týdnu souhlasí: 27. září 1471 byl pátek.",
+  "Merenschwand patřil tehdy Luzernu, dnes leží v kantonu Aargau, proto je dokument zařazen zde."
+ ],
+ "prelozil": "Přepis podle obrázků stran edice SSRQ a překlad: Claude (Anthropic), 2026-11-30; bez lidské korektury."
+}

@@ -1,0 +1,17 @@
+{
+ "cislo": 8,
+ "shrnuti": "The town of Baden is instructed to act together with the bailiff against the “running mercenaries”. The edition gives only a short regest.",
+ "odstavce": [
+  {
+   "preklad": "Baden is to act against “running” mercenaries, 18 June 1471"
+  },
+  {
+   "preklad": "[Editor’s regest] The town of Baden, alongside the bailiff, is to act against the “running mercenaries” (laufende Reisknechte)."
+  }
+ ],
+ "poznamky": [
+  "Edition: SSRQ AG I/2.1 (Das Stadtrecht von Baden), no. 61, p. 111 (editor’s regest only); Staatsarchiv Aargau, rental of the county of Baden",
+  "We take the “running” mercenaries to be men who go off to foreign wars without leave. The full text is printed in Argovia III, p. 219; the edition also refers to Eidgenössische Abschiede II, p. 421 f. The weekday is correct: 18 June 1471 was a Tuesday."
+ ],
+ "prelozil": "Transcribed from the page images of the SSRQ edition and translated by Claude (Anthropic), 2026-11-30; not yet proofread."
+}

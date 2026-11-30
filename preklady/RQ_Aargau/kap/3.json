@@ -1,0 +1,31 @@
+{
+ "cislo": 3,
+ "nadpis": "127. Laufenburg geht als Pfandschaft an Burgund über. Vertrag von Saint-Omer. 1469 V. 9.",
+ "rok": 1469,
+ "edice": "SSRQ AG I/6 (Die Stadtrechte von Laufenburg und Mellingen), Laufenburg č. 127, s. 122–123 (výtah editora s latinskými úryvky); originál: Archives départementales de la Côte-d’Or, B 1049",
+ "shrnuti": "Vévoda Zikmund Rakouský zastavuje Karlu Smělému za 50 000 rýnských zlatých lantkrabství v Alsasku a hrabství Pfirt, protože je kvůli Švýcarům nemůže pokojně držet. Edice vypisuje zastavené hrady a města včetně Laufenburgu, Rheinfeldenu, Säckingenu a Waldshutu.",
+ "odstavce": [
+  {
+   "text": "127. Laufenburg geht als Pfandschaft an Burgund über. Vertrag von Saint-Omer. 1469 V. 9.",
+   "preklad": "Smlouva ze Saint-Omer: rakouské země na horním Rýně v zástavě Burgundsku, 9. května 1469"
+  },
+  {
+   "text": "[Regest] Herzog Sigmund von Österreich verpfändet dem Herzog Karl von Burgund und Brabant eine Reihe Städte und Burgen (urbes, castra et opida), die zum Teil der Grafschaft Burgund benachbart sind und die er propter insolenciam et rebellionem Switzerorum et eorum adherentium, inimicorum nostrorum, nicht pacifice uti konnte, um 50,000 Gl. rh., nämlich die Landgrafschaft im Elsass und die Grafschaft Pfirt",
+   "preklad": "[Výtah editora] Vévoda Zikmund Rakouský zastavuje vévodovi Karlu Burgundskému a Brabantskému řadu měst a hradů („města, hrady a městečka“), které zčásti sousedí s hrabstvím Burgundským a kterých „pro zpupnost a vzpouru Švýcarů a jejich přívrženců, našich nepřátel“ nemohl „pokojně užívat“, za 50 000 rýnských zlatých, totiž lantkrabství v Alsasku a hrabství Pfirt"
+  },
+  {
+   "text": "und im einzelnen je mit ihren Zugehörden castrum et dominium Ortemberg, opidum Berkcheim, castrum et opidum Ensisheim, castrum Ysenheim, castrum Landser, castrum opidum et dominium Pheretarum, castrum opidum et dominium Altkirch, castrum opidum et advocatiam de Thann, opidum Sennheim cum villagio Steinbach, opidum Masmúnster, opidum Rotemberg cum loco in quo fuit castrum, castrum opidum et dominium Blumberg, castrum opidum et dominium Beffort, locum castri cum dominio et officiis de Rosenuels, castrum opidum et dominium Thattenried, locum et opidum in quo erat castrum Rinuelden nomine Lapis cum dominiis et attinenciis citra et vltra Renum, opidum Rinuelden, opidum Sekchingen, opidum castrum et dominium Lauffemberg, opidum Waltshut et castrum Hawenstain cum burgo et comitatu Nemoris.",
+   "preklad": "a jednotlivě vždy s příslušenstvím: hrad a panství Ortemberg, městečko Berkcheim, hrad a městečko Ensisheim, hrad Ysenheim, hrad Landser, hrad, městečko a panství Pfirt (Pheretarum), hrad, městečko a panství Altkirch, hrad, městečko a fojtství Thann, městečko Sennheim s vesnicí Steinbach, městečko Masmünster, městečko Rotemberg s místem, kde stával hrad, hrad, městečko a panství Blumberg, hrad, městečko a panství Beffort (Belfort), místo hradu s panstvím a úřady Rosenfels, hrad, městečko a panství Thattenried, místo a městečko, v němž stával rheinfeldenský hrad zvaný Kámen, s panstvími a příslušenstvím na této i oné straně Rýna, městečko Rheinfelden, městečko Säckingen, městečko, hrad a panství Laufenburg, městečko Waldshut a hrad Hauenstein s podhradím a hrabstvím Lesním (Schwarzwald)."
+  },
+  {
+   "text": "Durch Vertrag vom selben Tage gestattete Herzog Sigmund, dass Karl der Kühne auch die auf den genannten Städten und Burgen haftenden Pfandschaften einlöse.",
+   "preklad": "Smlouvou z téhož dne vévoda Zikmund dovolil, aby Karel Smělý vykoupil i zástavy, které na jmenovaných městech a hradech vázly."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ AG I/6 (Die Stadtrechte von Laufenburg und Mellingen), Laufenburg č. 127, s. 122–123 (výtah editora s latinskými úryvky); originál: Archives départementales de la Côte-d’Or, B 1049",
+  "Edice otiskuje jen německý výtah s latinskými úryvky. Plný text listiny je jinde, např. v L. Stouff, Les origines de l’annexion de la Haute-Alsace à la Bourgogne (1901), II, s. 99–103. Na tutéž smlouvu odkazuje i rheinfeldenský svazek (AG I/7, č. 154).",
+  "Jména míst ve výčtu zůstávají většinou v podobě listiny; běžná dnešní jména jsou doplněna jen tam, kde jsou jistá."
+ ],
+ "prelozil": "Přepis podle obrázků stran edice SSRQ a překlad: Claude (Anthropic), 2026-11-30; bez lidské korektury."
+}

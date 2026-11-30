@@ -1,0 +1,46 @@
+{
+ "cislo": 4,
+ "nadpis": "280., 282. et 285. Corps de garde. Guets. Service de garde obligatoire pour tous. 17 novembre 1478 – 27 juin 1480.",
+ "rok": 1478,
+ "edice": "SSRQ GE 2 (Les sources du droit du canton de Genève II, 1461–1550), č. 280, 282 a 285, s. 56 a 58–59; Registres du Conseil, sv. 8 a 9",
+ "shrnuti": "Po burgundských válkách rada staví na rhônském mostě strážní stavbu, v každé bráně dává zřídit místnost pro celoroční stráž a vrací počet nočních hlídačů z osmi na dvanáct. Roku 1480 ruší všechny výjimky z hlídkování; kdo odmítne, tomu mají zabavit majetek.",
+ "odstavce": [
+  {
+   "text": "280., 282. et 285. Corps de garde. Guets. Service de garde obligatoire pour tous. 17 novembre 1478 – 27 juin 1480.",
+   "preklad": "Ženeva posiluje městské stráže: strážnice v branách a služba povinná pro všechny, 1478–1480"
+  },
+  {
+   "text": "[280. C. L., 17 novembre 1478.] Fuit ordinatum fieri supra pontem Rodani, in casali existenti de villa, unam trabaturam cum copertura; et ibi fiat unum cep ad custodiendum malefactores et capiendos in burgo Sancti Gervasii, propter clausuram portarum, usque ad diem.",
+   "preklad": "[Č. 280, 17. listopadu 1478.] Bylo nařízeno postavit na rhônském mostě, na tamním městském stavebním místě (casale), trámovou konstrukci se střechou; tam se má zřídit kláda (cep) k hlídání zločinců a těch, kdo budou zatčeni na předměstí Saint-Gervais, do rána, protože brány jsou zavřené."
+  },
+  {
+   "text": "Fuit ordinatum fieri in qualibet porta ville unam parvam cameram in qua toto anno continue sit unus custos, sumptibus desinariorum et suorum, ut tota civitas totis temporibus continue custodiatur.",
+   "preklad": "Bylo nařízeno, aby se v každé městské bráně zřídila malá místnost, v níž bude po celý rok nepřetržitě jeden strážce na náklady desátníků (desinariorum) a jejich lidí, aby bylo celé město po všechen čas nepřetržitě střeženo."
+  },
+  {
+   "text": "[282. C. O., 15 décembre 1478.] De vigilibus, fuit ordinatum quod reducantur octo vigilles ad xij prout prius, et si illi de Sancto Gervasio velint habere, sit eorum sumptibus.",
+   "preklad": "[Č. 282, 15. prosince 1478.] O hlídačích bylo nařízeno, aby se osm hlídačů vrátilo na dvanáct jako dříve, a kdyby je chtěli mít i v Saint-Gervais, ať je to na jejich náklady."
+  },
+  {
+   "text": "[285. C. O., 7 mars 1480.] De franchis qui recusant facere vigil, sicuti advenerii et ceteri, fuit ordinatum quod, non obstantibus quibuscunque franchesiis et libertatibus eis concessis, quod faciant vigil et quod cogantur rigide ad faciendum.",
+   "preklad": "[Č. 285, 7. března 1480.] O osvobozených, kteří odmítají držet hlídku, jako „advenerii“ a další, bylo nařízeno, aby bez ohledu na jakákoli privilegia a svobody jim udělené hlídku drželi a byli k tomu přísně přinuceni."
+  },
+  {
+   "text": "[C. O., 17 mars 1480.] De illis qui dicuntur franchi et exempti a custodia civitatis, fuit ordinatum quod nemines teneantur franchi sed omnes equales, et quod compellantur ad faciendum vigil quicunque et cujuscunque status sint, quibuscunque non obstantibus, nemine exempto.",
+   "preklad": "[17. března 1480.] O těch, kdo prý jsou od stráže města osvobozeni a vyňati, bylo nařízeno, aby nikdo nebyl pokládán za osvobozeného, ale všichni byli rovni, a aby byl k hlídce přinucen každý, ať je kdokoli a jakéhokoli stavu, bez ohledu na cokoli a bez jakékoli výjimky."
+  },
+  {
+   "text": "[C. O., 11 avril 1480.] Fuit ordinatum quod non sint hic aliqui exempti, licet sint franchi, qui non faciant vigil et alia prout ceteri, saltim durante absencia d. episcopi.",
+   "preklad": "[11. dubna 1480.] Bylo nařízeno, aby zde nikdo nebyl vyňat, i když má osvobození, a aby každý držel hlídku a konal další povinnosti jako ostatní, alespoň dokud je pan biskup nepřítomen."
+  },
+  {
+   "text": "[C. O., 27 juin 1480.] De d. doctoribus et aliis qui dicunt se exemptos, quod d. sindici cum vigillibus vadant et pignorent omnes vigil facere nolentes, donec faciant.",
+   "preklad": "[27. června 1480.] O pánech doktorech a dalších, kteří o sobě tvrdí, že jsou vyňati: páni syndikové ať jdou s hlídači a zabaví zástavu všem, kdo hlídku držet nechtějí, dokud ji nebudou držet."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ GE 2 (Les sources du droit du canton de Genève II, 1461–1550), č. 280, 282 a 285, s. 56 a 58–59; Registres du Conseil, sv. 8 a 9",
+  "Jde o samostatné zápisy z ženevských radních knih. „C. O.“ je řádná rada (Conseil ordinaire); význam zkratky „C. L.“ strana edice nevysvětluje (snad Rada padesáti, Conseil des Cinquante). Zápisy o burgundských válkách přímo nemluví, jako doklad obrany města po nich jsme je vybrali my. Význam slova „advenerii“ je nejistý (snad přistěhovalci)."
+ ],
+ "prelozil": "Přepis podle obrázků stran edice SSRQ a překlad z latiny: Claude (Anthropic), 2026-11-30; bez lidské korektury."
+}

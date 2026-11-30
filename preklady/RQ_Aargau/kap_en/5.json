@@ -1,0 +1,28 @@
+{
+ "cislo": 5,
+ "shrnuti": "Margrave Rudolf of Hochberg, Peter von Hagenbach and other councillors promise on behalf of Charles the Bold that Rheinfelden, as a Burgundian pledge, will keep its rights and customs. A day later Laufenburg received an almost identical charter. It was the breaking of such promises that Hagenbach was later accused of.",
+ "odstavce": [
+  {
+   "preklad": "The plenipotentiaries of Charles the Bold confirm Rheinfelden’s liberties, Ensisheim, 9 July 1469"
+  },
+  {
+   "preklad": "We, Rudolf, Margrave of Hochberg, Count of Neuchâtel, lord of Rötteln and Sausenberg, governor of the lands of Luxembourg and Chiny, William of Balm, lord of Irlayn, Peter von Hagenbach, knight [knights?], master of the household, Jehan Karondellett, judge at Besançon, and Johan Ponset, procurator general in Burgundy, all councillors and, in the matters written below, envoys and proctors of the illustrious and most mighty prince and lord, lord Charles, Duke of Burgundy, Lothier, Brabant, Limburg and Luxembourg etc., our most gracious lord, declare and make known to all by this charter:"
+  },
+  {
+   "preklad": "whereas the illustrious high-born prince, our gracious lord, lord Sigismund, Duke of Austria etc., has put in pledge, mortgaged and handed over to our aforesaid most gracious lord of Burgundy the landgraviate of Alsace and the county of Ferrette together with other castles, towns and lordships, as contained in the deeds of pledge made on this, whereupon the honourable and wise Schultheiss, council and all the burghers of Rheinfelden have sworn and done homage to us, as plenipotentiaries and in the name of our aforesaid most gracious lord of Burgundy, to be obedient and at the service of our said most gracious lord of Burgundy by way of pledge, in the manner in which they had been bound to our gracious lord of Austria and according to the wording of their oaths, after our said gracious lord of Austria had declared them released from the oaths by which they were bound to him, yet on condition that they be left with their liberties, customs and usages,"
+  },
+  {
+   "preklad": "that we, the aforesaid plenipotentiaries, at their humble request and desire have promised them, and by virtue of this charter also promise and pledge, in the name and by the power and authority which we have for this from our most gracious lord of Burgundy and use herein, to keep the said burghers of Rheinfelden, as stated above, in all their rights, liberties, customs, charters, deeds and usages which have been given and granted to them and which they have hitherto used and enjoyed, and to leave them unharmed therein, so that they shall not be forced out of them any further, but, as often as they desire and need it, to arrange for them to be confirmed by our said most gracious lord of Burgundy, as they have hitherto been confirmed up to his grace’s time, to uphold them therein and not to press or burden them further beyond this, all faithfully, honestly and without deceit."
+  },
+  {
+   "preklad": "In witness of this we, the aforesaid plenipotentiaries, have together had this charter sealed in testimony with Margrave Rudolf’s seal appended on behalf of himself and of us all. Given at Ensisheim on the Sunday after St Ulrich’s day, when one counted fourteen hundred and sixty-nine years from the birth of Christ."
+  }
+ ],
+ "poznamky": [
+  "Edition: SSRQ AG I/7 (Das Stadtrecht von Rheinfelden), no. 158, pp. 151–152; original: StA Rheinfelden, charter no. 132",
+  "After “geschworen” the word “vnd” is missing (editor’s note); the construction near the end is faulty in the original (editor: “sic”). Hagenbach is here styled master of the household.",
+  "According to the edition, the charter for Laufenburg of Monday 10 July 1469 (SSRQ AG I/6, no. 128, pp. 123–124) otherwise has the same wording, so it is not included separately.",
+  "The sentence in the summary on the later accusations against Hagenbach draws on other sources, not on this charter."
+ ],
+ "prelozil": "Transcribed from the page images of the SSRQ edition and translated by Claude (Anthropic), 2026-11-30; not yet proofread."
+}

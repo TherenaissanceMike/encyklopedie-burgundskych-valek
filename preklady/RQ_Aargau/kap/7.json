@@ -1,0 +1,22 @@
+{
+ "cislo": 7,
+ "nadpis": "22a. Wie die vögte im Turgŏw und in gemeiner Eidtgnossen åmpter reisen sollen. 1471 Juni 5. (Mitwochen vor Barnabe apostoli)",
+ "rok": 1471,
+ "edice": "SSRQ AG II/8 (Freie Ämter), č. 22a, s. 104; StAG 2272, fol. 44v (zápis kolem 1487)",
+ "shrnuti": "Usnesení poslů Spříseženců: když se potáhne na výpravu, nemají fojtové v Thurgau a ve společně spravovaných územích táhnout na společné náklady. Žold jim má platit místo (kanton), ze kterého pocházejí, jinak mohou zůstat doma.",
+ "odstavce": [
+  {
+   "text": "22a. Wie die vögte im Turgŏw und in gemeiner Eidtgnossen åmpter reisen sollen. 1471 Juni 5. (Mitwochen vor Barnabe apostoli)",
+   "preklad": "Spříseženci: fojtové v Thurgau a ve společných úřadech netáhnou do pole na společné náklady, 5. června 1471"
+  },
+  {
+   "text": "[Gemeiner Eidgenossen Boten haben erkannt:] wann man nun von dißhin zů reyße zücht, das die vogt im Turgŏw und in gemeiner Eidtgnossen empter, welhe dann ye sind, nit me in gemeiner Eidtgnossen costen ziehen söllend, sunder ob man sy zů reise ordnet, so sol inen daz ort, dannen sy sind, iren sold oder costen geben oder sy mögen daheim beliben, wann man inen von gemeiner Eidtgnossen costen nützit geben will.",
+   "preklad": "[Poslové všech Spříseženců rozhodli:] když se od nynějška potáhne na výpravu, nemají už fojtové v Thurgau a v úřadech všech Spříseženců, ať jsou to kteříkoli, táhnout na náklady všech Spříseženců; nýbrž budou-li na výpravu určeni, má jim žold nebo náklady platit místo (kanton), ze kterého jsou, nebo mohou zůstat doma, protože ze společných nákladů všech Spříseženců se jim nechce dávat nic."
+  }
+ ],
+ "poznamky": [
+  "Edice: SSRQ AG II/8 (Freie Ämter), č. 22a, s. 104; StAG 2272, fol. 44v (zápis kolem 1487)",
+  "Letopočet v předloze chybí a editor ho doplnil podle opisu StAG 4116 (urbář z roku 1532). Úvodní věta v závorce je slovy editora. Den v týdnu souhlasí: 5. června 1471 byla středa."
+ ],
+ "prelozil": "Přepis podle obrázků stran edice SSRQ a překlad: Claude (Anthropic), 2026-11-30; bez lidské korektury."
+}

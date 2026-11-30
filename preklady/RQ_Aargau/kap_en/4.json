@@ -1,0 +1,20 @@
+{
+ "cislo": 4,
+ "shrnuti": "After the Treaty of Saint-Omer the town of Rheinfelden swears allegiance to Charles the Bold and his envoys, Margrave Rudolf of Hochberg and Peter von Hagenbach. Duke Sigismund is present in person and releases the people from their former oath.",
+ "odstavce": [
+  {
+   "preklad": "Rheinfelden does homage to the Duke of Burgundy, 28 June 1469"
+  },
+  {
+   "preklad": "In the year etc. 69, on Wednesday, the eve of St Peter and St Paul, the Schultheiss, council and the whole commune did homage and swore to the Duke of Burgundy and his envoys, Margrave Rudolf of Hochberg, lord of Rötteln etc., and Sir Peter von Hagenbach, knight, marshal."
+  },
+  {
+   "preklad": "And our gracious lord Duke Sigismund of Austria was present and declared the people of Rheinfelden released from their former oath; and his councillors were there too: Sir Marquart von Baldegg, Sir Peter von Morsperg, Sir Caspar von Loubenberg, and many other good people and lords, counts, free lords, knights and squires."
+  }
+ ],
+ "poznamky": [
+  "Edition: SSRQ AG I/7 (Das Stadtrecht von Rheinfelden), no. 157, p. 151; StA Rheinfelden, council minutes 1469",
+  "The weekday is correct: 28 June 1469 was a Wednesday."
+ ],
+ "prelozil": "Transcribed from the page images of the SSRQ edition and translated by Claude (Anthropic), 2026-11-30; not yet proofread."
+}
