@@ -1,0 +1,24 @@
+{
+ "cislo": 263,
+ "nadpis": "Das der hertzog von Burgunn / mit gantzer macht gen losann Zoch vnd do ein wagenburg Slůg",
+ "nadpis_preklad": "Že vévoda burgundský táhl s celou mocí k Lausanne a postavil tam vozovou hradbu",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "584",
+ "strany": [
+  "584",
+  "585"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd also zoch der hertzog von Burgunn wider harus in Safoÿ / bis gen losann / daselbs er ein gros mechtig leger vnd starck wagenburg / vor der Statt slůg / vnd was als vol lüten / in Stetten vnd dörffern / vnd zoch Im gros welt zů / Die hertzogin von Saffoy / was ouch mit aller ir macht bi Im / vnd hatten gar vil hantwercks luten by Inen / vnd sunders Snider die tag vnd nacht and[er]s nit tatent dann wercken / Siden vnd annder cleider vnd Scharnien / darzů nüw zelt vnd anders / wes man dann bedorfte / Vnd ging gar mengerley red dar zwischen / das man nit eigentlich mochte verstan / war er sich keren / oder was er tůn wolt Dann das alweg die gemein red was / er wolt für Bernn oder friburg ziechen / Daruff sich ouch die beiden Stette vast rusten / Vnd meinten Im mit gottes hilff mannlichen Zů widerstan / Man vernam ouch eigentlichen / das der hertzog von Burgunn / dem Grauen von Röymont zůgesagt vnd verheissen hatt / er wolt Im herr zů Bernn machen vnd über alles ir land . vnd gebiet miteinandern / Vnd aber der hertzogin von Saffoÿ friburg mit siner zůgehörunge ouch ingeben vnd vndertenig machen / Also das vorhin in den beiden Stetten / menglich wurd ertöt vnd vmb bracht / Darzů hatt ouch er sinen Edlenn vnd dienern / der besten hüser vnd gůtt in beiden Stetten für iren Sold geben / vnd si damit belechnet / vnd Inen ouch darumb brieff vnd Sigel geben / Vnd hatten ouch die selben Semlich hüser vnd gůt / vnnder sich geteilt / vnd das los darumb geworffen / Es ging aber von gots gnaden nit nach sinem anslag vnd willen",
+   "preklad": "A tak vévoda burgundský vytáhl zase ven do Savojska až k Lausanne. Tam si před městem zřídil velké, mocné ležení a silnou vozovou hradbu a všechno bylo plné lidí, ve městech i ve vesnicích, a táhlo k němu velké množství lidu. Vévodkyně savojská byla s celou svou mocí také u něho. Měli u sebe velmi mnoho řemeslníků a zvláště krejčích, kteří ve dne v noci nedělali nic jiného, než že zhotovovali hedvábné a jiné šaty a livreje, k tomu nové stany a jiné věci, kterých bylo zapotřebí. A mezitím kolovaly velmi rozmanité řeči, takže se nedalo s určitostí pochopit, kam se chce obrátit nebo co chce udělat. Obecně se však stále říkalo, že chce táhnout k Bernu nebo Fribourgu. Proto se také obě města velmi chystala a hodlala mu s Boží pomocí mužně odolat. Bylo také s určitostí slyšet, že vévoda burgundský slíbil a zaručil hraběti z Romontu, že ho učiní pánem v Bernu i nad celou jejich zemí a územím dohromady, vévodkyni savojské pak že také předá a podrobí Fribourg s jeho příslušenstvím, a to tak, že předtím budou v obou městech všichni usmrceni a zahubeni. K tomu dal také svým šlechticům a služebníkům nejlepší domy a statky v obou městech za jejich žold, udělil jim je v léno a dal jim na to také listiny a pečeti. A ti si také takové domy a statky mezi sebou rozdělili a losovali o ně. Z Boží milosti to však nešlo podle jeho záměru a vůle."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„Scharnien“ = livreje (scharnie podle glosáře). Bern 3 (kap. 305) má na tomto místě nejasné „scharemen [?]“.",
+  "„ziechen“ (für Bernn … ziechen) = ziehen, táhnout; čtení ověřeno na skenu.",
+  "Rozdíly proti Bernu 3 (kap. 305): A 5 dává domy „sinen Edlenn vnd dienern“ (šlechticům a služebníkům; Bern 3 žoldnéřům a služebníkům) a nemá „tajně“ u dělení a losování; nadpis A 5 nemá „s velkou pýchou“."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

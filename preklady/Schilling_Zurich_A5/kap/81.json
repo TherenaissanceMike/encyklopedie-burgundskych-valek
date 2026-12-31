@@ -1,0 +1,25 @@
+{
+ "cislo": 81,
+ "nadpis": "Das etlich from lüte Edel vnd annder semlich sachen an iren herren den hertzogen von österrich mit clag brachte[n]",
+ "nadpis_preklad": "Že někteří poctiví lidé, urození i jiní, přednesli tyto věci se stížností svému pánu, vévodovi rakouskému",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "154",
+ "strany": [
+  "154",
+  "155"
+ ],
+ "odstavce": [
+  {
+   "text": "Dis vnd merers wart von den fromen betrachtet vnd gerietent da etlich edel vnd ander biderb lüte So in der verpfanten landschaft / vnd vnnder dem yoch des hertzogen von Burgunn / vnd sins strengen landtuogtz warent / das blatt harumb keren / vnd die trüw vnd fromkeit der eidgno[sse]n Inmassen erkennen Vnd fundent solichen ratt vnd rucken / damit si ye ir not vnd anligende swere / mit merglicher clage an hertzog Sigmunden / der si dann villicht in widermůt / dem hertzogen von Burgunn verpfent hatt / brachten / vnd begerten darunder siner gnaden ratt vnd hilff / Wann si ye kurtz den von hagenbach / besunders die vier Stett am Rine ob basel / mit sinem gezüge / fürrer nit inlassen noch annder beswerde vnd hertikeit / mit dem bösspfennig Vnd annderm So wider ir friheit vnd alt herkomen w[a]z fürrer liden woltent / Vnd hattent doch die selben fromen Stette / in disen dingen iren grösten trost zů den eidgno[sse]n die si ouch on allen zwiuel nit verlassen hetten / Daran tatent die selben biderben lüte wisslich / wann si damit in friden vnd gnade kamend / vnd Inen selbs ouch ire[n] wiben vnd kinden / eins vnträglichen lastes ab hulfent /",
+   "preklad": "Toto a další poctiví lidé zvažovali. A tu začali někteří urození i jiní dobří lidé, kteří byli v zastavené zemi a pod jhem vévody burgundského a jeho přísného zemského fojta, obracet list a poznávat věrnost a poctivost Spříseženců. A našli takovou radu a oporu, že svou nouzi a tíživou starost přednesli s důraznou stížností vévodovi Zikmundovi, který je snad vévodovi burgundskému zastavil z rozmrzelosti, a žádali v tom jeho milost o radu a pomoc. Zkrátka totiž rozhodně nechtěli, a zvláště čtyři města na Rýně nad Basilejí, [pána] von Hagenbach s jeho válečným lidem dál pouštět dovnitř ani dál snášet jiná břemena a tvrdosti, se zlým fenikem i jiné, které byly proti jejich svobodám a starému zvyku. A přitom tato poctivá města v těchto věcech skládala největší naději ve Spřísežence, kteří by je také bez vší pochyby nebyli opustili. Tito dobří lidé v tom jednali moudře, neboť tím došli míru a milosti a sobě i svým ženám a dětem pomohli od nesnesitelného břemene."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„bösspfennig“ = „zlý fenik“ (böser Pfennig), Hagenbachova nepřímá daň z vína (mimo přepis).",
+  "„strengen landtuogtz“ – zde ve smyslu tvrdý, krutý (nikoli titul).",
+  "„in widermůt“ – v nevoli, z rozmrzelosti.",
+  "A 5 čte zřetelně „rucken“ (opora), kde Bern 3 (kap. 98) má [?]."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

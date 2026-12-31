@@ -1,0 +1,25 @@
+{
+ "cislo": 55,
+ "nadpis": "Von herr peters von hagenbachs des Burgunschen lantuogts regiment Vnd wie er sich in mengen stucken hielt",
+ "nadpis_preklad": "O vládě pana Petera von Hagenbach, burgundského zemského fojta, a jak si v mnoha věcech počínal",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "108",
+ "strany": [
+  "108",
+  "109"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd als nů der vorgenant lantuogt der Von hagenbach / die verpfanten lande vnd herschafte[n] Edel vnd gemeinden in eid nam / vnd beide der hertzog von Burgunn vnd er / Inen das mit briefen vnd Siglen beuestneten / vnd gelobtent si alle vnd Jeglichen bi iren friheiten priuilegien vnd altem herkomen vnbeswert bliben zů lassen / Vergas er des alles Vnd von stund an / vnnderstůnd er etlichen Edel luten / denen von halwil vnd anndern / ir Slos güter vnd herlicheit mit gewaltsamer freuelkeit in ze nemen / vnd si Von dem iren zů triben / als er ouch mit dem Slos Lanser Vnd annderm handlete / Vnd was das an dem ende / der Edlenn halb / in einen weg wol / wann Inen beschach glich als den fröschen / So den storcken zů irem kung erwaltent Wann hettent der herschaft lantuögt vnd Edlenn / Iren rechten natürlichen herren / in verachtunge nit angereitzet / damit si in gewalt der welschen kament / vnd hettent den eidgno[sse]n gůt nachburschaft / frid vnd gnad gehalten So were Inen dis nit begegnet Aber der almechtig gotte so alle ding berichsnet / wolt si durch soliche kestigunge ir missetat / befinden / vnd dabi erschöwen lassen / was selden vnd gůts von friden vnd gůter nachburschaft kompt / vnd das semlich vntrüw / nid Vnd has / wurtzelen aller vntugenden sind /",
+   "preklad": "A když výše zmíněný zemský fojt von Hagenbach vzal zastavené země a panství, šlechtu i obce, do přísahy, stvrdili jim to oba, vévoda burgundský i on, listinami a pečetěmi a slíbili jim všem i každému zvlášť, že je bez obtěžování ponechají při jejich svobodách, výsadách a starých zvyklostech. Na to všechno [Hagenbach] zapomněl a hned se pokoušel některým šlechticům, pánům von Hallwil a jiným, násilně a svévolně zabrat jejich hrady, statky a panská práva a vyhnat je z jejich majetku, jak také učinil s hradem Landser a s jinými věcmi. A pokud jde o šlechtu, bylo to v té věci v jistém ohledu dobře, neboť se jim stalo totéž co žábám, které si za krále zvolily čápa. Kdyby totiž zemští fojtové a šlechtici [rakouského] panství nepopouzeli svého pravého přirozeného pána k opovržení [?], čímž se dostali do moci Vlachů, a kdyby se Spříseženci zachovávali dobré sousedství, mír a přízeň, nebylo by je to potkalo. Ale všemohoucí Bůh, který všemu vládne, chtěl, aby takovým trestem pocítili své provinění a aby přitom také poznali, kolik blaha a dobra pochází z míru a dobrého sousedství a že taková nevěrnost, závist a nenávist jsou kořeny všech nectností."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "A 5 čte zřetelně „friheiten priuilegien vnd altem herkomen“, kde Bern 3 (kap. 72) má nejasné „penni[?] letzen[?]“.",
+  "„Lanser“ = hrad Landser v Sundgau (mimo přepis); „denen von halwil“ = páni z Hallwilu.",
+  "Bajka o žábách, které si vyžádaly krále a dostaly čápa (Ezop), vztažená na šlechtu Předních zemí, jež přešla pod burgundskou vládu.",
+  "„iren rechten naturlichen herren in verachtunge nit angereitzet“ – smysl věty nejistý: patrně že šlechta popichovala vévodu Zikmunda (proti Spřísežencům) a tím se dostala pod Burgundsko; přeloženo doslovněji. „berichsnet“ = řídí, vládne; „selden“ = štěstí, blaho."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

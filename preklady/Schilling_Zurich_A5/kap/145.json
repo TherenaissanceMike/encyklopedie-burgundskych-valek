@@ -1,0 +1,24 @@
+{
+ "cislo": 145,
+ "nadpis": "Das die von Basel mit einer grossen buchsen vnd einem erlichen volcke gen Granson kame",
+ "nadpis_preklad": "Že Basilejští přišli s velkým dělem a slušným oddílem ke Grandsonu",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "272",
+ "strany": [
+  "272",
+  "273"
+ ],
+ "odstavce": [
+  {
+   "text": "Es kament ouch eigens willens vnd vngemant Die von Basel zů denen von Bernn / von sunder trüw vnd liebe wegen So si zů Inen hand mit vierhundert wol gerüster mannen Vnd einem vennli / darzů mit einer grossen buchsen / vnd leitent sich ouch zů denen von Bern für Granson / vnd hieltent sich mit Inen gar fruntlich",
+   "preklad": "Přišli také, z vlastní vůle a bez výzvy, Basilejští k Bernským, a to pro zvláštní věrnost a lásku, kterou k nim mají, se čtyřmi sty dobře vyzbrojenými muži a s praporcem, k tomu s jedním velkým dělem. Také se položili k Bernským před Grandson a chovali se k nim velmi přátelsky."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„vngemant“ = nevyzváni (bez spojenecké výzvy, manung).",
+  "A 5 je stručnější než Bern 3 (kap. 169): chybí „stateční a udatní“, „na koních i pěšky“ a závěrečná věta o věrnosti, na kterou se nemá zapomenout.",
+  "Rubrika: „kame[n]“ bez koncového n (viz poznámku k přepisu)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

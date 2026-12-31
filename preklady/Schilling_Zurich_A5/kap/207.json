@@ -1,0 +1,25 @@
+{
+ "cislo": 207,
+ "nadpis": "Das die von Bernn vnd annder Zer Morse zugent vnd das ouch in namen vnd der annderen eidgnossen do erwartet",
+ "nadpis_preklad": "Jak Bernští a ostatní táhli k Morges, jak je také obsadili a čekali tam na ostatní Spřísežence",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "431",
+ "strany": [
+  "431",
+  "432",
+  "433"
+ ],
+ "odstavce": [
+  {
+   "text": "Darnach an der mitwochen do man die vorgenanten sachen zů orban alle us gericht hatt / Do zoch man abstat vnd fůr gen Laserra durch die Statt / Die selben armen lute / hattent sich vorhin ouch ergeben / die wile man dennocht zů orben lag / Vnd gaben an dem durch zug yederman zů trincken / vnd brant das Slos dennocht vast / Man zoch ouch desselben tages bis gen Cussency / das hatt sich vorhin ouch ergeben",
+   "preklad": "Potom ve středu, když se všechny předem jmenované věci v Orbe vyřídily, táhlo se pryč a šlo se přes město La Sarraz. Tito ubozí lidé se také předtím vzdali, dokud se ještě leželo v Orbe. Při průchodu dávali každému napít a hrad ještě pořád silně hořel. Téhož dne se také táhlo až do Cossonay; to se předtím také vzdalo."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Středa po 23. 10. 1475 = 25. 10. 1475 (vyvozeno, mimo přepis).",
+  "Rubrika ohlašuje tažení k Morges, text však končí v Cossonay; o Morges je řeč až v kap. 209.",
+  "Rozdíl proti Bernu 3 (kap. 243): A 5 má jen „zů trincken“ (dali pít), Bern 3 jídlo a pití; A 5 nemá ani zmínku o víně a chlebu v Cossonay. „Cussency“ = Cossonay."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

@@ -1,0 +1,23 @@
+{
+ "cislo": 66,
+ "nadpis": "Das denen von Basel vnd anndern Stetten gros warnungen kament",
+ "nadpis_preklad": "Že Basilejským a ostatním městům přišla velká varování",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "127",
+ "strany": [
+  "127",
+  "128"
+ ],
+ "odstavce": [
+  {
+   "text": "Darnach vnlangest / vmb Santt Thomans tag des vorgenanten Jares / kament denen von Basel vnd anndern des Richs Stetten Im Elsas teglichs gros merglich warnungen / wie das der hertzog von Burgunn / Sich mit einer grossen macht / vnd züge sampnete / harus in das Sunckow vnd Elsas zů ziechen vnd ein leger zů slachen / Doch was das die gemein rede das er für Basel wolt vnd die beligen Darumb vff dem nechsten mentag vor Santt Thomans tag des vorgenanten Jares / Schicktent die von Basel ir treffenlichen Rete / für gemeiner eidgno[sse]n botten / gen lutzern Vnd erzaltent da vor denen die ding / Vnd was Inen vnd allen eidgno[sse]n / wo si also belegert werden soltent an der sache gelegen were / Si hetten wol ein gůt Stat Inen were aber in vergangnen töden so vil biderber lüten abgangen / das si ye ir Statt nit wol besetzen noch on der eidgno[sse]n hilf vnd entschüttung behalten möchtent Darumb si begerten das man Inen Von allen eidgno[sse]n ein Sum Soldnern zů leite / denen wolte[n] si wo das annders nit sin möchte ir lifrung geben / Vnd das man Inen dabi zů seit / ob si belegert wurdent / Das man si dann entschütten / So woltent si als biderb lüte mit der hilf gottes ir Statt / bis an der eidgno[sse]n entschütten vnderstan zů beheben / vnd des zů gůtem den eidgno[sse]n niemer ewiclichen vergessen / Dann wo die eidgno[sse]n das nit tetent vnd si verliessent / So wistent si sich nit zů enthalten / Vnd was ioch Inen darnach ginge / So woltent si das den eidgno[sse]n das geseit / Vnd sich damit entladen haben / Als si dann das mit vil erbern vnd merglichen vrsachen / So Inen daran gelegen was / gar ernstlichen vnd mit grossen begirden anbrachte[n]",
+   "preklad": "Nedlouho potom, kolem dne svatého Tomáše výše zmíněného roku, přicházela Basilejským a ostatním říšským městům v Alsasku denně velká a závažná varování, že vévoda burgundský shromažďuje velikou moc a výzbroj, aby vytáhl sem ven do Sundgau a Alsaska a položil se tam ležením. Obecně se však říkalo, že chce k Basileji a chce ji oblehnout. Proto v pondělí nejblíže před dnem svatého Tomáše výše zmíněného roku poslali Basilejští své významné radní před posly všech Spříseženců do Luzernu. Tam jim vylíčili tyto věci a co by v té věci pro ně i pro všechny Spřísežence bylo v sázce, kdyby měli být takto obleženi. Mají sice dobré město, ale v minulých morech jim zemřelo tolik poctivých lidí, že své město vůbec nemohou dobře osadit ani udržet bez pomoci Spříseženců a bez jejich vyproštění. Žádali proto, aby jim od všech Spříseženců byl přidělen [určitý] počet žoldnéřů; těm by, pokud by to jinak nešlo, dávali zaopatření. A aby jim přitom bylo přislíbeno, že budou-li obleženi, [Spříseženci] je vyprostí. Pak se chtějí jako poctiví lidé s Boží pomocí snažit udržet své město až do příchodu Spříseženců na vyproštění a nikdy na věky jim toto dobro nezapomenou. Kdyby to však Spříseženci neudělali a opustili je, nevědí, jak by se udrželi. A ať by se jim pak vedlo jakkoli, chtějí, aby to Spřísežencům bylo řečeno, a tím být zbaveni odpovědnosti. To přednesli velmi naléhavě a s velkou prosbou, s mnoha poctivými a závažnými důvody, na nichž jim v té věci záleželo."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Sv. Tomáš apoštol = 21. 12. „Výše jmenovaný rok“ je u Schillinga 1474 (kap. 65): pondělí před sv. Tomášem = 19. 12. 1474; pro rok 1473 by šlo o 20. 12. 1473 (juliánský kalendář; výpočet mimo přepis). Podle jiných pramenů jde o prosinec 1473, před vévodovým příchodem do Alsaska v lednu 1474 (nesoulad, mimo přepis).",
+  "„in vergangnen töden“ = v minulých úmrtích, tj. morových ranách; „entschüttung“ = vyproštění (odsazení) obleženého města; „lifrung“ = zaopatření, strava (Lieferung)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

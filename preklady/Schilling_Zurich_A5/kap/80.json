@@ -1,0 +1,24 @@
+{
+ "cislo": 80,
+ "nadpis": "Das denen von nürenberg vnd anndern Stetten in Swoben vnd am Bodense dis sachen gar wenig zů hertzen gingent /",
+ "nadpis_preklad": "Že si Norimberští a jiná města ve Švábsku a u Bodamského jezera brali tyto věci velmi málo k srdci",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "153",
+ "strany": [
+  "153",
+  "154"
+ ],
+ "odstavce": [
+  {
+   "text": "Wie vil vnd grosses nů / tütschen landen / dem heiligen riche / vnd den eidgno[sse]n / an disen dinge[n] vnd sweren sachen gelegen was / So warent doch des heiligen Richs Stette am Bodense / Darzů die von nürenberg / vnd etlich annder in Swobenland wenig ingedenck / was trüwen vnd gůtes Inen die eidgno[sse]n in iren vergangnen kriegen vnd sachen / ye / welten getan / vnd lib vnd gůt zů Inen gesatzt hatten wann si darzů gar stille swigent / vnd sich weder mit hilff noch Ratt / gegen den eidgno[sse]n gantz nit erbutten wie wol si allen handel wistent / vnd die von Bernn vnd annder eidgno[sse]n / Inen das me dann ein mal geschriben hattent / Vnd was doch der erberkeit wol zů bedencken / wo es den eidgno[sse]n missraten das dann der toppel am ersten / über die selben Stette / vnd annder des heiligen richs zů gewanten / geratten / vnd tütscher nacion ein herter slag worden were / Wie wol dis zů widerstande wenig lüten / dann allein der frommen eidgnosschaft zů hertzen ging / an[e] allen Zwiuel als vast vnd mer / von des heiligen riches als ir selbs wegen / wann ob Joch die sach vff das hertest geratten sin solt / So hand von gots gnaden die von Bernn / vnd annder eidgno[sse]n / noch solich land vnd lüte mit semlichenn Slossen / Stetten / wassern Vnd gebirgen vmbgeben / das si sich villicht als bald als annder lüte mit der hilff gottes / erwert hetten / als das ir frommen vordern / in gar vil grössern Striten Vnd kriegen ouch getan vnd an si bracht haben /",
+   "preklad": "Jakkoli mnoho na těchto událostech a těžkých věcech záleželo německým zemím, Svaté říši a Spřísežencům, přece města Svaté říše u Bodamského jezera, k tomu Norimberští a některá jiná ve Švábsku, málo pamatovala na to, kolik věrnosti a dobra jim Spříseženci ve svých minulých válkách a záležitostech od nepaměti prokázali a jak za ně nasadili život i majetek. Zcela totiž k tomu mlčela a vůbec se Spřísežencům nenabídla ani pomocí, ani radou, ačkoli o celé věci věděla a Bernští a ostatní Spříseženci jim to více než jednou psali. A přece si poctiví lidé mohli dobře uvážit, že kdyby se to Spřísežencům nepodařilo, padla by ta sázka nejdříve na tato města a na jiné příslušníky Svaté říše a pro německý národ by to byla tvrdá rána. Přesto leželo málokomu na srdci postavit se tomu na odpor, jen samotnému statečnému Spříseženstvu, a to bez vší pochyby stejně tolik, ba víc kvůli Svaté říši než kvůli sobě samým. Neboť i kdyby se věc obrátila k nejhoršímu, mají Bernští a ostatní Spříseženci z Boží milosti ještě takovou zemi a lidi, obklopené takovými hrady, městy, vodami a horami, že by se snad s Boží pomocí ubránili stejně dobře jako jiní lidé, jak to také učinili jejich stateční předkové v mnohem větších bitvách a válkách a [jak to] na ně přenesli."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„erberkeit“ = poctiví, vážení lidé (městská vrchnost).",
+  "A 5 čte „an[e] allen Zwiuel“ (bez vší pochyby), kde Bern 3 (kap. 97) má nejisté „on allen wincke[l]“; A 5 má také „in gar vil grössern Striten“ (v mnohem větších bitvách).",
+  "„toppel“ viz poznámku ke kap. 79."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

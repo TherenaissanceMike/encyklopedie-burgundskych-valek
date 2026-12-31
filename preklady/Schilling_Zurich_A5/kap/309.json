@@ -1,0 +1,29 @@
+{
+ "cislo": 309,
+ "nadpis": "Das der hertzog von lothringen mit den eidgno[sse]n von Basel / gen nanse zoch",
+ "nadpis_preklad": "Jak vévoda lotrinský táhl se Spříseženci z Basileje k Nancy",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "766",
+ "strany": [
+  "766",
+  "767"
+ ],
+ "odstavce": [
+  {
+   "text": "Vff Santt Steffans tag zů winechten / des heilige[n] martrers vnd zwölfbotten / als man von der gebürt / ünnsers lieben herren Jh[es]u Cristi zalt / Tusent vierhundert Sibentzig vnd Siben Jar / Zoch der hertzog von lothringen in eigner persone mit den eidgno[sse]n von Basel / den nechsten weg gen nanse Sin hertzogthům vnd vatter land zů retten / vnd die fromen lüte So er in nanse ligen hatt ze entschütten / dann si grossen mangel vnd presten an essen trincken / vnd allen andern dingen hatten / vnd zoch yederman gar mit gůtem hertzen",
+   "preklad": "V den svatého Štěpána o Vánocích, svatého mučedníka a apoštola, když se od narození našeho milého Pána Ježíše Krista počítalo tisíc čtyři sta sedmdesát sedm let, táhl vévoda lotrinský osobně se Spříseženci z Basileje nejkratší cestou k Nancy, aby zachránil své vévodství a otčinu a vyprostil poctivé lidi, které měl v Nancy. Neboť ti měli velký nedostatek a nouzi o jídlo, pití i všechny ostatní věci. A každý táhl s velmi dobrou myslí."
+  },
+  {
+   "text": "Es zugen vnd kamen ouch zů Im / der herschaft von österich volck / darzů die erbern Stett Strassburg Basel / Colmar / Slettstat vnder der nüwen vereynung vnd fůrt man Inen Spis gnůg zů vmb ein bescheide[n] gelt / Si hatten ouch vnnder wegen gůt herberg / vn[d] wurden von menglichem wol enpfangen vn[d] gelassen /",
+   "preklad": "K němu táhl a přišel také lid rakouského panství a k tomu počestná města Štrasburk, Basilej, Colmar a Sélestat z Dolního spolku. A dováželo se jim dost potravin za přiměřené peníze. Po cestě měli také dobré příbytky a každý je dobře přijímal a dobře propouštěl dál."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Sv. Štěpán 1477 = 26. 12. 1476 (čtvrtek); Schilling počítá rok od Vánoc, proto „1477“.",
+  "„zwölfbotten“ = apoštol; sv. Štěpán byl jáhen, ne apoštol – ponecháno podle textu (nesoulad).",
+  "„nüwe vereynung“ = Dolní spolek (glosář). „vmb ein bescheide[n] gelt“ = za mírnou cenu.",
+  "Rozdíl proti B3: B3 má odst. 2 jako samostatnou kapitolu 370 s vlastním nadpisem; v A 5 před ním jen volné místo (viz poznámku k přepisu)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

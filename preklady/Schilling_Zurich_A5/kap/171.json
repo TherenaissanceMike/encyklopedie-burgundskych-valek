@@ -1,0 +1,25 @@
+{
+ "cislo": 171,
+ "nadpis": "Das von denen von Bernn vnd anndern ein leger für Blomont geslagen wart",
+ "nadpis_preklad": "Že Bernští a jiní rozbili ležení před Blâmontem",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "330",
+ "strany": [
+  "330",
+  "331"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd also in dem namen gottes / do slůg man ein gewaltig leger / für die starck Statt vnd Slos Blomont / Vnd leit man angendes daran dryg gros houpt büchsen Namlich ein von Strassburg vnd ein von Basel / So hatt ouch der lantuogt das ketterlin von Ensissheim / vnd darzů einen houptman vnd etwas volckes ouch do gelassen vnd vieng man an schiessen in die Statt / Darumb si nit vil gabent / dann es warent vil gůter büchssenmeistern vnd annder Edel vnd vnedel / von Burgunnern lampartern vnd sus darjnne / vnd hatten vil gůter buchssen vnd anndern züg by Inen / darus si grossen schaden taten mit schiessen / dann si an allen orten gar vast harus schussen / vnd wurdent vil luten gewůst vn[d] geletzt / Do zwüschen rustent sich die von Strassburg zů / mit Bolwercken / hert körben leitern vnd anndern dingen / das zů einem Sturm gehort / Vnd wart von einem Sturm gerett / damit man den dingen ende gebe",
+   "preklad": "A tak se ve jménu Božím rozbilo mocné ležení před silným městem a hradem Blâmont. A hned se k němu postavila tři velká obléhací děla (bombardy), jmenovitě jedno ze Štrasburku a jedno z Basileje, a také zemský fojt tam nechal „Ketterlin“ z Ensisheimu a k tomu jednoho hejtmana a nějaký lid. Začalo se střílet do města. Z toho si [obránci] mnoho nedělali, neboť uvnitř bylo mnoho dobrých puškařů a jiných, urozených i neurozených, Burgunďanů, Lombarďanů a jiných, a měli u sebe mnoho dobrých děl a jiné výzbroje. Těmi způsobili střelbou velkou škodu, neboť na všech místech velmi silně stříleli ven a mnoho lidí bylo zohaveno a zraněno. Mezitím se Štrasburští vybavili přenosnými kryty, gabiony (košovými náspy), žebříky a jinými věcmi, které patří k útoku. A začalo se mluvit o útoku, aby se těm věcem udělal konec."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„dryg gros houpt büchsen“ – jmenována jsou jen dvě (Štrasburk, Basilej); třetím je patrně „ketterlin“ z Ensisheimu, pojmenované dělo, které tu zemský fojt nechal.",
+  "Puškař (büchsenmeister) = mistr dělostřelby, odborník na obsluhu a lití děl (glosář).",
+  "„Bolwercken“ zde u útočníků = přenosné kryty; „hert körben“ = gabiony (košové náspy), glosář. „züg“ = válečný materiál.",
+  "Miniatura (s. 330): tábor před Blâmontem s polní kuchyní (kotel nad ohněm), dělo na lafetě a další velké dělo."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

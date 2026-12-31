@@ -1,0 +1,31 @@
+{
+ "cislo": 257,
+ "nadpis": "Das etlich der vienden in dem Slos Zů Granson funden / vnd vmb bracht wurde[n]",
+ "nadpis_preklad": "Že byli někteří nepřátelé nalezeni v hradu Grandsonu a zabiti",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "551",
+ "strany": [
+  "551",
+  "552",
+  "553"
+ ],
+ "odstavce": [
+  {
+   "text": "Es warent ouch etlich herren vnd Edellüte / Die by drissig personen bi Inen hatten / von rechter angst vnd nott wegen in das Slos Granson an der flůcht gewichen vnd geflochen / die begerten vff gnade mit den houptlüten zů reden / Vnd nach irem verhören wurdent si gesichert / vnd vnder die eidgno[sse]n nach marzal geteilt / Vnd wart vertedinget dz man mit dem selben herren / vnd den Jungen Edlen knaben Brandolfen vom Stein / der vorhin houptman Zů Granson gewesen / vnd in Burgunn geuangen was ledigen vnd lösen solt / Vnd als aber die von Bernn vnd friburg die iren / So als mortlich vnd boslich erhenckt vnd ertrenckt warent / An den Bömen zů Granson So Jemerlichen sachen hangen / do wolte[n] si die Im Slos über ein nit sichern noch leben lassen Vnd sunderlich ein gemein volck / So ir frunde verloren hatten / vnd brachen vnd trungen also mit gewalt in das Slos / vnd slůgen ir wol xxviij ze tode daruor nieman sin mocht / Doch wurdent der herr vnd etlich Jung knaben / mit grosser bitt bi leben behalten / mit denen wart nachmalen Brandolf vom Stein gelediget vnd gelöst / das Inen zů beiden siten gar wol kam /",
+   "preklad": "Byli tu také někteří páni a šlechtici, kteří měli u sebe na třicet osob a z opravdového strachu a nouze při útěku ustoupili a utekli do hradu Grandsonu. Ti žádali, aby mohli o milost promluvit s hejtmany. A když byli vyslechnuti, dostali záruku bezpečí a byli rozděleni mezi Spřísežence podle podílů. A bylo vyjednáno, že se tímto pánem má osvobodit a vyměnit mladý urozený jinoch Brandolf vom Stein, který byl předtím hejtmanem v Grandsonu a byl zajat v Burgundsku. Když však Bernští a Fribourgští viděli tak žalostně viset na stromech u Grandsonu své lidi, kteří byli tak vražedně a zle oběšeni a utopeni, nechtěli těm v hradu vůbec dát záruku ani je nechat naživu, a zvláště prostý lid, který ztratil své příbuzné. A tak se násilím vlámali a protlačili do hradu a ubili jich dobrých 28; tomu nikdo nemohl zabránit. Přece však byli onen pán a několik jinochů na velkou prosbu ponecháni naživu. Za ně byl potom Brandolf vom Stein osvobozen a vyměněn, což oběma stranám přišlo velmi vhod."
+  },
+  {
+   "text": "Vnd als dann der hertzog von Burgunn das Slos famerckü ingenomen / vnd mit den sinen wol vierd halb hundert mannen besatzt hatt / die Im gar liep warent / Do hattent sich die eidgno[sse]n gar eigentlichen vnd gemeinlich vnderrett / das man vor allen dingen lüt us zeichen / vnd darzů ordnen die das Slos verhüten solten / vmb das man die selben darjnn beheben vnd die biderben lüte So zů Granson erhenckt vnd ertrenckt warent / mit Inen gerechen möcht / Es wart aber nachmalen yederman / die gewaltigen vnd annder / Vff das arbeitselig gůt / So gitig / Vnd begirig / das man / der eren . vergas / Vnd wart so gantz Verwarloset / das die lüt all einer nacht us dem Slos heimlich durch einen berg gingen / Vnd hin weg kamen / Vnd merenteil all ir ross vnd annders do liessent das wart die eidgno[sse]n gerüwen / Vnd warent aber selber daran schuldig /",
+   "preklad": "A protože vévoda burgundský zabral hrad Vaumarcus a osadil jej dobrými třemi sty padesáti svými muži, kteří mu byli velmi milí, Spříseženci se zcela určitě a společně domluvili, že se mají přede vším ostatním vybrat a určit lidé, kteří budou hrad hlídat, aby ty v něm bylo možné zadržet a pomstít na nich řádné muže, kteří byli v Grandsonu oběšeni a utopeni. Potom se však každý, mocní i ostatní, stal tak lakotným a žádostivým toho nešťastného majetku, že se zapomnělo na čest. A bylo to tak zcela zanedbáno, že všichni ti lidé jedné noci z hradu tajně vyšli přes horu a dostali se pryč. A nechali tam z větší části všechny své koně a jiné věci. Toho Spříseženci litovali, a přece tím byli sami vinni."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„by drissig personen“ = na (asi) třicet osob; Bern 3 (kap. 298) „více než třicet“. „gesichert“ = dostali záruku bezpečí (byli vzati na milost). „nach marzal“ = podle podílů, poměrným dílem.",
+  "„mit dem selben herren … ledigen vnd lösen“ – A 5 výslovně „s tím pánem“ (výměnou za něj); Bern 3 „za nejvyššího pána v hradě“. „Jungen Edlen knaben Brandolfen vom Stein“ = mladý šlechtic; o jeho zajetí viz Bern 3, kap. 269.",
+  "„slůgen ir wol xxviij ze tode“ = ubili jich dobrých 28 (údaj ponechán).",
+  "2. odstavec nemá v A 5 vlastní nadpis (na s. 552 jen prázdné místo pro obrázek); v Bernu 3 tvoří samostatnou kap. 299 s nadpisem o nočním odchodu Burgunďanů z Vaumarcus. „vierd halb hundert“ = 350.",
+  "Rozdíl proti Bernu 3 (kap. 299): A 5 jen „nechali tam z větší části všechny své koně“; Bern 3 navíc, že koním přesekli šlachy. „arbeitselig gůt“ = bídný, neblahý majetek (kořist z ležení)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

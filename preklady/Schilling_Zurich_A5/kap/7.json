@@ -1,0 +1,24 @@
+{
+ "cislo": 7,
+ "nadpis": "Das die anndern eidgno[sse]n ouch alle mitteinandern zugen vnd vast brantent /",
+ "nadpis_preklad": "Že také ostatní Spříseženci všichni společně táhli a velmi vypalovali",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "18",
+ "strany": [
+  "18",
+  "19"
+ ],
+ "odstavce": [
+  {
+   "text": "Aber die anndern vnd übrigen eidgno[sse]n alle / zugent in zwein huffen / Vnd namen den strich Rins halb für otmerss heim nider / vnd durch die hard / über das hirtz veld Vnd was da zwüschen w[a]z / von Slossen vnd dörffern / das ward merenteils alles von den selben eidgno[sse]n erobert vnd verbrant / vnd zugent also vmb über das hirtz veld vnd anderswo mitt gewalt vnd macht / das Inen von vienden gantz kein widerstand beschach / Wie vast si vorhin alwegen getröwt / vnd die eidgno[sse]n vff die wite Zů Inen gewunschet hetten / Si warent aber Inen nach minem beduncken zů frů komen / Vnd beschach von gottes gnaden nieman der iren gantz kein leid",
+   "preklad": "Ostatní a zbývající Spříseženci však všichni táhli ve dvou houfech. Vydali se směrem podél Rýna dolů kolem Ottmarsheimu, lesem Hardt a přes Hirtzfeld. A co bylo mezi tím hradů a vsí, to tito Spříseženci většinou všechno dobyli a vypálili. A tak táhli kolem přes Hirtzfeld i jinudy s takovou silou a mocí, že jim nepřátelé nekladli vůbec žádný odpor, jakkoli silně předtím vždycky vyhrožovali a přáli si mít Spřísežence u sebe v širém poli. Podle mého mínění jim však přišli příliš brzy. A z Boží milosti se nikomu z jejich lidí nestalo vůbec nic zlého."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "A 5 má dvakrát „hirtz veld“ (Hirtzfelden, rovina u Ensisheimu, určení mimo přepis), kde Bern 3 (kap. 13) má „Ochsenveld“. A 5 také vynechává „Stetten“ (měst) ve výčtu dobytých míst.",
+  "otmerss heim = Ottmarsheim; „die hard“ = les Hardt mezi Mulhouse a Rýnem (mimo přepis).",
+  "„vff die wite“ = na širou pláň, tj. do otevřeného pole."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

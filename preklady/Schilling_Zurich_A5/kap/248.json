@@ -1,0 +1,23 @@
+{
+ "cislo": 248,
+ "nadpis": "Das der hertzog von Burgunn das Slos famerkü in nam / vnd mit den sinen besatzt /",
+ "nadpis_preklad": "Že vévoda burgundský zabral hrad Vaumarcus a osadil jej svými lidmi",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "533",
+ "strany": [
+  "533",
+  "534"
+ ],
+ "odstavce": [
+  {
+   "text": "In dem nam ouch der hertzog das Slos famerkü in In meynung also für nüwenburg harin zů ziechen vnd sinen fürgesatzten willen zů volbringen / vnd besatzt ouch dasselbs Slos famerkü mit den sinen / die Im gar liep warent / vnd ouch mit büchsen vnd anndern züge nach notdurft / In dem fürsatz ob die eidgno[sse]n darfür ziechen wurden / das er si dann entschutten oder darumb sterben wolt /",
+   "preklad": "Mezitím vévoda zabral také hrad Vaumarcus, neboť zamýšlel přitáhnout tudy až před Neuchâtel a uskutečnit svůj předsevzatý záměr. A týž hrad Vaumarcus také osadil svými lidmi, kteří mu byli velmi milí, a rovněž [zaopatřil] podle potřeby děly a dalším válečným materiálem. Měl přitom předsevzetí, že kdyby Spříseženci přitáhli před hrad, vyprostí je, nebo kvůli tomu zemře."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„famerkü“ = Vaumarcus (Neuchâtel), hrad nad Neuchâtelským jezerem mezi Grandsonem a Neuchâtelem (mimo přepis). Bern 3 píše „Famerki“.",
+  "A 5 je zde mnohem kratší než Bern 3 (kap. 288): chybí slib „při knížecí věrnosti a cti“ a smluvené znamení, vévodova radost nad popravou v Grandsonu a tři „rady“ (Item…) o dalším postupu proti Spříseženstvu."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

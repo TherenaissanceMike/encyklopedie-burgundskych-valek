@@ -1,0 +1,31 @@
+{
+ "cislo": 170,
+ "nadpis": "Das des hertzogen von österrich vnd  annder volck in lothringen zugent",
+ "nadpis_preklad": "Že lid vévody rakouského a jiný lid táhl do Lotrinska",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "327",
+ "strany": [
+  "327",
+  "328",
+  "329"
+ ],
+ "odstavce": [
+  {
+   "text": "In dem do kament gros warnungen vnd gewiss mere das der hertzog von Burgunn mit grossem gewalt vnd macht / vnnderstünde durch lothringen zů brechen nach dem er dann das vorhin verwůst hatt / Vnd in Burgunn zů ziechen / Vnd wurden also von dem hertzogen von lothringen / all herren vnd Stette der vereynunge gemant / zů Inen zů ziechen vnd helfen einen widerstant tůn",
+   "preklad": "Mezitím přišla velká varování a jisté zprávy, že se vévoda burgundský s velkou silou a mocí snaží prorazit skrz Lotrinsko, které předtím zpustošil, a táhnout do Burgundska. A tak vévoda lotrinský vyzval všechny pány a města spolku, aby k němu přitáhli a pomohli klást odpor."
+  },
+  {
+   "text": "Do wart man betrachten / Solt der hertzog von Burgunn als gewalticlichen durch lothreingen brechen vnd mit einem semlichen grossen züge in Burgunn komen / das man dann dauon grossen schaden möchte enpfachen / Darzů meint Graff Osswalt von Tierstein des hertzogen von österrich lantuogt / man solte in lothreingen ziechen / das were sin will vnd meynung / Vnd also vmb des besten willen do wart man ze Ratt / das der vorgenante von Tierstein mit sinem volck / der gar ein mechtig zal was / In lothringen ziechen / vnd die von Strassburg mit denen von Bernn vnd anndern die bi Inen warent / ein leger für die Statt vnd Slos Blomont slachen / vnd das vnnderstan solten / Dann der Bischoff vnd die Statt von Basel gar vast daran warent / vnd gar fruntlich manten vnd baten / das man nit also von dannen zuge / bis das Blomont vorhin erobert vnd gestraft wurde / dann es ein semlichs starck Slos vnd rouphus were / das yederman dauon mergklichen schaden enpfing Vnd wurdent ouch gar vil frommer luten dar gefüret / vnd in geuangnüss geleit / vnd wider gotte vnd all billicheit geschetzt vnd gar vil vom leben zem tode gebracht / Vnd ouch etliche in der geuangnisse hungers verderbett Es wurden ouch von Inen priester vnd frowen gefangen vnd geschetzet / vnd darjnn niemans geschonet Vnd sunderlich des Bischofs lüte von Basel / Der mit sinen Stetten vnd Slossen ein anstösser wer / vnd aber das on hilff nit möcht verkommen",
+   "preklad": "Tu se začalo uvažovat, že kdyby měl vévoda burgundský tak mocně prorazit skrz Lotrinsko a s tak velkým sborem přijít do Burgundska, mohla by z toho vzejít velká škoda. K tomu hrabě Oswald von Tierstein, zemský fojt vévody rakouského, soudil, že se má táhnout do Lotrinska; to je jeho vůle a mínění. A tak se v zájmu věci usneslo, že zmíněný von Tierstein se svým lidem, kterého byl velmi velký počet, potáhne do Lotrinska a že Štrasburští s Bernskými a jinými, kteří byli u nich, rozbijí ležení před městem a hradem Blâmont a pokusí se je [dobýt]. Biskup a město Basilej na tom totiž velmi naléhali a velmi přátelsky vyzývali a prosili, aby se odtud neodtáhlo dřív, než bude Blâmont dobyt a potrestán. Neboť je to tak silný hrad a loupežné hnízdo, že od něj všichni utrpěli značnou škodu. Také tam bylo přivedeno velmi mnoho poctivých lidí; byli uvrženi do vězení, proti Bohu a všemu právu se na nich vymáhalo výkupné a velmi mnoho jich bylo připraveno o život. Někteří také ve vězení zahynuli hladem. Zajímali také kněze a ženy a vymáhali na nich výkupné a nikoho přitom nešetřili, zvláště ne lidi biskupa basilejského, který je se svými městy a hrady jejich sousedem, ale bez pomoci tomu nemohl zabránit."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„gemant“ = vyzváni ke spojenecké pomoci (pracovní doplněk glosáře: manen).",
+  "„geschetzt“ = vydíráni o výkupné (beschatzen, glosář). „rouphus“ = loupežné hnízdo (doslova loupežný dům); Bern 3 (kap. 196) čte nejisté „roupnus[?]“.",
+  "„anstösser“ = soused (kdo s někým hraničí).",
+  "Rubrika A 5 mluví o „lidu vévody Rakouského a jiném lidu“, Bern 3 o zemském fojtovi.",
+  "Miniatura (s. 328): rakouské vojsko s červeno-bílo-červenými korouhvemi na pochodu; místo pro další miniaturu (s. 327) prázdné."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

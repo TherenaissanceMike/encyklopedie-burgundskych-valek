@@ -1,0 +1,36 @@
+{
+ "cislo": 288,
+ "nadpis": "Das der hertzog von lothringen vnd etlich herren vnd annder vor Murten Zů Rittern geslagen wurden",
+ "nadpis_preklad": "Že vévoda lotrinský a někteří páni a jiní byli před Murtenem pasováni na rytíře",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "658",
+ "strany": [
+  "658",
+  "659",
+  "660"
+ ],
+ "odstavce": [
+  {
+   "text": "Hie besser Ritter dann knecht",
+   "preklad": "Zde raději rytířem než panošem!"
+  },
+  {
+   "text": "Es wurden ouch vor dem angriff / als nit vnbillich was / gar vil Rittern geslagen / Namlich der vorgenant hertzog von lothringen / der des von gantzem hertzen begert / Darzů annder Grafen / fryen herren / Edel vnd annder from lüte / der ob drü hunderten was / vnd es ouch nachmaln wol verdienten /",
+   "preklad": "Před útokem bylo také, jak se náleželo, velmi mnoho mužů pasováno na rytíře, totiž výše jmenovaný vévoda lotrinský, který po tom toužil z celého srdce, a k tomu další hrabata, svobodní páni, šlechtici a jiní stateční lidé. Bylo jich přes tři sta a potom si to také dobře zasloužili."
+  },
+  {
+   "text": "Vnd also glich dem selben nach beschach der angriff Vnd wart uff beiden siten mit grossen Stein / Slangen vnd anndern büchsen gar vast geschossen / des etlicher ubel entgolten hatt / vnd mit vnuerzagtem můt hüwen die reisigen drin / vnd neben jnen das fůs volcke als helde / büchsen schützen vnd die langen Spies / vnd wurden alle ordnungen von stund zerbrochen / Vnd kament am ersten an einen hag / darüber man nit mocht kommen dann das si wider můsten keren / vnd nebent zů durch einen engen weg / zů Ross vnd fůs brechen můsten / Das leider etlichen übel kam / Dann were der selbe hag nit do gewesen / Si hettent an dem selben ersten angriff gros lob vnd ere. ingeleitt nach dem dann die Burgunder am ersten Ritterlichen bestůnden / vnd mannlich gein Inen traten / das etlichem ze Sur wart /",
+   "preklad": "A hned nato došlo k útoku a na obou stranách se velmi silně střílelo z velkých děl na kamenné koule, ze serpentin a jiných děl, na což nejeden zle doplatil. S neohroženou myslí do nich vrazili jezdci a vedle nich pěší lid jako hrdinové, střelci z pušek i dlouhé píky, a všechny šiky se hned rozpadly. A nejprve přišli k ohradě, přes kterou se nedalo dostat, takže se museli zase obrátit a na koních i pěšky se prodírat vedle úzkou cestou. To bohužel některým přišlo draho. Neboť kdyby tam ta ohrada nebyla, byli by hned při tomto prvním útoku získali velkou chválu a čest. Burgunďané totiž zprvu rytířsky obstáli a mužně proti nim vystoupili, což nejednomu zhořklo."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Souběžně Bern 3, kap. 339. A 5 má zřetelně „als nit vnbillich was“ (Bern 3 „mit“).",
+  "„drü hunderten“ = tři sta. Mezi pasovanými René II. Lotrinský (mimo přepis).",
+  "„Slangen“ = serpentiny (slangenbüchse). Bern 3 má „Stein slangen“ a „ritterlichen … in gůter ordnung“; A 5 místo toho „mannlich gein Inen traten / das etlichem ze Sur wart“ = postavili se jim mužně, až to leckomu bylo kyselé (hořké).",
+  "„wurden alle ordnungen von stund zerbrochen“ – z kontextu (plot) spíše rozpad vlastních šiků útočníků; vztah nejistý.",
+  "Odst. 1 je nápis na pásce v miniatuře (s. 658): „Hie besser Ritter dann knecht“ = zde raději rytířem než panošem (knecht tu stojí proti rytíři jako stavovské označení) – narážka na pasování před bitvou; nepatří k souvislému textu.",
+  "Odst. 3: „mit grossen Stein / Slangen vnd anndern büchsen“ – čteno jako tři druhy se společným „büchsen“ (steinbüchsen, slangenbüchsen, jiná děla). Možné je i jedno slovo „Stein Slangen“ (tak Bern 3), tj. „z velkých serpentin a jiných děl“."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

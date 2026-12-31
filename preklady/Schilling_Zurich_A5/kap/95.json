@@ -1,0 +1,26 @@
+{
+ "cislo": 95,
+ "nadpis": "Das man dis sachen vnd geuangnüss des hagenbachs dem hertzogen von osterrich v[er]kunt",
+ "nadpis_preklad": "Že se tyto věci a Hagenbachovo zajetí oznámily vévodovi rakouskému",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "169",
+ "strany": [
+  "169",
+  "170",
+  "171"
+ ],
+ "odstavce": [
+  {
+   "text": "Von stund an als das die obern Stette am Rine vnd annder vernament / verkuntent si das dem fürsten von österrich Der dann zemal bi gemeiner eidgnossen / vnd annder fursten herren vnd Stetten botten zů Costentz was / Sich harjnne des fürsten willen ze erkonnen / Vnd als si vernament das die richtung beslossen / vnd ouch der pfant Schilling die achtzig tusent guldin gen Basel geleit was Vnd si damit der Burgunschen pflichten vnd eiden ledig warent / vnd verstůndent das Inen die eidgnossen in diser sach rucken halten woltent / Do gewunnen erst die von Brisach vnd annder Stette vnd gemeinden / Edel vnd vnedel ein hertz zůr sach / Vnd angendes leitent si den von hagenbach in einen turen / vnd bekanten damit hertzog Sigmunden mit eiden vnd annderm für iren rechten herren / Vnd kam damit land vnd lute / us gewalt der walchen / wider zů des fürsten handen / Des sich on allen zwiuel der fürst nit vnnderstanden / wo er nit wol gewist hette / das semlichs der eidgnossen geuallen gewesen / were / vnd si Im ouch darzů hettent geholfen / das si ouch trostlichen tatent / Was ouch die armen verpfanten lute / edel vnd vnedel von diser erlosunge / vnd das si durch hilff der eidgnossen / us der welschen gewalt / wider zů irem naturlichen herren komen warent / grosser froüden vnd trostes enpfingen / Dauo[n] were vngezwiuelt vil zů schriben / Dann man von des ewigen friden vnd sunderlich von hagenbachs geuangnüss wegen / in allen anstossenden landen / vnd ouch allenthalben in den eidgnossen froüde lut / vnd on zwiuel das kind in můter libe sich fröwte / vnd wart ouch der almechtig gotte von yederman darumb als wol billich was geeret / mit anndern loblichen dingen / das ich alles bliben lass Dann das yederman dem almechtigen gotte von hertzen dancken vnd Im darumb loben sol / der ouch dis durch sin götliche gnade gefügt / Vnd zů trost vnd selden dem heiligen riche vnd gemeiner tütscher nation / disen heilsamen knopff geflochten hatt / der sich ob got wil niemer mer entbindet",
+   "preklad": "Hned jak se to horní města na Rýně a jiní dozvěděli, oznámili to knížeti rakouskému, který byl tehdy v Kostnici u poslů všech Spříseženců a jiných knížat, pánů a měst, aby v tom poznali knížetovu vůli. A když se dozvěděli, že je narovnání uzavřeno, že je v Basileji uložena také zástavní suma, osmdesát tisíc zlatých, a že jsou tím zproštěni burgundských povinností a přísah, a vyrozuměli, že jim chtějí být Spříseženci v této věci oporou, teprve tehdy dostali Breisašští i jiná města a obce, urození i neurození, k té věci odvahu. Hned uložili [pána] von Hagenbach do věže a přísahami i jinak uznali vévodu Zikmunda za svého pravého pána. A tak se země a lidé dostali z moci Vlachů zase do rukou knížete. O to by se kníže bez vší pochyby nebyl pokusil, kdyby nebyl dobře věděl, že se to Spřísežencům líbí a že by mu k tomu také pomohli, což také povzbudivě učinili. Jak velkou radost a útěchu měli také chudí zastavení lidé, urození i neurození, z tohoto vysvobození a z toho, že se s pomocí Spříseženců dostali z vlašské moci zase ke svému přirozenému pánu, o tom by se bezpochyby dalo mnoho psát. Kvůli věčnému míru, a zvláště kvůli Hagenbachovu zajetí se totiž ve všech sousedních zemích i všude mezi Spříseženci zvonilo na radost a bezpochyby se radovalo i dítě v těle matky. A všemohoucí Bůh byl za to také od každého, jak bylo zcela spravedlivé, uctěn i jinými chvályhodnými věcmi. To všechno nechávám být, jen ať každý všemohoucímu Bohu ze srdce děkuje a chválí ho za to, že to svou božskou milostí také zařídil a k útěše a štěstí Svaté říši a celému německému národu upletl tento spásný uzel, který se, dá-li Bůh, už nikdy nerozváže."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„der furst von österich“ = vévoda Zikmund Tyrolský (Habsburský); v Kostnici se jednalo o Věčné narovnání a Dolní spolek, jaro 1474 (mimo přepis).",
+  "Zástavní suma 80 000 zlatých ponechána podle textu (srov. kap. 86).",
+  "„rucken halten“ = krýt záda. „froüde lut“ = zvonilo na radost.",
+  "A 5 má „edel vnd vnedel“ (Bern 3, kap. 112: „Edel vnd ander“) a závěr „der sich … niemer mer entbindet“ (Bern 3 „von einandern tůt“) – smysl týž."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

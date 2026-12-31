@@ -1,0 +1,25 @@
+{
+ "cislo": 239,
+ "nadpis": "Das die in dem Sloss gar vast genött wurden / vnd irem büchsen meister das houpt an einer zynne abgeschosse[n] wart",
+ "nadpis_preklad": "Že ti, kdo byli v hradu, byli velmi tísněni a jejich puškaři byla na cimbuří ustřelena hlava",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "506",
+ "strany": [
+  "506",
+  "507",
+  "508"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd als nů die fromen lüte von Bernn vnd von friburg in das Slos Granson komen vnd gewichen der bi funff hundert mannen warent / Do hatten die Burgunschen die Statt Inn / mit gantzem gewalt vnd macht / vnd leiten ir büchsen gar näche zů dem Slos / vnd schussent tag vnd nacht gar vientlich daran / die gůten fromen lüte hieltent sich in dem Slos gar mannlich vnd wart das Slos fürer nit me genött mit Stürmen / dann allein mit Schiessen vff einer siten gein der Statt / do es ouch gar starck vnd werlich was / Sy hatten ouch bi Inen in dem Slos ein Büchsen meister von Bernn / der was gar ein mannlicher gesell / vnd hielt sich trostlich tag Vnd nacht / dem selben wart sin houpt in dem Slos an einer zynnen von den vyenden abgeschossen / Das den fromen luten Im Slos gar ubel kam / Dann wo Büchsenmeister in Stetten oder Slossen vmbbracht Werden / das bringt vnnder luten gar grossen Vnd merglichen verlust vnd schaden / Inen ging ouch Im Slos etwas buluers an / vnd verbranten Inen darjnne vil büchsen vnd annder züg / darzů wurden ouch ir desselben mals / von dem füre vnd buluer vil gewust / vnd hatten in dem Slos miteinanndern allerley widerwertikeit",
+   "preklad": "A když se nyní stateční muži z Bernu a Fribourgu, kterých bylo na pět set mužů, dostali do hradu Grandsonu a ustoupili tam, drželi Burgunďané se vší silou a mocí město. Svá děla postavili velmi blízko k hradu a dnem i nocí na něj nepřátelsky stříleli. Dobří stateční muži se v hradu drželi velmi chrabře. A na hrad se už neútočilo ztečí, nýbrž byl tísněn jen střelbou, a to z jedné strany, směrem od města, kde byl také velmi pevný a dobře se dal bránit. Měli u sebe v hradu také puškaře z Bernu. Byl to velmi chrabrý druh a dnem i nocí si vedl srdnatě. Tomu nepřátelé v hradu na cimbuří ustřelili hlavu, což statečné muže v hradu zasáhlo velmi zle. Neboť kde ve městech nebo hradech zahynou puškaři, přináší to lidem velikou a citelnou ztrátu a škodu. V hradu jim také vzplanulo trochu prachu a shořelo jim tam mnoho děl a dalšího válečného materiálu. K tomu jich tehdy bylo ohněm a prachem také mnoho zohaveno, a v hradu je společně potkávala všelijaká protivenství."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Posádka hradu Grandson asi 500 mužů z Bernu a Fribourgu.",
+  "„Büchsen meister“ = puškař, tj. mistr dělostřelby (velitel a obsluha děl).",
+  "„gewust“ = zohaveni, zmrzačeni (popáleninami); „allerley widerwertikeit“ = všelijaké svízele, protivenství (snad i nesvornost – předznamenává kapitulaci)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

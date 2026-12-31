@@ -1,0 +1,29 @@
+{
+ "cislo": 64,
+ "nadpis": "Das der hertzog von Meylant / sich gegen gemeinen eidgno[sse]n gar fruntlich erbott /",
+ "nadpis_preklad": "Že se vévoda milánský nabídl všem Spřísežencům velmi přátelsky",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "119",
+ "strany": [
+  "119",
+  "120"
+ ],
+ "odstavce": [
+  {
+   "text": "Es schickte ouch in disen dingen / vnd darnach vmb Sant dionisien tag des vorgenanten Jares / der hertzog von Meylant genant Giliatz maria forcia / Sin volmechtig botschaft gen lutzern zů gemeiner eidgno[sse]n botten / Vnd lies Inen sagen das hertzog Sigmund von österich / vmb ein puntnüss an Inn wurbe wider die eidgno[sse]n / Das het er kurtz abgeslagen / wolt ouch das nit tůn / Sunder als ein fromer fürste die ewigen Cappittel So er vnd die eidgno[sse]n zůsamen hetten an Inen halten / Er begeret ouch das sich die eidgno[sse]n nit zem keiser / oder zem hertzogen Von Burgunn wider Inn verbunden / das wolt er ouch tůn / Vnd ob die eidgno[sse]n siner lüten oder geltes notdürftig werent / wolte er Inen gern schicken / mit gar Vil glatter vnd gůter worten / ob aber er sin zů sagen gehalten / oder was er in disen dingen den eidgno[sse]n Zů gůtem oder argem getan hatt / das wirt man hienach bas hören vnd vernemen / da er die sinen mit grossen scharen wider die von Bernn vnd annder eidgnossen hatt lassen ziechen / Si sind aber von gots gnaden nit all wider heim komen / vnd Inen ir rechter verdienter Sold worden / als harnach wirt gelütert /",
+   "preklad": "Během těchto událostí a potom kolem dne svatého Dionýsia výše zmíněného roku poslal také vévoda milánský, jménem Giliatz Maria Forcia, své zplnomocněné poselstvo do Luzernu k poslům všech Spříseženců a dal jim říci, že se u něho vévoda Zikmund rakouský ucházel o spolek proti Spřísežencům. To že krátce odmítl a také to nechce udělat, nýbrž chce vůči nim jako poctivý kníže dodržovat věčné kapituláty, které mezi sebou on a Spříseženci mají. Žádal také, aby se ani Spříseženci nespojovali proti němu s císařem nebo s vévodou burgundským; totéž chce učinit i on. A kdyby Spříseženci potřebovali jeho lidi nebo peníze, rád by jim je poslal. To vše s velmi mnoha hladkými a dobrými slovy. Zda však svůj slib dodržel, nebo co v těchto věcech učinil Spřísežencům dobrého či zlého, to dále lépe uslyšíte a dozvíte se tam, kde [bude řeč o tom, jak] nechal své lidi ve velkých houfech táhnout proti Bernským a ostatním Spřísežencům. Z Boží milosti se však nevrátili všichni domů a dostalo se jim jejich pravého, zaslouženého žoldu, jak bude dále vyloženo."
+  },
+  {
+   "text": "Vnd als ich dann hieuor gemelt vnd angezoge[n] han / wie der hertzog von Burgunn So mit grossem gewalt hochuart vnd richtům / vnd sunderlich mit der Crone / dem zeptrum vnd anndern dingen darzů dienende / zů dem vorgenanten Römschen keiser / gen Trier komen vnd in meynung was / er solt von Im zů einem kung gekrönt / vnd in hochuart erhebt worden sin / das aber nit beschach als hieuor ouch gemelt ist / Da gab in dem selben zite der genant hertzog von Burgunn / dem vorgenanten Römschen keisere ouch sinem Sun Maximianen / vnd anndern fürsten vnd herren die bi Im warent / gar ein köstlich mal vn[d] erzougt damit sinen gewalt vnd hochuart / als hienach geschriben statt / vnd ouch denen von Bernn Vnd anndern eidgno[sse]n / von gůten frunden vnd warhafte[n] luten geschriben wart",
+   "preklad": "A jak jsem výše zmínil a uvedl, vévoda burgundský přijel s velkou mocí, nádherou a bohatstvím, a zvláště s korunou, žezlem a dalšími věcmi, které k tomu patří, k výše zmíněnému římskému císaři do Trevíru a domníval se, že ho [císař] korunuje na krále a že bude nádherně povýšen. To se však nestalo, jak je výše také zmíněno. V téže době tedy dal jmenovaný vévoda burgundský výše zmíněnému římskému císaři a také jeho synu Maxmiliánovi a dalším knížatům a pánům, kteří byli s ním, velmi nákladnou hostinu a ukázal tím svou moc a nádheru, jak je psáno dále a jak to také Bernským a ostatním Spřísežencům napsali dobří přátelé a pravdomluvní lidé."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Sv. Diviš (Dionysius) = 9. 10.; „výše jmenovaný rok“ je u Schillinga 1474 (kap. 62) = 9. 10. 1474 (neděle; výpočet mimo přepis). Podle jiných pramenů jde o události roku 1473 (nesoulad, mimo přepis).",
+  "„Giliatz maria forcia“ = Galeazzo Maria Sforza, vévoda milánský (1466–1476); jméno ponecháno v podobě pramene. „ewigen Cappittel“ = věčné kapituláty, smlouvy Milána se Spříseženci (1467; mimo přepis).",
+  "A 5 čte zřetelně „nit zem keiser“ (nespojovali se), Bern 3 (kap. 81) má „mit“.",
+  "„rechter verdienter Sold“ – ironie: milánské oddíly, které později táhly s Karlem Smělým (Grandson, Murten)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

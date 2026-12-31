@@ -1,0 +1,24 @@
+{
+ "cislo": 179,
+ "nadpis": "Das die von Bernn vnd annder mit iren panern von Blomont witer In Burgunn zugent / vnd ir viend sůchtent /",
+ "nadpis_preklad": "Že Bernští a jiní táhli se svými korouhvemi od Blâmontu dále do Burgundska a hledali své nepřátele",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "348",
+ "strany": [
+  "348",
+  "349"
+ ],
+ "odstavce": [
+  {
+   "text": "Do nů die von Bernn / Sollottern vnd annder mitt iren panern vnd grossen machten / also für Blomont komen warent / vnd Statt vnd Slos gantz zerbrochen vnd zerrissen hatten / Do wurdent si bedencken / den grossen costen müg vnd arbeit / So si mit irem us zug hatten gehebt / vnd meinten solt man also snell wider heim ziechen / vnd nit witers fürnemen noch schaffe[n] das were Inen allen nit vast erlich Man wart ouch betrachten vnd daran gedencken / das die fromen lüte us dem Sunckow vorhin / vor dem Slos Gramont gelitten vnd schaden enpfangen hatten / das man ouch gern hette gerochen / Vnd wurden also miteinanndern zů Ratt / das man fürer ziechen / vnd etwas witers fürnemen solt / das ouch der Statt von Basell will vnd meynung was / die ouch mit ir paner vn[d] gar vil frommer lüten Im velde warent / Vnd mit Soldnern vnd anndern dingen gar grossen costen hatten / Vnd zoch man also mit gantzer macht vnd allem volck wider in Burgunn Vsgenomen das fůs volck von Strassburg / die wurden mit erlouben dero von Bernn vnd anndrer / Wider heim gesant damit ir Statt vnd land dester bas möcht verhüt vnd beschirmt werden / Dann si sich vor dem hertzogen von Burgunn / ouch vast besorgen můsten nach dem Inen dann me / dann anndern getröwt wart vnd warnungen kament / doch bleip ir ros volck gar trostlich bi Inen",
+   "preklad": "Když tedy Bernští, Solothurnští a jiní se svými korouhvemi a velkou mocí přitáhli k Blâmontu a město i hrad zcela rozbořili a strhli, uvážili velké náklady, námahu a práci, které se svým vytažením měli, a mínili, že kdyby měli tak rychle zase táhnout domů a nic dalšího nepodniknout ani nevykonat, nebylo by to pro ně pro všechny příliš čestné. Uvažovali také a mysleli na to, že řádní lidé ze Sundgau předtím před hradem Gramont mnoho vytrpěli a utrpěli škodu, což by také rádi pomstili. A tak se spolu usnesli, že se má táhnout dále a podniknout něco dalšího. To bylo také vůlí a míněním města Basileje, jehož lidé byli rovněž v poli se svou korouhví a s velmi mnoha statečnými muži a měli velmi velké náklady na žoldnéře a na jiné věci. A tak znovu táhli s celou mocí a vším lidem do Burgundska, kromě pěšího lidu ze Štrasburku. Ten byl se svolením Bernských a ostatních poslán zase domů, aby bylo jejich město a země možné tím lépe střežit a chránit. Neboť i oni se museli vévody burgundského velmi obávat, protože se jim vyhrožovalo více než jiným a přicházely jim výstrahy. Jejich jízdní lid však zůstal velmi spolehlivě u nich."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„Gramont“ – A 5 zřetelně, shodně s kap. 168 (porážka lidí ze Sundgau před hradem Gramont); Bern 3 má „Gramont[?]“ a výše Blamont.",
+  "„verhüt“ = střeženy (A 5 zřetelně); Bern 3 nejisté „versůt[?]“.",
+  "„ros volck“ = jízda (pracovní doplněk glosáře); „gar trostlich“ = spolehlivě, věrně."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

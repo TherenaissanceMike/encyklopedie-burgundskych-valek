@@ -1,0 +1,23 @@
+{
+ "cislo": 237,
+ "nadpis": "Das der hertzog von Burgunn den ersten Sturm an Granson tůn lies",
+ "nadpis_preklad": "Že vévoda burgundský nechal podniknout první útok na Grandson",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "504",
+ "strany": [
+  "504",
+  "505"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd als das leger gantz geslagen wart / do lies er an die Statt stürmen an einem Sonnentag vor Sanct Mathis tag des heiligen zwölffbotten in dem vorgenanten Jare / mit grossem gewalt vnd vil luten Also wartent sich die frommen lüte von Bern vnd friburg als trostlich vnd mannlich / das si Inen den Sturm vorbehielten / vnd der vienden an dem Sturm gar vil vmb brachten / vnd můsten also mit schanden vnd schaden abziechen / do durch der hertzog Von Burgunn vast entsetzt wart /",
+   "preklad": "A když bylo ležení zcela postaveno, nechal zaútočit na město, a to v neděli před dnem svatého Matěje, svatého apoštola, v předtím jmenovaném roce, s velkou silou a s množstvím lidí. Stateční muži z Bernu a Fribourgu se však bránili tak srdnatě a chrabře, že útok odrazili a při něm pobili velmi mnoho nepřátel. Ti tak museli s hanbou a škodou odtáhnout, což vévodu burgundského velmi poděsilo."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Neděle před sv. Matějem (24. 2.; v přestupném roce 1476 slaven 25. 2.) = 18. února 1476 (jul.).",
+  "„den Sturm vorbehielten“ = útok odrazili, ubránili se mu; „entsetzt“ = vyděšen, vyveden z míry."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

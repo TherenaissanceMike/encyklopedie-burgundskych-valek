@@ -1,0 +1,24 @@
+{
+ "cislo": 249,
+ "nadpis": "Das die von Bernn vnd annder eidgno[sse]n miteinandern für famerkü zugent /",
+ "nadpis_preklad": "Že Bernští a ostatní Spříseženci společně táhli před Vaumarcus",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "534",
+ "strany": [
+  "534",
+  "535"
+ ],
+ "odstavce": [
+  {
+   "text": "Also brachent die von Bernn mit anndern iren eidgno[sse]n vnd gewanten in dem namen der heiligen driualtikeit vff / an Samstag frů vor der alten vasnacht / Vnd zugent den nechsten gen famerkü / vnd hattent sich wol versechen der hertzog wurd das entschütten / vnd die sinen die er darin getan hatt nit verlassen / dan man wol hatt verstanden / das semlicher anslag durch Inn / nit vmb suss was beschechen / vnd als man gen famerkü kam / In willen das ze erobern / do was man nit wol zů dem Sturm gerüst / doch luffent vil gů[ter] gesellen daran / die gantz begirlich warent Sich an denen Im Slos zů rechen / der ouch etlich wund vnd geschossen wurden / vnd Scharmutzten also lang miteinandern / dann ouch die in dem Slos gar wol bezüget warent",
+   "preklad": "A tak se Bernští se svými ostatními Spříseženci a spřízněnými ve jménu Svaté Trojice vydali na cestu v sobotu ráno před starým masopustem a táhli nejbližší cestou k Vaumarcus. A dobře počítali s tím, že jej vévoda bude chtít vyprostit a že své lidi, které do něj dal, neopustí, neboť dobře vyrozuměli, že takový rozvrh neudělal nadarmo. A když se přišlo k Vaumarcus s vůlí jej dobýt, nebyli k útoku dobře připraveni. Přece však na něj běželo mnoho dobrých druhů, kteří velmi toužili pomstít se na těch v hradu. Někteří z nich byli také raněni a postřeleni. A tak spolu dlouho sváděli šarvátku, neboť i ti v hradu byli velmi dobře vyzbrojeni."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Sobota před starým masopustem = 2. 3. 1476 (starý masopust = neděle Invocavit 3. 3. 1476); den bitvy u Grandsonu.",
+  "„vil gů[ter] gesellen“ – konec slova zakryt skvrnou, doplněno podle smyslu (dobrých druhů).",
+  "Bern 3 (kap. 289) má navíc, že vévoda lidem ve Vaumarcus pomoc slíbil a že mu ti na hradě dali znamení; A 5 končí šarvátkou."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

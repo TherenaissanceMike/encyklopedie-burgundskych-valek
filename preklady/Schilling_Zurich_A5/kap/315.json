@@ -1,0 +1,25 @@
+{
+ "cislo": 315,
+ "nadpis": "Das etlich us der Statt von Nanse / an dem Stritt / vnerkant ouch erslagen wurden",
+ "nadpis_preklad": "Jak byli v bitvě nepoznáni zabiti také někteří z města Nancy",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "779",
+ "strany": [
+  "779",
+  "780",
+  "781"
+ ],
+ "odstavce": [
+  {
+   "text": "Aber die fromen lüte / So in Nanse gewesen sind habent sich darjnne gar ritterlich Vnd erlichen gehalten / vnd grossen presten vnd mangel gehebt vnd sunderlich an fleisch / dann si gar vil rossen hunde / katzen / vnd müse / haben müssen essen / Von grosser hungers nott wegen / Es sind ouch darjnne etlich hungers gestorben / vnd sunders vil Junger kinden den mütern an iren prüsten / das doch ein gros Jomer vnd nott gewesen ist / Vnd als man den Stritt vnd die Slacht / mit dem hertzogen von Burgunn anfing / Do liffen der selben fromen lüten etlich us nanse / In des hertzogen von Burgunn leger vnd wagenburg / vnd wolten ouch mit den eidgno[sse]n Ir bestes tůn / vnd hatten kein Crütz an sich gemacht vnd konden ouch kein tütsch / Vnd wurden leider von den eidgno[sse]n vnd dem anndern volcke vnerkant erstochen vnd vnschuldiclich vmb bracht / das doch ein hert Jemerlich sach was / das die sich so wol vnd manlich gehalten vnd gelitten hatten / als ermclich müsten vmb komen / Der almechtig gotte / welle Inen die ewig růw verlichen",
+   "preklad": "Avšak poctiví lidé, kteří byli v Nancy, si v něm vedli velmi rytířsky a čestně a měli velkou nouzi a nedostatek, zvláště masa. Neboť kvůli velké nouzi z hladu museli jíst velmi mnoho koní, psů, koček a myší. Někteří tam také zemřeli hladem, a zvláště mnoho malých dětí matkám u prsou, což byla vpravdě velká žalost a nouze. A když začal boj a bitva s vévodou burgundským, vyběhli někteří z těchto poctivých lidí z Nancy do ležení a vozové hradby vévody burgundského a chtěli také se Spříseženci udělat, co bylo v jejich silách. Neudělali si však na sebe žádný kříž a také neuměli německy. A tak byli bohužel od Spříseženců a ostatního lidu nepoznáni ubodáni a nevinně zahubeni. Bylo to vpravdě kruté a žalostné, že ti, kteří si vedli tak dobře a udatně a tolik vytrpěli, museli tak bídně zahynout. Všemohoucí Bůh kéž jim propůjčí věčný pokoj."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Souběžně Bern 3, kap. 378 (nadpis tam navíc „vnd iemerlich vmb bracht“).",
+  "„kein Crütz an sich gemacht“ – kříž jako polní znamení. Spříseženci nosili bílý kříž, lotrinské vojsko lotrinský dvojkříž (mimo přepis).",
+  "Pro reenactory: bez polního znamení a bez znalosti němčiny nebylo možné se v boji prokázat jako spojenec – případ „friendly fire“ z 15. století."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

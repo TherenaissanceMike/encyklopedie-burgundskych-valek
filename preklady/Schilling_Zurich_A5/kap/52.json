@@ -1,0 +1,24 @@
+{
+ "cislo": 52,
+ "nadpis": "Das die von Strassburg Schuttern gewunnen / vnd die geuangnen erlosten",
+ "nadpis_preklad": "Že Štrasburští dobyli Schuttern a osvobodili vězně",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "104",
+ "strany": [
+  "104",
+  "105"
+ ],
+ "odstavce": [
+  {
+   "text": "In dem wurdent die von Schuttern / als strenge vnd vast von denen von Schuttern genött / das si Statt vnd Slos vffgabent in iren gewalt / nach irem geuallen / das schribent die von Strassburg von stund an gen Bernn / vnd wart us dem zug nit / Also nament die von Strassburg die geuangnen ze Schuttern die ir zů kunft vast fro wurdent / vnd fůrtent die mit Inen heim vnd tatent Inen gros ere vnd fruntschafft Vnd brachent Schuttern Statt vnd Slos / alle türne / toren Vnd muren / vnd was daran werlich oder schuldig was Der von höwdorff vnd die rechtschuldigen hattent sich daruon gemacht / vnd beschach Inen leider nit /",
+   "preklad": "Mezitím byli ti ze Schutternu od těch ze Schutternu [!] tak tvrdě a silně tísněni, že vydali město i hrad do jejich moci, aby s nimi naložili podle své vůle. To Štrasburští hned napsali do Bernu a z [bernské] výpravy sešlo. Štrasburští tedy převzali v Schutternu vězně, kteří měli z jejich příchodu velikou radost, odvezli je s sebou domů a prokázali jim velkou čest a přátelství. A zbořili Schuttern, město i hrad, všechny věže, brány a zdi a vše, co na něm sloužilo obraně nebo neslo vinu [?]. Von Heudorf a skuteční viníci odtamtud utekli a bohužel se jim nic nestalo."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Písařská chyba: A 5 má podruhé „von denen von Schuttern“, kde smysl žádá „von Strassburg“; pozdější ruka na okraji připsala „× Straßburg“. V překladu ponecháno podle textu.",
+  "„was daran werlich oder schuldig was“ – co bylo k obraně nebo „vinné“; překlad podle smyslu.",
+  "„die rechtschuldigen“ = skuteční (praví) viníci."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

@@ -1,0 +1,31 @@
+{
+ "cislo": 314,
+ "nadpis": "Das nach des hertzogen von Burgunn tott / offenlichen in tütschen vnd welsche[n] landen gerett wart / er wer noch / nit tott /",
+ "nadpis_preklad": "Jak se po smrti vévody burgundského v německých i vlašských zemích veřejně říkalo, že ještě není mrtev",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "777",
+ "strany": [
+  "777",
+  "778",
+  "779"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd wie wol nů der hertzog von Burgunn vor nanse erslagen vnd vmbkomen / Vnd durch den hertzogen von lothringen als dauor statt bestattet was / vnd ouch gar merglich wortzeichen sins todes / angendes nach dem Strit geben vnd gerett wurden / Vnd sunderlich von einem den hatt der hertzog von lothringen / Am Stritt geuangen / der was des hertzogen von Burgun snider gesin / vnd hatt Inn am morgen desselben tages / do der Stritt beschach / selber angeleit / Der wart zů dem toten hertzogen gefürt / Vnd bekant in angends das ers gewesen was / By etlich wortzeichen der langen naglen / an sinen henden vnd füssen / darzů in sinem munde / vnd an anndern ennden sins libes / Desglich In annder herren Ritter vnd knecht / von geuangne[n] vnd anndern / die dann iren wandel by Im hatten gehebt an vil wortzeichen ouch erkanten / Dennoch was langezit in tütschen vnd welschen lannden ein gemein rede vnd grosser zwiuel ob er tott were oder nit / Dann etlich meinten er het sich langezit der Swartzen kunst / genant nigramantia angenomen / vnd durch die selb hinweg kommen / Etlich meinten ouch er were heimlich vnd vnerkant entrunnen / vnd lege noch also in verborgnem schin in Clöstern / oder der glich heimlichen wonungen / bis er hören vnd vernemen möcht / was man von Im reden / dann wurde er sich wider harfür machen / Als man dann in den alten Cronicken vnd historien / von etlichen fürsten die dann ouch also vmbkomen sind / vnd vertriben wurden / wol funden hatt / das sich die selben In heimlichen vnerkanten wonungen / langezit enthalten / vnd sich dann nachmalen mit Striten vnd kriegs übungen / wider erzoügt haben / Do man ouch meint / die selben werent vmb komen / vnd erslagen gesin / Vnd suss wurdent gar mengerley worten gerett / Doch wist man am ersten vnd vernam ouch darnach von tag ze tage als vil / das man wol glouben / vnd nit zwiueln mocht / dann das er an dem vorgenante[n] Stritt vmbkomen / vnd ouch tott bliben was /",
+   "preklad": "Vévoda burgundský byl tedy zabit a zahynul před Nancy a vévoda lotrinský ho dal pohřbít, jak o tom stojí výše. Také byly hned po bitvě podány a řečeny velmi zřetelné důkazy jeho smrti, a zvláště od jednoho [muže], kterého vévoda lotrinský v bitvě zajal. Ten byl krejčím vévody burgundského a ráno téhož dne, kdy se bitva stala, ho sám oblékal. Byl přiveden k mrtvému vévodovi a hned poznal, že to byl on, podle několika známek: podle dlouhých nehtů na jeho rukou a nohou a k tomu [podle známek] v jeho ústech a na jiných místech jeho těla. Stejně tak ho podle mnoha známek poznali také jiní páni, rytíři a panoši, zajatci i jiní, kteří se s ním stýkali. Ačkoli tomu tak bylo, přesto byla dlouhý čas v německých i vlašských zemích obecná řeč a velká pochybnost, zda je mrtev, nebo ne. Neboť někteří mínili, že se dlouhý čas zabýval černým uměním zvaným nigromancie a že se jím dostal pryč. Někteří také mínili, že unikl potají a nepoznán a že ještě tak leží ve skryté podobě v klášterech nebo podobných tajných příbytcích, dokud neuslyší a nezví, co se o něm říká, a potom že se zase ukáže. Tak se zajisté ve starých kronikách a historiích našlo o některých knížatech, která také takto zahynula a byla vyhnána, že se dlouhý čas zdržovala v tajných, neznámých příbytcích a potom se zase projevila bitvami a válečnými činy, ačkoli se také mínilo, že zahynula a byla zabita. A i jinak se vedly velmi rozmanité řeči. Přece se však [už] zprvu vědělo a také potom den ode dne zvídalo tolik, že bylo možné dobře věřit a nepochybovat, že ve výše řečené bitvě zahynul a také zůstal mrtev."
+  },
+  {
+   "text": "Er hatt ouch als man dazemal offenlichen rett gar ein Schön Swartz Ross / das was Im vast liep / vnd hatt ein sunderbaren namen / mit dem selben kam er an der flůcht in dem Stritt / An einen tieffen witen graben / In meynung darüber zů Sprengen / das wart Im durch den willen gottes vnnderzogen / vnd bleip also mit dem ross in dem selben graben /",
+   "preklad": "Měl také, jak se tehdy veřejně říkalo, velmi krásného černého koně, který mu byl velmi milý a měl zvláštní jméno. S tím se při útěku v bitvě dostal k jednomu hlubokému, širokému příkopu a zamýšlel ho přeskočit. To mu bylo z Boží vůle odepřeno a zůstal tak i s koněm v tomto příkopu."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Souběžně Bern 3, kap. 377. Nadpis A 5: „er wer noch / nit tott“ (že ještě není mrtev), Bern 3: „er wer noch in leben“ (že je ještě naživu).",
+  "„snider“ = krejčí; „angeleit“ = oblékl, ustrojil. Poznávací znamení: dlouhé nehty, ústa (zuby) a jiná místa těla. Podle literatury pomohli tělo identifikovat vévodovo osobní páže a lékař (mimo přepis).",
+  "„nigramantia“ = nigromancie, černá magie – podoba slova podle pramene.",
+  "„vnnderzogen“ = odepřeno, zmařeno (kůň skok nezvládl); přeloženo smyslem.",
+  "Pro reenactory: pověsti o přežití Karla Smělého se podle Schillinga šířily dlouho. Sám připomíná zprávy starých kronik o knížatech, která se po domnělé smrti skrývala a pak se znovu objevila."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

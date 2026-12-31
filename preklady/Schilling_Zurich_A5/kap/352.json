@@ -1,0 +1,23 @@
+{
+ "cislo": 352,
+ "nadpis": "Das die nüw mure an dem kilchoff Aber angeuangen wartt",
+ "nadpis_preklad": "Že se opět začalo stavět na nové zdi u hřbitova",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "897",
+ "strany": [
+  "897"
+ ],
+ "odstavce": [
+  {
+   "text": "In dem vorgenanten Sumer / wart die nüw mure angeuangen ze machen vnnden an dem kilchoff Vnd můsten alle geselschaften daran wercken in irem costen / als das von Reten vnd burgern angeseche[n] wart / vnd was yederman willig vnd gehorsam / doch cost es die Statt ouch ein merglich gůt an gelt vnd an win",
+   "preklad": "Ve zmíněném létě se začala stavět nová zeď dole u hřbitova. A všechny společnosti na ní musely pracovat na vlastní náklady, jak na tom rozhodla [Malá] rada a měšťané, a každý byl ochotný a poslušný. Přesto i město přišlo na značné výdaje v penězích i ve víně."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Zeď dole u hřbitova = opěrná zeď hřbitova u bernského minstru, dnešní Münsterplattform (mimo přepis). „Aber angeuangen“ = znovu započata.",
+  "„geselschaften“ = bernské cechovní společnosti. „wercken“ = pracovat.",
+  "Bern 3 (kap. 404) má „in dem vorgenanten Sumer vnd darnach“ a náklady „an gelt, win vnd anderm“; A 5 jen léto a peníze a víno."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

@@ -1,0 +1,23 @@
+{
+ "cislo": 19,
+ "nadpis": "Das etlich Behemer vom Richen hertzogen wider die eidgnossen harus kamentt /",
+ "nadpis_preklad": "Že sem od Bohatého vévody přišli někteří Češi proti Spřísežencům",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "34",
+ "strany": [
+  "34",
+  "35"
+ ],
+ "odstavce": [
+  {
+   "text": "Es wurden ouch in dem als man vor waltzhůt lag vom Richen hertzogen wol bi Sechtzechen hundert Behemer zů hilff der herschaft harus geschickett vnd als die kament / wart dennocht durch si nit krieghaftigs / wider die eidgnossen gehandlet / wann das si den frunden me schadens tatent / dann den eidgnossen / Doch so lies dennocht der rich hertzog dis durch sin bottschaft / gein den eidgnossen also verantwurten / Es were mit hertzog Sigmund von österich in einer verstentnüss / nach dero Innhalt er Im hette müssen lüt schicken / vnd ob ioch die so er Im geschickt hette / vnnder wegen blibent / vnd nit wider heim kementt da lege Im nit vil an / wann er hette Im die eren vnd siner verschribung halb / die si vor disen kriegen allen / miteinand[er]n gemacht hetten / müssen schicken / was er aber suss zů friden vnd gůtem / in disen sachen getůn vnd betädingen möcht / das wolt er mit gůten trüwen tůn / als er vnd sin vordern yewelten getan hettent / In dem vorgenanten funftzechen Jerigen friden vnd anndern sachen",
+   "preklad": "V době, kdy se leželo před Waldshutem, bylo sem také od Bohatého vévody posláno na pomoc [rakouskému] panství asi šestnáct set Čechů. A když přišli, přesto nic válečného proti Spřísežencům nepodnikli, jen působili více škody přátelům než Spřísežencům. Bohatý vévoda se však přesto dal prostřednictvím svého poselstva u Spříseženců omluvit takto: Prý má s vévodou Zikmundem rakouským dorozumění (smlouvu), podle jehož obsahu mu musel poslat lidi. A i kdyby ti, které mu poslal, zůstali na cestě a nepřišli už domů, na tom mu prý mnoho nezáleží, neboť mu je musel poslat kvůli cti a svému písemnému závazku, který spolu učinili před všemi těmito válkami. Co by však jinak mohl v těchto věcech udělat a vyjednat pro mír a k dobrému, to chce učinit v dobré věrnosti, jak to on a jeho předkové odedávna činili ve výše jmenovaném patnáctiletém míru i v jiných věcech."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„Richen hertzogen“ = Ludvík IX. Bohatý, vévoda bavorsko-landshutský (mimo přepis). A 5 na rozdíl od Bernu 3 (kap. 34) v rubrice ani v textu neuvádí „von Peyeren“; rubrika A 5 také nemá dovětek o úmyslu vysvobodit Waldshut.",
+  "„Behemer“ = Čechové (patrně čeští žoldnéři ve službě bavorského vévody)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

@@ -1,0 +1,26 @@
+{
+ "cislo": 99,
+ "nadpis": "Das man den vorgenanten herrem peteren von hagenbach an einem offnen lanttag in der Statt Brisach berechtigen liess",
+ "nadpis_preklad": "Že výše zmíněného pana Petera von Hagenbach dali v městě Breisachu soudit na veřejném zemském soudu",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "175",
+ "strany": [
+  "175",
+  "176",
+  "177"
+ ],
+ "odstavce": [
+  {
+   "text": "Darumb an dem nechsten mentag nach des heiligen Creutz tag Inuencionis im meyen des Jares do man von der gebürt Cristi zalt Tusent vierhundert Sibentzig vnd vier Jare Stalt man zů Brisach den selben von hagenbach an ein offen lantgericht / das do besetzt was / von herren Edeln Vnd Stetten / die man dann darzů beschriben vnd geordnet hatt Vnd clagt man zů Im durch fürsprechen / vil sachen vnd artickeln / die er dann veriechen hatt / vnd man ouch von Im wol wiste / Man liess ouch Im verfürsprechet / sich nach notdurft verantwurten / Vnd was das sin best antwurt wie lang das werte / Sin herr von Burgunn wer herr Im lande gewesen / vnd er in sinem namen / Vnd was er getan / des hette er als ein herr wol gewalt gehebt / Vnd getrüwte nieman nit darum ze antwurten haben / Dann er das alles von beuelhens wegen / desselben sins herren hette getan / als er das mit Im kuntlich machen wolt / mit Vil anndern seltzner inzügen / die gantz vnuerfenglich vnd Im alle nit erlich warent / Vnd nach verhören clag vnd antwurt ouch siner vergicht vnd sachen / Die er veriechen hatt / vnd man ouch wol wiste vnd am tage lagent / wart er mit vrteil vnd recht / vom leben Zem tode bekant / Mit dem vnderscheid / das man Im als eim übeltetigen / den Ritterlichen orden des er nit wirdig was / abnemen solt / als ouch das durch des fürsten herolt nach erkanter vrteil beschach",
+   "preklad": "Proto byl nejbližší pondělí po dni Nalezení svatého Kříže v květnu roku, kdy se od narození Kristova počítalo tisíc čtyři sta sedmdesát čtyři let, týž von Hagenbach postaven v Breisachu před veřejný zemský soud. Ten byl obsazen pány, šlechtici a městy, které k tomu písemně povolali a určili. A prostřednictvím fürsprecha (řečníka) byl žalován pro mnoho věcí a článků, které předtím doznal a které o něm byly také dobře známy. Dovolili mu také, aby se s fürsprechem, jak bylo třeba, hájil. A jeho nejlepší odpovědí, ať to trvalo jakkoli dlouho, bylo, že pánem v zemi byl jeho pán burgundský a on byl [tu] jeho jménem. A k tomu, co učinil, měl jako pán plnou moc. A věřil, že se za to nikomu nemusí zodpovídat, protože to všechno učinil z pověření tohoto svého pána, jak to s ním chtěl prokázat, s mnoha jinými podivnými výhradami, které byly zcela bez účinku a žádná mu nesloužila ke cti. A po vyslechnutí žaloby a odpovědi i jeho výpovědi a věcí, které doznal a které byly také dobře známy a zjevné, byl rozsudkem a právem odsouzen od života k smrti, s tím ustanovením, že mu má být jako zločinci odňat rytířský stav, jehož nebyl hoden, jak se to také po vyneseném rozsudku stalo prostřednictvím knížetova herolda."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Nalezení sv. Kříže (Inventio) = 3. 5., v roce 1474 úterý; příští pondělí = 9. 5. 1474 (juliánský kalendář, výpočet mimo přepis); souhlasí s obvyklým datem procesu a popravy (mimo přepis).",
+  "A 5 výslovně uvádí „Inuencionis“ a čte zřetelně „herren“ (Bern 3, kap. 117: „herren[?]“) a „wie lang das werte“ (jakkoli dlouho trvala; Bern 3 „nie lang“ = netrvala dlouho).",
+  "„lanttag / lantgericht“ = zemský soud; soud tvořili zástupci měst Dolního spolku a rakouských zemí (mimo přepis).",
+  "Hagenbachova obhajoba „jednal jsem z rozkazu svého pána“ je známý doklad; sesazení z rytířského stavu provedl herold."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

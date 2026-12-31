@@ -1,0 +1,24 @@
+{
+ "cislo": 63,
+ "nadpis": "Das der vorgenante keiser wider den Rin ab fůr",
+ "nadpis_preklad": "Že výše zmíněný císař odjel zase dolů po Rýně",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "118",
+ "strany": [
+  "118",
+  "119"
+ ],
+ "odstavce": [
+  {
+   "text": "Dis beschach alles / vnd wart doch ze Basel nit entlichs gehandlet / Der keiser kam ouch nit witer haruff in die eidgno[sse]n / vnd fůr wider nid sich gen Trier / Dahin dann der hertzog von Burgunn mit grosser macht vnd hochuart kam / Vnd nit annders wiste dann das er von dem keiser zů einem kung solt gekrönt werden / vnd Burgunn ein kungrich solt worden sin / das aber nit beschach Wann do der hertzog sich mit siner Crone / dem zepte[r]n[?] dem gestüle / vnd mit anndern wirden gantz zů geruste / vnd darumbe dem keiser gros gůt verheissen hatt / Da ruste sich der keiser heimlich zů / vnd fůr die Musel ab / Vnd wart der hertzog von Burgunn glich dem kung / von dem man in dem bůch ysopo liset Da der nigramanticus sinen gesellen mit sinem gespoüste zů einem kung machte / Dis was dennocht an den keiser zů loben / wie lieb Im gůt ist / So wolt er dennocht an dem ende / des heiligen richs ere vnd wirde nit vmb gůt verkouffen / Es was aber dem hertzogen von Burgunn ein merckliche smach / die Im on allen zwiuel zů grossem missuallen kam /",
+   "preklad": "To všechno se stalo, a přece se v Basileji nic konečného neujednalo. Císař také nejel dál nahoru ke Spřísežencům a odjel zase dolů do Trevíru. Tam pak přijel s velkou mocí a nádherou vévoda burgundský a nevěděl nic jiného, než že má být císařem korunován na krále a že se Burgundsko má stát královstvím. To se však nestalo. Když se totiž vévoda se svou korunou, žezlem, trůnem a ostatními znaky důstojnosti úplně připravil a slíbil za to císaři mnoho peněz, přichystal se císař tajně a odjel dolů po Mosele. A vévoda burgundský byl podoben tomu králi, o němž se čte v Ezopově knize, jak nekromant (čaroděj) udělal svým mámením ze svého druha krále. Císaře za to přece jen bylo třeba pochválit: jakkoli má rád peníze, v této věci přece nechtěl za peníze prodat čest a důstojnost Svaté říše. Pro vévodu burgundského to však byla značná potupa, kterou bezpochyby nesl s velkou nelibostí."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Trevírské jednání Fridricha III. s Karlem Smělým proběhlo na podzim 1473; císař v noci z 24. na 25. 11. 1473 náhle odplul po Mosele (mimo přepis).",
+  "„gestüle“ = trůn (stolec). A 5 čte zřetelně „nigramanticus“ (nekromant, čaroděj) a „gespoüste“ (přelud, kouzlo), kde Bern 3 (kap. 80) má nejistá čtení. Bajku z „Ezopovy knihy“ o čaroději, který druhovi vykouzlí zdánlivé království, se nepodařilo blíže určit.",
+  "„wie lieb Im gůt ist“ – narážka na proslulou šetrnost Fridricha III."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

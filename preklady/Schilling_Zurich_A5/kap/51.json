@@ -1,0 +1,25 @@
+{
+ "cislo": 51,
+ "nadpis": "Das die von Strassburg von der vorgenanten sach wegen uszugent",
+ "nadpis_preklad": "Že Štrasburští kvůli výše zmíněné věci vytáhli do pole",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "102",
+ "strany": [
+  "102",
+  "103",
+  "104"
+ ],
+ "odstavce": [
+  {
+   "text": "Dis vernament die hantuesten fromen lüte die von Strassburg / die denen von Bernn Vnd anndern eidgno[sse]n zů allen ziten / vil truwen vnd fruntschaft erzoügt hand / Vnd zugent von stund an mit ir vffgeworfner paner vnd gantzer macht / darzů mit iren houptbüchsen vnd annderm züge / für die Statt vnd Slos Schuttern / vnd leiten ir houptbüchsen mit ingraben vnd annderm darzů dienende Darfür In willen vnd meynung das mit dem Swert Zů erobren / vnd die biderben lüte / So darjnne geuangen warent zů entschütten vnd erlösen / alles von rechter trüw vnd liebe wegen / So si zů denen von Bernn vnd andern eidgno[sse]n hattent / Als bald man das zů Bernn v[er]nam / wart man ansechen vnd betrachten / das die fromen lüte von Strassburg von der eidgno[sse]n wegen usgezogen warent / Vnd ouch die geuangnen So zů Schuttern lagent / Inen vnd anndern eidgno[sse]n zů gehortent / vnd wolt man von stund an mit ofner paner vnd gantzer macht zů Inen gezogen sin / vnd lib vnd leben in allen truwen zů Inen gesetzt haben / Vnd wart für einen obristen houptman geordnet / herr niclaus von Scharnachtal ein Ritter / vnd annder venner vnd Rete / Man schreib ouch dis ding allen anndern eidgno[sse]n / die warent ouch alle willig",
+   "preklad": "To se dozvěděli zdatní a stateční lidé, Štrasburští, kteří Bernským i ostatním Spřísežencům po všechny časy prokazovali velkou věrnost a přátelství, a hned vytáhli s rozvinutou korouhví a s celou svou mocí, k tomu se svými velkými obléhacími děly (bombardami) a další výzbrojí, k městu a hradu Schuttern. Svá velká obléhací děla (bombardy) před ně položili se zákopy a s vším ostatním, co k tomu patří, s úmyslem a záměrem dobýt je mečem a vyprostit a osvobodit poctivé lidi, kteří v nich byli vězněni. To vše z pravé věrnosti a lásky, kterou chovali k Bernským a ostatním Spřísežencům. Jakmile se to v Bernu dozvěděli, přihlédli k tomu a uvážili, že stateční lidé ze Štrasburku vytáhli kvůli Spřísežencům a že také vězni, kteří leželi v Schutternu, patří k nim a k ostatním Spřísežencům. Chtěli za nimi hned vytáhnout s rozvinutou korouhví a s celou mocí a se vší věrností u nich nasadit tělo i život. Nejvyšším hejtmanem byl určen pan Niclaus von Scharnachtal, rytíř, a [k němu] další praporečníci a radní. O této věci napsali také všem ostatním Spřísežencům a ti byli rovněž všichni ochotni."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„hantuesten“ = zdatní, statní (handfest); A 5 čte zřetelně, Bern 3 (kap. 68) [?].",
+  "„houptbüchsen“ = velká obléhací děla (bombardy); „zug“ zde = válečný materiál (výzbroj).",
+  "Obléhání Schutternu Štrasburskými – jaro 1473 (mimo přepis)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

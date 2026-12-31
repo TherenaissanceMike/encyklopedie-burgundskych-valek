@@ -1,0 +1,25 @@
+{
+ "cislo": 56,
+ "nadpis": "Wie der vorgenante herr peter von hagenbach etlich from lüte zů Tann / mit dem Swert sins eigenen gewalts an[e] alles recht richten / Vnd etwas zites an den gassen ligen lies",
+ "nadpis_preklad": "Jak výše zmíněný pan Peter von Hagenbach dal v Thannu z vlastní moci a bez jakéhokoli práva popravit mečem několik řádných lidí a nechal je nějaký čas ležet na ulicích",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "109",
+ "strany": [
+  "109",
+  "110"
+ ],
+ "odstavce": [
+  {
+   "text": "Die erbern Stette Im Brissgow Im Sunckow / vn[d] am Rine / die dann siner pflege gewant / vnd sinem schirm vndertenig warent / beswert er mit dem bös pfennig / vnd anndern harten stüren / witer Vnd annders dann aber Inen vermüglich / vnd ir friheit oder alt herkomen was / Vnd als sich des etlich biderb lüt der Reten vnd burgern von Tann / etwas widren wolten / Vnd gernn bi iren friheiten vnd gerechtikeiten beliben werent / Als bald er das vernam / da hat er einen heimlichen schantlichen anslag gemacht / Vnd über viel die armen frommen lüte an einem morgen frů / mit denen so bi Im warent / vnd lies si alle den merteil nackent vff das Rathus füren / vnd hies ein teil swere[n] nit us dem Rathus komen / bis er Inen erloubt / Vnd ouch ir werinen von Inen ze geben / Die anndern So Im eben dero bi drissig warent / lies er also nacket binden Vnd an den merit in der Statt füren / In der meynunge si alle enthoupten / vnd vom leben zem tode bringen lassen / Dabi warent Graff oswalt von Tierstein herr hanns Erhart von Rinach vnd annder Ritter vnd knecht / die das gros mort liessent beschechen Vnd nit darzů tatent / Also wurdent der armen vnschuldigen martrer bi vieren enthouptet / mit gewalt vnd an[e] recht / die lies er zů smach / vnd vorcht der menscheit also ellende vnd tott / vor iren wiben kinden vnd frunden / etlich tage an den gassen ligen Da rettent dennocht die vorgenanten vmbstender als vil darin das der wütrich ein benügen hatt / vnd die anndern bi dem leben lies Er strafte si aber an irem gůt herticlich Vnd nam Inen was Im eben was / alles wider got vnd recht / Derglich vnd annder vnuerdient grym töde / lies er an mengem bider man armen vnd richen handlen",
+   "preklad": "Ctihodná města v Breisgau, v Sundgau a na Rýně, která patřila pod jeho správu a byla podřízena jeho ochraně, zatížil zlým fenikem (daní z vína) a dalšími tvrdými berněmi, víc a jinak, než bylo v jejich možnostech a než odpovídalo jejich svobodám či starým zvyklostem. A někteří poctiví lidé z rady a z měšťanů v Thannu se tomu chtěli poněkud vzepřít a rádi by byli zůstali při svých svobodách a právech. Jakmile se to dozvěděl, připravil tajný a hanebný úklad a jednoho dne časně ráno ty ubohé řádné lidi přepadl s těmi, kdo byli s ním. Dal je všechny, většinou nahé, odvést na radnici a části z nich poručil přísahat, že z radnice nevyjdou, dokud jim to nedovolí, a také že mu vydají své zbraně. Ostatní, které si vybral, bylo jich asi třicet, dal takto nahé svázat a odvést na trh ve městě s úmyslem dát je všechny stít a připravit o život. Byli u toho hrabě Oswald von Tierstein, pan Hans Erhart von Rinach a další rytíři a panoši, kteří tu velikou vraždu dopustili a nic proti ní neudělali. Tak byli z těch ubohých nevinných mučedníků asi čtyři sťati, násilím a bez práva. Na potupu a pro postrach lidem je nechal takto bídně a mrtvé několik dní ležet na ulicích před očima jejich žen, dětí a příbuzných. Výše zmínění okolostojící se přece jen přimluvili natolik, že se ten ukrutník spokojil a ostatní nechal naživu. Tvrdě je však potrestal na majetku a vzal jim, co se mu hodilo, všechno proti Bohu a právu. Stejnou a jinou nezaslouženou krutou smrt dal připravit mnoha poctivým mužům, chudým i bohatým."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„bös pfennig“ = „zlý fenik“ (böser Pfennig), nepřímá daň z vína, kterou Hagenbach zavedl roku 1473 (mimo přepis).",
+  "Počty (asi třicet svázaných, asi čtyři sťatí) ponechány podle textu; poprava v Thannu se klade na 3. (nebo 4.) 7. 1473, kdy se město vzepřelo „zlému feniku“ (mimo přepis).",
+  "Oswald von Thierstein a Hans Erhart von Reinach – šlechtici Předních zemí (mimo přepis).",
+  "„rittern vnd knecht“ – zde stavovský výčet: rytíři a panoši. „vmbstender“ = přítomní (okolostojící); „wütrich“ = ukrutník, tyran."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

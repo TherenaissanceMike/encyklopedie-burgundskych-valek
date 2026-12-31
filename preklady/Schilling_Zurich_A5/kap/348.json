@@ -1,0 +1,22 @@
+{
+ "cislo": 348,
+ "nadpis": "Das die beiden Stette / Bernn vnd friburg ein nüwen pund mit dem huss von Safoÿ fürgenomen vnd gemacht hand /",
+ "nadpis_preklad": "Že obě města, Bern a Fribourg, sjednala a uzavřela nový spolek s domem savojským",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "886",
+ "strany": [
+  "886"
+ ],
+ "odstavce": [
+  {
+   "text": "In dem vorgenanten Jar vnd in dem zite / als die von friburg wider an das Rich komen sind / habend die beiden Stett Bernn vnd friburg ein nüwen pund miteinandern / mit dem huss von Safoÿ gemacht / vn[d] den alten pund erlütert / dann der selb gar irrig was vnd sind in dem selben nüwen pund all sachen / von einem an das annder / gar wol declariert / Als dann das die selben punde gar luter dargebentt",
+   "preklad": "Ve výše jmenovaném roce a v době, kdy se Fribourgští vrátili k říši, uzavřela obě města, Bern a Fribourg, společně nový spolek s domem savojským a vyjasnila starý spolek, neboť ten byl velmi nejasný. A v tomto novém spolku jsou všechny věci jedna po druhé velmi dobře vyloženy, jak to tyto spolkové [listiny] zcela jasně podávají."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Souběžná kapitola Bern 3: B3 401, text téměř shodný.",
+  "„nüwen pund“ = nová spolková smlouva Bernu a Fribourgu se Savojskem (1477, mimo přepis); nezaměňovat s „nüwe vereinung“ = Dolní spolek. „irrig“ = nejasný, sporný."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

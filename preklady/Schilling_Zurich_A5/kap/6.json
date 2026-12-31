@@ -1,0 +1,34 @@
+{
+ "cislo": 6,
+ "nadpis": "Das die von Bernn mit irem pan[er] vnd gantzer macht / in das Sunckow zugent",
+ "nadpis_preklad": "Že Bernští táhli se svou korouhví a vší mocí do Sundgau",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "15",
+ "strany": [
+  "15",
+  "16",
+  "17",
+  "18"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd also morndes am zinstag vor Sant Johans tag zů Süngichten des vorgenanten Jares / Zugent die von Bernn in dem namen gottes uss mitt ir paner / vnd gantzer macht / vnd hattent der iren by Inen ob Siben tusent Strittbarer mannen / vnd gar vil wägen / karren Vnd Söm ross / Es zugen ouch mit Inen ir getrüwen fründe von friburg vnd von Biel / mitt einem erlichen volck / vnd iren vennlinen / Darzů die von Sanen / vnd der Jung Graff von valendis Vnd warent houptlüt von Bernn / herr adryan",
+   "preklad": "A tak nazítří, v úterý před dnem svatého Jana o slunovratu výše jmenovaného roku, vytáhli Bernští ve jménu Božím se svou korouhví a vší mocí a měli u sebe svých lidí přes sedm tisíc bojeschopných mužů a velmi mnoho vozů, kár a soumarských koní. Táhli s nimi také jejich věrní přátelé z Fribourgu a z Bielu s úctyhodným počtem lidu a se svými praporci, k tomu ti ze Saanenu a mladý hrabě z Valanginu. A hejtmany z Bernu byli pan Adrian […]"
+  },
+  {
+   "text": "Statt / In gantzer meynung die mit dem Swert vnd sturm ze erobren / Dann die viend hatten dauor gar vil tröworten getriben / vnd vermeint in der höltzinen Statt ze beiten / vnd da eins sturmss vnd Strites ze erwarten / Vnd hatten darum[?] mit buwen vnd annderm grossen costen daruff geleit / damit si einen widerstand mochten tůn / Vnd als man dar kam / da hatten si die Statt gerumpt / Vnd ir eignen frunde / vnd die armen lüte selber geplundert / Vnd was nieman me da / Doch vand man gar vil wines vnd wenig wasser dann si hatten die brunnen verworffen Vnd verslagen / vnd bleip man dem gůten starcken win zwen tag aneinandern zů dienste da / des menger gar frölichen wartt / Vnd als man von dannen zoch / do stackt man die höltzen Statt an allen orten an / vnd ward in grund verbrantt des menglich begirlich was / Die von Bernn liessen ouch mit grossem costen vnd arbeiten / die nechsten hüser vmb die kilchen ab brechen / Vmb das der kilchen mitt iren gezierden nit bescheche Vnd als man dennocht in der höltzinen Statt lag da kament die zwey hundert knecht von Bernn vnd von Sollottern / Von Mülhusen / vnd mit Inen die von Mülhusen / mit ir Statt paner / vnd enpfinge[n] ir herren mit frölichem hertzen / als nit vnbillichen was / dann si erst am dritten tage hatten vernomen das man als näche by Inen was / Vnd wurden also an dem abzuge / die selben Zwey hundert man / in die vorhůt mit irem vennlin geordnet / für das Sloss Brunstatt / dafür man angends ein gewaltig vnd gros leger slůg / vnd ving man glich an die in dem Sloss zů nötigen / Inmassen d[a]z si sich bald ergabent / vnd gnaden begerten / Des si ouch durch gottes willen gewert vnd vfgenomen wurdent / vnd zugent mit ir gantzen habe ab von menglichem vnuerkumbert / Vnd ward darnach das schön Sloss geplündert vnd gantz verbrönt /",
+   "preklad": "[…] město, s pevným úmyslem dobýt je mečem a útokem, neboť nepřátelé předtím pronášeli velmi mnoho výhrůžek a zamýšleli v Dřevěném městě vyčkat a očekávat tam útok a boj. Vynaložili na to proto také velké náklady na stavbu i na jiné věci, aby mohli klást odpor. A když se tam přišlo, měli město vyklizené a sami oloupili své vlastní přátele a chudé lidi a nikdo už tam nebyl. Našlo se tam však velmi mnoho vína a málo vody, protože studny zasypali a zatloukli. A tak se tam zůstalo dva dny po sobě k službám dobrému silnému vínu, z čehož se mnohý velmi rozveselil. A když se odtud táhlo, zapálilo se Dřevěné město na všech místech a do základů vyhořelo, což si každý přál. Bernští dali také s velkými náklady a prací strhnout nejbližší domy kolem kostela, aby se kostelu a jeho výzdobě nic nestalo. A když se ještě leželo v Dřevěném městě, přišlo z Mulhouse těch dvě stě knechtů z Bernu a Solothurnu a s nimi Mulhouseští s korouhví svého města. Uvítali své pány s radostným srdcem, a nikoli neprávem, neboť se teprve třetí den dozvěděli, že jsou tak blízko u nich. A tak bylo při odchodu těch dvě stě mužů se svým praporcem zařazeno do předvoje proti hradu Brunstatt. Před ním se hned rozbil mocný a velký tábor a ihned se začalo na ty v hradu tlačit tak, že se brzy vzdali a prosili o milost. Té se jim také pro Boha dostalo a byli [na milost] přijati. Odtáhli s veškerým svým majetkem, nikým neobtěžováni. A potom byl ten krásný hrad vypleněn a úplně vypálen."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Úterý před sv. Janem Křtitelem (24. 6.) = 21. 6. 1468 (juliánský kalendář).",
+  "Mezi s. 16 a 17 chybí v A 5 text (podle Toblera mezera v curyšském rukopisu od „Und warent houptlüt von Bern“ po „gen Habkessen, der hölzinen stat“): chybí výčet hejtmanů, tažení ostatních Spříseženců a začátek dobývání Habsheimu (v Bernu 3 kap. 11 konec a kap. 12 začátek). Druhý odstavec proto začíná uprostřed věty; „město“ = Dřevěné město (Habsheim).",
+  "Co v mezeře stálo, známe z Bern 3 (konec kap. 11 a začátek kap. 12); znění A 5 se mohlo lišit. Hejtmany z Bernu tam jsou pan Adrian von Bubenberg, rytíř, pán na Spiezu, pan Niklaus von Scharnachtal, rytíř, pán na Oberhofenu, a Hartmann vom Stein, panoš; praporečníkem Ludwig Brügler z řemesla koželuhů, jeho hejtmanem a radou Peter Kistler z řemesla řezníků; hejtmanem jezdecké korouhve Caspar von Scharnachtal, pán na Brandisu. S Bernskými táhl i Solothurn. Ostatní Spříseženci (Curych, Luzern, Uri, Schwyz, Unterwalden, Zug a Glarus) také vypověděli panstvu nepřátelství; unterwaldenského běžce s listem o vypovězení utopili lidé panstva. Spříseženci pak táhli přes Hegau a Dolní Hauenstein za Bernskými a Solothurnskými. Ti mezitím šli podél hor směrem k Mulhouse, pálili a pustošili okolí a rychle táhli k Habsheimu, „Dřevěnému městu“; tam text A 5 opět pokračuje.",
+  "„Strittbarer“ = bojeschopných.",
+  "A 5 má „Söm ross“ (soumarští koně), Bern 3 „Söm vass“ (soumarské sudy). A 5 jmenuje jen „mladého hraběte z Valanginu“, Bern 3 hraběte Wilhelma, bernského měšťana.",
+  "„des menglich begirlich was“ = což si každý přál (Bern 3 má na tomto místě nejisté „begnüglich[?]“).",
+  "„bleip man dem gůten starcken win zwen tag … zů dienste“ – Schillingův žert: vojsko zůstalo dva dny „ve službě“ dobrého vína."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

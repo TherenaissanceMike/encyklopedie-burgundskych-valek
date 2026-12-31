@@ -1,0 +1,25 @@
+{
+ "cislo": 357,
+ "nadpis": "Das die von Bernn mitt ir paner ouch gen Bellentz zugent",
+ "nadpis_preklad": "Že Bernští také táhli se svou korouhví k Bellinzoně",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "908",
+ "strany": [
+  "908",
+  "909"
+ ],
+ "odstavce": [
+  {
+   "text": "In dem zugent die von Bernn ouch uss mit ir paner / vnd mit drü tusent gewapneter mannen vnd hatten gar vil hodel rossen / Die Inen Spiss nach trůgent / Es zugen ouch mit Inen ir gůten getrüwen frunde die von friburg mit anderthalb hundert wol gerüster mannen / Die von Sollottern warent ouch von manung wegen der von Bernn usgezogen mit vierhundert gůter Stritbarer mannen / vnd kament also zů andern eidgno[sse]n für Bellentz / vnd leitent sich an ein sund[er] ort gar nache zůr Statt / vnd lagent etwas zits daruor / Da zwüschen beschach gar menig antrag wie man die Statt vnnderstan wolt ze erobern vnd sunderlich mit dem Swert vnd dem Sturm ze gewynnen / vnd wart me dann ein mal angesechen vnd beslossen / das man stürmen solt / vnd wurden ouch alle sachen darzů gerüst vnd geordnet / an welchem ort yederman stan Vnd angriffen solt / Es wart aber gantz nit daruss Darzů was ouch angesechen das man einen gemeinen herzug tůn / vnd in das land hinin gezogen sin solt / darus wart ouch nit / Vnd zugent also die von Bernn vnd annder eidgno[sse]n wider heim",
+   "preklad": "Mezitím vytáhli také Bernští se svou korouhví a se třemi tisíci ozbrojených mužů a měli velmi mnoho soumarských koní, kteří za nimi nesli potravu. S nimi také táhli jejich dobří věrní přátelé, Fribourgští, s půldruhým stem dobře vyzbrojených mužů. Solothurnští také na výzvu Bernských vytáhli se čtyřmi sty dobrých bojeschopných mužů. A tak přišli k ostatním Spřísežencům před Bellinzonu, položili se na zvláštním místě velmi blízko u města a nějaký čas před ním leželi. Mezitím padl nejeden návrh, jak by se mělo město dobývat, a zvláště jak je získat mečem a útokem. A více než jednou bylo rozhodnuto a usneseno, že se má útočit, a také se k tomu všechny věci připravily a nařídilo se, na kterém místě má kdo stát a útočit; nebylo z toho však vůbec nic. Kromě toho se také zamýšlelo, že se podnikne společné polní tažení a potáhne se dále do země; ani z toho nebylo nic. A tak táhli Bernští a ostatní Spříseženci zase domů."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Počty podle textu: Bern 3000 mužů, Fribourg 150 („anderthalb hundert“), Solothurn 400.",
+  "„hodel rossen … Die Inen Spiss nach trůgent“ – koně, kteří za vojskem nesli potravu (Spiss = Speise); „hodelross“ = soumarský, nákladní kůň (Idiotikon VI, 1430). Bern 3 (kap. 409) má místo toho „anderm züge, die inen spis nach fůrten“ (trén).",
+  "„Stritbarer“ – tvar podle přepisu (= streitbarer); přeloženo „bojeschopných“. „sund[er] ort“ = zvláštní místo. „gemeinen herzug … in das land“ = společné tažení do [milánské] země.",
+  "Konec se liší: Bern 3 „každý táhl nejkratší cestou domů“, A 5 jen „táhli zase domů“. Obléhání Bellinzony: listopad–prosinec 1478 (mimo přepis)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

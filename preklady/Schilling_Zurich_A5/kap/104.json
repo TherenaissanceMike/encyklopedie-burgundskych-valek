@@ -1,0 +1,30 @@
+{
+ "cislo": 104,
+ "nadpis": "Das sich die Eidgnossen noch witer gegen dem / kung verschribent von der vj^m manne[n] weg[en]",
+ "nadpis_preklad": "Že se Spříseženci vůči králi zavázali ještě dále, kvůli 6 000 mužů",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "191",
+ "strany": [
+  "191",
+  "192"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd als nů die vorgenant fruntlich vereynung mit dem küng gemacht vnd versygelt wart / do hort der kung nit vff an die eidgnossen ze werben Vnd begert das man sich vmb ein zal luten / wann er der bedürfen wurde Namlich Sechs tusent man / gein ym verschriben wolt des liessent sich die eidgnossen gütlichen über reden vnd tatent das / Doch mit dem vnderscheid ob es deheinest darzů komen / das man dem kung semlich lüte gemeinlich schicken Vnd dann an der zale der Sechs tusent mannen abgan vnd gebresten wurden / das dann die von Bernn die zale mit iren luten ersetzen soltent / vnd sich des gein den eidgnossen verschriben / als si ouch tatent Vnd beschach das von Inen ouch Im aller besten / Vnd wart am anfang nit als wit betrachtet / als aber nachmaln von dem gemeinen man dauon gerett wart / denen es gar leid vnd vast widrig was / vnd meintent man hette sich damit gein dem kung vnd ouch den eidgnos[sen] zů wit beladen Vnd die Statt Bernn ir land vnd lüte da durch versetzt",
+   "preklad": "A když byla nyní výše jmenovaná přátelská úmluva s králem uzavřena a zpečetěna, král nepřestal na Spřísežence naléhat a žádal, aby se mu písemně zavázali k určitému počtu lidí, kdykoli by je potřeboval, totiž k šesti tisícům mužů. K tomu se Spříseženci nechali po dobrém přemluvit a učinili to, avšak s tou výhradou: kdyby někdy došlo k tomu, že by se takoví lidé měli králi společně poslat, a z počtu šesti tisíc mužů by pak někdo ubyl a chyběl, mají počet doplnit svými lidmi Bernští a vůči Spřísežencům se k tomu písemně zavázat, což také učinili. A stalo se to od nich v tom nejlepším úmyslu. Na počátku se však nehledělo tak daleko, jak se o tom potom mluvilo mezi prostým lidem: těm to bylo velmi líto a velice proti mysli a mínili, že se tím vůči králi i vůči Spřísežencům vzalo na sebe příliš mnoho a že město Bern tím dalo své země a lidi v sázku."
+  },
+  {
+   "text": "Der vorgenant kunig gab ouch etlichen sundrigen personen in der Statt Bernn / darzů in anndern Stetten vnd lenndern der Eidgnosschaft / gros Jargelt / vnd tet d[a]z darum das er mit den selben sin sachen dester bestentaiger möcht behalten / Das was den gemeinden in Stetten vnd allenthalben uff dem lande gar vnleidig vnd meinten noch wolten das uber ein nit vertragen / vnd wart darumb gros vnrůw / das ein me werden solt / dann darnach tusigen / zwar es was nit als billich / dann es also in der frommen eidgnosschaft / von altem her komen vnd gebrucht ist das yederman sin burde glichlich hat müssen tragen / der arm als der rich Vnd hette der kung nieman in sunderheit nit geben So were der gemein man vil dester geneigter zů Im gewesen / Der kung erbott sich ouch gein den eidgnos[sen] gar vil grosser sachen von sins Sůns des telfins vnd annder dingen wegen als man harnach witer wirt hören",
+   "preklad": "Výše jmenovaný král dával také některým jednotlivým osobám ve městě Bernu a k tomu i v jiných městech a [venkovských] zemích Spříseženstva velké roční platy. A činil to proto, aby s jejich pomocí mohl své záležitosti tím stáleji udržet. Obcím ve městech a všude na venkově to bylo velmi nesnesitelné a nemínily to ani nechtěly vůbec trpět. A vznikl z toho velký nepokoj, že jeden má dostávat víc než pak tisíc jiných. A vskutku to nebylo tak, jak by být mělo, neboť v řádném Spříseženstvu je odedávna zvykem a obyčejem, že každý musel nést své břemeno stejně, chudý jako bohatý. A kdyby byl král nikomu zvlášť nic nedával, byl by mu prostý lid býval mnohem nakloněnější. Král se vůči Spřísežencům také nabídl k mnoha velkým věcem kvůli svému synovi, dauphinovi, a kvůli jiným záležitostem, jak o tom níže ještě uslyšíte."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Nadpis: „vj^m manne[n]“ = 6000 mužů. Kapitola navazuje na spolek s Ludvíkem XI. (předchozí kapitoly); v Bernu 3 samostatná kapitola s tímto obsahem není.",
+  "„Vnd die Statt Bernn ir land vnd lüte da durch versetzt“ – doslova „a tím zastavilo město Bern svou zemi a lidi“, tj. dalo je v zástavu (zavázalo je).",
+  "„gros Jargelt“ = velké roční platy (penze) jednotlivcům; Schilling je kritizuje, ačkoli je sám autorem ve službách bernské rady (mimo přepis).",
+  "„das ein me werden solt / dann darnach tusigen“ – smysl: že jeden by měl dostat víc než tisíce dalších po něm; přeloženo volněji.",
+  "„des telfins“ = dauphin, tj. Ludvíkův syn Karel (nar. 1470, pozdější Karel VIII.) (mimo přepis)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

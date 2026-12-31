@@ -1,0 +1,31 @@
+{
+ "cislo": 364,
+ "nadpis": "Die straff So die von Bernn Vnd annder eidgnossen von semlicher sach wegen / den iren tatent",
+ "nadpis_preklad": "Jak Bernští a ostatní Spříseženci své lidi za takovou věc potrestali",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "922",
+ "strany": [
+  "922",
+  "923",
+  "924"
+ ],
+ "odstavce": [
+  {
+   "text": "Semlich böss sachen vnd mere / kament gar balde vnd am ersten gen Bernn / die des als nit vnbillich was us der massen übel erschracken / Vnd vorchten den zorn gottes / der gar ze mengen malen die vnschuldigen mit den schuldigen hatt verderben lassen / Vnd wurden von stund an durch si tag angesetzt / vnd gemeinen eidgno[sse]n gen lutzern verkundt / Da wart semlich mortt vnd böss sachen von Inen betracht / vnd einhelliclich geratten vnd beslossen / das yederman Von Stetten vnd lendern zů den sinen / die dann bi semlichem mort gewesen / vnd an dem kung oder anndern mey[n]eidig worden / oder sust über eide oder ere hinweg gangen / werent / griffen vnd die angendes in türn vnd snöde geuangnüsse werffen / vnd den nachrichtern beuelhen / die solten si nach aller notdurft martren vnd voltern Vnd wo yemand bi semlichen sachen gewesen vnd daran schuldig were / die solt man nach irem verdienen mit schantlichen töden richten vnd ouch alle von iren gesatzt sin / Vnd weder zů Ratt noch gericht niemer mer genome[n] werden / noch kein kuntschaft wider nieman sage[n] Sunder gantz meyneid vnd erloss sin vnd bliben Das ouch zem teil beschach / vnd wurdent ze Bernn vnd anndern enden gar vil geuoltertt die můsten vrfech brieff über sich geben / vmb die sachen als obstatt / Es wurden ouch etlich der solben mit schantlichen lasterlichen töden nach irem verdienen gericht",
+   "preklad": "Takové zlé věci a zprávy se velmi brzy dostaly do Bernu, a to nejprve tam. [Bernští] se toho, ne neprávem, nesmírně zhrozili a báli se hněvu Boha, který už velmi mnohokrát nechal zahynout nevinné s vinnými. A hned kvůli tomu stanovili sněm a ohlásili jej všem Spřísežencům do Luzernu. Tam [poslové] takovou vraždu a zlé věci uvážili a jednomyslně se usnesli a rozhodli, že každý z měst i zemí má své lidi, kteří byli při takové vraždě a stali se vůči králi nebo jiným křivopřísežnými nebo jinak odešli proti přísaze či cti, zatknout, ihned je uvrhnout do věží a hrozného vězení a přikázat katům, aby je podle vší potřeby mučili a vyslýchali útrpným právem. A kdekoli byl někdo při takových věcech a nesl na nich vinu, ty měli podle jejich zásluhy popravit potupnou smrtí. A všichni měli být také zbaveni své cti [?] a neměli už nikdy být přijati ani do rady, ani k soudu, ani proti nikomu vydávat svědectví, nýbrž měli být a zůstat zcela křivopřísežní a bezectní. To se také zčásti stalo a v Bernu i na jiných místech jich bylo velmi mnoho mučeno. Ti museli na sebe vydat urfehdní listy kvůli věcem, jak stojí výše. Několik z nich bylo také podle zásluhy popraveno potupnou a hanebnou smrtí."
+  },
+  {
+   "text": "Vnd nach dem dann denen von Bern / Semlich sachen gar leid vnd widrig warent / Da wurdent si betrachten vnd bedencken / wie si semlich vnd derglich böss handlungen / nů fürwerthin ewiclichen abstellen vnd verkomen möchten / wie wol si die iren als annder eidgno[sse]n / wie hieuor statt ouch gestraft hattent / vnd machten darüber ein ordnung als harnach statt",
+   "preklad": "A protože Bernským byly takové věci velmi líto a protivné, uvažovali a přemýšleli, jak by mohli takové a podobné zlé jednání napříště na věky odstranit a předejít mu, ačkoli své lidi stejně jako ostatní Spříseženci, jak stojí výše, také potrestali. A vydali o tom řád, jak stojí dále."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„in türn vnd snöde geuangnüsse“ = do věží a hrozného vězení; „martren vnd voltern“ = mučit a vyslýchat útrpným právem (voltern = foltern); „nachrichter“ = kat.",
+  "„vrfech brieff“ = urfehdní listy (písemná přísaha propuštěného vězně, že se nebude mstít a podrobí se trestu).",
+  "Rozdíl proti B3 kap. 414: B3 má „museli se tím řídit“ místo urfehdních listů a kapitolu končí zmínkou, že Bernští vydali „věčná nařízení“ zapsaná v jiných knihách. A 5 místo toho připojuje odst. 2 a v kap. 365 celé znění nařízení.",
+  "Sněm v Luzernu po vyplenění Dole 1479; přesné datum text neuvádí.",
+  "„vnd ouch alle von iren gesatzt sin“ (odst. 1): na skenu zřetelně „iren“. Čteme jako „von eren gesatzt“ = zbaveni cti (srov. „aller eren entsatzt sin“ v kap. 365); možné je i „ze svých [úřadů] sesazeni“."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

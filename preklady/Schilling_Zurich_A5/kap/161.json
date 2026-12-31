@@ -1,0 +1,26 @@
+{
+ "cislo": 161,
+ "nadpis": "Das die von Basel ouch lut von lutzern vnd anndern eidgnossen vmb iren Sold bestalten / vnd mitt Inen fůrtentt",
+ "nadpis_preklad": "Že Basilejští také najali za žold lidi z Luzernu a od jiných Spříseženců a vedli je s sebou",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "315",
+ "strany": [
+  "315",
+  "316",
+  "317"
+ ],
+ "odstavce": [
+  {
+   "text": "Die von Basel hatten ouch von lutzernn vnd anndern eidgnossen zů Inen fur Soldner bestalt / funff hund[er]t werlicher mannen / denen si allen Sold gaben / Die erbuttent sich gein dem houptman von Bernn gar fruntlich / vnd meintent si woltent mit Im sterben vn[d] genesen / Vnd also am fritag darnach Zugent die von Bernn / in dem namen gottes mit iren zů gewanten von Basel / den nechsten in Burgunn do fundent si Graff osswalten von Tierstein des hertzoge[n] von österrich lantuogt / darzů der beider Byschofen von Strassburg / von Basel vnd annder volck Vnd sunderlich die von Strassburg mit gar grossen machten zů Ros vnd fůs / vnd enpfingen einanderen gar wol vnd fruntlich",
+   "preklad": "Také Basilejští si z Luzernu a od jiných Spříseženců najali jako žoldnéře pět set bojeschopných mužů a všem jim dávali žold. Ti se hejtmanovi z Bernu velmi přátelsky nabídli a prohlásili, že s ním chtějí žít i umírat. A tak v pátek potom táhli Bernští ve jménu Božím se svými spřízněnými z Basileje nejkratší cestou do Burgundska. Tam našli hraběte Oswalda von Tierstein, zemského fojta vévody rakouského, a k tomu lid obou biskupů, štrasburského a basilejského, a jiný lid. Zvláště [tam byli] Štrasburští s velmi velkou mocí na koních i pěšky. A přijali se navzájem velmi dobře a přátelsky."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Pátek potom = 14. července 1475 (juliánský kalendář).",
+  "Hrabě Oswald von Tierstein, rakouský zemský fojt v Alsasku a Sundgau (mimo přepis).",
+  "„der beider Byschofen von Strassburg / von Basel“ – A 5 jmenuje jen oba biskupy; Bern 3 (kap. 187) mluví o lidu biskupů i měst Štrasburku a Basileje.",
+  "Miniatura (s. 316): tažení vojsk k Basileji s jízdou, trubači a korouhvemi."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

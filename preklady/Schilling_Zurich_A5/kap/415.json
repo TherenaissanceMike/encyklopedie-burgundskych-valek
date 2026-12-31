@@ -1,0 +1,27 @@
+{
+ "cislo": 415,
+ "nadpis": "Von dem Saltzbrunnen",
+ "nadpis_preklad": "O solném prameni",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "1035",
+ "strany": [
+  "1035",
+  "1036"
+ ],
+ "odstavce": [
+  {
+   "text": "In dem Jare do man zalt / M / cccc^o lxxvij / wart von etlichen lüten über lut gerett / es were vor mengen Jaren vnd dennocht bi menstlicher gedechtnüss / ein ort vnd statt / in dem lantgericht von Söftingen / nit verr vonn der herrschaft riggisperg funden worden / darus man einen grossen hort vnd schatz von Saltz bekomen / vnd ein semlichen nütz fürdern vnd schaffen / das es der Statt von Bernn / vnd allen den iren / darzů gemeinen eidgno[sse]n vnd allen anstossenden lannden / zů ewigen ziten wol erschiessen möcht Vnd wart ouch gerett / das man an dem selben ende vor vil Jaren / Saltz funden vnd gesotten hette / vnd das d[a]z veche noch alweg vnd zů allen ziten an die selben ennde ging lecken vnd man es nit dannen bringen möcht So verr das ein Statt von Bernn / sich der dingen am ersten an nam / vnd vnnderwunden vnd bestalten darzů meister / die sich warsagens annamen / vnd meinten das zem teil / durch betrügnüsse des tüfels zů wegen bringen / vnd triben gar mengerley Seltzner practick / des die Von Bernn in vier oder funf Jaren / durch ir anwisen mit knechten vnd anndern dingen zů merglichem costen / me dann vmb zwey oder drü tusent pfund kament / dann si vmb den Saltz brunnen / durch hert steine[n] velsen liessen howen / vnd můsten dauon nach dem clafter swarlichen lonen / das was alles vergebens vnd gantz vnuerfenglich / vnd stůnden damitt die von Bernn / von der Statt wegen daruon / Darnach namend sich sunder personen / mit erlouben vnd willen dero von Bernn / der dingen an / die ouch nit die minsten in Bernn warent / vnd liessen ouch uf iren eignen grossen costen / nach rätt der betrognen meistern vnd warsagern / lange zit howen vnd graben / vnd kam darzů / wer",
+   "preklad": "V roce, kdy se počítalo 1477, někteří lidé veřejně říkali, že před mnoha lety, a přece ještě za lidské paměti, bylo v zemském soudním okrsku Seftigen, nedaleko panství Riggisberg, nalezeno místo, z něhož by se dal získat velký poklad a bohatství soli a vytěžit a opatřit takový užitek, že by to městu Bernu a všem jeho lidem, k tomu všem Spřísežencům a všem sousedním zemím na věčné časy velmi prospívalo. Říkalo se také, že na tom místě před mnoha lety sůl našli a vařili a že tam dobytek ještě pořád a v každou dobu chodí lízat a nedá se odtamtud odehnat. Došlo to tak daleko, že se těch věcí nejprve chopilo a ujalo město Bern a opatřilo k tomu mistry, kteří se zabývali věštěním a zčásti to chtěli dokázat ďábelskými klamy. Prováděli velmi rozmanité podivné praktiky. Tím Bernští během čtyř nebo pěti let podle jejich pokynů vynaložili značné výdaje na knechty a jiné věci a přišli o více než dva nebo tři tisíce liber. Nechali totiž kvůli solnému prameni kopat skrz tvrdé kamenné skály a museli za to draze platit od sáhu. To vše bylo marné a zcela bez účinku, a tak od toho Bernští jménem města upustili. Potom se s dovolením a souhlasem Bernských těch věcí ujaly soukromé osoby, které také nebyly v Bernu z nejmenších. Také ty dávaly na své vlastní velké výdaje dlouhou dobu kutat a kopat podle rady podvodných mistrů a věštců a došlo k tomu, kdo [?] … [zde text kapitoly v rukopisu končí uprostřed věty]"
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Rukopis zde končí uprostřed věty slovy „vnd kam darzů / wer“ (s. 1036); zbytek strany je prázdný a další strany (od s. 1037) nebyly pro prázdnotu digitalizovány. Kronika zůstala nedokončená; „wer“ může být začátek „wer“ (kdo) i „were“ (bylo by), proto překlad končí „…“.",
+  "Letopočet „M / cccc^o lxxvij“ = 1477; kapitola stojí v rukopisu až po záznamech z roku 1484 a vypráví zpětně o několikaletém hledání („in vier oder funf Jaren“).",
+  "„lantgericht von Söftingen“ = zemský soudní okrsek Seftigen; „riggisperg“ = Riggisberg (určení mimo přepis).",
+  "„durch betrügnüsse des tüfels“ = ďábelskými klamy (podvody); slovo je rozdělené koncem řádku. „Seltzner practick“ = podivné praktiky. „betrognen meistern“ – doslova „podvedených“ i „podvodných“ mistrů; zvoleno „podvodných“ podle souvislosti.",
+  "„knechten“ zde patrně ve smyslu najatých dělníků (ne vojáků), v překladu ponecháno „knechty“. „nach dem clafter … lonen“ = platit od sáhu (vytesané délky). „d[a]z veche“ = das Vieh, dobytek.",
+  "„vonn der herrschaft“ – v přepisu „vonn“ (ověřeno), smysl „von“. Bern 3 pro tato léta souběžný text nemá."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

@@ -1,0 +1,101 @@
+{
+ "cislo": 397,
+ "nadpis": "Der herren vnd botten namen so uff tage[n] bi disen sachen allen gewesen sind",
+ "nadpis_preklad": "Jména pánů a poslů, kteří byli při všech těchto věcech na jednáních",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "996",
+ "strany": [
+  "996",
+  "997",
+  "998"
+ ],
+ "odstavce": [
+  {
+   "text": "Item der hochgebornn herr Růdolf Marggraf von hochperg / Graf zů welschem Nüwenburg [etc] Vnd sin diener / hanns von griessen / vnd hanns heinrich von Baden /",
+   "preklad": "Item: Vysoce urozený pan Rudolf, markrabě z Hachbergu, hrabě z vlašského Neuchâtelu atd., a jeho služebníci Hans von Griessen a Hans Heinrich von Baden."
+  },
+  {
+   "text": "Denne von den hertzogen von österich vnd von lothringen / Graf osswalt von tierstein lantuogt / vnd herr peter zem wiger ritter /",
+   "preklad": "Dále od vévodů rakouského a lotrinského: hrabě Oswald von Tierstein, zemský fojt, a pan Peter Zem Wiger, rytíř."
+  },
+  {
+   "text": "Denne von dem bischof von Strassburg Bernhart Zem truben",
+   "preklad": "Dále od štrasburského biskupa: Bernhart Zem Truben."
+  },
+  {
+   "text": "Denne von dem Bischof von Basel / herr friderich ze rine ritter hofmeister / vnd herr herman Von Eptingen ritter /",
+   "preklad": "Dále od basilejského biskupa: pan Fridrich Ze Rine, rytíř, hofmistr, a pan Herman von Eptingen, rytíř."
+  },
+  {
+   "text": "Denne von Bernn herr peterman von wabern ritter Bartholome hůber / vnd ludwig ditlinger beid venner /",
+   "preklad": "Dále z Bernu: pan Peterman von Wabern, rytíř, Bartholome Huber a Ludwig Ditlinger, oba praporečníci."
+  },
+  {
+   "text": "Denne von lutzern herr Caspar von hertenstein ritt[er] vnd ludwig kramer buwmeister",
+   "preklad": "Dále z Luzernu: pan Caspar von Hertenstein, rytíř, a Ludwig Krämer, stavební mistr."
+  },
+  {
+   "text": "Denne von vre hanns zem brunnen Amman vnd hanns Im hof /",
+   "preklad": "Dále z Uri: Hans Zem Brunnen, úředník, a Hans Im Hof."
+  },
+  {
+   "text": "Denne von Switz ůlrich ab yberg / vnd Cůnrat Jacop alt amman",
+   "preklad": "Dále ze Schwyzu: Ulrich ab Iberg a Cunrat Jacob, bývalý úředník."
+  },
+  {
+   "text": "Denne von vnnderwalden Claus von zuben Am[m]an ob dem wald / vnd nid dem wald heinrich winckelried",
+   "preklad": "Dále z Unterwaldenu: Claus von Zuben, úředník v Obwaldenu, a z Nidwaldenu Heinrich Winckelried."
+  },
+  {
+   "text": "Denne von zug hanns spiller alt amman / vnd Götz amptz",
+   "preklad": "Dále ze Zugu: Hans Spiller, bývalý úředník, a Götz Amptz."
+  },
+  {
+   "text": "Denne von Glarus heinrich landolt Vnd wernher rietler /",
+   "preklad": "Dále z Glarusu: Heinrich Landolt a Wernher Rietler."
+  },
+  {
+   "text": "Denne von friburg herr Růdolf von wippingen ritter alt Schulth[esse]n",
+   "preklad": "Dále z Fribourgu: pan Rudolf von Wippingen, rytíř, bývalý starosta."
+  },
+  {
+   "text": "Denne von Sollottern Cůntzman vogt Schulth[es]s",
+   "preklad": "Dále ze Solothurnu: Cuntzman Vogt, starosta."
+  },
+  {
+   "text": "Denne von Sant Gallen ludwig vogelweider Burgermeister",
+   "preklad": "Dále ze Sankt Gallenu: Ludwig Vogelweider, purkmistr."
+  },
+  {
+   "text": "Denne von Schafhusen ůlrich trüllerey nüwer Burgermeister /",
+   "preklad": "Dále ze Schaffhausenu: Ulrich Trüllerey, nový purkmistr."
+  },
+  {
+   "text": "Denne von Basel heinrich zeigler Vnd hanns Irme /",
+   "preklad": "Dále z Basileje: Heinrich Zeigler a Hans Irme."
+  },
+  {
+   "text": "Denne von Colmar ludwig kesselring obrester Stettmeister",
+   "preklad": "Dále z Colmaru: Ludwig Kesselring, nejvyšší městský purkmistr."
+  },
+  {
+   "text": "Denne von Sletstatt hanns heilman / ouch obrest[er] Stetmeister /",
+   "preklad": "Dále ze Sélestatu: Hans Heilman, také nejvyšší městský purkmistr."
+  },
+  {
+   "text": "Denne von Strassburg / herr hanns von kageneck ritter / alter Stetmeister / herr peter schott / ammeisterr heinrich habmacher / vnd Jörg berer beid zunftmeist[er]",
+   "preklad": "Dále ze Štrasburku: pan Hans von Kageneck, rytíř, bývalý městský purkmistr, pan Peter Schott, cechmistr, Heinrich Habmacher a Jörg Berer, oba cechovní mistři."
+  },
+  {
+   "text": "Denne von zürich heinrich roüst Burgermeister herr hanns waldman ritter obrester zunftmeister vnd hanns tachelshofer Seckelmeister",
+   "preklad": "Dále z Curychu: Heinrich Röust, purkmistr, pan Hans Waldman, rytíř, nejvyšší cechovní mistr, a Hans Tachelshofer, pokladník."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Rudolf IV. z Hochbergu, hrabě neuchâtelský (mimo přepis). Hrabě Oswald von Thierstein, rakouský zemský fojt (mimo přepis). Hanns Waldman = Hans Waldmann, pozdější curyšský purkmistr; Heinrich Roüst = Heinrich Röist (mimo přepis). Ostatní jména ponechána podle pramene, velká písmena doplněna.",
+  "Úřady: amman = úředník (zde zemský úředník vnitřních míst); „ob dem wald / nid dem wald“ = Obwalden / Nidwalden; buwmeister = stavební mistr (správce městských staveb); obrester Stettmeister = nejvyšší městský purkmistr; ammeister = cechmistr; zunftmeister = cechovní mistr; venner = praporečník.",
+  "„ludwig vogelweider Burgermeister“ – v rukopisu jedno slovo, tedy příjmení Vogelweider. „ammeisterr“ se vztahuje k Peteru Schottovi před ním; „beid zunftmeister“ jsou Habmacher a Berer."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

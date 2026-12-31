@@ -1,0 +1,22 @@
+{
+ "cislo": 217,
+ "nadpis": "Das die von Bernn mit dem Bischoff vnd dem lande von wallis einen ewigen pund machtent /",
+ "nadpis_preklad": "Jak Bernští uzavřeli s biskupem a zemí Valais věčný spolek",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "457",
+ "strany": [
+  "457"
+ ],
+ "odstavce": [
+  {
+   "text": "In dem Jare do man zalt von gottes gebürt m^o cccc^o vnd lxxv Jare / an dem anndern herbst monatt als man in dem velde lag / machtent die von Bernn mit dem Bischoff / vnd gemeinem lande von wallis von allen zechenden / einen ewigen pund / das si einandern zů ewigen ziten mit lib vnd gůt / söllent beholfen vnd beraten sin / wider alle fürsten vnd herre[n] die dann dewedern teil an irem libe oder gůt schedigen wolten / nach wisung der selben ewigen geswornen punden / die dann von allen teilen versigelt sind / vnd das gar luter Innhaltent /",
+   "preklad": "Roku, kdy se od narození Božího počítalo 1475 let, v druhém podzimním měsíci, když se leželo v poli, uzavřeli Bernští s biskupem a s celou zemí Valais, se všemi desátky (zechenden), věčný spolek: že si mají na věčné časy životem i majetkem pomáhat a radit proti všem knížatům a pánům, kteří by kterékoli z obou stran chtěli škodit na životě nebo na majetku, podle znění téhož věčného přísežného spolku, jehož listiny jsou opatřeny pečetěmi všech stran a obsahují to zcela jasně."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„an dem anndern herbst monatt“ – herbstmonat = září, „ander herbstmonat“ = říjen; tedy patrně říjen 1475, během tažení do Vaudu (14. 10. – 2. 11. 1475, mimo přepis); den v textu není. Listina spolku je ovšem datována už 7. září 1475 (mimo přepis).",
+  "„zechenden“ = desátky (Zenden), samosprávné okresy země Valais."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

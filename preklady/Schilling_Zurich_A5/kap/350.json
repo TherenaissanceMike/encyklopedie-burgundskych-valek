@@ -1,0 +1,24 @@
+{
+ "cislo": 350,
+ "nadpis": "Von einem grossen Sterbott der ze Bernn was",
+ "nadpis_preklad": "O velkém moru, který byl v Bernu",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "895",
+ "strany": [
+  "895",
+  "896"
+ ],
+ "odstavce": [
+  {
+   "text": "In dem vorgenanten Jare / vor der obgenanten Romfart / vmb Santt Jacops tag / hůp man an sterben / des prestens der pestelentz Vnd wart / gar ein grosser Sterbot / vnnder alten vnd Junge[n] vnd sturbent gar vil treffenlicher lüten Von geistlichen vnd weltlichen / Edlenn vnd andern frowen vnd mannen / vnd sunderlich von kinden / Vnd wert der Sterbot / bi zwein Jaren aneinand[er]n Vnd man starp an andern enden ouch / Vnd was als man rett ein gemeiner Sterbot / Es wurden ouch in dem selben Sterbot vnd daruor / nach den kriegen / merenteils / alle ding türe / von dem meisten bis an das mynst / Vnd die von Bernn tatent vil Crützgengen vnd ander gůteten es wolt aber nit helfen / vnd rett man / der almechtig gott were erzürnt / von mengerley sunden vnd vnfůr wegen / So man in kriegen vnd suss wider Inn begangen hett / vnd noch tett /",
+   "preklad": "Ve zmíněném roce, před výše zmíněnou římskou poutí, kolem dne svatého Jakuba, začali lidé umírat na morovou nákazu a nastal velmi velký mor mezi starými i mladými. A zemřelo velmi mnoho význačných lidí, duchovních i světských, urozených i jiných, žen i mužů, a zvláště dětí. A mor trval asi dva roky po sobě. A umíralo se i na jiných místech a byl to, jak se říkalo, všeobecný mor. Také v tomto moru i předtím, po válkách, bylo téměř všechno drahé, od největšího až po nejmenší. A Bernští konali mnoho prosebných procesí a jiných dobrých skutků, nechtělo to však pomoci. A říkalo se, že se všemohoucí Bůh rozhněval kvůli mnohým hříchům a nepravostem, které se proti němu páchaly ve válkách i jinak a dosud se páchají."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Sv. Jakub = 25. 7.; podle A 5 („vor der obgenanten Romfart“) jde o rok 1478, tj. sobota 25. 7. 1478 (juliánský kalendář). Bern 3 (kap. 402) tuto vazbu na „římskou pouť“ nemá a „vorgenanten Jare“ tam podle kap. 398 vychází na rok 1477 – nesoulad mezi rukopisy.",
+  "„Crützgengen“ = prosebná procesí s křížem. „erzürnt“ = rozhněván (Bern 3 čte „ermanet“).",
+  "„Edlenn“, „aneinand[er]n“, „mynst“ – tvary podle přepisu (Tobler: edeln, aneinandern, minst); přeloženo podle smyslu."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

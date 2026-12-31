@@ -1,0 +1,30 @@
+{
+ "cislo": 212,
+ "nadpis": "Das die von Bernn vnd annder eidgno[sse]n miteinandern gen losann zugentt",
+ "nadpis_preklad": "Jak Bernští a další Spříseženci táhli společně k Lausanne",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "442",
+ "strany": [
+  "442",
+  "443",
+  "444",
+  "445"
+ ],
+ "odstavce": [
+  {
+   "text": "Darnach zoch man von der Morse den nechsten gen Losann Vnd wart zer morse vast geplundert / dann an dem abziechen nam iederman was Im werden mocht / wie wol man vmb die vrti nit vil geben hatt / Darzů verbranten ouch die von Lutzern das schön hubsch Slos in der Statt / darinne si mit allem irem volcke warent gelegen / Vnd als man gen Losann kam / do wart man ze Ratt / das yederman den nechsten heim ziechen solte",
+   "preklad": "Potom se z Morges táhlo nejkratší cestou k Lausanne. A v Morges se velmi plenilo, neboť při odchodu si každý vzal, co se mu mohlo dostat, ačkoli se za útratu mnoho nezaplatilo. Kromě toho také Luzernští spálili krásný, pěkný hrad ve městě, v němž leželi se vším svým lidem. A když se přišlo do Lausanne, usneslo se, že má každý táhnout nejkratší cestou domů."
+  },
+  {
+   "text": "Die vorgenanten vier Stette Bernn Lutzern / Friburg vnd Sollottern / besatzten ouch mit den iren Iferden vnd Granson Statt vnd Slos / vnd meinten das mit gottes hilff zů behalten / Vnd als man nit vil vertrüwens zů denen von Iferdun hatt Do wurden us ir Statt genomen / acht manne von den richesten Vnd den gewaltigesten / vnd in die vier Stette in ieglich zwen geleit vnd beschach das darumb das si dester minder vntrüw vnd verreterie / möchten triben / Es bestůnd aber nit lang / dann die von Iferden wurbent gar menig mal / an die vier Stette / das man den iren heim erlouben / So woltent si die selben vnd annder an ir Statt / alwegen in kurtzem wider dar senden vnd annders nit tůn / dann das frommen luten gebüret / vnd si den vier Stetten gelobt vnd gesworen hetten / Das tribent si als dick vnd lang bis die selben acht manne / alle wider Zů Inen kament / Vnd do man Inen gar wol vertrüwet vnd man sich zů Inen keins argen versach / Vnd die frommen lute von den vier Stetten da lagent / Vnd nieman nit tatent / dann mit menglichem wol lebtent / vnd ouch iederman das sin bezalten Do hattent die von Iferdun heimlich verreterie wider si angetragen Vnd wurden darnach in einer nacht / die selben fromen lüte vnd Soldner / mortlich vnd schantlich uberfallen / vn[d] mit Inen gehandlet / als dann in der selben mort nacht harnach luter vnd witer begriffen statt",
+   "preklad": "Předem jmenovaná čtyři města, Bern, Luzern, Fribourg a Solothurn, také osadila svými lidmi město a hrad Yverdon i Grandson a mínila je s Boží pomocí udržet. A protože se k Yverdonským nechovala velká důvěra, vzalo se z jejich města osm mužů z nejbohatších a nejmocnějších a umístilo se jich po dvou do každého z těch čtyř měst. Stalo se to proto, aby mohli tím méně páchat věrolomnost a zradu. Netrvalo to však dlouho, neboť Yverdonští se velmi mnohokrát obraceli na ta čtyři města, aby jejich lidem dovolila domů; prý tam tytéž nebo jiné místo nich vždycky zakrátko zase pošlou a nebudou dělat nic jiného, než co sluší řádným lidem a co těm čtyřem městům slíbili a odpřisáhli. O to usilovali tak často a dlouho, až se těch osm mužů všech k nim zase vrátilo. A když se jim velmi důvěřovalo a nic zlého se od nich neočekávalo a řádní lidé ze čtyř měst tam leželi, nikomu nic nedělali, nýbrž s každým dobře vycházeli a také každému platili, co bylo jeho, zosnovali proti nim Yverdonští tajně zradu. A potom byli jedné noci tito řádní lidé a žoldnéři vražedně a hanebně přepadeni a bylo s nimi naloženo tak, jak je u této vražedné noci dále jasně a obšírněji zachyceno."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„wie wol man vmb die vrti nit vil geben hatt“ – „vrti“ (ürte) = útrata, účet za pohoštění; smysl: plenilo se, ačkoli se za ubytování a stravu skoro neplatilo. Bern 3 (kap. 249) má odlišné a nejisté čtení.",
+  "Druhý odstavec odpovídá samostatné kapitole Bernu 3 (kap. 250) s vlastní rubrikou; v A 5 stojí bez rubriky.",
+  "„mort nacht“ = vražedná noc v Yverdonu (leden 1476, mimo přepis); „Jferden / Jferdun“ = Yverdon."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

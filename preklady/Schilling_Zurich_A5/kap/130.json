@@ -1,0 +1,25 @@
+{
+ "cislo": 130,
+ "nadpis": "Des Marggraffen von Brandenburg absagung dem hertzogen von Burgunn",
+ "nadpis_preklad": "Opovědný list braniborského markraběte burgundskému vévodovi",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "243",
+ "strany": [
+  "243",
+  "244",
+  "245"
+ ],
+ "odstavce": [
+  {
+   "text": "Wir Albrecht Marggraff von Brandenburg vnd kurfürste / lassen üch den hochgebornen fürsten karolen hertzogen zů Burgunn wissen / Das der aller durlüchtigest gros mechtigest vnd vnüberwintlichest fürst vnd herr / herr friderich römscher keiser Zů allen ziten merer des Richs / zů hungern dalmacien Croacie [etc] kunig hertzog zů österrich zů Stir [etc] / vnnser aller gnedigester herre / vnns schriftlich vnd muntlich eruordert hatt vnd gebotten / bi den pflichten sinen gnaden verwant / Im hilff vnd bistant ze tůnde wider üch / ouch üwer helffer vnd bileger / Vnd nach dem wir ein kurfürste des heiligen Richs / vnd ouch dem selben verwant sind / zimpt vnns nit sinen gnaden des zů widern / Sunder als ein glid des heiligen Richs / neben sinen gnaden zů halten / Vnd harumb haben wir vnns mit etlichen den vnnsern / sinen keiserlichen gnaden vnd dem heiligen riche / persönlich zů hilff erhaben / vnd zů sinen gnaden gefügt / üwerm fürnemen widerstant vnd gegenwer helfen zů tůn / Vnd ob ir / die üweren / vnd üwer bileger / des schaden nemen / Solichs schadens viend wellent wir sin / Vnd des vnnser kurfürstlich ere hiemit bewart haben / für vns vnd die vnnsern / vnnser helfer vnd bileger / Vnd ziechen vnns des in vnnsers gnedigesten herren des Römschen keisers friden vnd vnfriden / Versigelt mit vnnserm insigel Datum ut supra [etc]",
+   "preklad": "My, Albrecht, markrabě braniborský a kurfiřt, dáváme vám, vysoce urozenému knížeti Karlovi, vévodovi burgundskému, na vědomí, že nejjasnější, nejmocnější a nepřemožitelný kníže a pán, pan Fridrich, římský císař, po všechny časy rozmnožitel říše, král uherský, dalmatský, chorvatský atd., vévoda rakouský a štýrský atd., náš nejmilostivější pán, nás písemně i ústně vyzval a při povinnostech, jimiž jsme jeho milosti zavázáni, nám přikázal, abychom mu poskytli pomoc a podporu proti vám a také proti vašim pomocníkům a spojencům. A protože jsme kurfiřtem Svaté říše a jsme jí také zavázáni, nesluší se nám to jeho milosti odepřít, nýbrž jako údu Svaté říše se nám sluší stát po boku jeho milosti. Proto jsme se s některými ze svých lidí osobně vypravili na pomoc jeho císařské milosti a Svaté říši a připojili jsme se k jeho milosti, abychom pomohli klást vašemu počínání odpor a bránit se mu. A jestliže vy, vaši lidé a vaši spojenci tím utrpíte škodu, chceme být ohledně takové škody [vašimi] nepřáteli [?]. Tímto jsme v té věci uchránili svou kurfiřtskou čest za sebe i za své lidi, své pomocníky a spojence. A stavíme se v tom do míru i nemíru svého nejmilostivějšího pána, římského císaře. Zpečetěno naší pečetí. Dáno jako výše atd."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Albrecht Achilles, braniborský kurfiřt, velitel říšského vojska u Neussu (mimo přepis). „Datum ut supra“ = dáno jako výše, tj. v Andernachu 7. 1. 1475 jako císařský list.",
+  "„Solichs schadens viend wellent wir sin“ – A 5 čte zřetelně „viend“ (nepřítel), Bern 3 (kap. 152) nejisté „vend[?]“. Smysl: škodu způsobujeme jako otevřený nepřítel, ne zákeřně.",
+  "„Vnd ziechen vnns des in … friden vnd vnfriden“ = sdílíme císařův mír i válku, tj. neuzavřeme zvláštní mír."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

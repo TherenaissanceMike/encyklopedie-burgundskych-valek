@@ -1,0 +1,50 @@
+{
+ "cislo": 373,
+ "nadpis": "Hienach statt / wie vil yeglich Statt vnd ort / lüten zem kung geschickt hatt / vnd was Inen vff geleit was",
+ "nadpis_preklad": "Zde dále stojí, kolik lidí které město a místo (kanton) králi poslalo a kolik jim bylo uloženo",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "947",
+ "strany": [
+  "947",
+  "948",
+  "949"
+ ],
+ "odstavce": [
+  {
+   "text": "Item die von zurich Tusent man / hand mit dem ross volck / bi xj^c mannen gehebt /",
+   "preklad": "Item: Curyšští [měli uloženo] tisíc mužů; s jízdou měli asi 1100 mužů."
+  },
+  {
+   "text": "Item die von Bernn Tusent man / hand mitt dem ross volck ob. xij^c mannen gehebt",
+   "preklad": "Item: Bernští [měli uloženo] tisíc mužů; s jízdou měli přes 1200 mužů."
+  },
+  {
+   "text": "Item die von lutzernn viij^c man / hand mitt irem ross volck ouch me gehebt",
+   "preklad": "Item: Luzernští [měli uloženo] 800 mužů; se svou jízdou měli také víc."
+  },
+  {
+   "text": "Item friburg vnd Sollottern Tusent man / hand mit iren rossluten ouch me gehebt",
+   "preklad": "Item: Fribourg a Solothurn [měly uloženo] tisíc mužů; se svými jezdci měly také víc."
+  },
+  {
+   "text": "Item die von Biell hundert vnd zechen man mit den reisigen",
+   "preklad": "Item: Bielští [měli] sto deset mužů i s jezdci."
+  },
+  {
+   "text": "Item die anndern örter der eidgno[sse]n / namlichen Vre / Switz / vnnderwalden / zug vnd Glar[us] / mit Rotwil / Santt gallen / vnd von anndern iren emptern haben ob zwey tusent mannen gehebt /",
+   "preklad": "Item: Ostatní místa Spříseženců, totiž Uri, Schwyz, Unterwalden, Zug a Glarus, měla s Rottweilem, Sankt Gallen a [lidmi] ze svých dalších úřadů přes dva tisíce mužů."
+  },
+  {
+   "text": "So sind vorhin bi dem kung bi Sechs tusent manne[n] von eidgnossen vnd anndern tütschen / Vmb Sold ouch gewesen /",
+   "preklad": "Kromě toho bylo už předtím u krále za žold také asi šest tisíc mužů od Spříseženců a jiných Němců."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„was Inen vff geleit was“ = co jim bylo uloženo (přidělený počet).",
+  "Biel: A 5 „hundert vnd zechen man“ (110), Bern 3 (kap. 421) „anderthalb hundert“ (150); A 5 řadí Biel před ostatní místa, Bern 3 za ně. Curych: A 5 „bi xj^c“ (asi 1100), Bern 3 „me dann xj[c]“ (přes 1100). Šest tisíc u krále: A 5 „bi“ (asi), Bern 3 „me dann“ (přes).",
+  "„Glar[us]“ = Glarus, psáno se zkratkou. „emptern“ = úřady (okrsky, poddanská území).",
+  "Závěrečný explicit, kterým Bern 3 (kap. 421) končí, A 5 na tomto místě nemá; A 5 pokračuje kapitolou o povodni."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

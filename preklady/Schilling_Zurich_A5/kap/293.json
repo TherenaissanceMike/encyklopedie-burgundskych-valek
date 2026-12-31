@@ -1,0 +1,29 @@
+{
+ "cislo": 293,
+ "nadpis": "Das die anndern eidgno[sse]n mit iren panern gen Lopsingen zugen / vnd das gewunne[n]",
+ "nadpis_preklad": "Že ostatní Spříseženci táhli se svými korouhvemi k Lucens a dobyli ho",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "678",
+ "strany": [
+  "678",
+  "679"
+ ],
+ "odstavce": [
+  {
+   "text": "Die anndern eidgno[sse]n zugent aber mit iren panern gen Lopsingen / das dem Bistüm von Losann zů gehort / vnd gewunnen das von stund an / Wie wol es gar ein starck Statt vnd Slos was / Vnd fundent daruff gar vil gůtes / das nament sy alles bi grunde / Vnd verbranten es darnach gantz vnd gar / das denen von Bernn gar . us der massen leid vnd widrig was / von vnnser lieben frowen wegen zů Losann / der es zů gehort / Si mochten es aber leider nit wenden / noch darwider sin / Dann das es gantz verbrönt vnd zů himel gericht wart",
+   "preklad": "Ostatní Spříseženci však táhli se svými korouhvemi k Lucens, které patří lausannskému biskupství, a ihned ho dobyli, ačkoli to bylo velmi pevné město a hrad. Našli tam velmi mnoho majetku a všechen ho do posledního kusu vzali. Potom [Lucens] úplně spálili. Bernským to bylo nesmírně líto a příčilo se jim to kvůli Naší milé Paní v Lausanne, jíž [Lucens] patřilo. Bohužel to však nemohli odvrátit ani se proti tomu postavit, a tak bylo docela spáleno a vyletělo k nebi."
+  },
+  {
+   "text": "Do nů die von Bernn vnd annder ir eidgno[sse]n vn[d] zů gewanten dennocht in dem leger zů Murten warent / vnd e / si dannen zugen / vnd gen Milden oder an annder ende kament / Do zwischent hatt sich der Graff von Greyers mit den sinen / Von Sanen vnd anndern vff gemacht vnd fůr gen Losann in die Statt / do man Im keinen widerstant tett / dann der schrecke vnd vorchte in si komen w[a]z Vnd fůrten er vnd die sinen gar vil gůtes mit Inen dannen / dann si anvingen in der Statt plundern / vnd namen yederman was er hatt /",
+   "preklad": "Když byli Bernští a jejich ostatní Spříseženci a spříznění ještě v ležení u Murtenu, dříve než odtud odtáhli a přišli do Moudonu nebo na jiná místa, vydal se mezitím hrabě z Gruyère se svými lidmi, se Saanenskými a s dalšími na cestu a táhl do Lausanne, do města. Tam mu nikdo nekladl odpor, neboť na ně padlo zděšení a strach. On i jeho lidé si odtud s sebou odvezli velmi mnoho majetku, neboť začali město drancovat a každému vzali, co měl."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Souběžně Bern 3, kap. 349–350. Lopsingen = Lucens (něm. Lobsigen), hrad a městečko lausannského biskupa – shodně s Bern 3.",
+  "A 5 má zřetelně „bi grunde“ = do základu (Bern 3 nejasné „bi gemůde[?]“). „zů himel gericht“ = doslova „obráceno k nebi“, tj. lehlo popelem.",
+  "„vnnser lieben frowen … zů Losann“ = Panna Maria, patronka lausannské katedrály a biskupství (mimo přepis).",
+  "Greyers = Gruyère (hrabě Ludvík z Gruyère, mimo přepis), Sanen = Saanen."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

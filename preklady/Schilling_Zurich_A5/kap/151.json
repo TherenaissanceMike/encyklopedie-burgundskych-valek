@@ -1,0 +1,35 @@
+{
+ "cislo": 151,
+ "nadpis": "Das sich die von Jöuge Statt vnd Slos ouch an die von Bernn ergabentt",
+ "nadpis_preklad": "Že se Bernským vzdalo také Jougne, město i hrad",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "283",
+ "strany": [
+  "283",
+  "284",
+  "285"
+ ],
+ "odstavce": [
+  {
+   "text": "Do man nů orben also gewunnen vnd das besetzet hatt / Do wurdent die von Bernn vnd ander Ze Ratt / das man ouch gen Joüge ziechen vnd das erobern wolt / vnd schickt man ouch etlich kuntlüt dar / durch des besten vnd minsten costen willen / Vnd wart der von wabren mit tusent mannen von Bern dar geordnett",
+   "preklad": "Když bylo Orbe takto dobyto a obsazeno, usnesli se Bernští a ostatní, že potáhnou také k Jougne a dobudou je. Poslali tam také několik znalých lidí (kuntlüt) [?], aby to dopadlo co nejlépe a s co nejmenšími náklady. A [pan] von Wabern tam byl vypraven s tisíci muži z Bernu."
+  },
+  {
+   "text": "Also begertent si ouch gnaden vnd ergabent sich an die von Bernn / das man si bi dem iren lies bliben / Das tett man vnd wart Statt vnd Slos nach aller notdurft besetzet / Vnd was ouch als man von dem widerteil warlichen vernam / ein semlicher schrecken in das land komen / das man Burgunn wol gewunnen Vnd vil nutzes vnd frommen geschaffet hette / dann das man mit spis vnd anndern dingen nit versechen was / Also wurdent die gewunnenen Stett vnd Slos / nach aller notdurft besatzt vnd zoch man do wider heim",
+   "preklad": "Také oni tedy žádali o milost a vzdali se Bernským s tím, že je nechají při jejich majetku. To se stalo a město i hrad byly podle vší potřeby obsazeny. A jak se od protistrany spolehlivě vědělo, přišlo na zemi také takové zděšení, že by se Burgundsko snadno dobylo a přineslo by to mnoho užitku a prospěchu, jen kdyby byli opatřeni jídlem a dalšími věcmi. Dobytá města a hrady tedy byly podle vší potřeby obsazeny a pak se táhlo zase domů."
+  },
+  {
+   "text": "Item es zugen ouch des hertzogen von österich lantuogt vnd die Statt von Strassburg / gar mit einem erlichen reisigen zuge gegen denen von Bernn / Vnd warent gar vast tage vnd nacht geritten / das si zů Inen kement / Vnd wurdent doch am widerker / von denen von Bernn zů nuwenburg gewent / das Inen gar leid was / das man vmb si ouch billich verdienen vnd in trüwen niemer mer vergessen sol Dann vndanckberkeit in dem himel vnd ouch uff der erden für das gröste laster wirt geschetzt / dauon nieman den anndern versmachen sol",
+   "preklad": "Item: Také zemský fojt rakouského vévody a město Štrasburk táhli k Bernským s velmi slušným jízdním oddílem. Jeli velmi usilovně ve dne v noci, aby se k nim dostali, a přece je Bernští na zpáteční cestě u Neuchâtelu obrátili zpět, což jim bylo velmi líto. To se jim má také po právu odplácet a ve věrnosti se na to nikdy nemá zapomenout. Neboť nevděčnost se v nebi i na zemi pokládá za největší neřest; proto nemá nikdo druhým pohrdat."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„Joüge“ (rubrika i text) = Jougne. Bern 3 (kap. 175) čte nejistě „Jönge / Tönge[?]“.",
+  "„kuntlüt“ – buď znalci a prostředníci, kteří měli dojednat vydání (Lexer má kunt-liute jako rozhodčí; sedí k „minsten costen“ i k tomu, že se Jougne vzdalo), nebo zvědové; Bern 3 má na tomto místě knechty. Výklad je nejistý.",
+  "„der von wabren“ – patrně Peterman von Wabern, bernský radní (mimo přepis).",
+  "Třetí odstavec odpovídá samostatné kapitole Bernu 3 (kap. 176). Zdůvodnění se liší: Bern 3 říká, že Štrasburští a fojt přišli z vlastní vůle a nevyzváni; A 5 místo toho připojuje mravní ponaučení o nevděku. „gewent“ = obrátili zpět (gewendet).",
+  "Zemský fojt vévody Zikmunda Rakouského v Alsasku byl tehdy Hermann von Eptingen (mimo přepis)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

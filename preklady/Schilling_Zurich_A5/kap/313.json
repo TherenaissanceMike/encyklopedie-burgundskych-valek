@@ -1,0 +1,36 @@
+{
+ "cislo": 313,
+ "nadpis": "Das der hertzog von lothringen / den hertzogen von Burgunn in der Statt zů nanse mit grossen eren / bestatten lies /",
+ "nadpis_preklad": "Jak vévoda lotrinský dal ve městě Nancy s velkými poctami pohřbít vévodu burgundského",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "774",
+ "strany": [
+  "774",
+  "775",
+  "776",
+  "777"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd also nam der hertzog von lothringen den toten hertzogen von Burgunn / vnd lies den mit grossen eren vnd wirdikeit / als denn wol zimlich vnd billich was / in siner Statt zů nanse bestatten Der almechtig gott / welle dennocht / nach minem dis bůchs tichter begern / Siner armen / Vnd darzů allen anndern gloübigen selen barmhertzig vnd gnedig sin",
+   "preklad": "A tak vzal vévoda lotrinský mrtvého vévodu burgundského a dal ho s velkými poctami a důstojností, jak bylo zajisté náležité a správné, pohřbít ve svém městě Nancy. Všemohoucí Bůh kéž je přesto, jak si přeji já, skladatel této knihy, milosrdný a milostivý jeho ubohé duši a k tomu i všem ostatním věřícím duším."
+  },
+  {
+   "text": "Der hertzog von Burgunn hatt ouch lange zitt den Grauen von Cambabasen / der alwegen ein regierer vnd houptman dem lamperschen heres gewesen ist / bi Im gehebt / der selbe was ouch bi dem hertzogen von Burgunn in dem leger vor nanse / vnd do er die zů kunft dero von Bernn vnd annder eidgno[sse]n verstůnd / Do zoch er mitt zwein sinen Sünen vnd wol mit zweyhundert pferden / heimlich von sinem herren / vor dem Stritt vnd der slacht / vnd kam zem hertzogen von lothringen / vnd begert mit Im zů ziechen wider sinen herren den hertzogen von Burgun des wolt sich der hertzog von lothringen on der eidgno[sse]n Ratt nit vnderwinden / Also rieten Im die eidgno[sse]n / Er were in allen zügen vnd Striten / vor Granson / Murten vnd andern enden wider si gesin / So were ouch er mit schande[n] vnd vorchten / von sinem rechten herren abgezogen vnd getretten / Vnd werent die eidgno[sse]n als erlich vnd loblich harkomen / das si kein semlichen veltfliechen man / nie hetten wellen vnder Inen liden / dann si durch Inn möchten verräten werden / vnd slůgentz gantz ab / des volget Inen der hertzog von lothringen / vnd wolt Inn nit vffnemen / oder wider die eidgno[sse]n tůn /",
+   "preklad": "Vévoda burgundský měl u sebe také dlouhý čas hraběte z Campobassa, který byl vždy správcem a hejtmanem lombardského vojska. Ten byl také u vévody burgundského v ležení před Nancy. A když zvěděl o příchodu Bernských a ostatních Spříseženců, odtáhl se dvěma svými syny a nejméně se dvěma sty koní tajně od svého pána před bojem a bitvou, přišel k vévodovi lotrinskému a žádal, aby s ním směl táhnout proti svému pánu, vévodovi burgundskému. Toho se vévoda lotrinský nechtěl ujmout bez rady Spříseženců. A Spříseženci mu radili takto: ve všech taženích a bitvách, před Grandsonem, Murtenem i na jiných místech, byl [hrabě] proti nim; také odtáhl a odstoupil od svého pravého pána s hanbou a strachem. A Spříseženci mají prý tak čestný a chvályhodný původ, že mezi sebou nikdy nechtěli strpět takového muže, který utíká z pole, neboť by jím mohli být zrazeni. A zcela to odmítli. V tom je vévoda lotrinský poslechl a nechtěl ho přijmout ani jednat proti Spřísežencům."
+  },
+  {
+   "text": "Vnd also reitt der selbe Graff mit den sinen / von dannen / vnd mit Im etlich frantzosen / Die dann ouch dem hertzogen von lothringen zů hilff ware[n]t dar komen / vnd machtent sich uff die strassen / do si ouch wol wistent / wo der hertzog von Burgun vnd die sinen wurdent die flůcht nemen / Vnd us hin ziechen / Vnd als es nachmaln am Stritt an die flůcht kam / do wurdent von dem selben Grauen / etlich herren vnd diener des hertzogen von Burgunn geuangen / Vnd mit Inen hinweg gefürt / Als dann etlich der selben herren namen harnach stand",
+   "preklad": "A tak odtud týž hrabě se svými lidmi odjel a s ním někteří Francouzi, kteří tam také přišli na pomoc vévodovi lotrinskému, a vydali se na cesty, o nichž také dobře věděli, že se tudy vévoda burgundský a jeho lidé dají na útěk a potáhnou pryč. A když potom v bitvě došlo k útěku, zajal tento hrabě některé pány a služebníky vévody burgundského a odvezl je s sebou. Jména některých z těchto pánů stojí dále."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Souběžně Bern 3, kap. 375 a 376: A 5 nemá zvláštní nadpis o odpadnutí Campobassa a pokračuje v téže kapitole.",
+  "„nach minem dis bůchs tichter begern“ = podle přání mého, skladatele této knihy – Schilling zde mluví o sobě.",
+  "„Grauen von Cambabasen“ = hrabě z Campobassa, Cola (Nicola) di Monforte, condottiere (mimo přepis). „dem lamperschen heres“ = lombardského vojska.",
+  "A 5 nazývá Campobassa „veltfliechen man“ (muž, který utíká z pole), Bern 3 „meyneidig“ (křivopřísežník). A 5 také nemá závěrečnou větu Bernu 3 o „lombardském kousku“.",
+  "„wol mit zweyhundert pferden“ = nejméně se dvěma sty koní (jezdců)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

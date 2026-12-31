@@ -1,0 +1,23 @@
+{
+ "cislo": 208,
+ "nadpis": "Das Jungÿ das Slos von den Soldnern verbrent wart vnd si dannen zugent",
+ "nadpis_preklad": "Jak žoldnéři spálili hrad Jougne a odtáhli odtud",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "433",
+ "strany": [
+  "433",
+  "434"
+ ],
+ "odstavce": [
+  {
+   "text": "Als nů die dryg Stette Bernn friburg vnd Sollotern vnd mit Inen die von lutzern ir knecht vnd Soldner langezit zů Jungÿ vnd in anndern Slossen hatten ligen gehebt / do wolt nieman me zů Jungÿ bliben / Vnd wart yederman vnlustig / Dann man vorcht / man wurde etwann / So mans aller mynst vertruwt / Lüt do verlieren vnd wart man zů Ratt / das man allen zug von buchsen vnd anndern dingen dannen nemen / vnd dann das gůt starck Slos / das doch ein rechte pass des landes was anstossen vnd verbrönnen solt / Semlichs ouch beschach / Das wart aber nachmalen die von Bernn vnd ander gar ubel gerüwen / dann hette man es also lassen stan / vnd mit lüten vnd züge nach notdurft besatzt / der hertzog von Burgunn hette nit als wol mögen harin rucken / als man harnach gar luter vindet .",
+   "preklad": "Když tedy tři města, Bern, Fribourg a Solothurn, a s nimi Luzernští měli dlouhý čas své knechty a žoldnéře v Jougne a v dalších hradech, nechtěl už v Jougne nikdo zůstat a nikoho to tam netěšilo. Panovala totiž obava, že se tam někdy, až se to bude nejméně čekat, přijde o lidi. A usneslo se, že se odtud má odvézt všechna výzbroj, děla i ostatní věci, a dobrý silný hrad, který byl přece skutečným průsmykem do země, se pak má podpálit a spálit. To se také stalo. Bernští a ostatní toho však později velmi zle litovali, neboť kdyby ho nechali takto stát a osadili ho podle potřeby lidmi a výzbrojí, nemohl by vévoda burgundský tak snadno vtáhnout sem do země, jak se dále velmi jasně najde."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„Jungÿ“ = Jougne (hrad na průsmyku z Franche-Comté do Vaudu).",
+  "„zug von buchsen vnd anndern dingen“ = výzbroj (děla a jiný válečný materiál)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

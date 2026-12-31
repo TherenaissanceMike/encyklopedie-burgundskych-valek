@@ -1,0 +1,23 @@
+{
+ "cislo": 167,
+ "nadpis": "Das aber von dero von Bernn vnd andern knechten me Slossen gewunnen wurden",
+ "nadpis_preklad": "Že knechti z Bernu a jiní dobyli opět další hrady",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "324",
+ "strany": [
+  "324",
+  "325"
+ ],
+ "odstavce": [
+  {
+   "text": "Darzů gewunnen ouch dero von Bernn vnd annder der eidgnossen knechte / etlich Slos vnd starck hüser / vnd vil gůtes darjnne / vnd erstachen der vienden vil wo si die mochten ankomen / Dann alle die wile man zů Grangÿ oder anndern ennden lag / do mochtent si nit still ligen / vnd luffent tag vnd nacht / vmb roubens willen uff die viend / des ouch etlichem der lone wart /",
+   "preklad": "K tomu knechti Bernských a jiných Spříseženců dobyli také několik hradů a opevněných domů a v nich mnoho majetku a ubodali mnoho nepřátel, kdekoli je mohli dostihnout. Neboť po celou dobu, co se leželo u Granges nebo na jiných místech, nedokázali ležet v klidu a ve dne v noci vybíhali na nepřátele kvůli loupení. Někteří za to také dostali svou odměnu."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„des ouch etlichem der lone wart“ = leckdo za to dostal svou odměnu, tj. doplatil na to (ironicky). Bern 3 (kap. 193) výslovně: „už se domů nevrátili“.",
+  "„starck hüser“ = silná (opevněná) sídla."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

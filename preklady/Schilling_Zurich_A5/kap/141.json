@@ -1,0 +1,26 @@
+{
+ "cislo": 141,
+ "nadpis": "Das die von Bernn mit ir paner gen ponterlin zugen vnd ir vnd annder eidgnos[sen] knecht entschutten vnd von den vienden erlösen wolten",
+ "nadpis_preklad": "Že Bernští se svou korouhví táhli k Pontarlier a chtěli své knechty i knechty ostatních Spříseženců vyprostit a osvobodit od nepřátel",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "265",
+ "strany": [
+  "265",
+  "266",
+  "267"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd als nů dis sachen am ersten gen Bernn kament wie die iren vnd annder eidgnos[sen] gen ponterlin komen vnd als mechtiklichen belegen warent / Do wurdent Rätt vnd zweyhundert angends gemeinlichen zů Rätt das man si entschutten vnd nit verlassen wolt / Vnd zugen also us in dem namen gottes mit ir vff geworfnen paner / vnd me dann mit drei tusent wol gewopneter vnd Streitbarer mannen / Der obrester houptman was herr niclaus von diespach ein Ritter / Vnd fůrt die paner Hanns kutler ein venner / von dem erberen hantwerck der metzgeren dem wart fur ein houptman vnd Ratt / nach herkomen der Statt Bernn / geben vnd zů geordnet ludwig brugler ouch ein venner / von den erbern meistern der gerwern / Vnd schriben also dis sachen fürderlich gen lutzern vnd gen Sollotern So die iren ouch zů ponterlin ligen hatten / Darzů anndern eidgno[sse]n das man zů Inen ziechen solt / Also zugent die von Sollottern ouch gar bald mit ir Statt paner vnd die von friburg vnd Biel mit iren zeichen us / Vnd wie wol die von Bernn hattent vernomen das die iren vnd annder von ponterlin / mit gewerter hand abgezogen warent / vnd gros gůt mit Inen hatten bracht / nützit destminder zugent si gestrax hin weg den nechsten in Burgunn Vnd kament am ersten gen ponterlin / das nament si von stund an wider in / dann die darinne warent Die fluchent gar balde darus / vnd woltent sich nit me do lassen vinden / vnd zugent also furer in Burgunn Vnd brantent gar vil schöner dörffern vnd hüser / vnd was yederman geflochen / das man gar wenig luten Vantt",
+   "preklad": "Když tyto zprávy nejprve došly do Bernu, že jejich lidé a lidé ostatních Spříseženců přišli k Pontarlier a jsou tak mocně obleženi, usnesly se Malá rada a Rada dvou set hned společně, že je vyprostí a neopustí. Ve jménu Božím tedy vytáhli se svou rozvinutou korouhví a s více než třemi tisíci dobře ozbrojených a bojeschopných mužů. Nejvyšším hejtmanem byl pan Niclaus von Diesbach, rytíř, a korouhev nesl Hans Kutler, praporečník z počestného řemesla řezníků. Jako hejtman a rádce mu byl podle zvyku města Bernu přidán a přidělen Ludwig Brügler, také praporečník, z počestných mistrů koželuhů. Napsali o těchto věcech také rychle do Luzernu a do Solothurnu, kteří měli v Pontarlier rovněž své lidi, a k tomu ostatním Spřísežencům, aby k nim přitáhli. Tak velmi brzy vytáhli i Solothurnští s korouhví svého města a Fribourgští a Bielští se svými znameními. A ačkoli se Bernští dozvěděli, že jejich i ostatní lidé z Pontarlier odtáhli se zbraní v ruce a přinesli s sebou velký majetek, přesto táhli přímo dál, nejkratší cestou do Burgundska. Nejprve přišli k Pontarlier a hned je zase zabrali, neboť ti, kdo byli uvnitř, odtud velmi rychle utekli a nechtěli se tam už dát zastihnout. Pak táhli dál do Burgundska a vypálili velmi mnoho krásných vesnic a domů. Všichni uprchli, takže se našlo jen velmi málo lidí."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Počet: A 5 „me dann mit drei tusent“ = přes tři tisíce, Bern 3 (kap. 164) „drithalb tusent“ = 2500. Ponecháno podle A 5.",
+  "„Rätt vnd zweyhundert“ = Malá rada a Rada dvou set (glosář). „vff geworfnen paner“ = s rozvinutou korouhví.",
+  "„niclaus von diespach“ = Niklaus von Diesbach (zemřel v srpnu 1475 v Porrentruy, mimo přepis). Venner Kutler z cechu řezníků a Brugler z cechu koželuhů (gerwer) – praporečníci (venner) se v Bernu brali ze čtyř cechů: pekařů, kovářů, řezníků a koželuhů (mimo přepis).",
+  "A 5 spojuje do jedné kapitoly obsah Bernu 3 kap. 164 a 165. „mit iren zeichen“ = se svými znameními (tj. praporci)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

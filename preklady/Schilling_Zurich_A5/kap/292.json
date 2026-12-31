@@ -1,0 +1,23 @@
+{
+ "cislo": 292,
+ "nadpis": "Das die von Bernn gen Milden zugen vnd nam yederman / was Im werden mocht /",
+ "nadpis_preklad": "Že Bernští táhli do Moudonu a každý si vzal, co mohl získat",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "676",
+ "strany": [
+  "676",
+  "677"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd also zugent die von Bernn mit ir paner / den nechsten gen Milden / die selben alle / was dann von priestern / mannen vnd frowen was / gingent Inen engegen / mit allem heiltům vnd begerten gnaden / die man Inen ouch tett / dann man si alle bi leben lies bliben / Wie wol si einer harten straff nach irem verdienen wirdig werent gewesen / Doch wart dennocht in der gantzen Statt Sackman gemacht / vnd wart gros gůt darinne erobert vnd gewunnen",
+   "preklad": "Bernští tedy táhli se svou korouhví nejkratší cestou do Moudonu. Všichni jeho obyvatelé, kolik tam bylo kněží, mužů i žen, jim vyšli vstříc se všemi ostatky a prosili o milost. Té se jim také dostalo, neboť je všechny nechali naživu, ačkoli by podle svého provinění byli zasloužili tvrdý trest. Přesto se však v celém městě plenilo a bylo v něm ukořistěno a získáno velké jmění."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Souběžně Bern 3, kap. 348 (Bern 3 v nadpisu navíc „vnd annder mit inen“). Milden = Moudon.",
+  "„mit allem heiltům“ = se všemi svatými ostatky (kajícné procesí). „Sackman gemacht“ = vydáno k plenění."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

@@ -1,0 +1,29 @@
+{
+ "cislo": 86,
+ "nadpis": "Das die achtzig tusent guldin vmb die verpfanten landschaften durch den heer[?]zogen von österrich gen Basel geleit wurde",
+ "nadpis_preklad": "Že vévoda rakouský uložil v Basileji osmdesát tisíc zlatých za zastavené země",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "161",
+ "strany": [
+  "161",
+  "162"
+ ],
+ "odstavce": [
+  {
+   "text": "Man wart ouch zů beiden siten fürer ratslage vnd dem nach gedencken / die wile Vnd nu solich richtung zů geseit / vnd ye der fürste vo[n] österrich des willens were / die verpfanten land vnd lute wider zů sinen handen zů nemen / mit was glimpfes vnd fůgen man dis nů zů wegen brechte / Das es nach eren. des fürsten mit redlicher vrsach beschech",
+   "preklad": "Na obou stranách se také začali dál radit a přemýšlet o tom, když tedy bylo takové narovnání přislíbeno a kníže rakouský byl rozhodně odhodlán vzít zastavené země a lidi zase do svých rukou, s jakým dobrým právem a způsobem by se to nyní dalo provést, aby se to stalo z řádného důvodu a v souladu se ctí knížete."
+  },
+  {
+   "text": "Nů was die verpfandunge vmb die achtzig tusent guld[in] also zů gangen / Vnd hatt ouch das der hertzog von Burgunn gelobt vnd verbriefet / wann der hertzog von österrich die achtzig tusent guldin den pfand schilling gen Basel oder an annder ende / So dann in der verbriefunge bestimpt warent / zů handen des hertzogen von Burgunn leite / das er dann die nemen Vnd die selben lande / dem hertzogen von osterrich wider zů gehören / vnd als dann die lüte So darein gehorten / ir eiden vnd pflichten / die si dem hertzogen von Burgunn getan hatten ledig sin soltent /",
+   "preklad": "Se zástavou za osmdesát tisíc zlatých to bylo takto: vévoda burgundský slíbil a písemně stvrdil také to, že až vévoda rakouský uloží těch osmdesát tisíc zlatých, zástavní sumu, v Basileji nebo na jiných místech, která byla v zápisu určena, k rukám vévody burgundského, pak je on přijme a tyto země budou zase patřit vévodovi rakouskému. A lidé, kteří k nim náleželi, mají pak být zproštěni svých přísah a povinností, které učinili vévodovi burgundskému."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Suma 80 000 zlatých ponechána podle textu; zástava ze Saint-Omer (1469) zněla podle literatury na 50 000 zlatých, s dalšími náklady se suma zvýšila (mimo přepis).",
+  "„pfand schilling“ = zástavní suma.",
+  "V rukopisu (s. 162) je slovo „ouch“ ve „vnd ouch als dann“ přeškrtnuto; v překladu vynecháno.",
+  "Nové čtení (2026-12): na s. 161/28 začíná „Nů was die verpfandunge…“ novým odstavcem s iniciálou; překlad rozdělen beze změny."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

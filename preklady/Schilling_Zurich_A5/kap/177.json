@@ -1,0 +1,29 @@
+{
+ "cislo": 177,
+ "nadpis": "Das die von Bernn / Sollottern vnd annd[er] mit iren paneren ouch für Blomontt kament / als es gewunnen was",
+ "nadpis_preklad": "Že Bernští, Solothurnští a jiní se svými korouhvemi také přitáhli k Blâmontu, když už byl dobyt",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "344",
+ "strany": [
+  "344",
+  "345",
+  "346"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd als nů die von Bernn mit ir paner us gezoge[n] warent als dauor statt / Desglich die von Sollottern mit ir vffgeworfnen paner / vnd mit vil wol gewopneter vnd Streitbarer mannen ouch us zugen Die beiden Stette alwegen in lieb vnd leid miteinandern gezogen sind vnd einanndern als getrüw hertz fründe / vnd brüdere nie verlassen haben / vnd ob gotwil zů ewigen ziten niemer mer tůn werden / Darzů kament die von friburg ouch harnach mit einem venlin erlicher lüten Alles zů sterckunge der iren vor Blomont / Vnd als si dennocht vnnderwegen vnd noch nit dar komen warent Do koment Inen mere das von gots gnaden Blomontt Statt vn[d] Slos / erobert vnd gewunnen were / vnd schreib man Inen allen hanndel / In welcher mass man si Vffgenomen vnd abziechen lassen hette",
+   "preklad": "Když tedy Bernští se svou korouhví vytáhli, jak stojí výše, vytáhli také Solothurnští se svou rozvinutou korouhví a s velmi mnoha dobře ozbrojenými a bojovnými muži. Obě tato města spolu vždy táhla v dobrém i zlém, jako věrní přátelé srdcem a bratři se nikdy neopustila, a dá-li Bůh, na věčné časy to také nikdy neudělají. Nadto potom přitáhli i Fribourgští s praporcem řádných lidí. To vše na posílení svých lidí před Blâmontem. A když byli ještě na cestě a dosud tam nedorazili, přišla jim zpráva, že z Boží milosti je Blâmont, město i hrad, přemožen a dobyt. A napsali jim o všem, co se událo, jak je přijali na milost a nechali odtáhnout."
+  },
+  {
+   "text": "Do wart herr niclaus von Scharnachtal der von Bernn houptman mit den sinen / desglich die von Sollottern vnd von friburg mit den iren ze Rätt nach dem si dann von iren herren vnd obern / mit iren panern vnd souil erlicher lüten den iren / Vnd sunderlich der frommen Statt Strassburg Vnd anndern / zů trost vnd sterckung usgeuertiget / Wie wol dann Blomont gewunnen vnd erobert were / So woltent si dennocht zů Inen ziechen vnd si besechen damit si trost vnd fröude von einandern hetten / Vnd zugen also zů Inen gen Blomont in das veld Desglich kament ouch die von Basel gar snell harnach mit ir Statt paner / vnd gar vil herlicher lüten vnd kam souil volckes dar / das si in dem velde ein gantz türe machten / vnd wart man von inen mangel gewynnen / dann nit spis harnach gefürt wart als man aber verheissen vnd zů gesagt hatt /",
+   "preklad": "Tu se pan Niclaus von Scharnachtal, hejtman Bernských, se svými lidmi a stejně tak Solothurnští a Fribourgští se svými usnesli takto: Protože je jejich páni a představení vypravili s korouhvemi a s tolika řádnými lidmi, aby byli útěchou a posilou svým, a zvláště statečnému městu Štrasburku a jiným, chtějí k nim přece jen táhnout a navštívit je, ačkoli je Blâmont už přemožen a dobyt, aby měli jedni z druhých útěchu a radost. A tak přitáhli k nim do pole u Blâmontu. Stejně tak potom velmi rychle přitáhli i Basilejští s korouhví svého města a s velmi mnoha skvělými lidmi. A přišlo tam tolik lidu, že v poli způsobili velkou drahotu a kvůli nim začal být nedostatek, neboť za nimi nevezli jídlo, jak se přece slíbilo a přiřklo."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Bern 3 má látku rozdělenu do dvou kapitol (206 a 207, druhá s vlastní rubrikou o příchodu Basilejských); A 5 ji podává jako jednu kapitolu o dvou odstavcích.",
+  "„mit ir vffgeworfnen paner“ = s rozvinutou korouhví, tj. s hlavní městskou korouhví.",
+  "„vil herlicher lüten“ = mnoho skvělých (vznešených) lidí; Bern 3 má „erlicher“ (čestných). „ein gantz türe“ = velká drahota."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

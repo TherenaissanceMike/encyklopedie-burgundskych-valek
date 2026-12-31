@@ -1,0 +1,30 @@
+{
+ "cislo": 213,
+ "nadpis": "Das die von Bernn vnd annder eidgno[sse]n gen Ruw vnd Röymont ouch zugent vnd das in namen vnd gewunnent",
+ "nadpis_preklad": "Jak Bernští a další Spříseženci táhli také k Rue a Romontu a jak je obsadili a získali",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "445",
+ "strany": [
+  "445",
+  "446",
+  "447"
+ ],
+ "odstavce": [
+  {
+   "text": "Nů darnach zoch man gen Ruw vnd Röymont / vnd nam man das ouch in / vnd gap man menglichem von win brott vnd anndern dingen / des man bedorfft gnůg / wie wol Inen nit am hertzen was / So můstent si es doch tůn / vnd do dannen den nechsten gen Friburg do wurdent die von Bernn vnd annder eidgnossen gar wol vnd fruntlich enpfangen / als dann ein frund vnd brůder den anndern enpfachen sol / Vnd noch vil bas gelassen / dann si schanckten iederman in sunderheit / win vnd annderes vnd hatten des grossen vnd merglichen costen / das man nach minem beduncken ouch verdienen vnd nit vergessen sol /",
+   "preklad": "Potom se tedy táhlo k Rue a Romontu a i ta se obsadila. Každému tam dávali vína, chleba a jiných věcí, jichž bylo zapotřebí, dost; ačkoli jim to nešlo od srdce, přesto to udělat museli. A odtud [se táhlo] nejkratší cestou do Fribourgu. Tam byli Bernští a další Spříseženci velmi dobře a přátelsky přijati, jak má přítel a bratr přijmout druhého, a zacházelo se s nimi ještě mnohem lépe. [Fribourgští] totiž každému zvlášť darovali víno a jiné věci a měli s tím velké a značné výlohy. To se má podle mého mínění také odplatit a nemá se na to zapomenout."
+  },
+  {
+   "text": "Vnd als man am Samstag vor Sant Gallen tag mit der paner von Bernn us gezogen was / in dem vorgenante[n] Jare / do kam man mit der selben paner / vnd grossen eren wider heim / an aller selen tag / vnd was man villicht bi drin wuchen usgewesen / Vnd hatt man in dem selben kurtzen zite / mit hilff vnd von gnaden des almechtigen gottes / gar vil Stetten vnd Slossen gewunnen vnd erobert mit dem Sturm / mit dem Swert vnd annders / als dann der selben Stetten vnd Slossen namen / als sich nach gelegenheit gebüret / Harnach von wort ze wort eigentlichen geschriben stand",
+   "preklad": "A v sobotu před dnem svatého Havla předem jmenovaného roku se s korouhví z Bernu vytáhlo a na den všech věrných dušiček se s touto korouhví a s velkou ctí přišlo zase domů, takže se bylo pryč snad asi tři týdny. A v tomto krátkém čase se s pomocí a z milosti všemohoucího Boha získalo a dobylo velmi mnoho měst a hradů útokem, mečem i jinak. Jména těchto měst a hradů, jak se podle okolností sluší, stojí dále slovo od slova přesně napsána."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„Ruw“ = Rue, „Röymont“ = Romont.",
+  "Sobota před sv. Havlem (16. 10.) 1475 = 14. 10. 1475; Dušičky (2. 11.) 1475 = čtvrtek 2. 11. 1475 (juliánský kalendář).",
+  "„villicht bi drin wuchen“ = asi (snad) tři týdny; Bern 3 (kap. 252) „tři týdny a ne víc“.",
+  "Rozdíl proti Bernu 3: tam je přijetí ve Fribourgu samostatnou kapitolou (kap. 252); A 5 má obojí v jedné kapitole. „nach minem beduncken“ = Schillingova vlastní poznámka."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

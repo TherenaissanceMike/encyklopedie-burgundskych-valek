@@ -1,0 +1,23 @@
+{
+ "cislo": 388,
+ "nadpis": "Das die vorgenanten acht ort / mit beide[n] Stette[n] Friburg vnd Sollottern / ouch ein ewigen pund gemacht / vnd sich zů Inen verbunde[n] / hand /",
+ "nadpis_preklad": "Že zmíněných osm míst uzavřelo věčnou smlouvu také s oběma městy Fribourgem a Solothurnem a spojilo se s nimi",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "976",
+ "strany": [
+  "976",
+  "977"
+ ],
+ "odstavce": [
+  {
+   "text": "In dem da wurden ouch die acht ort der eidgnosschaft von Stetten vnd lenndern betrachten vnd Zů hertzen nemen / die menigualtig trüw vnd fruntschaft So Inen die beiden Stette / Sollottern vnd friburg yewelten getan / vnd si in keinen nöten nie verlassen Sunder ir lib vnd gůt als getrüw frund vnd brüder Zů Inen gesatzt haben / Vnd machten ein ewigen pund mit den selben Stetten / einandern mit libe vnd gůt zů schützen / ze schirmen vnd ze hanthaben / ouch wie si nů fürwerthin gegen einandern rechtes pflegen süllent / nach lut der selben punden / der yeglich ort vnd Statt einen versigelt genomen hat / doch so haben die acht ort / ir alten ewigen punde / die si vorhin miteinandern hand / vorbehalten / Die süllent ouch disen nüwen punden vorgan /",
+   "preklad": "Mezitím osm míst (kantonů) Spříseženstva, města i země, také uvážilo a vzalo si k srdci mnohonásobnou věrnost a přátelství, které jim obě města Solothurn a Fribourg odjakživa prokazovala, a že je nikdy v žádné nouzi neopustila, nýbrž za ně jako věrní přátelé a bratři nasazovala život i majetek. A uzavřelo s těmito městy věčnou smlouvu, že se budou navzájem životem i majetkem chránit, bránit a hájit, a také o tom, jak mají napříště vůči sobě navzájem zachovávat právní řád, podle znění těchto smluv, z nichž každé místo a město převzalo jednu zapečetěnou. Osm míst si však vyhradilo své staré věčné smlouvy, které mezi sebou mají už z dřívějška; ty také mají mít před těmito novými smlouvami přednost."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Přijetí Fribourgu a Solothurnu do Spříseženstva 22. 12. 1481 na sněmu ve Stansu (mimo přepis); Schilling datum neuvádí.",
+  "Nadpis „verbunde[n]“ = spojilo se; koncové -n je psáno zkratkou. „yewelten“ = odjakživa; „rechtes pflegen“ = vést právo (soudní řízení mezi sebou)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

@@ -1,0 +1,27 @@
+{
+ "cislo": 305,
+ "nadpis": "Von einer manlichen sach die des Grafen von valendis lüte getan hand",
+ "nadpis_preklad": "O udatném činu, který vykonali lidé hraběte z Valanginu",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "756",
+ "strany": [
+  "756",
+  "757"
+ ],
+ "odstavce": [
+  {
+   "text": "Vff zinstag vor aller heiligen tag des vorgenante[n] yares / Zugent etlich Burgunner vnd Soldner / So dann in den Slossen / Junge / Ju / Metsch vnd and[er]n waren / mit einem grossen züge vnd harst / Dem Grauen von valendis / der dann dero von Bernn erb burger ist / in sin land / vnd kament gewalticlich in ein tal genant locla / vnd erstachen angends zwen arm buren / vnd namen was si funden / Vnd respeten alles das veche in dem gantzen tal ze samen / Die armen lüte torstent sich darwider nit setzen / vnd můstent sich smucken / dann si Inen Zů mechtig warent / In dem do lüffent etlich knecht us dem selben tale / vnd noch von einem anndern tale genant lassanien / das ouch des Grauen von valendis ist / zů samen / vnd wurffent die brucken abe / An einem wasser / darüber die viend mit dem veche vnd roup můsten / vnd verslůgent sich heimlichen das si ir nit Innen wurden / vnd als si an das wasser kament / do schussen slůgen vnd stachen / si als ernstlich hinden an si / das si von grosser nott wegen in das wasser wichen můsten / Vnd welche vff die anssböm vnd laden der bruck kame[n] die wurdent merteils alle erschossen vnd ertrenckt darzů wurden ir ouch vil erstochen vnd erslagen Also das man nachmalen in dem wasser vnd uff dem lande / der toten me dann hundert funden vnd abgezogen hatt / vnd wart den armen luten Ir veche vnd genomen gůt / alles wider / Vnd gewunnen darzů ein gros bütt",
+   "preklad": "V úterý před dnem Všech svatých výše řečeného roku táhli někteří Burgunďané a žoldnéři, kteří tehdy byli na hradech Jougne, Joux, Metsch [?] a jiných, s velkým oddílem a houfem do země hraběte z Valanginu, který je dědičným měšťanem Bernských. Přišli mocí do údolí zvaného Le Locle, hned ubodali dva chudé sedláky, brali, co našli, a sehnali dohromady všechen dobytek v celém údolí. Chudí lidé se tomu neodvážili postavit a museli se krčit v úkrytu, neboť [nepřátelé] pro ně byli příliš silní. Mezitím se seběhli někteří knechti z téhož údolí a ještě z jiného údolí zvaného La Sagne, které také patří hraběti z Valanginu, a strhli most u jedné vody, přes kterou nepřátelé s dobytkem a lupem museli. A potají se ukryli, takže o nich [nepřátelé] nevěděli. A když [nepřátelé] přišli k té vodě, [knechti] do nich zezadu tak rázně stříleli, bili a bodali, že museli z velké nouze uhnout do vody. A ti, kteří se dostali na trámy a prkna mostu, byli skoro všichni postříleni a utopeni. K tomu jich také bylo mnoho ubodáno a pobito, takže potom bylo ve vodě a na souši nalezeno a svlečeno více než sto mrtvých. Chudým lidem se všechen jejich dobytek a uloupený majetek vrátil a k tomu získali velkou kořist."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Úterý před Všemi svatými 1476 = 29. 10. 1476 (juliánský kalendář).",
+  "„Grafen von valendis“ = hrabě z Valanginu (Jan z Arbergu-Valanginu, mimo přepis); „erb burger“ = dědičný měšťan (dědičné měšťanské právo v Bernu). Nejde o hraběte z Gruyères.",
+  "Místní jména: „Junge“ = Jougne; „Ju“ = patrně hrad Joux u Pontarlier; „Metsch“ neurčeno, v překladu ponecháno s [?], snad Maîche severně od Le Locle (mimo přepis, nejisté). „locla“ = Le Locle, „lassanien“ = La Sagne (mimo přepis). Bern 3 (kap. 364) má na těchto místech jiné podoby („Tschüpe[?]“, „In Aetzes[?]“, „Lorla[?]“, „Sassanien[?]“) – A 5 je zde zřetelnější.",
+  "„anssböm“ = patrně nosné trámy mostu; „laden“ = prkna (mostovka).",
+  "„abgezogen“ = mrtví byli svlečeni (oloupeni o šaty a zbroj) – běžná praxe.",
+  "Pro reenactory: místní knechti ze dvou údolí strhli most a přepadli vracející se kořistníky zezadu u vody – typická malá válka."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

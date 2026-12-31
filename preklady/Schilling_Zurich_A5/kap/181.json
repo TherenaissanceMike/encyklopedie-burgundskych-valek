@@ -1,0 +1,34 @@
+{
+ "cislo": 181,
+ "nadpis": "Das man das schön Slos valant ouch gewann vnd verbrant /",
+ "nadpis_preklad": "Že dobyli a vypálili také krásný hrad Valant [?]",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "353",
+ "strany": [
+  "353",
+  "354",
+  "355"
+ ],
+ "odstavce": [
+  {
+   "text": "Nů vnder dem selben Slos Gramont / Lag noch gar ein hübsch Slos genant valant / Das wolt sich am ersten ouch nit ergeben / vnd meintent ein widerstant ze tůn / vnd als si gesachen vnd vernamen / das Gramont das starck Slos gewunnen / vnd es Inen als ubel darin ergangen was / do ergabent si sich ouch Vnd begerten gnaden vnd barmhertzikeit / die man Inen ouch mitteilt / doch můstent si alle nacket in iren hembden / vnd mit stecken an iren henden / von dannen gan / Vnd getorst nieman nit mit Im nemen / Vnd lobten dennocht gotte / das man si also bi dem leben lies bliben Es was ouch in dem selben Slos gar vil gůts das man ouch yederman wes er hinweg bringen mocht / nemen lies / Vnd also wurdent die zwey Slos mit grosser manheit vnd arbeiten / necher dann in vier stunden ritterlichen gewunnen / Vnd wart nieman vmb bracht / dann etlich wurden am Sturm ubel geworffen / die genasent aber von gotz gnaden darnach wider / vnd wurdent die selben beiden Slos / mit füre angestossen vnd zů himel gericht",
+   "preklad": "Pod týmž hradem Gramont ležel ještě jeden velmi hezký hrad jménem Valant [?]. Ten se zpočátku také nechtěl vzdát a [posádka] zamýšlela klást odpor. Když však viděli a slyšeli, že je silný hrad Gramont dobyt a jak zle se těm uvnitř vedlo, vzdali se také a žádali o milost a milosrdenství. Té se jim také dostalo, všichni však museli odtamtud odejít nazí v košilích a s holemi v rukou a nikdo si nesměl nic vzít s sebou. Přesto chválili Boha, že je takto nechali naživu. V témže hradě bylo také velmi mnoho majetku, a i ten nechali každému, ať si vezme, co dokáže odnést. A tak byly oba hrady s velkou mužností a námahou rytířsky dobyty za méně než čtyři hodiny. Nikdo nezahynul, jen někteří byli při útoku zle zasaženi házením, ale z Boží milosti se potom zase uzdravili. Oba tyto hrady byly zapáleny a vyslány k nebi."
+  },
+  {
+   "text": "Vnd als man die selben zwey Slos so ritterlichen gewunnen / geplundert vnd in füre geleit hatt Do were man wol des gůten willens gewesen / witer vnd fürer in Burgunn zů ziechen dann man vil volckes byeinandern hatt / Do entsas man den presten der pestelentz der in dem lande vast richsnet / Vnd sturbent vil lüten von frunden vnd vienden des selben prestens . das man mer entsas vnd vörchten můst dann die viend / Darzů mocht man ouch nit zů Spis komen / dann yederman geflöcket hatt / Vnd was in allem lande vast tür / Also wart man gemeinlichen zů ratt / das yederman den nechsten wid[er] heim zeichen solt / das ouch beschach / vnd schiedentt die von Bernn vnd annder eidgnossen vnd gewante gar fruntlich vnd brüderlich voneinandern",
+   "preklad": "A když tyto dva hrady tak rytířsky dobyli, vyplenili a zapálili, byla by sice dobrá vůle táhnout dále a hlouběji do Burgundska, neboť bylo pohromadě mnoho lidu. Tu se však obávali morové nákazy, která v zemi velmi řádila. Na tutéž nákazu umíralo mnoho lidí, přátel i nepřátel, takže se jí museli obávat a bát více než nepřátel. Nemohli se také dostat k jídlu, neboť všichni [své zásoby] uklidili do bezpečí a v celé zemi byla velká drahota. A tak se společně usnesli, že mají všichni nejkratší cestou táhnout zase domů. To se také stalo a Bernští, ostatní Spříseženci a spojenci se rozešli velmi přátelsky a bratrsky."
+  },
+  {
+   "text": "Als aber die von Strassburg vier hundert man von Bernn vmb Sold hatten begert / der selb Sold von Inen gar fruntlich für anderthalben monat Vsgericht vnd bezalt wart / das man von Inen gar ein gůt benügen hatt / Darzů schancktent die von Strassburg denen von Bernn zů dem Solde / an iren costen zů Stüre / als man dann mit der paner nach hin gezogen was / für ein kuchi gelt acht hundert rinischer guldin / das hattent die von Bernn gar zů grossem danck / vnd meintent semlich vnd annder gůteten / vs iren gedechtnüssen niemer mer zů lassen / noch des zů vergessen",
+   "preklad": "Štrasburští si však vyžádali za žold čtyři sta mužů z Bernu. Tento žold od nich byl velmi přátelsky vyplacen a zaplacen za půldruhého měsíce, takže s nimi byli velmi spokojeni. Nadto darovali Štrasburští Bernským k žoldu, jako příspěvek na jejich náklady, protože potom táhli za nimi s korouhví, osm set rýnských zlatých na kuchyni. Za to jim byli Bernští velmi vděčni a zamýšleli toto i jiná dobrodiní nikdy nevypustit z paměti a nezapomenout na ně."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„valant“ – hrad pod Gramontem; identifikace nejistá, ponecháno podle pramene. Nejde o Valangin u Neuchâtelu – ten neleží v Burgundsku (mimo přepis).",
+  "„mit füre angestossen vnd zů himel gericht“ = zapáleny a „poslány k nebi“ (rčení: úplně vypáleny, do kouře). „geflöcket“ = uklidil (odvezl) majetek do bezpečí, srov. flöchnen.",
+  "Bern 3 má odstavce 2 a 3 jako samostatné kapitoly 213 a 214 (rubriky pozdější rukou); A 5 je připojuje bez rubriky. A 5 nemá větu Bernu 3, že tažení stálo Bernské přes osm tisíc zlatých; místo toho Bernští slibují na dobrodiní nezapomenout.",
+  "„kuchi gelt“ = peníze na kuchyni, příspěvek na stravu vojska (pracovní doplněk glosáře)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

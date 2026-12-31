@@ -1,0 +1,25 @@
+{
+ "cislo": 160,
+ "nadpis": "Das der vorgenant herr niclaus von diespach mit den tusent mannen hinweg zoch",
+ "nadpis_preklad": "Že zmíněný pan Niclaus von Diesbach odtáhl s tisícem mužů",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "314",
+ "strany": [
+  "314",
+  "315"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd also in dem namen der heiligen dreiualtikeit / Zugent die von Bernn us / uff mentag vor Sant Margarethen tag in dem vorgenanten Jare / Mit dem selben herrnn niclausen von diesspach irem houptman Vnd tusent wol gewapneter mannen / Es kament ouch zů Inen ir getrüwen frunde vnd Mitburger von friburg mit einem vennlin / vnd hundert vechtbarer manne[n] vnd zugent also den nechsten weg gen Basel / Die von Sollottern slůgent sich ouch zů Inen mit einer Sum luten als vor statt / Vnd kament also miteinanndern gen Basel do wurdent si gar wol enpfangen vnd wart man ir vast fro / dann es sol nieman gedencken hettent die in der nüwen vereynung den rucken an denen von Bernn vnd anndern eidgnos[sen] nit gehebt noch gewist / Si hettent den selben herrzug allein nit vnnderstannden / wie wol es ouch hantuest treffenlich lüte sind / So was Inen dennoch die macht des Burgunschen hertzogen zů gros /",
+   "preklad": "A tak ve jménu Svaté Trojice vytáhli Bernští v pondělí před dnem svaté Markéty zmíněného roku s týmž panem Niclausem von Diesbach, svým hejtmanem, a s tisícem dobře vyzbrojených mužů. Přišli k nim také jejich věrní přátelé a spoluměšťané z Fribourgu s jedním praporcem a stem bojeschopných mužů, a táhli tedy nejkratší cestou k Basileji. Připojili se k nim i Solothurnští s určitým počtem lidí, jak stojí výše. Tak přišli společně do Basileje; tam byli velmi dobře přijati a lidé z nich měli velkou radost. Neboť ať si nikdo nic jiného nemyslí: kdyby ti z Dolního spolku neměli za zády Bernské a jiné Spřísežence a nevěděli o nich, nebyli by se do tohoto válečného tažení sami pustili. Ačkoli i oni jsou zdatní a znamenití lidé, moc burgundského vévody byla pro ně přece jen příliš velká."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Pondělí před sv. Markétou (13. 7.) 1475 = 10. července 1475 (juliánský kalendář).",
+  "Miniatura (s. 314): bernské vojsko na pochodu, vpravo jezdec v klobouku s péry (hejtman).",
+  "A 5: Fribourgští se stem „vechtbarer“ (bojeschopných) mužů; Bern 3 (kap. 186) jinak („čestných“) a s dovětkem o Boží milosti, který A 5 nemá.",
+  "„hantuest treffenlich lüte“ = zdatní, znamenití lidé."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

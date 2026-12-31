@@ -1,0 +1,29 @@
+{
+ "cislo": 186,
+ "nadpis": "Von der vntrüw wegen So die hertzogin von Saffoÿ genant yolant / die ein kungin von franckenrich was / denen von Bern vnd iren gewanten / gar menigualticlich erzougt",
+ "nadpis_preklad": "O věrolomnosti, kterou vévodkyně savojská, jménem Yolant, jež byla královnou z Francie, mnohokrát projevila Bernským a jejich spojencům",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "368",
+ "strany": [
+  "368",
+  "369",
+  "370"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd als man nů dauor zem teil ouch gehört hatt / wie die Saffoÿer an dem Streitt vnd der Slacht vor Erikort / wider die von Bernn vnd annder ir eidgnos[sen] warent / vnd also wider ir geswornen ewigen pünde so schantlich vnd lasterlich tatent / dann ir etlich vor Erikort gevangen vnd erslagen wurdent / das man sich gein Inen keins gůten konde noch mocht versechen Darzů wurden ouch die lamparter vnd anndere / So zů dem hertzogen von Burgunn fůren / wider die von Bernn vnd annder ir gewanten durch Saffoÿ gelassen vnd dem selben hertzogen von ir / merglicher zů schůp / wider ir geswornen ewigen pünde getan Das gerietent die von Bernn vnd von friburg mit Inen betrachten vnd schriben der hertzogin Vnd dem land Saffoÿ gar zů mengen malen / was si sich zů Inen versechen solten / vnd ob si die ewigen geswornen pünde halten wolten oder nit Vnd mantent si ouch das si den lampartern vnd anndern so wider si werent iren durchgang nit gestattent",
+   "preklad": "Už jste předtím zčásti také slyšeli, jak Savojané v boji a v bitvě u Héricourtu byli proti Bernským a ostatním jejich Spřísežencům, a tak hanebně a potupně jednali proti svým odpřisáhnutým věčným smlouvám. Neboť někteří z nich byli u Héricourtu zajati a pobiti, takže se od nich nedalo a nemohlo čekat nic dobrého. Nadto byli Lombarďané a jiní, kteří táhli k vévodovi burgundskému proti Bernským a ostatním jejich spřízněným, propouštěni přes Savojsko a témuž vévodovi byla od ní [vévodkyně] poskytována značná podpora, proti jejich odpřisáhnutým věčným smlouvám. To začali Bernští, a s nimi Fribourgští, zvažovat a velmi mnohokrát psali vévodkyni a zemi savojské, co od nich mají čekat a zda chtějí odpřisáhnuté věčné smlouvy dodržovat, nebo ne. Také je vyzývali, aby Lombarďanům a jiným, kteří by byli proti nim, nedovolovali průchod."
+  },
+  {
+   "text": "Daruff die hertzogin von Saffoÿ gar dick antwurt gab / was die geswornen ewigen pünde Zwüschen dem hertzogthům von Saffoy vnd denen von Bernn uswistent / das wolt si halten vnd dem nach gan / vnd wider si nit kriegen / Si wolt ouch daran sin / das der durchzug der lamparter vnd annder / durch ir land Vermitten wurde / das warent alles verdackte wort Vnnder einem bösen verborgnen schin / Vnd was alwegen nützit daran / Dann die lamparter vnd annder frömde völcker die wider die von Bernn vnd annder ir gewanten zugen / nützit desterminder durch gelassen / damit die ewigen pünde gar vast vnd merglichen gebrochen wurden /",
+   "preklad": "Na to dávala vévodkyně savojská velmi často odpověď: Co stanoví odpřisáhnuté věčné smlouvy mezi vévodstvím savojským a Bernskými, to chce dodržovat a tím se řídit a nechce proti nim válčit. Chce se také zasadit o to, aby se průtahu Lombarďanů a jiných přes její zemi zabránilo. To všechno byla zastřená slova pod zlým, skrytým zdáním a nikdy na nich nic nebylo. Neboť Lombarďané a jiné cizí národy, které táhly proti Bernským a ostatním jejich spřízněným, byly přesto propouštěny, čímž byly věčné smlouvy velmi vážně a značně porušeny."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„Yolant … die ein kungin von franckenrich was“ – A 5 čte „kungin“ (královna, tj. princezna z královského rodu); Bern 3 nejisté „kint gin[?]“. Jolanda Francouzská (1434–1478), dcera Karla VII., sestra Ludvíka XI., vdova po Amadeovi IX., regentka Savojska (mimo přepis).",
+  "Bitva u Héricourtu 13. 11. 1474 (mimo přepis). „die von Bernn vnd von friburg mit Inen betrachten“ = Bernští a s nimi Fribourgští začali věc zvažovat („Inen“ se vztahuje k Bernským).",
+  "„dem selben hertzogen von ir … zůschůb … getan“ – „von ir“ chápu jako „od ní“ (vévodkyně)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

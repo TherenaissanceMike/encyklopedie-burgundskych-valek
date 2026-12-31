@@ -1,0 +1,23 @@
+{
+ "cislo": 136,
+ "nadpis": "Das etlich knecht von Bernn vnd Sollottern mitenandern in Burgunn zugent vnd ein grossen roup vechs mit Inen brachtent",
+ "nadpis_preklad": "Že někteří knechti z Bernu a Solothurnu společně táhli do Burgundska a přivedli s sebou velkou kořist dobytka",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "257",
+ "strany": [
+  "257",
+  "258"
+ ],
+ "odstavce": [
+  {
+   "text": "An dem dritten tage mertzen in dem vorgenante[n] Jare zugent etlich knecht von Bernn Sollottern vnd annder in Burgunn der warent bi funff hunderten / Vnd nament den weg für Basel vnd durch das Sunckow vnd brachten mit Inen gar ein grossen roup ob xv^c houpt gehirnts vechs / vnd darzu annder ding Das teiltent si alles vnder ein anndern vnd wart Inen ein gůt bütt / Si erstochen ouch ob hundert mannen der vienden / vnd zugent mit gewerter hand / wider us dem lande das Inen von gotz gnaden nit beschach",
+   "preklad": "Třetího dne března výše uvedeného roku táhli někteří knechti z Bernu, Solothurnu a jiní do Burgundska; bylo jich asi pět set. Vydali se cestou kolem Basileje a přes Sundgau a přivedli s sebou velmi velkou kořist, přes 15 set kusů hovězího dobytka, a k tomu jiné věci. To vše si mezi sebou rozdělili a byla to pro ně dobrá kořist. Zabili také přes sto nepřátelských mužů a se zbraní v ruce vytáhli zase ze země, takže se jim z Boží milosti nic nestalo."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "3. 3. 1475 (juliánský kalendář). „xv^c“ = 1500. „Sunckow“ = Sundgau.",
+  "„mit gewerter hand“ = se zbraní v ruce, bráníce se."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

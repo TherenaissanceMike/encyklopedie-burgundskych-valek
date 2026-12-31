@@ -1,0 +1,28 @@
+{
+ "cislo": 117,
+ "nadpis": "Das die von Bernn mit ir pan vnd einem treffenlichen volck gen Erikort[?] zugent",
+ "nadpis_preklad": "Že Bernští táhli se svou korouhví a znamenitým lidem k Héricourtu",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "209",
+ "strany": [
+  "209",
+  "210",
+  "211"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd also in dem namen gottes / vnd der himel kungin magt marien / Zugent die von Bernn us mit vff geworffener paner / vnd mit drü tusent Streitbarer wolgerüster mannen / vnd hattent si Inen von rittern vnd knechten us ir Statt ouch us dem Ergow vnd anderswo har von denen so Inen zů gehortent / einen erlichen adel vff Sant Simon vnd Judas tag in dem vorgenanten lxxiiij Jare / Vnd warent houptlüt herr niclaus von Scharnachtal Ritter / vnd peterman von wabren beid alt Schulth[esse]n zů Bernn / Die paner fůrt aber Anthoni archer ein venner von dem erberen handwerck der pfistern / dem wart zůgeben für einen houptman vnd Rat von den Smiden / Es zugen ouch mit denen von Bernn die von friburg mit einem vennlin wolgerüster luten / Darzů kamen ouch zů Inen die von Sollottern / mit einem vennlin / Vnd gar vil wol erzügter endlicher luten / Die ein Statt von Bernn in keinen nöten nie verlassen / vnd alwegen lieb vnd leid mit Inen gelitten haben / Vnd zugen also in die Statt gen Borrentrut / darjnne man etwas tagen lag Jederman der sinen zů erwarten",
+   "preklad": "A tak ve jménu Božím a nebeské královny, Panny Marie, vytáhli Bernští s rozvinutou korouhví a se třemi tisíci bojovných, dobře vyzbrojených mužů. A měli s sebou z rytířů a panošů ze svého města, také z Aargau a odjinud od těch, kteří k nim patřili, úctyhodný šlechtický sbor. [Stalo se to] v den svatého Šimona a Judy ve výše jmenovaném 74. roce. A hejtmany byli pan Niclaus von Scharnachtal, rytíř, a Peterman von Wabern, oba bývalí starostové v Bernu. Korouhev pak nesl Anthoni Archer, praporečník z ctihodného řemesla pekařů. K němu byl jako hejtman a rádce přidělen [muž] od kovářů [?]. S Bernskými táhli také Fribourgští s praporcem dobře vyzbrojených lidí. K tomu k nim přišli také Solothurnští s praporcem a velmi mnoha dobře vystrojenými zdatnými lidmi; ti město Bern v žádné nouzi nikdy neopustili a vždy s ním snášeli dobré i zlé. A tak táhli do města Porrentruy, kde se několik dní leželo a každý čekal na své."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Sv. Šimon a Juda = 28. 10. 1474 (pátek, juliánský kalendář).",
+  "„von rittern vnd knechten“ = rytíři a panoši.",
+  "A 5: „dem wart zůgeben für einen houptman vnd Rat von den Smiden“ – jméno hejtmana od kovářů v A 5 chybí; Bern 3 (kap. 135) jej jmenuje (Gilian Achshalm). V A 5 je „herr“ jen u Scharnachtala.",
+  "A 5 navíc oproti Bernu 3 chválí Solothurnské („nikdy neopustili Bern“) a uvádí několikadenní pobyt v Porrentruy (Borrentrut, Jura). „endlicher luten“ = zdatných, horlivých lidí.",
+  "Bern 3 má Fribourgské i Solothurnské bez rozlišení „se svými praporci“; A 5 každému přisuzuje jeden praporec (venlin).",
+  "Nové čtení ze skenu (kontrola 8. 12. 2026) se od dřívějšího liší: uff → ross[?]. Překlad ponechán podle dřívějšího čtení; tvary s [?] jsou nejisté (písař spojuje l+i tak, že vypadá jako „a“, a e/r/c se snadno zamění)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

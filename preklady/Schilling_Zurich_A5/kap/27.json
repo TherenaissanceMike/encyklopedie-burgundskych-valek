@@ -1,0 +1,23 @@
+{
+ "cislo": 27,
+ "nadpis": "Das die Edlenn zů Bernn von mannen vnd frowen an disen dingen dem vorteil / kein benügen haben / vnd das nit halten wolten /",
+ "nadpis_preklad": "Že se urození v Bernu, muži i ženy, v těchto věcech s [nabídnutou] předností nespokojili a nechtěli to dodržovat",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "43",
+ "strany": [
+  "43",
+  "44"
+ ],
+ "odstavce": [
+  {
+   "text": "Do nů semlicher vorteil am Cantzel gelesen / vnd den Edlen frowen vorbehalten wart / in worten als vor statt / Da hattent der adel von mannen vnd frowen kein benügen an / vnd meintent si werent dabi vnd mit nit gewesen / vnd hetten ouch das nit gelobt noch gesworen / vnd satztent sich etwas darwider / Vnd meintent nit das man Inen semlichs verbieten / noch kein Satzunge noch ordnung über si machen möcht / Sunderlich solt man Inen vor anndern einen vorteil lassen / als dann das in aller welt recht / dem adel zů geeignet / vnd von altem her geben were / Vnd meintent ir wiber vnd töchtern / köndent sich annders niendert mitt uszeichnen / noch sich bekantlich machen / dann mit den langen Swentzen an iren cleidern Den anndern vorteil mit Gold vnd anndern dingen / den man Inen hett geben / der wurde von gemeinen frowen gebrucht / Vnd wart gar grosser merglicher vnwillen von Inen gesechen So verr das ein gemein geschrey allenthalben in eidgnossen ouch zů Basel vnd an anndern enden / in Statt vnd Vff dem lande gebrucht / vnd offenlichen gerett wart / Es werent gros vneinhellikeiten vnd parthien zwüschent dem adel vnd der gemeinde / Das von gottes gnaden dennocht nit w[a]z Vnd wurdent vil wunderlicher vnd seltzner worten gebrucht / von einem vnd dem anndern / die ich vmb der kürtze / vnd sunderlich vmb fridens vnd růwen willen / vnderwegen vnd bliben las",
+   "preklad": "Když pak byla taková přednost přečtena z kazatelny a vyhrazena urozeným paním těmi slovy, jak stojí výše, šlechta, muži ani ženy, se s ní nespokojila. Tvrdili, že při tom nebyli a nepodíleli se na tom a že to také neslíbili ani neodpřisáhli, a poněkud se proti tomu postavili. Soudili, že se jim nic takového nemůže zakazovat a že nad nimi nikdo nemůže vydávat ustanovení ani nařízení. Zvláště se jim prý má před ostatními ponechat přednost, jak ji šlechtě přiznává právo v celém světě a jak jí byla odedávna dána. Mínili také, že se jejich ženy a dcery nemohou ničím jiným odlišit ani se dát poznat než dlouhými vlečkami na šatech; onu druhou přednost se zlatem a jinými věcmi, kterou jim dali, prý užívají i prosté ženy. A bylo u nich vidět velmi velkou a patrnou nevoli, a to tak dalece, že se všude u Spříseženců, také v Basileji a na jiných místech, ve městech i na venkově, šířila obecná řeč a veřejně se říkalo, že mezi šlechtou a obcí jsou velké nesvornosti a strany. To však z Boží milosti přece jen nebylo. Z jedné i z druhé strany také padlo mnoho podivných a neobvyklých slov, která pro stručnost a zvláště kvůli míru a klidu vynechávám a nechávám být."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„gemeinde“ = obec (měšťané a prostý lid) na rozdíl od šlechty.",
+  "„Das von gottes gnaden dennocht nit w[a]z“ – Schilling, sám bernský úředník, popírá, že by šlo o skutečný rozkol."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

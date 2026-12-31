@@ -1,0 +1,33 @@
+{
+ "cislo": 133,
+ "nadpis": "Die zale der herren So vor der Statt Nüss bieinandern gewesen sind",
+ "nadpis_preklad": "Počet pánů, kteří byli pohromadě před městem Neuss",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "253",
+ "strany": [
+  "253",
+  "254"
+ ],
+ "odstavce": [
+  {
+   "text": "Item am ersten der vorgenant Römsch keiser mit siner gantzen macht / Denne zechen rechter Bischoffen Churfürsten Vnd annder mitt allem irem volck / Denne xv hertzogen vnd marggrauen mit allem irem volcke Denne lxv Grafen Denne dreithalb hundert frey herren Denne Sechs hundert xxv Ritter Denne ob vier tusent Edelman Denne lxvij Richs Stette mit irem volck /",
+   "preklad": "Item: Nejprve výše uvedený římský císař s celou svou mocí. Dále deset skutečných biskupů, kurfiřtů i jiných, s veškerým jejich lidem. Dále 15 vévodů a markrabat s veškerým jejich lidem. Dále 65 hrabat. Dále půl třetího sta [250] svobodných pánů. Dále šest set 25 rytířů. Dále přes čtyři tisíce šlechticů. Dále 67 říšských měst se svým lidem."
+  },
+  {
+   "text": "Item der keiser hatt in ein Sum by im gehebt ob lxxv^m mannen",
+   "preklad": "Item: Císař měl u sebe celkem přes 75 000 mužů."
+  },
+  {
+   "text": "Item er hatt ouch ob dreithalb tusent zelten gehebt Des anndern zügs von büchsen vnd anndern Ist gar vil gewesen",
+   "preklad": "Item: Měl také přes půl třetího tisíce [2500] stanů. Ostatní výzbroje, děl a jiného, bylo velmi mnoho."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„dreithalb hundert“ = 250, „dreithalb tusent“ = 2500, „lxxv^m“ = 75 000.",
+  "Odchylky od Bernu 3 (kap. 155): hrabat A 5 „lxv“ = 65, Bern 3 „xxx“ = 30; rytířů A 5 625, Bern 3 630; celkem A 5 přes 75 000, Bern 3 přes 80 000 „erlicher vnd güter lüten“. Ponecháno podle A 5.",
+  "„zügs von büchsen“ = výzbroje (dělostřelectva), glosář zug = výzbroj.",
+  "Nové čtení (2026-12): „Item er hatt ouch…“ má vlastní iniciálu."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

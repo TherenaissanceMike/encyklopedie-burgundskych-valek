@@ -1,0 +1,25 @@
+{
+ "cislo": 341,
+ "nadpis": "Das gar vil würmen die man nempt enger allenthalben in dem ertrich warent / die gar grossen schaden tatent /",
+ "nadpis_preklad": "Že všude v zemi bylo velmi mnoho červů, kterým se říká ponravy (enger), a ti nadělali velmi velké škody",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "873",
+ "strany": [
+  "873",
+  "874"
+ ],
+ "odstavce": [
+  {
+   "text": "In dem yare als man von der gebürt / vnnsers lieben herrnn vnd behalters Jhesu Cristi zalt / Tusent vierhundert Sibentzig vnd acht Jar / wůchsent gar vil würmen die man nempt enger / darus dann am letsten kefer werdent in dem ertrich / ouch in allen matten / ackern / garten / welden / böymen vnd krütern / vmb die Statt Bernn / ouch in allen iren landen vnd gebieten / darzů in der gantzen eidgnosschaft Vnd anndern tütschen vnd welschen landen / die tatentt gar merglichen schaden / an korn höw / ämpt / weiden vnd anndern narungen / der menschen vnd der vnuernunftigen tieren / So verr das menglich dauon erschrocken / vnd damit bekumbert / In dem was der Bischoff von losann zů Bernn / dem wart man den merglichen komber vnd schaden clagen / Vnd ze erkennen geben / vnd nach desselben vnderwisung vnd Rätt wurden etlich sachen / der vorgenanten würmen vnd engern halb fürgenomen / vnd gehandelt als harnach statt / Vnd beschach am ersten durch herrnn Bernharten Smid lütpriester zů Bern dis nach geschriben ermanung an ofnem Cantzel vor gemeinem volck /",
+   "preklad": "V tom roce, kdy se od narození našeho milého Pána a Spasitele Ježíše Krista počítalo tisíc čtyři sta sedmdesát a osm let, narostlo velmi mnoho červů, kterým se říká ponravy (enger) a z nichž se nakonec stávají brouci, a to v zemi, také na všech loukách, polích, v zahradách a lesích, na stromech a bylinách kolem města Bernu i ve všech jeho zemích a územích, k tomu v celém Spříseženstvu a v jiných německých a vlašských zemích. Ti nadělali velmi značné škody na obilí, seně, otavě, pastvinách a jiné potravě lidí i nerozumných zvířat, takže se toho každý lekal a trápil se tím. Mezitím byl v Bernu lausannský biskup. Tomu si začali na tu značnou tíseň a škodu stěžovat a oznámili mu ji. A podle jeho poučení a rady se kvůli výše jmenovaným červům a ponravám podnikly a projednaly některé věci, jak stojí dále. A nejprve pronesl pan Bernhart Smid, farář v Bernu, toto dále psané napomenutí veřejně z kazatelny před obecným lidem."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„enger“ (Engerling) = ponrava, larva chrousta; text sám vysvětluje, že se z nich „nakonec stávají brouci“ (kefer). Kapitoly 341–343 líčí proslulý církevní proces proti hmyzu (exkomunikaci ponrav) před lausannským biskupem. Souběžnou kapitolu Bern 3 nemá.",
+  "Rok podle textu 1478; v literatuře bývá bernský proces proti ponravám kladen do let 1478–1479 (mimo přepis).",
+  "Biskup lausannský = Benoît de Montferrand (mimo přepis). „lütpriester“ = farář (lidový kněz), tj. plebán bernského kostela sv. Vincence; jméno „Bernhart Smid“ ponecháno podle pramene.",
+  "„ämpt“ = otava (druhá seč sena); „matten“ = louky; „welschen landen“ = vlašské (románské) země."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

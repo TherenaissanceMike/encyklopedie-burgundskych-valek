@@ -1,0 +1,28 @@
+{
+ "cislo": 112,
+ "nadpis": "Das die eidgnossen den herren vnd Stetten den herzug gemeinlichen zů seitent .",
+ "nadpis_preklad": "Že Spříseženci pánům a městům společně přislíbili válečné tažení",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "202",
+ "strany": [
+  "202",
+  "203"
+ ],
+ "odstavce": [
+  {
+   "text": "Disen herzug ze tůnde warent die eidgno[ssen] nit willig noch das schuldig / wann si die richtung mit dem hertzoge von österrich nit witer band / dann so der fürst si mante So soltent si Im in sinen sachen / vnd vmb sinen Sold hilflich sin / Des glichen er Inen harwiderumb ouch So band ouch si die vereynung nit witer dann souil / wann die fürste oder Stette darjnne begriffen belegeret wurden / So soltent si die eidgno[ssen] entschütten / Die wile aber der fürst oder die Stette der vereynung vom hertzogen von Burgunn oder anndern nit belegeret werent / woltent die eidgnossen disen herzug nit tůn / vnd meintent das Inen der Zů köstlich vnd swere / dann si arm lüte / vnd ouch kalt Vngewonlich wetter were / Doch wurdent die eidgno[ssen] am letsten als witt erbetten / das si den herzug ze tůnde zů seiten / vnd versprach der fürste von österrich den Siben orten acht tusent guldin daran zů geben / Die wurden ouch nachmalen den eidgno[ssen] usgericht / vnd vnnder die Siben ort Zürich / Bernn / lutzern / Vre Switz / Zug vnd Glarus / nach marzal der lüten geteilt /",
+   "preklad": "Toto tažení nebyli Spříseženci ochotni podniknout a ani k tomu nebyli povinni. Neboť narovnání s vévodou rakouským je nezavazovalo k více než k tomu, že když je kníže vyzve, mají mu být v jeho záležitostech a za jeho žold nápomocni, a stejně tak zase i on jim. Ani spolek je nezavazoval dále než potud, že když budou knížata nebo města v něm zahrnutá obležena, mají je Spříseženci vyprostit. Protože však kníže ani města spolku nebyli obleženi vévodou burgundským ani jinými, nechtěli Spříseženci toto tažení podniknout a mínili, že je pro ně příliš nákladné a obtížné, neboť jsou chudí lidé, a že je také chladné, neobvyklé počasí. Nakonec se však Spříseženci dali uprosit natolik, že přislíbili tažení podniknout, a kníže rakouský slíbil, že na ně sedmi místům (kantonům) dá osm tisíc zlatých. Ty byly potom Spřísežencům také vyplaceny a mezi sedm míst, Curych, Bern, Luzern, Uri, Schwyz, Zug a Glarus, rozděleny podle počtu lidí."
+  },
+  {
+   "text": "Wann die von vnnderwalden dannzemal / etlicher vrsach halb / So si mit der herschaft von österrich ze tůnde hatten . Sich des herzugs nit annemen woltent",
+   "preklad": "Neboť Unterwaldenští se tehdy kvůli jistým záležitostem, které měli k vyřízení s panstvím rakouským, nechtěli tažení ujmout."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„richtung mit dem hertzoge von österrich“ = Věčné narovnání (ewige Richtung) 1474 se Zikmundem Rakouským (mimo přepis); „so der fürst si mante“ = vyzval ke spojenecké pomoci.",
+  "Částka 8000 zlatých ponechána podle textu.",
+  "Nové čtení (2026-12): „Wann die von vnnderwalden…“ začíná novým odstavcem; překlad rozdělen, věta jinak beze změny."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

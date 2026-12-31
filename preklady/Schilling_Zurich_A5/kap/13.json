@@ -1,0 +1,27 @@
+{
+ "cislo": 13,
+ "nadpis": "Das die von lutzernn vnd etlich and[er] eidgno[sse]n mit Inen am ersten für die Statt waltzhůt zugent / vnd belagent /",
+ "nadpis_preklad": "Že Luzernští a s nimi někteří jiní Spříseženci táhli jako první před město Waldshut a oblehli je",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "26",
+ "strany": [
+  "26",
+  "27",
+  "28"
+ ],
+ "odstavce": [
+  {
+   "text": "Als man nů vor waltzhůt lag / vnd die Statt gar vast von denen von Bernn vnd andern eidgnossen mit schiessen vnd annderm genötiget wart / vnd si sich ouch in der Statt gar mannlich hielten / dan vil adels vnd annder frommer lüten darjnne was / Da kament die mere gen Bernn / das die Behem vnd annder tütschen / zů hilff dem hertzogen von österich gar gros mechtig sampnungen hetten / wider die eidgnossen / In meynung waltzhůt mit gewalt zů entschütten Also wurdent die von Bernn von stund an ze Ratt / vnd schickten noch ein ir Statt paner / mit zwey tusent werlicher mannen fur waltzhůtt Der houptlüt warent herr niclaus von Scharnachtal herr zů oberhofen vnd herr niclaus von diespach herr zů Signow beid Rittere / bis in das leger / da beualchen si die sachen / den vordrigen houptluten / vnd hulfent den selben das volck / gar wisslich vnd mit hocher vernunft regieren / Darzů zugen ouch die von Sollottern mit ir paner / vnd einem erlichen volck ouch hin nach / Des glich die von vre / vnd ander ouch mit iren panern / vnd hatten ouch als vor stat die Von Sollottern vorhin ein vennlin mit luten dar geschicket / die lagent enent dem Rine / mit einem merglichen zů satz von denen von Bernn vnd anndern eidgnossen / Vnd blibent do bi einandern in dem selben leger / vnd tatent denen in der Statt mit schiessen vnd annderm grossen merglichen schaden / Dann vor Inen nieman in die Statt über Rin komen / noch si getrösten mocht / das kam Inen übel Als man nachmalen wol vernam",
+   "preklad": "Když se nyní leželo před Waldshutem a město bylo Bernskými a jinými Spříseženci velmi silně tísněno střelbou i jinak a ti ve městě se také velmi zmužile drželi, neboť v něm bylo mnoho šlechty a jiných statečných lidí, přišly do Bernu zprávy, že Češi a jiní Němci na pomoc vévodovi rakouskému mají proti Spřísežencům velmi velká a mocná shromáždění [vojska] s úmyslem Waldshut násilím vyprostit. Bernští se tedy hned uradili a poslali před Waldshut ještě jednu korouhev svého města s dvěma tisíci branných mužů. Jejich hejtmany až do ležení byli pan Niclaus von Scharnachtal, pán na Oberhofenu, a pan Niclaus von Diesbach, pán na Signau, oba rytíři. Tam předali věci předešlým hejtmanům a pomáhali jim lid velmi moudře a s velkým rozumem řídit. K tomu za nimi také přitáhli Solothurnští se svou korouhví a s úctyhodným počtem lidu a rovněž ti z Uri a jiní, také se svými korouhvemi. Solothurnští tam předtím také, jak stojí výše, poslali praporec s lidmi; ti leželi na druhé straně Rýna se značnou posádkou Bernských a jiných Spříseženců. A tak zůstali pospolu v tomto ležení a působili těm ve městě střelbou i jinak velkou, značnou škodu. Kvůli nim totiž nikdo nemohl přijít přes Rýn do města ani je posílit. To [obležené] zle postihlo, jak se potom dobře zjistilo."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Mezera v rukopisu mezi s. 26 a 27 (podle Toblera od „Und als nü die von Bern“ po kap. 27 „Als man nü vor Walzhüt lag“): rubrika patří kapitole o prvním tažení Luzernských k Waldshutu (Bern 3 kap. 22), text však začíná až pozdější kapitolou o vyslání dalších Bernských (Bern 3 kap. 27). Chybějí tedy text této kapitoly, kapitoly odpovídající Bernu 3 kap. 23–26 a rubrika navazující kapitoly. Nadpis jsme přeložili, jak stojí.",
+  "„die Behem vnd annder tütschen“ = Čechové a jiní Němci (Schilling počítá Čechy mezi „Němce“, tj. lid Říše).",
+  "A 5 má „noch ein ir Statt paner“ (ještě jednu svou městskou korouhev), Bern 3 (kap. 27) jen praporec.",
+  "„herr zů Signow“ = pán na Signau (Emmental, mimo přepis). Waldshut leží na pravém břehu Rýna; „enent dem Rine“ = na levém (švýcarském) břehu naproti městu (mimo přepis).",
+  "Obležení Waldshutu: od konce července do 27. 8. 1468 (Waldshutský mír; mimo přepis)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

@@ -1,0 +1,29 @@
+{
+ "cislo": 414,
+ "nadpis": "Wann vnd zů welchen ziten der vorgerürt babst Sixtus starp .",
+ "nadpis_preklad": "Kdy a v které době zemřel výše zmíněný papež Sixtus",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "1034",
+ "strany": [
+  "1034",
+  "1035"
+ ],
+ "odstavce": [
+  {
+   "text": "Do man zalt von gottes geburt / M / cccc / lxxxiiij Jar / an dem xij tage des monatz ougsten / Ist der vorgerürt vnnser heiliger vatter der babst genant Sixtus der vierde / seliclichen von dirre welt verscheiden / der dann denen von Bernn mit romfärten vnd annderm als hieuor stat / vil gůtz vnd gnaden erzoügt hat /",
+   "preklad": "Když se počítalo od Božího narození 1484 let, 12. dne měsíce srpna, blaženě odešel z tohoto světa výše zmíněný náš svatý otec papež, zvaný Sixtus Čtvrtý, který Bernským prokázal mnoho dobra a milostí římskými poutěmi i jinak, jak stojí výše."
+  },
+  {
+   "text": "Darnach in dem selben Jare / an dem xij tage des monatz Septembris / ist einhelliclich zů Babst / erwelt / Johannes baptista mit dem namen / der ein Cardinal melfeten[sis] gewesen / vnd von Januah bürtig ist / der ist genant worden Innocencius der achtend / der selb hat sich ouch glich nach siner erwalung der Statt / von Bernn gar gnediclichen erbotten / vnd Inen ouch vil gnaden getan / als man harnach bas wirt vernemen",
+   "preklad": "Potom v témže roce, 12. dne měsíce září, byl jednomyslně zvolen papežem [muž] jménem Johannes Baptista, který byl kardinálem molfettským a pochází z Janova. Ten byl nazván Inocenc Osmý. Také on hned po svém zvolení městu Bernu velmi milostivě nabídl svou přízeň a prokázal mu také mnoho milostí, jak se dále ještě lépe uslyší."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Sixtus IV. zemřel 12. 8. 1484 – shoduje se s literaturou (mimo přepis). Letopočet je psán římsky: „M / cccc / lxxxiiij“.",
+  "Schilling: zvolen 12. 9. 1484; podle literatury byl Giovanni Battista Cibo zvolen 29. 8. 1484 a korunován 12. 9. 1484 (nesoulad, mimo přepis). V překladu ponecháno podle textu.",
+  "„Cardinal melfeten[sis]“ = kardinál z Molfetty (Cibo byl biskupem v Molfettě, mimo přepis). „Januah“ = Janov (Genova; Cibo odtud pocházel, mimo přepis).",
+  "„als man harnach bas wirt vernemen“ – slibované pokračování v rukopisu už nenásleduje (kronika končí kap. 415). Bern 3 pro tato léta souběžný text nemá."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

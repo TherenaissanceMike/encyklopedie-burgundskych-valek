@@ -1,0 +1,25 @@
+{
+ "cislo": 62,
+ "nadpis": "Das herr Friderich ein Römscher keiser gen Basel kam",
+ "nadpis_preklad": "Že pan Fridrich, římský císař, přijel do Basileje",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "117",
+ "strany": [
+  "117",
+  "118"
+ ],
+ "odstavce": [
+  {
+   "text": "In disen dingen begonde sich herr Fridrich ein Römscher keiser / als der lange zit da ussen in Swoben / zů ougspurg Zů Regenspurg / vnd in anndern des heiligen Richs Stette[n] gelegen was / von Strassburg haruff gen Basel ziechen das was vmb Santt Jacobs tag / Als man von der geburt vnnsers herren zalt / Tusent vierhundert Sibentzig vnd vier Jare / vnd schreip der keiser denen von Bernn vnd anndern eidgno[sse]n / eins fruntlichen tages / Zwüschent hertzog Sigmunden vnd den eidgno[sse]n gen Basel zů veruolgen / vnd darzů Im in die eidgnosschaft geleit zů geben / als ob er gen Einsidelen wolt / Des früntlichen tags wart veruolget / vnd dabi in gemeiner eidgno[sse]n namen / ein treffenliche botschaft geordnet / vnnserm herren dem keiser bis gen Basel oder Strassburg engegen zů riten / vnd sin gnade zů enpfachen Vnd das geleit zůuerantwurten / als ouch das beschach Vnd wart das geleit also verantwurt Nach dem vnd er dann vnnser aller gnedigester herr / vnd ein houpt des Richs were / So gezimpt vnns als glidern des heiligen richs nit / der keiserlichen maiestat / von der doch all weltlich gnade vnd geleit fliessen solten / geleit zů geben Wann wir doch mit sinen gnaden vnd dem heiligen riche / nit dann gůts wistent zů tůnde haben Darumb so möchte sin keiserlich gnade an die vnd ander ende gnediclichen zů vnns komen / dero wir in aller vndertenikeit / alle zůcht vnd ere gern tün / vnd erzoügen woltent / Damit wir hoftent / das es sinen gnaden von vnns zů geuallen wurde dienen / als ouch das von Im beschach",
+   "preklad": "Během těchto událostí se pan Fridrich, římský císař, který dlouhou dobu pobýval tam venku ve Švábsku, v Augsburgu, v Řezně a v jiných městech Svaté říše, vydal ze Štrasburku nahoru do Basileje. To bylo kolem dne svatého Jakuba, když se od narození našeho Pána počítalo tisíc čtyři sta sedmdesát čtyři let. A císař napsal Bernským a ostatním Spřísežencům, aby přistoupili na přátelské jednání mezi vévodou Zikmundem a Spříseženci v Basileji a aby mu k tomu dali glejt do Spříseženstva, jako by chtěl jet do Einsiedeln. Na přátelské jednání se přistoupilo a přitom bylo jménem všech Spříseženců určeno významné poselstvo, které mělo jet našemu pánu císaři vstříc až do Basileje nebo do Štrasburku, přivítat jeho milost a odpovědět ve věci glejtu. To se také stalo a o glejtu byla dána tato odpověď: „Protože je [císař] náš nejmilostivější pán a hlava říše, nepřísluší nám jako údům Svaté říše dávat glejt císařskému majestátu, od něhož přece má vycházet všechna světská milost i glejt. Víme přece, že máme s jeho milostí a se Svatou říší jen dobré vztahy. Proto může jeho císařská milost milostivě přijet k nám, na tato i jiná místa. Rádi jí chceme ve vší poddanosti učinit a prokázat všechnu úctu a čest a doufáme, že se to jeho milosti bude od nás líbit.“ To se z jeho strany také stalo [?]."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Schilling: kolem sv. Jakuba (25. 7.) 1474 = 25. 7. 1474 (pondělí, juliánský kalendář; výpočet mimo přepis). Fridrich III. přijel do Basileje podle jiných pramenů v září 1473 (nesoulad, mimo přepis). A 5 čte zřetelně „Sibentzig vnd vier“, Bern 3 (kap. 79) má „Sibentzig vnd ein [?]“.",
+  "Vévoda Zikmund = Zikmund Rakouský (Tyrolský), pán předních rakouských zemí (mimo přepis).",
+  "„eins fruntlichen tages … zů veruolgen“ = svolit k přátelskému, tj. smírčímu sněmu (srov. „veruolgen“ = vyhovět, kap. 333).",
+  "Odpověď o glejtu je diplomatický obrat: hlavě Říše se glejt nedává, císař tedy může přijít volně – uctivě formulované odmítnutí vystavit glejt. Závěrečné „als ouch das von Im beschach“ je smyslem nejasné (snad: císař odpověď přijal), překlad se drží textu."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

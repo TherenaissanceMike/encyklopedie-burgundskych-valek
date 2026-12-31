@@ -1,0 +1,24 @@
+{
+ "cislo": 94,
+ "nadpis": "Das der vorgenant herr peter von hagenbach in der Statt zů Brisach gefangen wart",
+ "nadpis_preklad": "Že byl výše zmíněný pan Peter von Hagenbach v městě Breisachu zajat",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "168",
+ "strany": [
+  "168",
+  "169"
+ ],
+ "odstavce": [
+  {
+   "text": "In dem als es gott von himel fügen / Vnd die armen lute vor semlicher verretterie[?] beschirmen wolt / warent etlich gůt gesellen die ouch gern bi dem iren bliben vnd des wütrichs gewaltes gern abkomen werent / Die gingent in irem harnesch in der Statt am platz / vor hagenbachs herberg Do stůnd der von hagenbach / vnd mit schalckhaften bösen worten vnd swůren / wolt er die selben gesellen zwingen / Iren harnesch abze ziechen / vnd sich hinuss in graben zů rüsten / oder aber er wolt Inen darumb ir ougen usstechen Nů was den selben etwas für komen / das si vnd annder bedůchte / die sachen woltent nit recht zů gan / vnd mit mannlichen worten rettent si darwider / vnd gingent damit von Im / dann er Inen vnd anndern iren sold ouch vorhielt / Vnd bestaltent das ir angendes der burgern vnd tütschen kament / ob Zwey hundert gewopnet zů samen / vnd glich von stund an von gewarnet vielent si im für sin herberg vnd viengent Inn / Die walchen So bi im vnd in der Statt warent / die fluchent alle von im yegklicher in sin herberg / Vnd was do irent / halb gantz kein widerstant / Das kam Inen wol / wann suss So werent si alle erstochen / vnd Inen ir rechter lone worden Do aber si sich nit zů weri staltent / vnd ouch vmb eren willen / liessent die von Brisach die selben walchen mit ir habe abziechen vnd behielten den von hagenbach geuangen Zwar die snöden walchen hatten den tott wol verschult / dan si des wütrichs anslag vnd verretterie wol wisten / vnd das gros mort selber wolten haben volbracht / darumb mich ir hinkomen hertziclichen ruwet / ob das wider den almechtigen gott nit gerett sie .",
+   "preklad": "Mezitím, jak to Bůh na nebi chtěl zařídit a chudé lidi před takovou zradou ochránit, bylo tu několik dobrých druhů, kteří by také rádi zůstali při svém a rádi by se zbavili ukrutníkova násilí. Šli ve své zbroji na náměstí ve městě před Hagenbachův příbytek. Stál tam von Hagenbach a podlými, zlými slovy a klením chtěl tyto druhy donutit, aby odložili zbroj a vypravili se ven do příkopu, jinak že jim za to vypíchne oči. Něco se však těmto lidem doneslo, takže se jim i jiným zdálo, že věci nejsou v pořádku. Mužnými slovy mu odmlouvali a s tím od něho odešli, neboť jim i jiným také zadržoval jejich žold. A zařídili, že se hned sešlo přes dvě stě ozbrojených měšťanů a Němců. Ihned, bez varování, ho přepadli před jeho příbytkem a zajali ho. Všichni Vlaši, kteří byli u něho a ve městě, od něho utekli, každý do svého příbytku, a z jejich strany tu nebyl vůbec žádný odpor. To jim přišlo vhod, protože jinak by byli všichni ubodáni a dostalo by se jim jejich pravé odplaty. Protože se však nepostavili na odpor, a také kvůli cti, nechali Breisašští tyto Vlachy i s jejich majetkem odejít a [pána] von Hagenbach drželi zajatého. Ti bídní Vlaši si ovšem smrt dobře zasloužili, neboť o ukrutníkově záměru a zradě dobře věděli a tu velkou vraždu chtěli sami vykonat. Proto mě jejich vyváznutí srdečně mrzí, není-li to řečeno proti všemohoucímu Bohu."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Schilling klade zatčení do souvislosti s velikonoční nedělí (kap. 93); podle literatury byl Hagenbach zajat 11. 4. 1474, ve velikonoční pondělí (mimo přepis).",
+  "„gesellen“ = druhové; podle textu šlo o lidi, jimž Hagenbach zadržoval žold (zřejmě němečtí žoldnéři posádky).",
+  "Rozdíly proti Bernu 3 (kap. 111): A 5 má „schalckhaften“ (podlými; Bern 3 „schantlichen“), „bestaltent“ (zařídili; Bern 3 „besamelten“ = shromáždili), „was do irent halb gantz kein widerstant“ (z jejich strany žádný odpor), „anslag vnd verretterie“ a zřetelné „hertziclichen“ (Bern 3 [?])."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

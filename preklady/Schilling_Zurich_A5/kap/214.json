@@ -1,0 +1,32 @@
+{
+ "cislo": 214,
+ "nadpis": "Die namen der Stetten vnd Slossen / so man in der wätt gewunnen hatt /",
+ "nadpis_preklad": "Jména měst a hradů, které byly získány ve Vaudu",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "447",
+ "strany": [
+  "447",
+  "448",
+  "449"
+ ],
+ "odstavce": [
+  {
+   "text": "Item Murten Statt vnd Slos Denne Cudriffin Statt vnd Slos Denne Betterlingen Statt Denne Stefÿs Statt vnd Slos Denne Iferdun Statt vnd Slos Denne Sant martin das Slos Denne Byole das Slos Denne Cusi das Slos Denne font Statt vnd Slos Denne heilig Crütz das Slos Denne Ecle Statt vnd Slos Denne lamathan das Slos Denne Tschäwan das Slos Denne laserra Statt vnd Slos Denne Murnersi das Slos Denne Cusseney Statt vnd Slos / Denne wulleri das Slos Denne Sant Bartholome das Slos Denne Morge das Slos / Denne Mufflaing das Slos Denne aleman das Slos Denne Mön das nüw Slos / Denne Mön das alt Slos Denne Morse Statt vnd Slos Denne neus Statt vnd Slos Denne Santsorgen das Slos Denne Goppet Statt vnd Slos Denne Bayoige das Slos Denne Etscherling das Slos Denne Bemont das Slos Denne Meden Statt vnd Slos Denne Rüw Statt vnd Slos Denne Ettaling das Slos Denne Bossenung das Slos Denne Tschattee das Slos Denne warruw das Slos Denne Röymont Statt vnd Slos Denne Ewerde das Slos Denne wippingen das Slos Denne Erling das Slos Denne Bontt das Slos Denne Solipier das Slos Denne Montenach Statt vnd Slos Denne Granckort das Slos .",
+   "preklad": "Item: Murten, město a hrad; dále Cudrefin (Cudriffin), město a hrad; dále Payerne (Betterlingen), město; dále Estavayer (Stefÿs), město a hrad; dále Yverdon (Iferdun), město a hrad; dále Saint-Martin (Sant martin), hrad; dále Bioley (Byole), hrad; dále Cugy (Cusi), hrad; dále Font (font), město a hrad; dále Sainte-Croix (heilig Crütz), hrad; dále Les Clées (Ecle), město a hrad; dále La Mothe (lamathan), hrad; dále Champvent (Tschäwan), hrad; dále La Sarraz (laserra), město a hrad; dále Murnersi [?], hrad; dále Cossonay (Cusseney), město a hrad; dále Vullierens (wulleri), hrad; dále Saint-Barthélemy (Sant Bartholome), hrad; dále Morge [?], hrad; dále Vufflens (Mufflaing), hrad; dále Allaman (aleman), hrad; dále Mont (Mön), nový hrad; dále Mont (Mön), starý hrad; dále Morges (Morse), město a hrad; dále Nyon (neus), město a hrad; dále Santsorgen [?], hrad; dále Coppet (Goppet), město a hrad; dále Bavois (Bayoige), hrad; dále Échallens (Etscherling), hrad; dále Belmont (Bemont), hrad; dále Moudon (Meden), město a hrad; dále Rue (Rüw), město a hrad; dále Attalens (Ettaling), hrad; dále Bossonnens (Bossenung), hrad; dále Châtel-Saint-Denis (Tschattee), hrad; dále Vaulruz (warruw), hrad; dále Romont (Röymont), město a hrad; dále Everdes (Ewerde), hrad; dále Vuippens (wippingen), hrad; dále Erling [?], hrad; dále Pont-en-Ogoz (Bontt), hrad; dále Surpierre (Solipier), hrad; dále Montagny (Montenach), město a hrad; dále Grandcour (Granckort), hrad."
+  },
+  {
+   "text": "Vnd nach dem sich dann die von friburg in disem zuge mit denen von Bernn vnd anndern eidgnos[sen] gar erlich vnd fruntlich hatten betragen Inmassen das Inen am ersten von Burgunnern vnd Saffoÿern me dann anndern getroüwt wart / es wurde ein leger für ir Statt geslagen / vnd der hertzog von Burgunn wolt an Inen anfachen / Do wart . des halb von Inen gar ein erlich lied gemacht / als harnach von wort Ze wort geschriben statt /",
+   "preklad": "A protože se potom Fribourgští při tomto tažení chovali k Bernským a k ostatním Spřísežencům velmi čestně a přátelsky, takže se jim od Burgunďanů a Savojských nejdříve vyhrožovalo víc než ostatním, že se před jejich městem rozbije ležení a že vévoda burgundský chce začít u nich, byla o nich kvůli tomu složena velmi čestná píseň, jak dále slovo od slova stojí psáno."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„in der wätt“ = ve Vaudu. Výčet má 44 položek; jména s [?] jsou ponechána v podobě rukopisu, jejich určení je nejisté.",
+  "„Morge das Slos“ a „Morse Statt vnd Slos“ stojí ve výčtu odděleně; „Morge“ snad jiné místo (překlad Bernu 3 ho má rovněž s [?]). „Ecle“ (Les Clées) stojí i v kap. 202–204, jen jednou v kap. 204 „Eele“.",
+  "Odchylky od Bernu 3 (kap. 253): A 5 „Murnersi das Slos“ (Bern 3 „Mynenesi“ město a hrad), „Byole“ (Bern 3 „Vyole“), „Mufflaing“ (Bern 3 „Mufenig“), „Tschattee“ (Bern 3 „Tschauer“), „Erling“ (Bern 3 „Ercling“).",
+  "Následuje píseň o Fribourgu (další kapitola).",
+  "Určení míst (mimo přepis) se opírá o souběžný seznam Molsheimův (edice Büchi) a o Toblerovy poznámky ke Schillingovi: Byole = Bioley-Magnoux, Cusi = Cugy, lamathan = La Mothe, Tschäwan = Champvent, wulleri = Vullierens, Mufflaing = Vufflens, Mön = Mont nad Rolle (nový a starý hrad), Bayoige = Bavois, Etscherling = Échallens (Tscherlitz), Bemont = Belmont, Meden = Moudon (jinde Milden), Ettaling = Attalens, Tschattee = Châtel-Saint-Denis, warruw = Vaulruz, Ewerde = Everdes, Bontt = Pont-en-Ogoz, Solipier = Surpierre.",
+  "Nejisté [?]: Murnersi snad Montricher (Molsheim má na tomto místě „Montrichier“); Morge možná totéž co Morges (Tobler); Santsorgen snad Saint-Cergue (Molsheim má „Sant Jörgen“, snad Saint-George); Erling snad Illens, který však Bern a Fribourg držely už od ledna 1475 (Tobler). U Vuippens Tobler pochybuje, že byl opravdu dobyt."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

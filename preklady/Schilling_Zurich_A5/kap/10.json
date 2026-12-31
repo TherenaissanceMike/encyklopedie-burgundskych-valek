@@ -1,0 +1,26 @@
+{
+ "cislo": 10,
+ "nadpis": "Das die von Bernn vnd Sollottern mitt iren gewanten über das ochsen veld zuge[n] vnd in dem gar vast brantentt",
+ "nadpis_preklad": "Že Bernští a Solothurnští se svými spojenci táhli přes Ochsenfeld a velmi tam vypalovali",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "22",
+ "strany": [
+  "22",
+  "21-1",
+  "22-1"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd also in dem namen gottes / brachent die von Bernn vnd gemein eidgno[sse]n von Stetten vnd lend[er]n alle vff mit iren panern / vnd kament zů samen vff dem ochsen veld / Do enpfingen si einandern gar fruntlich vnd in gantzen brüderlichen trüwen als ein brůder den anndern / wie dann die fromen eidgno[sse]n yewelten gein einandern ze tůnde gewont hand / Vnd sagten ouch einandern in brüderliche[n] trüwen / was si getan vnd gehandlet hatten / Vnd zugen in drin grossen mechtigen huffen / vff dem witen velde zů samen / gar in gůter ordnung / Vnd waren von gantzem hertzen begeren / mit der herschaft vnd allen iren vienden einen stritt ze tůnde vnd des mannlichen ze erwarten / Dann die Edlenn Im lande vnd allenthalben vormalen / gar dick gerett vnd tröw wort gebrucht hatten / Möchten si die Switzer an die wite / vnd sunderlich vff das ochsen veld bringen / So wolten si gernn mitt Inen Stritten vnd Inen iren gewalt vnd hochmůt erzoügen Es bleib aber vnnder wegen / dann si all vom lande warent gewichen / Vnd hattent sich verborgen / vnd getorsten die nasen nit me harfür bieten Vnd also danckten die von Bernn vnd Sollottern / den eidgno[sse]n gar fruntlich / vnd mit gantzen hertz trüwe[n] das mengem biderben man sin ougen über gingen von rechten fröuden Vnd schieden damit in allen trüwen von einandern / vnd teiltent sich aber in dryg scharen / vnd zugen wider gen Basel zů / Vnd wart alles gewůst Vnd verbrönt / was enent Basel stůnd / das hattent si mit irem grossen über mütt vnd hochuart / Vmb den almechtigen gotte wol verdienet / vnd was Inen ouch ir rechter lon worden",
+   "preklad": "A tak se ve jménu Božím Bernští a všichni Spříseženci z měst i zemí se svými korouhvemi všichni dali na pochod a sešli se na Ochsenfeldu. Tam se navzájem velmi přátelsky přivítali v upřímné bratrské věrnosti, jako bratr bratra, jak to stateční Spříseženci odedávna mají ve zvyku k sobě navzájem činit. V bratrské věrnosti si také pověděli, co udělali a vykonali, a ve třech velkých, mocných houfech táhli na širokém poli k sobě ve velmi dobrém šiku. A z celého srdce si přáli svést s panstvím a všemi svými nepřáteli bitvu a zmužile ji očekávat. Šlechtici v zemi i všude jinde totiž předtím velmi často mluvili a pronášeli výhrůžky, že kdyby mohli dostat Švýcary do širého pole, a zvláště na Ochsenfeld, rádi by s nimi bojovali a ukázali jim svou moc a zpupnost. Zůstalo to však nevykonáno, neboť všichni ze země uprchli, skryli se a už se neodvažovali vystrčit nos. A tak Bernští a Solothurnští poděkovali Spřísežencům velmi přátelsky a s tak upřímnou věrností srdce, že mnohému poctivému muži pravou radostí přetékaly oči. A tím se ve vší věrnosti spolu rozloučili, rozdělili se znovu na tři zástupy a táhli zase směrem k Basileji. A všechno, co stálo za Basilejí, bylo zpustošeno a vypáleno. To si svou velkou zpupností a pýchou u všemohoucího Boha dobře zasloužili a dostalo se jim také jejich spravedlivé odplaty."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Rubrika A 5 mluví o tažení přes Ochsenfeld a pálení, text však odpovídá kap. 19 Bernu 3 (setkání všech Spříseženců na Ochsenfeldu). Kapitoly Bernu 3 o Uffholtzu, Wattwilleru, Thannu a Hirtzensteinu (kap. 16–18) v A 5 nejsou; zda jde o vynechání, nebo o ztrátu listů, by stálo za ověření (strany 21-1 a 22-1 jsou vložené listy).",
+  "„waren[?]“ a „gernn[?]“ – nejistá čtení, smysl jasný.",
+  "„in drin grossen mechtigen huffen“ – ve třech houfech (Bern 3 jinak). A 5 nemá Bernovo „vff den rechten spor“.",
+  "„das mengem biderben man sin ougen über gingen“ = mnohému poctivci vstoupily slzy do očí."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

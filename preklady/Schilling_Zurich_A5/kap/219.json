@@ -1,0 +1,24 @@
+{
+ "cislo": 219,
+ "nadpis": "Das die nüwenstatt ouch gewunnen Vnd manlichen erobert wartt",
+ "nadpis_preklad": "Jak bylo získáno a mužně dobyto také Villeneuve",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "461",
+ "strany": [
+  "461",
+  "462"
+ ],
+ "odstavce": [
+  {
+   "text": "Darnach an dem Sonnentag Reminiscere in der vasten / an dem lxxvj Jare / zugent aber die von wallis us / mit den houptlüten vnd Soldneren von Bernn / die bi Inen zů Sant Mauricien Vnd an anndern enden warent / zer nüwenstatt ob dem Slos Tschilliun / vnd warent ir bi vier hundert werlicher mannen / vnd gewunnent die Statt überhoupt vnd erslůgent darinne ob funff hundert mannen / den merenteil Saffoÿer / darunder warent etlich frömd Soldner ouch / denen dann ir rechter Sold vnd lon wart dann si das an denen von Bernn / vnd den iren wol verdient hatten / mit schantlichen vnd lasterlichen worten vnd wercken / Ir ertruncken ouch in dem Sew gar vil / vnd beschach von gottes gnaden sust nieman nit",
+   "preklad": "Potom v postní neděli Reminiscere roku [14]76 vytáhli Walliští opět s hejtmany a žoldnéři z Bernu, kteří byli s nimi v Saint-Maurice a na dalších místech, k Villeneuve nad hradem Chillon. A bylo jich asi čtyři sta bojeschopných mužů. A dobyli město naráz útokem a pobili v něm přes pět set mužů, z větší části Savojských. Mezi nimi byli také někteří cizí žoldnéři, kterým se tehdy dostalo jejich pravého žoldu a odměny, neboť si to na Bernských a jejich lidech dobře zasloužili hanebnými a potupnými slovy i skutky. Velmi mnoho se jich také utopilo v jezeře. A z Boží milosti se jinak nikomu [z našich] nic nestalo."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Neděle Reminiscere 1476 = 10. března 1476 (Velikonoce 14. 4. 1476).",
+  "„zer nüwenstatt ob dem Slos Tschilliun“ – poloha „nad (za) hradem Chillon“ u jezera ukazuje na Villeneuve u Ženevského jezera (něm. Neuenstadt), ne na La Neuveville u Bielského jezera (mimo přepis). K ověření.",
+  "„Sant Mauricien“ = Saint-Maurice; „gewunnent die Statt überhoupt“ = dobyli město útokem (naráz); „Sew“ = jezero (Ženevské)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

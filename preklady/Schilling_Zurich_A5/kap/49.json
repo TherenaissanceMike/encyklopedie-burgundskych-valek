@@ -1,0 +1,28 @@
+{
+ "cislo": 49,
+ "nadpis": "Das der hertzog von Burgunn herr peter von hagenbach zů einem lantuogt macht",
+ "nadpis_preklad": "Jak burgundský vévoda učinil pana Petera von Hagenbach zemským fojtem",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "99",
+ "strany": [
+  "99",
+  "100"
+ ],
+ "odstavce": [
+  {
+   "text": "Wie erber vnd zimlich nů solich antwurt / die man den Burgunschen Räten gab / was / Hatt sich über das alles So vorstatt / der hertzog von Burgunn nit destminder / Des regiments der selben / vnd ander verpfanten lannden / in hocher verachtung aller eidgnossen Vnd gemeiner tütscher nacion angenomen / Vnd damit als er wonde Im selber einen starcken ingang ze machen / Da durch er tütsche land vnd die eidgno[sse]n dester bas bezwingen möchte / So hatt er über die selben verpfante[n] lande vnd Stette / In sinem namen ein lantuogt gemacht genant herr peter von hagenbach / Der dann dauor In vergangnen Jaren / vmb mercklich bossheiten verreterie vnd missdaten / us tütschen lannden flüchtig worden / Vnd langezit des hertzogen von Burgunn diener / vnd in allen vndäten Im vast glich gewesen was /",
+   "preklad": "Jakkoli byla odpověď, kterou dali burgundským radům, poctivá a přiměřená, ujal se burgundský vévoda přes to všechno, co stojí výše, přesto vlády nad těmito i jinými zastavenými zeměmi, s velkým pohrdáním všemi Spříseženci a celým německým národem. A aby si, jak se domníval, sám zjednal silný vstup, jímž by mohl německé země a Spřísežence tím lépe pokořit, ustanovil nad těmito zastavenými zeměmi a městy svým jménem zemského fojta, zvaného pan Peter von Hagenbach. Ten předtím v minulých letech uprchl z německých zemí kvůli značným zlotřilostem, zradě a zločinům a dlouhý čas byl služebníkem burgundského vévody a ve všech zlých skutcích se mu velmi podobal."
+  },
+  {
+   "text": "Der nů in anfang sins regimentes / als ein gar grymmer durechter / So den willen sins herren us vil geschichten wol erkant / Sich des selben amptes stoltzmüticlichen an nam / vnd eins wegs sich den eidgno[sse]n zů widerwertigen / mit nüwen vngehorten zöllen vnd Schatzungen / So er annders dann von altem har komen was / wider die funftzechen Jerigen / Vnd ouch annder friden vnd richtungen / vor waltzhůt vnd an anndern enden troffen / Daselbs zů waltzhůt / Vnd ouch anderswo vff dem Rine / über die eidgno[sse]n vnd die iren Vffgeleit vnd erdacht hatt / Des doch die eidgno[sse]n Im deheines weges gesitzen / noch das vertragen woltent /",
+   "preklad": "Ten nyní na počátku své vlády jako velmi krutý pronásledovatel, který z mnoha událostí dobře poznal vůli svého pána, zpupně převzal tento úřad a hned se začal stavět proti Spřísežencům novými, neslýchanými cly a dávkami. Ty jim a jejich lidem vymyslel a uložil přímo ve Waldshutu a také jinde na Rýně jinak, než bylo odedávna zvykem, a proti patnáctiletému míru i dalším mírům a narovnáním, uzavřeným před Waldshutem a na jiných místech. To však Spříseženci od něho nijak nechtěli strpět ani snášet."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„funftzechen Jerigen“ (A 5 čte zřetelně, Bern 3 kap. 66 [?]) – patrně patnáctiletý mír mezi Rakouskem a Spříseženci z Kostnice 1461 (mimo přepis).",
+  "Peter von Hagenbach (asi 1420–1474), burgundský zemský fojt v zastavených Předních zemích od 1469, popraven v Breisachu 9. 5. 1474 (mimo přepis).",
+  "„durechter“ = pronásledovatel, utlačovatel (Durächter)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

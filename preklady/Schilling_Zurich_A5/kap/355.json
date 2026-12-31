@@ -1,0 +1,23 @@
+{
+ "cislo": 355,
+ "nadpis": "Das die von zürich vnd ander örter mit iren panern ouch us zugentt /",
+ "nadpis_preklad": "Že Curyšští a ostatní místa také vytáhli se svými korouhvemi",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "902",
+ "strany": [
+  "902",
+  "903"
+ ],
+ "odstavce": [
+  {
+   "text": "Die von zurich vnd annder örter / zugent ouch nach der manung mit iren panern bald hin in vnd warent doch alwegen daran gewesen / Das man darjnne fruntlich teding sůchen / vnd die irrungen gütlich zerlegen solt / doch beschach d[a]z von Inen ouch Im besten /",
+   "preklad": "Curyšští a ostatní místa [kantony] také po výzvě brzy vytáhli se svými korouhvemi dovnitř [do Leventiny]. A přece se vždy zasazovali o to, aby se v té věci hledalo přátelské vyjednávání a aby se spory urovnaly po dobrém. I to však činili s nejlepším úmyslem."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„nach der manung“ = na výzvu ke spojenecké pomoci (Urijských). „hin in“ = dovnitř, tj. přes Gotthard do Leventiny.",
+  "„teding“ = vyjednávání. Souběžně Bern 3 kap. 407."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

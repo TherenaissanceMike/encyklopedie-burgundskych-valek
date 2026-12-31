@@ -1,0 +1,24 @@
+{
+ "cislo": 169,
+ "nadpis": "Das man furer in Burgunn wolt ziechen als harnach statt",
+ "nadpis_preklad": "Že se chtělo táhnout dál do Burgundska, jak stojí dále",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "326",
+ "strany": [
+  "326",
+  "327"
+ ],
+ "odstavce": [
+  {
+   "text": "Als man nů Grangÿ vnd annder Slos gewunnen vn[d] erobert hatt / Do warent die von Strassburg Vnd annder eynungs herren vnd Stette / des willens vnd der meynunge fürer in Burgunn zů ziechen / Vnd besunder für ein Statt vnd Slos genant Clerua. Vnd do dannen von einem an das annder / damit si Iren sachen vnd dem kriege ein erlich ende geben / Darzů gabent die von Bernn vnd annder ir mittgewanten iren gůten willen / vnd meintent si werent denen von Strassburg iren aller liebsten frunden vnd puntgnossen zů sundern eren vnd liebe us gezogen / bi denen vnd andern woltent si ouch bliben / vnd mit Inen sterben vnd genesen / des Inen von den houptluten von Strassburg herrnn petern Schotten vnd anndern / gar hertziclichen wart gedancket /",
+   "preklad": "Když tedy byly získány a dobyty Granges a jiné hrady, měli Štrasburští a jiní páni a města spolku vůli a úmysl táhnout dál do Burgundska, zvláště k městu a hradu zvanému Clerval a odtud od jednoho k druhému, aby své věci a válce dali čestný konec. K tomu dali Bernští a jiní jejich spojenci svůj dobrý souhlas a řekli, že vytáhli ke zvláštní cti a z lásky ke Štrasburským, svým nejmilejším přátelům a spojencům; u nich a u ostatních že také chtějí zůstat a s nimi žít i umírat. Za to jim hejtmani ze Štrasburku, pan Peter Schott a jiní, velmi srdečně děkovali."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„Clerua“ = patrně Clerval (Doubs) (mimo přepis).",
+  "„eynungs herren vnd Stette“ = páni a města spolku (Dolního spolku); „puntgnossen“ = spojenci.",
+  "Místo pro miniaturu (s. 326) zůstalo prázdné."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

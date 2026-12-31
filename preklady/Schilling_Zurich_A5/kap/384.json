@@ -1,0 +1,29 @@
+{
+ "cislo": 384,
+ "nadpis": "Das die von Bernn das Sloss vnd herrschaft wildeck kouftent",
+ "nadpis_preklad": "Že Bernští koupili hrad a panství Wildegg",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "970",
+ "strany": [
+  "970",
+  "971"
+ ],
+ "odstavce": [
+  {
+   "text": "In dem vorgenanten Jare kouften die von Bernn / d[a]z Slos vnd die herschaft wildeck / Von hansen vnd Thüringen von balmos iren burgern / vmb drü tusent vnd Sechshundert güldin / Die selben von Balmos hatten das vorhin einem von lutzern Namlichen herr Albin von Sillinen Ritter Vmb ein semlich Sum ouch verkouft / da nament die von Bernn den kouff vmb friden vnd růwen willen",
+   "preklad": "Ve zmíněném roce koupili Bernští hrad a panství Wildegg od Hanse a Thüringa von Balmos, svých měšťanů, za tři tisíce šest set zlatých. Tito von Balmos to předtím za stejnou sumu prodali také jednomu z Luzernu, totiž panu Albinovi von Silenen, rytíři. Tu Bernští kvůli pokoji a klidu tuto koupi převzali"
+  },
+  {
+   "text": "Zů iren hannden / vnd wolten den nieman lassen / nach dem dann die selb herschaft vorhin in iren hochen vnd nidern gerichten gelegen was /",
+   "preklad": "do svých rukou a nechtěli ji nikomu přenechat, protože totiž toto panství už předtím leželo v jejich vyšší i nižší soudní pravomoci."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Jména: A 5 „hansen vnd Thüringen von balmos“ (ponecháno von Balmos); „herr Albin von Sillinen Ritter“ = Albin von Silenen z Luzernu (určení mimo přepis). Wildegg v Aargau (mimo přepis).",
+  "„nament … den kouff … Zů iren hannden“ – Bern uplatnil přednostní právo (vstoupil do koupě) jako držitel vrchního i nižšího soudnictví nad panstvím. „d[a]z“ = das.",
+  "„drü tusent vnd Sechshundert güldin“ = 3600 zlatých podle textu.",
+  "Věta pokračuje přes hranici stran 970/971 („friden vnd růwen willen / Zů iren hannden“); druhý odstavec začíná jen velkým Z na nové straně."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

@@ -1,0 +1,25 @@
+{
+ "cislo": 57,
+ "nadpis": "Das der vorgenant von hagenbach denen von Mülhusen in mengen stucken vnder stůnd verräterie vnd bös sachen ze tůnde",
+ "nadpis_preklad": "Že se výše zmíněný von Hagenbach pokoušel vůči Mulhouseským v mnoha věcech o zradu a zlé skutky",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "110",
+ "strany": [
+  "110",
+  "111"
+ ],
+ "odstavce": [
+  {
+   "text": "Eigens gewalts vnd on recht / vnderstůnd er ouch die erber Statt Mülhusen / die mit denen von Bernn vnd Sollottern in puntniss ware[n] vmb ir Statt Schulth[esse]n ampt vnd annder gerechtikeit So si dann von altem herbracht / vnd vom heiligen rich verpfent hatten zů bringen / vnd das mit heimlicher verreterie zů sinen handen ze nemen / uber das Im solichs nit zů stůnd / vnd ouch in dem friden von waltzhůt vnd anndern richtungen verbotten was / Alle bossaftikeit vnd můtwillen / erdacht er gegen biderben lüten von Basel vnd anndern / denen dann die von Mülhusen schuldig warent / vnd mit Inen ze tůnde hatten / Si an Ze reitzen das si Inmassen beswert wurdent / damit si sich dem gewalt sins herren vndergeben soltent / Wann si von des vergangnen kriegs vnd des wegen / das man Inen veilen kouff vnd allen iren gewerbe abwarff / vnd das vil zit vnd Jaren gewert hatt / In gros schulden komen warent / die er am letsten do er si annders nit trengen mocht / gern für si bezalt / wo si sich sinem he[rre]n Vndergeben hettent / Si wolten aber das nit tůn / vnd wart Inen dennocht am letsten durch die von Bern vnd Sollottern ir eidgnossen / vnd etlich annder des Richs herren vnd Stette / iren nachburen mit gelt vnd and[er]m als wit fürgesetzt / das si des halben etwas zů růw kamen / vnd bi dem heiligen riche vnd den geswornen bunden belibent",
+   "preklad": "Z vlastní moci a bez práva se také pokoušel připravit ctihodné město Mulhouse, které bylo ve spolku s Bernskými a Solothurnskými, o úřad městského starosty a další práva, která mělo od pradávna a která mu zastavila Svatá říše, a tajnou zradou je dostat do svých rukou, přestože mu to nepříslušelo a bylo to také zakázáno waldshutským mírem a dalšími narovnáními. Vymýšlel všemožné zlovolnosti a svévole, aby proti nim popudil poctivé lidi z Basileje a jiné, jimž Mulhouseští dlužili a s nimiž měli co do činění. Tím měli být Mulhouseští tak zatíženi, aby se museli poddat moci jeho pána. Kvůli minulé válce a proto, že jim byl zastaven volný trh a všechen jejich obchod a že to trvalo dlouhou dobu a mnoho let, upadli totiž do velkých dluhů. Ty by byl za ně nakonec, když je nemohl přinutit jinak, rád zaplatil, kdyby se byli poddali jeho pánovi. Oni to však udělat nechtěli. A nakonec jim přece jen Bernští a Solothurnští, jejich Spříseženci, a někteří jiní páni a města říše, jejich sousedé, vypomohli penězi a jinými věcmi natolik, že v tom došli poněkud klidu a zůstali při Svaté říši a při odpřisáhnutých spolcích."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„Schulth[esse]n ampt“ = úřad starosty (schultheis = starosta).",
+  "Mulhouse bylo spojencem Bernu a Solothurnu od roku 1466; „des vergangnen kriegs“ = Mulhouseská (Sundgauská) válka 1468 (mimo přepis).",
+  "„veilen kouff“ = volný trh (možnost nakupovat a prodávat).",
+  "„bossaftikeit“ = zloba, zlomyslnost; čtení ověřeno na skenu (s. 111)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

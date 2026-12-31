@@ -1,0 +1,26 @@
+{
+ "cislo": 143,
+ "nadpis": "Das die von Bernn noch me volckes ouch mit einer paner in Burgunn schicktent",
+ "nadpis_preklad": "Že Bernští poslali do Burgundska ještě další lid, také s korouhví",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "269",
+ "strany": [
+  "269",
+  "270",
+  "271"
+ ],
+ "odstavce": [
+  {
+   "text": "Do man nů zů Bernn vernam / wie die iren So verre In Burgunn gezogen / vnd mit den vienden als vast vmbgeben weren / Do wart man betrachten das es gar ein clein volck wider ein semlich gros macht was / Vnd man dauon wol merglichen schaden möcht haben entpfangen / Vnd wurden aber von stund usgezogen Zwey tusent werlicher vnd wol gewopneter mannen Vnd denen für einen houptman zů geben / Peterman von wabern alt Schulth[esse]n zů Bernn / Darzů schickten die von friburg aber ein vennlin mit wol gerüster luten zů Inen / vnd zugen also fürderlich in dem namen gottes us / vnd do si bis gen Nüwenburg kament / Do schribent die von Bernn us dem velde / das si vnd ir getrüwen eidgno[sse]n von Sollottern mit iren panern / us Burgunn zugent vnd am wider ker werent / Vnd kament also zů samen vnd wurden miteinandern ze Ratt / das man für Granson vnd orben ziechen Vnd do ein leger slachen wolt / dann die selben vnd annder Stett vnd Slos / So do vmb gelegen warent / Zů gehortent dem herren von Tschettegion der ein Ratt vnd diener des hertzogen von Burgunn Vnd ouch ein houptman vnd fürer des reisigen zugs In ober Burgunn was / darumb man recht zů dem sinen hatt",
+   "preklad": "Když se v Bernu dozvěděli, že jejich lidé zašli tak daleko do Burgundska a že jsou tak silně obklopeni nepřáteli, začali uvažovat, že je to proti takové velké moci velmi málo lidu a že by se tím dala utrpět značná škoda. Hned tedy znovu povolali dva tisíce bojeschopných a dobře ozbrojených mužů a za hejtmana jim dali Petermana von Wabern, bývalého starostu Bernu. K tomu k nim Fribourgští znovu poslali praporec s dobře vyzbrojenými lidmi. Vytáhli tedy rychle ve jménu Božím. A když přišli až k Neuchâtelu, napsali Bernští z pole, že oni i jejich věrní Spříseženci ze Solothurnu táhnou se svými korouhvemi z Burgundska a jsou na zpáteční cestě. Tak se sešli dohromady a společně se usnesli, že potáhnou před Grandson a Orbe a rozbijí tam ležení. Tato a další města a hrady, které ležely v okolí, totiž patřily pánu z Châteauguyonu, který byl rádcem a služebníkem burgundského vévody a také hejtmanem a velitelem jízdy v Horním Burgundsku. Proto na jeho majetek měli právo."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Rubrika A 5 „noch me volckes ouch mit einer paner“ (s korouhví); text však mluví jen o fribourgském praporci (vennlin). Bern 3 (kap. 167) v rubrice „s praporcem“.",
+  "„Tschettegion“ = Châteauguyon. Pánem z Châteauguyonu byl podle literatury Ludvík Chalonský, který padl 1476 u Grandsonu (viz kap. 253); Hugues de Chalon byl jeho bratr (mimo přepis).",
+  "„Nüwenburg“ = Neuchâtel. „alt Schulth[esse]n“ = bývalý starosta. „orben“ = Orbe.",
+  "„darumb man recht zů dem sinen hatt“ = proto bylo oprávněné sáhnout na jeho majetek (byl nepřítel)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

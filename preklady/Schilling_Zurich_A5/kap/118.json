@@ -1,0 +1,26 @@
+{
+ "cislo": 118,
+ "nadpis": "Das die von lutzern mit einem erlichen volck vnderwegen ouch zů denen von Bernn kament",
+ "nadpis_preklad": "Že Luzernští s úctyhodným počtem lidu cestou také přišli k Bernským",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "211",
+ "strany": [
+  "211",
+  "212"
+ ],
+ "odstavce": [
+  {
+   "text": "Als nů die von Bernn vnd die iren zů samen warent komen / Do zugent si mit denen von friburg Sollottern vnd Biellen von Borrentrut den nechsten wider Erikort zů / yederman gůts můts vnd gantz vnerschrocken / Vnd bleip man der selben nacht in einem dorff hie disenthalb Erikort / Vnd also morndes zoch man für die Statt vnd Slos Erikort / Dann man des vff dem tage zů Basel zů Ratt was worden / Das der hertzog von österrich / darzů Strassburg Basel vnd annder / iren grossen zug von Buchsen vnd anndern mit Inen bringen / vnd man d[a]z leger für Erikort slachen solt / Vnd vnnderwege[n] als man wider Mumpelgart zů kam / Do kament die von lutzern mit einem vennlin / vnd gar einem schönen wolgeordneten volck / vnd slůgent sich angendes zů denen von Bernn vnd vermischletent sich vnder einandern / Vnd zugent also in gantzen brüderlichen trüwen desselben tages / bis für Erikort / vnd kament an der nacht dar / vnd woltent nit me von einandern wichen Vnd slůgent ir leger zů samen / vnd was dennocht nieman vor der Statt / weder von fürsten herren Stetten noch den eidgnos[sen] / Vnd als man spatt an einem Samstag dar was komen / vnd in einem witen velde wider Mumpelgarten lag / do mocht man bi tage weder hütten noch anndern schermen machen noch haben / darzů kam ouch ein grosser regen / vnd regnet durch die gantz nacht / das yederman stan / vnd sich erneren můsten als si mochten / darzů littent si ouch der selben nacht hunger vnd frost / vnd warent dennocht alle frölich",
+   "preklad": "Když se nyní Bernští a jejich lidé sešli, táhli s Fribourgskými, Solothurnskými a Bielskými z Porrentruy nejkratší cestou k Héricourtu, každý dobré mysli a zcela nebojácný. A tu noc se zůstalo v jedné vesnici na této straně před Héricourtem. A tak se nazítří táhlo před město a hrad Héricourt, neboť na jednání v Basileji se usneslo, že vévoda rakouský a k tomu Štrasburk, Basilej a jiní přivezou s sebou svůj velký trén s děly a dalšími věcmi a že se má před Héricourtem rozbít ležení. A cestou, když se přišlo dolů k Montbéliardu, přišli Luzernští s praporcem a velmi krásným, dobře seřazeným lidem, hned se připojili k Bernským a promísili se mezi sebou. A tak táhli téhož dne v naprosté bratrské věrnosti až před Héricourt, dorazili tam v noci, nechtěli se už od sebe odloučit a rozbili svá ležení pospolu. A před městem ještě nikdo nebyl, ani z knížat, pánů a měst, ani ze Spříseženců. A protože se tam přišlo pozdě v sobotu a leželo se na širém poli směrem k Montbéliardu, nebylo už možné za denního světla postavit ani mít chýše ani jiné přístřešky. K tomu přišel také velký déšť a pršelo celou noc, takže všichni museli stát a chránit se, jak mohli. K tomu té noci trpěli také hladem a mrazem, a přesto byli všichni veselí."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„Biellen“; patrně Bielští (Biel/Bienne, spojenec Bernu) (mimo přepis).",
+  "A 5 uvádí usnesení „vff dem tage zů Basel“ (na jednání v Basileji); Bern 3 (kap. 136) jednání nejmenuje.",
+  "Kterou sobotu přišli před Héricourt, text neuvádí; podle kap. 117 Bernští vytáhli 28. 10. a leželi několik dní v Porrentruy, kap. 119 však mluví o asi čtrnácti dnech ležení před bitvou 13. 11. Obléhání Héricourtu začalo podle literatury začátkem listopadu 1474 (mimo přepis, neověřeno).",
+  "„zug von Buchsen“ = trén děl. „sich erneren“ = uchránit se, vydržet.",
+  "Nové čtení ze skenu (kontrola 8. 12. 2026) se od dřívějšího liší: wider → nider; vermischletent → vermischletent. Překlad ponechán podle dřívějšího čtení; tvary s [?] jsou nejisté (písař spojuje l+i tak, že vypadá jako „a“, a e/r/c se snadno zamění)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

@@ -1,0 +1,26 @@
+{
+ "cislo": 360,
+ "nadpis": "Das die von Bernn vnd annder eidgno[sse]n etlich ir knechte vnd Soldner gen liffine[n] Zů denen von vre schicktent /",
+ "nadpis_preklad": "Že Bernští a ostatní Spříseženci poslali do Leventiny k Urijským některé své knechty a žoldnéře",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "913",
+ "strany": [
+  "913",
+  "914",
+  "915"
+ ],
+ "odstavce": [
+  {
+   "text": "Da nů dis alles vergangen was / als hieuor geschriben statt / da schicktent die von vre ir botschaft in alle örter / von Stetten vnd lendern / ouch zů denen von Sollottern vnd friburg / vnd sagtent Inen das glücklich vnd mannlich erobern . So dann die iren / mit hilff des almechtigen gottes / an den lamperschen begangen hatten / als dauor statt / Vnd manten vnd baten daruff die eidgno[sse]n Inen etwas knechten / zů den iren komen lassen zů einem zůsatz vnd widerstand der lamparter vmb das si ir land behalten möchten vnd nit darumb kemend / Also wart Inen zůgesagt von zürich Bernn vnd lutzern / von ieglich[e]r Statt funftzig man / vnd von anndern örtern ouch von Sollottern vnd von friburg xxv man von yeglichem / die zugent mit geordnete[n] houptlüten zů denen von vre / vnd lagent da langezit an der gegenwere / vnd můst ieglich Statt vnd land die iren selber versolden / an der von vre schaden / das was dennocht ein grosse trüw vnd fruntschaft Vnd wart nit destminder da zwüschen von des kungs von franckrich botschaft getrungenlichen darin getedinget / vnd doch in langem nit verfenglichs gemacht / dann die hertzogin bedůcht / das die von vre vnd annder eidgno[sse]n ir sachen Vnd ansprachen / zů gros machten / So wolt si ouch nit Inmassen engegen gan / das die eidgno[sse]n oder annder lüte daran konden ein benügen haben vnd kam darzů das die von vre vnd annder eidgno[sse]n mit Inen wider hin in woltent sin gezogen / dann das ein bestand gemacht wart vnd was nit destminder des küngs botschafft zů Meyland / die arbeit sich in gantzen trüwen als man harnach witer hören wirt",
+   "preklad": "Když tedy toto všechno pominulo, jak je psáno výše, poslali Urijští své poselstvo do všech míst [kantonů], měst i zemí, a také k Solothurnským a Fribourgským, a oznámili jim šťastné a udatné vítězství, jehož jejich lidé s pomocí všemohoucího Boha nad Lombarďany dosáhli, jak stojí výše. A nato Spřísežence vyzvali a prosili, aby poslali k jejich lidem několik knechtů jako posádku a na odpor Lombarďanům, aby si mohli udržet svou zemi a nepřišli o ni. A tak jim Curych, Bern a Luzern přislíbily z každého města padesát mužů a ostatní místa a také Solothurn a Fribourg každé 25 mužů. Ti táhli s ustanovenými hejtmany k Urijským a leželi tam dlouhou dobu v obranném postavení. A každé město a každá země musely své lidi samy platit, bez nákladů pro Urijské; to byla opravdu velká věrnost a přátelství. A nicméně mezitím v té věci naléhavě vyjednávalo poselstvo francouzského krále, a přece se dlouho nedosáhlo ničeho platného, neboť vévodkyni se zdálo, že Urijští a ostatní Spříseženci dělají své věci a nároky příliš velké. Ani ona také nechtěla vyjít vstříc tak, aby s tím Spříseženci nebo jiní lidé mohli být spokojeni. A došlo to tak daleko, že Urijští a s nimi ostatní Spříseženci by byli opět vytáhli dovnitř [do země], kdyby nebylo uzavřeno příměří. A královo poselstvo bylo nicméně v Miláně a se vší věrností se namáhalo, jak bude dále ještě slyšet."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„liffine[n]“ = Leventina, údolí Ticina pod Gotthardem (shodně B3).",
+  "„hertzogin“ = vévodkyně milánská Bona Savojská, regentka za syna Giana Galeazza Sforzu; „küng von franckrich“ = Ludvík XI. (obojí mimo přepis).",
+  "Počty podle textu: Curych, Bern, Luzern po 50 mužích, ostatní místa a Solothurn i Fribourg po 25 (xxv). B3 kap. 412 uvádí 30 mužů a že byli posláni dvakrát a leželi asi 20 týdnů; A 5 látku dělí do kap. 360 a 361 (rozdíl ponechán).",
+  "„versolden“ = platit žold; „verfenglichs“ = nic účinného, nic, co by pomohlo; „bestand“ = příměří."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

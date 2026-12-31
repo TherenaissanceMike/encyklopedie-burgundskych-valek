@@ -1,0 +1,24 @@
+{
+ "cislo": 163,
+ "nadpis": "Das die Statt Grangÿ von denen Von Bernn vnd anndern ouch gewunnen wart /",
+ "nadpis_preklad": "Že Bernští a jiní dobyli také město Granges",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "320",
+ "strany": [
+  "320",
+  "321"
+ ],
+ "odstavce": [
+  {
+   "text": "Darnach zoch man mit dem züge gegen einer Statt vnd Slos genant Grangÿ In willen vnd meynung das mit dem Sturm vnd dem Swert ouch ze erobern Vnd als man das berant vnd ordnungen gemacht hatt / do kament die armen lüte Inen engegen vnd begertent barmhertzikeit vnd gnaden / das man Inen ouch mitteilt In semlicher meynung das die armen lüte bi iren hüsern vnd dem iren bliben / Vnd solt man aber das Slos Sleipfen vnd brönnen / Vnd alle türne vnd muren der Statt nider werffen / Vnd us der Statt ein dorff machen / das beschach aber nit vollkomenlich / dann nieman wolt gern wercken / Doch wart den armen luten des iren vil genomen / Vnd wart gantz Sackman do gemacht",
+   "preklad": "Potom se se sborem táhlo k městu a hradu zvanému Granges, s vůlí a úmyslem dobýt je také útokem a mečem. A když je obklíčili a seřadili se do šiku, vyšli jim vstříc ubozí lidé a prosili o milosrdenství a milost. Té se jim také dostalo s tím ujednáním, že ubozí lidé zůstanou při svých domech a svém majetku, že se však hrad má strhnout a vypálit, všechny věže a zdi města pobořit a z města udělat vesnici. To se však nevykonalo úplně, protože nikdo nechtěl rád pracovat. Přesto bylo ubohým lidem pobráno mnoho z jejich majetku a všechno tam bylo vypleněno."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„Grangÿ“ = Granges (Granges-le-Bourg, Haute-Saône) (mimo přepis).",
+  "„gantz Sackman do gemacht“ = vše vypleněno (Sackmann machen = drancovat). Bern 3 (kap. 189) čte na tomto místě „darman[?]“ a má navíc zmínku o odpočinku vojska ve stínu lesa.",
+  "„Sleipfen“ = strhnout (srovnat se zemí). „wercken“ = pracovat (na bourání)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

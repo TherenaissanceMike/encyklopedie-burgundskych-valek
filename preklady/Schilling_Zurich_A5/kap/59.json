@@ -1,0 +1,22 @@
+{
+ "cislo": 59,
+ "nadpis": "Die antwurt von dem hertzogen von  Burgunn den von Bernn vn[d] Sollottern",
+ "nadpis_preklad": "Odpověď vévody burgundského Bernským a Solothurnským",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "113",
+ "strany": [
+  "113"
+ ],
+ "odstavce": [
+  {
+   "text": "Daruff der hertzog von Burgunn denen von Bernn vnd Sollottern gar ein slecht Vnd hochmütig antwurt gab / er könde annders nit wissen noch verstan / dann das der von hagenbach anders nit tete / dann das zimlich vnd billich / vnd ouch sin sunder will vnd meynung were / vnd was er denen von Mülhusen tete daran beschech Inen recht / dann das von ir schulden wegen were / dauor könde noch wolte er nit sin dann er von den sinen als menigualticlichen angerüft wurde / das er Inen müste gestatten / Sich gein Inen vm[b] ir schulden / wie si möchtent zů behelfen / vnd er könde nit verstan / das die verstentniss / damit wurde bekrencket / mit gar vil hochuertiger worten / die er Inen me dan einmal gap",
+   "preklad": "Na to dal vévoda burgundský Bernským a Solothurnským velmi odbytou a pyšnou odpověď: neví a nechápe nic jiného, než že von Hagenbach nedělá nic než to, co je náležité a správné a co je také jeho [vévodovou] výslovnou vůlí a míněním. Ať činí Mulhouseským cokoli, děje se jim po právu, neboť je to kvůli jejich dluhům. Nemůže a nechce tomu bránit, neboť jeho lidé se na něj tak mnohokrát obrátili, že jim musí dovolit, aby si vůči nim kvůli jejich dluhům pomohli, jak budou moci. A nechápe, že by tím mělo být dorozumění (smlouva) porušeno. [To vše] s velmi mnoha zpupnými slovy, která jim dal [na odpověď] víc než jednou."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„bekrencket“ = porušena, poškozena; A 5 čte zřetelně (Bern 3 kap. 76 [?]).",
+  "„slecht“ = prostá, strohá (odbytá) odpověď."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

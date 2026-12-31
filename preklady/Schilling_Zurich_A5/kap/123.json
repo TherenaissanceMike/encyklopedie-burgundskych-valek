@@ -1,0 +1,23 @@
+{
+ "cislo": 123,
+ "nadpis": "Das die roten Creütze in dem selben zuge von den herschaft luten wurdent ab getan / vnd darnach nit me gefüret noch getrage[n]",
+ "nadpis_preklad": "Že lidé panství [rakouského] v témže tažení odložili červené kříže a potom je už nevedli ani nenosili",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "224",
+ "strany": [
+  "224",
+  "225"
+ ],
+ "odstavce": [
+  {
+   "text": "In disem herzug wurdent die roten Creütze / die man dann yewelten wider die eidgno[sse]n gefüret hatt abgetan vnd die wissen Creütze für ein gemein herzeichen angenomen / vnd hieltent sich des fürsten von östereich[?] vnd annder lüte / in allen sachen als fruntlich vnd erberlich mit den eidgno[sse]n / vnd si hin widerumb mit Inen ouch das erst an dem ende yeglicher teil / dem anndern wol getrüwen / vnd gar ein gůt fruntschaft wart /",
+   "preklad": "V tomto tažení byly odloženy červené kříže, které se dříve vždy nosily proti Spřísežencům, a jako společné vojenské znamení byly přijaty bílé kříže. A lidé knížete rakouského i jiní se ve všech věcech chovali ke Spřísežencům tak přátelsky a poctivě a ti zase k nim, že teprve na tom místě každá strana té druhé dobře důvěřovala a vzniklo velmi dobré přátelství."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Červený kříž byl polním znamením rakouské strany ve válkách se Spříseženci, bílý kříž znamením Spříseženců (mimo přepis); „herzeichen“ = polní znamení.",
+  "Bern 3 (kap. 142) má navíc „vnd gantz vernichtet“ (a zcela zrušeny); A 5 to nemá."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

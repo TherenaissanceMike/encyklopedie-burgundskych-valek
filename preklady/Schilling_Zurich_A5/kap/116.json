@@ -1,0 +1,23 @@
+{
+ "cislo": 116,
+ "nadpis": "Das die von Bernn die von friburg mante[n] mitt Inen gen Erikort[?] zů ziechen",
+ "nadpis_preklad": "Že Bernští vyzvali Fribourgské, aby s nimi táhli k Héricourtu",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "209",
+ "strany": [
+  "209"
+ ],
+ "odstavce": [
+  {
+   "text": "Den fürsichtigen frommen wisen Schulth[esse]n . Reten vnd gemeinen burgern zů friburg / vnnsern besundern lieben brüderlichen frunden vnd getrüwen mitburgern Enbieten wir Schulthes Rete vnd burger ze Bern / vnnser fruntlich gůtwillig dienst / vnd was wir eren vermugent Zůuoran bereit Als wir dann von manung wegen der keiserlichen maiestatt / Zů widerstand dem hertzogen von Burgunn / hoch vnd tieff ermant sind / Vnd wir vnns der vnd annder merglicher sachen halb darein schicken söllen vnd müssen / Darumb so […]nen[?] wir üwer brüderliche liebe . Innkraft dis ofnen briefs / Do hoch vnd tieff wir können oder mögen / Innhalt üwers vnd vnnsers geswornen burgrechten / Das ir vns üwer treffenliche hilff vnd bistand tůn Vnd uff fritag Ze nacht bi vnns vnd den vnnsern / zů nidow oder Biell sin wellent / vnd üch daran deheins wegs nit sumen / als wir vnns zů üwer liebe / Innkraft üwers vnd vnnsers geswornen burgrechten versechen / vnd ir vns schuldig vnd pflichtig sind / Das wellent wir zů der billicheit Vmb üwer brüderliche liebe verdienen / Datum vnder vnnserm Insigel / vff mentag nach der xj^m megden tag Anno lxxiiij^to",
+   "preklad": "Opatrným, řádným, moudrým starostovi, radám a všem měšťanům ve Fribourgu, našim zvláště milým bratrským přátelům a věrným spoluměšťanům, vzkazujeme my, starosta, rady a měšťané v Bernu, svou přátelskou, ochotnou službu a cokoli úctyhodného zmůžeme, předem připraveno. Protože jsme výzvou císařského majestátu vysoce a hluboce vyzváni k odporu proti vévodovi burgundskému a kvůli tomu i kvůli jiným závažným věcem se k tomu máme a musíme přichystat, vyzýváme [?] vaši bratrskou lásku mocí tohoto otevřeného listu, tak vysoce a hluboce, jak umíme a můžeme, podle znění vašeho a našeho odpřisáhnutého měšťanského práva (burgrecht), abyste nám poskytli svou znamenitou pomoc a podporu a v pátek večer byli u nás a našich v Nidau nebo Bielu a nijak se v tom neomeškali, jak se na vaši lásku mocí vašeho a našeho odpřisáhnutého měšťanského práva spoléháme a jak jste nám povinni a zavázáni. To chceme vaší bratrské lásce náležitě oplatit. Dáno pod naší pečetí v pondělí po dni 11 000 panen roku [14]74."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„[…4]nen wir“ – slovo zakryté inkoustovou skvrnou, čitelné jen „…nen“; patrně „manen“ = vyzýváme ke spojenecké pomoci; přeloženo „vyzýváme [?]“.",
+  "Schilling: pondělí po dni 11 000 panen (21. 10., v roce 1474 pátek) = 24. 10. 1474 (juliánský kalendář); „pátek večer“ by pak byl 28. 10. 1474, den odchodu Bernských (kap. 117). List je datován o den dříve než vypovězení nepřátelství (kap. 114) – ponecháno podle textu.",
+  "Nadpis: A 5 čte zřetelně „gen Erikort“, Bern 3 (kap. 134) „Ericurt[?]“."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

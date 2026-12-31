@@ -1,0 +1,20 @@
+{
+ "cislo": 2,
+ "nadpis": "Von einem mannlichen Scharmutzen etlicher knechten von Bernn vn[d] Sollott[er]n",
+ "nadpis_preklad": "O zmužilé šarvátce několika knechtů z Bernu a Solothurnu",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "6",
+ "strany": [
+  "6",
+  "7"
+ ],
+ "odstavce": [
+  {
+   "text": "Vor disen sachen / vnd / e / die zwey hundert man hinab kament / Do warent bi drissig knechten vo[n] Bernn vnd Sollottern vmb Sold zů Mülhusen gelegen / die hatten ouch von den vienden mengerley anreitzen gehebt / Vnd zugen eins mals mit denen von Mülhusen für die Statt / Da kamen die viend von Brunstat harus gein Inen mitt gantzer macht zů ross vnd fůs Vnd vermeintent si gar liechticlich vmb ze bringen Also staltent sich die selben knechte als ritterlich ze were / vnd taten Inen als ein mannlichen widerstand / das die viend wichent / vnd kament ouch etlich vmb / vnd wurden Inen vil rossen erstochen",
+   "preklad": "Před těmito událostmi, dříve než těch dvě stě mužů přišlo dolů, leželo v Mulhouse za žold asi třicet knechtů z Bernu a Solothurnu. I ty nepřátelé všelijak popouzeli. Jednou vytáhli s Mulhouseskými před město. Tu proti nim z Brunstattu vyrazili nepřátelé se vší mocí, jízdou i pěšky, a domnívali se, že je docela snadno pobijí. Tito knechti se však postavili k obraně tak rytířsky a kladli jim tak zmužilý odpor, že nepřátelé ustoupili; někteří [z nich] také zahynuli a mnoho koní jim bylo probodeno."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

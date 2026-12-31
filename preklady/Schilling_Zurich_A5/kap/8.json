@@ -1,0 +1,28 @@
+{
+ "cislo": 8,
+ "nadpis": "Das züllissheim von denen von Bernn vnd Sollottern / in genome[n] vnd gantz verbröntt wartt",
+ "nadpis_preklad": "Že Bernští a Solothurnští dobyli Zillisheim a úplně jej vypálili",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "19",
+ "strany": [
+  "19",
+  "20",
+  "21"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd als die von Bernn vnd Sollottern mit Iren gewanten / dennocht vor Brunstat Im leger ware[n] da lüffen etlich von Inen gen züllissen zů dem Sloss / Vnd gewunnent das von stund an / Vnd viengent die darjnne warent / Vnd brachtent die den houptlüten von Bernn / die liess man durch gottes willen louffen / Si fundent darjnne gar vil gůtes / Dann es gar ein wol erbüwen schön Sloss was / Vnd wartt dasselb Sloss vnd das dorff / darnach angestossen / vnd in grund verbrantt",
+   "preklad": "A když Bernští a Solothurnští se svými spřízněnými ještě leželi v táboře před Brunstattem, vyběhli někteří z nich k hradu v Zillisheimu a hned ho dobyli. Zajali ty, kdo v něm byli, a přivedli je k bernským hejtmanům; ti je pro Boha nechali běžet. Našli v něm velmi mnoho majetku, neboť to byl velmi dobře vystavěný, krásný hrad. A tento hrad i ves byly potom zapáleny a do základů vyhořely."
+  },
+  {
+   "text": "Es lüffen ouch etlich von Bernn vnd Sollottern für ein Starck Sloss genant Frenyngen / vnd woltent da ouch ir heil versůchen / darus wurdent von stund an / Dryg geschossen / der selben einer starb vnd můsten von dannen wichen / Also zugen die viend ouch glich darab / Vnd namen was Inen werden mocht / vnd verbranten das Sloss selber",
+   "preklad": "Někteří z Bernu a Solothurnu vyběhli také k silnému hradu zvanému Froeningen a chtěli tam také zkusit své štěstí. Hned byli odtud tři postřeleni; jeden z nich zemřel a oni odtud museli ustoupit. Nepřátelé pak také ihned odtáhli z hradu, vzali, co mohli pobrat, a sami hrad vypálili."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Frenyngen = Froeningen jz. od Mulhouse (určení mimo přepis). Bern 3 (kap. 14) má na tomto místě jiné jméno, „Eschwilre[?]“ (snad Eschentzwiller); A 5 se shoduje s písní (kap. 12, sloka 6: „Frenyngen ouch nit fry“).",
+  "Zillissen = Zillisheim."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

@@ -1,0 +1,32 @@
+{
+ "cislo": 320,
+ "nadpis": "Das ein hertzog von Meylant in siner eignen kilchen erstochen wartt",
+ "nadpis_preklad": "Že milánského vévodu ubodali v jeho vlastním kostele",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "792",
+ "strany": [
+  "792",
+  "793",
+  "794",
+  "795"
+ ],
+ "odstavce": [
+  {
+   "text": "Vff Santt Steffans tag zů winechten Im lxxvij Jare / wart hertzog Galiatz zů Meylant / in Santt Franciscen kilchen doselbs zů Meylant erstochen Vnd was das die vrsach / Es warent zů Meylant. funff brüder / von gůten alten geslechten wol herkome[n] der selben vordern vnd ouch si / hatten etwas gütern langezit Inngehebt vnd besessen / die wurden Inen durch den hertzogen von Meyland genomen / vnd annder lüten geben / Des appellierten die selben brüder für vnnsern heiligen vatter den Babst vnd gewunnen semlich sachen zem dritten mal vor siner heiligkeit mit recht / Daran wolt sich der hertzog nit keren / vnd tröwt Inen darzů / Sy solten der sachen vor Im nit me gedencken / Er wolt si annders alle darumb hencken / Das clagtent die brüder iren fründen vnd anndern iren gůt gönnern vnd meinten darzů tůn / vnd den hertzogen heimlichen vmb bringen / Vnd hatten vil volckes an sich gehenckt / vnd meinten wann der hertzog also vmbkomen were / So wolten si dann fry sin / vnd keinen herren me han / Vnd also do der hertzog vff dem vorgenanten Santt Steffans tag / mit sinen dienern als er gewonet hatt / In die kilchen kam / Do wart er von der selben brüdern einem erstochen / vnd wart gar ein grosser vfflouff in der kilchen vnd in der Statt Meylant / Aber die so den selben brüdern / zů semlichen sachen Ir Stür vnd Ratt geben hatten / die torsten noch wolten sich des nit vnnderwinden / noch annemen / Vnd wart der selb geteter / gar eins herten tödes ertött vn[d] etlich siner brüdern / Vnd dero so daran schuldig warent ouch / zwar der fromen lüten / was me zů erbarmen / dann des hertzogen / dann er Inen gewalt vnd vnrecht getan hatt",
+   "preklad": "Na den svatého Štěpána o Vánocích roku [14]77 byl vévoda Galiatz milánský ubodán v kostele svatého Františka tamtéž v Miláně. A příčina byla tato: V Miláně bylo pět bratří z dobrých starých rodů, řádného původu. Jejich předkové i oni sami drželi a vlastnili po dlouhý čas nějaké statky. Ty jim milánský vévoda vzal a dal jiným lidem. Proto se titíž bratři odvolali k našemu svatému otci papeži a před jeho svatostí tu věc soudně vyhráli už potřetí. Na to vévoda nechtěl dbát a nadto jim hrozil, že se před ním o té věci už nemají zmiňovat, jinak je za to dá všechny oběsit. Na to si bratři stěžovali svým příbuzným a jiným svým dobrým příznivcům a zamýšleli s tím něco učinit a vévodu tajně zahubit. A získali na svou stranu mnoho lidu a říkali si, že až bude vévoda takto zahuben, chtějí pak být svobodní a nemít už žádného pána. A když tedy vévoda na výše zmíněný den svatého Štěpána přišel se svými služebníky, jak bylo jeho zvykem, do kostela, byl tam jedním z těchto bratří ubodán. A nastalo převeliké pozdvižení v kostele i ve městě Miláně. Ale ti, kteří týmž bratřím k takovým věcem poskytli pomoc a radu, se toho neodvážili ani nechtěli ujmout, ani se k tomu přihlásit. A týž pachatel byl usmrcen převelmi krutou smrtí, a také několik jeho bratří a těch, kdo na tom měli vinu. Těch poctivých lidí bylo věru třeba litovat více než vévody, neboť jim [vévoda] učinil násilí a bezpráví."
+  },
+  {
+   "text": "In dem vorgenanten Jare / Starp ouch herr Friderich pfallentzgraffe By Rine / der sich dann vor etlichen ziten / mit denen von Bernn vnd annd[er]n eidgno[sse]n ouch gar fruntlich gehalten / Vnd sich aber nachmalen / wider die eidgno[sse]n gar treffenlichen gesatzt / vnd vnnderstanden hatt / mit dem hertzogen von Burgunn daran zů sinde / der dann ir tötlicher viend was / als dauor statt",
+   "preklad": "Ve výše zmíněném roce zemřel také pan Fridrich, falckrabě rýnský, který se před časem k Bernským a jiným Spřísežencům choval také velmi přátelsky. Potom se však proti Spřísežencům velmi mocně postavil a snažil se být v tom zajedno s burgundským vévodou, který byl jejich smrtelným nepřítelem, jak stojí výše."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Souběžně Bern 3, kap. 383 a 384: zprávu o smrti falckraběte Fridricha má A 5 v téže kapitole jako samostatný odstavec, Bern 3 jako samostatnou kapitolu.",
+  "Schilling: den sv. Štěpána o Vánocích roku [14]77 = 26. 12. 1476 (rok počítán od Vánoc, juliánský kalendář). Galeazzo Maria Sforza byl zavražděn 26. 12. 1476 (mimo přepis). Jméno „Galiatz“ ponecháno podle pramene.",
+  "Schilling uvádí kostel sv. Františka („Santt Franciscen kilchen“); podle jiných pramenů šlo o kostel sv. Štěpána (Santo Stefano) (nesoulad, mimo přepis). Příběh o pěti bratřích je Schillingova verze; vrahy byli Giovanni Andrea Lampugnani, Girolamo Olgiati a Carlo Visconti (mimo přepis).",
+  "„geteter“ = pachatel. „gůt gönnern“ = příznivcům; Bern 3 (kap. 383) má „andern gemeinen“.",
+  "Falckrabě Fridrich I. Vítězný zemřel 12. 12. 1476 (mimo přepis), tedy podle počítání od Vánoc ještě v roce 1476, ne „ve zmíněném roce“ [14]77 (nesoulad, ponecháno)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

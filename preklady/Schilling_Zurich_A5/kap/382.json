@@ -1,0 +1,22 @@
+{
+ "cislo": 382,
+ "nadpis": "Das die von Bernn die halbe  herschaft Grünenberg kouften",
+ "nadpis_preklad": "Že Bernští koupili polovinu panství Grünenberg",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "969",
+ "strany": [
+  "969"
+ ],
+ "odstavce": [
+  {
+   "text": "In dem vorgenanten Jare / haben ouch die von Bern die halb herrschaft Grünenberg kouft / Von herr hannsen Růdolfen von luternow Ritter / irem burger vmb drü tusent güldin / vnd das vmb friden vnd růwen willen getan / damit es nit in annder hende kem / vnd si ouch dester rüwiger möchten sin / gegen denen von lutzern / die das ouch gern kouft hettent Vnd haben semlich zins vnd gült an ir herschaft Arwangen geleit / die ouch ein vogt verrechnen můss",
+   "preklad": "Ve zmíněném roce koupili Bernští také polovinu panství Grünenberg od pana Hanse Rudolfa von Luternau, rytíře, svého měšťana, za tři tisíce zlatých. Učinili to kvůli pokoji a klidu, aby se nedostalo do cizích rukou a aby také mohli být klidnější vůči Luzernským, kteří by je byli také rádi koupili. Tyto úroky a důchody přiřadili ke svému panství Aarwangen a i ty musí vyúčtovávat fojt."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Jméno: A 5 „herr hannsen Růdolfen von luternow“ = Hans Rudolf von Luternau (podoba Luternau mimo přepis). Grünenberg u Melchnau v bernském Oberaargau; „Arwangen“ = Aarwangen (určení mimo přepis).",
+  "„drü tusent güldin“ = tři tisíce zlatých podle textu. „zins vnd gült“ = úroky a důchody."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

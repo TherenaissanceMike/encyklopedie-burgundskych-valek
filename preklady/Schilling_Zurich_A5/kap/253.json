@@ -1,0 +1,23 @@
+{
+ "cislo": 253,
+ "nadpis": "Das der herr von Tschettegion von einem burger von Bernn vmbbracht wart /",
+ "nadpis_preklad": "Že pán z Châteauguyonu byl zabit jedním bernským měšťanem",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "542",
+ "strany": [
+  "542",
+  "543"
+ ],
+ "odstavce": [
+  {
+   "text": "In dem lies sich gar ein starcker reisiger zůg neben den paneren harin bergs halb / darunder was der herr von Tschettegion / mit verhangtem zoüm / zů glicher wise / als ob si die panern mit gewalt wolten haben genomen / dann si gar nache darzů kamend Do warent die langen Spies ze ring vmb die panern gestalt / nach ordnung der houptlüten vnd vennern die man Inen gar manlichen in die nasen sties / also das si sich bald widerkerten / vnd von dannen ranten / Doch bleip do tott ligen / der herr von Tschettegion / der ein rechter fürst was / vnd von einem burger von Bernn vmb bracht wart / hies hanns von der grůb darzů annder ouch die tott bliben ligen /",
+   "preklad": "Mezitím se od strany hory vedle korouhví přihnal velmi silný jízdní oddíl, v němž byl pán z Châteauguyonu, s popuštěnou uzdou, jako by chtěli korouhve vzít násilím, neboť se dostali velmi blízko k nim. Tu byly podle rozkazu hejtmanů a praporečníků kolem korouhví postaveny do kruhu dlouhé píky, které jim byly velmi chrabře vráženy do nosů, takže se brzy obrátili a tryskem ujížděli pryč. Zůstal tam však ležet mrtvý pán z Châteauguyonu, který byl pravý kníže a jehož zabil jeden bernský měšťan jménem Hans von der Grub, a k tomu zůstali ležet mrtví i další."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„Tschettegion“ = Châteauguyon; Bern 3 (kap. 293) překládá „pán z Châteauguyonu“ a literatura padlého u Grandsonu ztotožňuje s Ludvíkem Chalonským, pánem z Châteauguyonu (mimo přepis).",
+  "Bern 3 (kap. 293) má navíc, že byl „knížetem a hejtmanem v Burgundsku“; A 5 jen „der ein rechter fürst was“ (skutečný kníže). „mit verhangtem zoüm“ = s povolenou uzdou, tryskem. „bergs halb“ = ze strany hory."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

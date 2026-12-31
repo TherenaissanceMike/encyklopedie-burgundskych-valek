@@ -1,0 +1,29 @@
+{
+ "cislo": 294,
+ "nadpis": "Das die von Bernn vnd annder eidgno[sse]n mit iren panern ouch gen Losann zugent",
+ "nadpis_preklad": "Že Bernští a ostatní Spříseženci táhli se svými korouhvemi také do Lausanne",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "680",
+ "strany": [
+  "680",
+  "681",
+  "682"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd als die von Bernn vnd annder eidgno[sse]n mit iren panern ouch gen Losann kament / do was vorhin zem teil Sackman do gemacht / Vnd was man ubriges darnach da vant / nach dem gar vil gůtes in der Statt was / das wart ouch alles genomen / vnd gar wenig do gelassen / vnd wart leider von etlichen snöden büben / vnd nit von den frommen / in semlicher mass mit beroubung der kilchen do gehandlet / das ich die himel kungin magt marien bitten / das si es die fromen Vnd vnschuldigen nit engelten lass / dann es die selben nit mochten gewenden wie vil man darzů tett",
+   "preklad": "Když Bernští a ostatní Spříseženci se svými korouhvemi také přišli do Lausanne, bylo tam už předtím zčásti vypleněno. A co se tam potom ještě našlo, neboť ve městě bylo velmi mnoho majetku, to se také všechno pobralo a zůstalo tam jen velmi málo. Někteří ničemní darebáci, a ne řádní lidé, se tam bohužel dopouštěli loupení v kostelích v takové míře, že prosím nebeskou královnu, pannu Marii, aby to nenechala odpykat řádné a nevinné. Ti tomu totiž nemohli zabránit, ať se proti tomu dělalo sebevíc."
+  },
+  {
+   "text": "In dem vnd als man zů Losann lag Vnd man meint fürrer gen Jenff vnd an annder ende zů ziechen / vnd die nach irem verdienen wit[er] zů schedigen Do kament gar vil herren geistlich Vnd weltlich von dem hus von Safoy / Des glich von Jenff ouch / vnd begerten einer teding vnd fridens / vnd wart souil darin gerett / das man von der Saffoÿern vnd der von Jenff wegen gein denen von Bernn vnd anndern eidgno[sse]n vnd gewanten / ein bestant macht / vnd wart ein tag gen friburg / durch begern des kungs von franckrich dem es ouch zů eren vnd willen beschach / angesatzt / vff Sant Jacobs tags darnach in dem vorgenant Jare / dahin ouch die von Bernn / darzů annder / eidgno[sse]n vnd zů gewannten / von fürsten herren vnd Stetten / mit iren treffenlichen botschaften kament / Vnd solten dann die von Bernn vnd annder eidgno[sse]n Ir ansprachen / beswerungen vnd anligenden sachen / So si wider das hus von Safoÿ vnd die von Jenff hetten / offenbaren / als ouch darnach durch die von Bernn in ir aller namen beschach Vnd man harnach eigentlichen vindet /",
+   "preklad": "Zatímco se leželo v Lausanne a pomýšlelo se na to, že se potáhne dál k Ženevě a na jiná místa a že budou tamní lidé podle svého provinění dále poškozováni, přišlo velmi mnoho duchovních i světských pánů ze savojského domu a také ze Ženevy a žádali o jednání a mír. A vyjednalo se tolik, že bylo za Savojské a Ženevské uzavřeno s Bernskými a ostatními Spříseženci a spřízněnými příměří. Na žádost francouzského krále, jemuž se to také stalo ke cti a po vůli, bylo stanoveno jednání ve Fribourgu na den svatého Jakuba potom v řečeném roce. Přijeli tam i Bernští a k tomu ostatní Spříseženci a spříznění z řad knížat, pánů a měst se svými významnými poselstvy. Tam pak měli Bernští a ostatní Spříseženci přednést své nároky, stížnosti a naléhavé záležitosti, které měli proti savojskému domu a Ženevským. To potom Bernští jménem jich všech také učinili, jak se dále podrobně najde."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Souběžně Bern 3, kap. 351–352. Schilling se v 1. osobě distancuje od loupení kostelů „snöden büben“.",
+  "„wit[er]“ = dále (zkratka -er na konci řádku).",
+  "Den sv. Jakuba 1476 = 25. 7. 1476 (mírový sněm ve Fribourgu, mimo přepis). Rozdíl: A 5 „vorgenant Jare“ bez koncovky (Tobler vorgenanten); Bern 3 má „zemských pánů“, A 5 jen „herren“."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

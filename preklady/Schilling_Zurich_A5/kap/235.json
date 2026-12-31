@@ -1,0 +1,25 @@
+{
+ "cislo": 235,
+ "nadpis": "Das der vorgenant hertzog von Burgunne mitt allem sinem züge vnd gantzer macht für Jungÿ harin zoch",
+ "nadpis_preklad": "Jak výše jmenovaný vévoda burgundský s celým svým trénem a celou mocí táhl přes Jougne sem do země",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "501",
+ "strany": [
+  "501",
+  "502"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd also zoch der wütrich der hertzog von Burgunn mit vnsaglicher grosser macht vnd mit allem sinem züge / von buchsen vnd anndern dingen us Burgunn für Jungÿ harin allenthalben in die Stett vnd dörffer Vnd sunderlich gen orban / gen Bömen / Zů dem heiligen Crütz vnd in die selben art Als er dann allen sinen züg vor dannen gericht vnd geschickt hatt / Als bald man das zů Bernn vernam / do schickt man von stund an me lüten mit einem houptman gen Granson / darzů züg vnd annders damit es nach notdurft wurde versechen / Darzů schreip man ouch dem houptman vnd knechten die zů Iferdun warent / das si sich angendes darnach richtent / vnd den nechsten gen Granson zugent oder har heim vnd si ouch mit Inen nemend Alle büchsen / buluer vnd annder werinen / was si dann mit Inen hinweg bringen möchten / vnd dann die Statt vnd Slos in grund gantz verbranten / vnd was darjnn were damit die viend sich dester minder möchtent enthalten / noch ir wonung haben / als ouch beschach das Inen leider ubel kam als harnach gelütert wirt",
+   "preklad": "A tak ukrutník vévoda burgundský táhl s nevýslovně velkou mocí a s celým svým trénem z děl a dalších věcí z Burgundska přes Jougne sem všude do měst a vesnic, a zvláště do Orbe, do Baulmes, do Sainte-Croix a do toho kraje, jak tam také celý svůj trén předtím nasměroval a poslal. Jakmile se to v Bernu zvědělo, poslalo se hned více lidí s jedním hejtmanem do Grandsonu, k tomu výzbroj a jiné věci, aby byl zaopatřen podle potřeby. K tomu se také psalo hejtmanovi a knechtům, kteří byli v Yverdonu, aby se podle toho hned zařídili a nejkratší cestou táhli do Grandsonu, nebo sem domů, a vzali s sebou také všechna děla, střelný prach a další zbraně, co jen mohou s sebou odvézt, a potom aby město i hrad zcela do základů spálili i s tím, co v nich je, aby se tam nepřátelé mohli tím méně udržet nebo mít své obydlí. To se také stalo, což jim bohužel přišlo zle, jak bude níže vysvětleno."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„für Jungÿ harin“ = přes Jougne sem (průsmyk v Juře).",
+  "„Bömen“ – nejisté určení, snad Baulmes; „Zů dem heiligen Crütz“ = Sainte-Croix (mimo přepis).",
+  "„züg“ zde dvakrát: „mit allem sinem züge von buchsen“ = trén (dělostřelectvo); „allen sinen züg vor dannen gericht vnd geschickt“ = trén poslaný napřed (možné je i „sbor“).",
+  "„Iferdun“ = Yverdon (jiný zápis). „das Inen leider ubel kam“ – zřejmě narážka na to, že yverdonská posádka pak zahynula s grandsonskou."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

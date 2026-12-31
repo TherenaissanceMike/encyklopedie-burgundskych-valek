@@ -1,0 +1,24 @@
+{
+ "cislo": 60,
+ "nadpis": "Die antwurt von dem von hagenbach denen von Bernn vnd Sollottern",
+ "nadpis_preklad": "Odpověď [pána] von Hagenbach Bernským a Solothurnským",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "114",
+ "strany": [
+  "114"
+ ],
+ "odstavce": [
+  {
+   "text": "Des glichen antwurt der von hagenbach Inen ouch vnd meint er tete annders nit / dann das zimlich vnd sins herren von Burgunn will vnd geuallen were / vnd könd noch wolt uber ein nit daruor sin / dann die von Mülhusen müsten ir schulden bezalen / vnd er wolt gern daran sin vnd helfen / das si von sinen vndertanen ouch bezalt wurden / Im was aber des nit ernst / dann er darjnne gar gemach tet Doch wurden ir schulden von den vorgenant[en] frommen herren vnd Stetten bezalt als hieuor statt / Der von hagenbach rett ouch zů mengen malen / die von Bern vnd annder ir fromen eidgno[sse]n werent bůben / Vnd müsten der tagen einest Innen werden wer sin herre von Burgunn were / vnd er wolt noch herr Zů lentzburg zů Burgdorff / nidow oder Thun werden Semlich vnlidig wort vnd sachen / vertrůgent die von Bernn vnd annder eidgno[sse]n / vmb růwen vnd des besten willen / vnd versachent sich wol das in die harr nit me gůts möcht darus erwachsen /",
+   "preklad": "Stejně jim odpověděl i von Hagenbach. Tvrdil, že nedělá nic než to, co je náležité a co je vůlí a přáním jeho pána burgundského, a že tomu vůbec nemůže a nechce bránit: Mulhouseští musí své dluhy zaplatit. On by se prý rád zasadil o to a pomohl, aby také oni dostali zaplaceno od jeho poddaných. Nemyslel to však vážně, neboť si v tom počínal velmi vlažně. Jejich dluhy však zaplatili výše zmínění poctiví páni a města, jak stojí výše. Von Hagenbach také mnohokrát říkal, že Bernští a ostatní, jejich poctiví Spříseženci, jsou darebáci a že jednoho dne musí poznat, kdo je jeho pán burgundský. A on se prý ještě stane pánem v Lenzburgu, v Burgdorfu, v Nidau nebo v Thunu. Taková nesnesitelná slova a věci snášeli Bernští a ostatní Spříseženci kvůli klidu a v nejlepší vůli, ale dobře předvídali, že z toho časem už nemůže vzejít nic dobrého."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„uber ein“ – smysl nejistý, přeloženo „vůbec“.",
+  "„Thun“ = Thun – A 5 čte zřetelně; spolu s Lenzburgem, Burgdorfem a Nidau jde o bernská území (Bern 3 kap. 77 čte „Tann[?]“).",
+  "„bůben“ = darebáci, lotři – urážka, kterou Spříseženci Hagenbachovi neodpustili (popraven 1474; mimo přepis).",
+  "„nit me gůts“ = nic (víc) dobrého; „in die harr“ = na delší dobu."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

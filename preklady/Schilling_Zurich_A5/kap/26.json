@@ -1,0 +1,23 @@
+{
+ "cislo": 26,
+ "nadpis": "Das man semlich ordnungen vnd Satzungen offenlich an dem Cantzel in dem munster vor einem gemeinen volck lesen lies / vnd man den Edlenn frowen einen vorteil erbot",
+ "nadpis_preklad": "Že se taková nařízení a ustanovení dala veřejně číst z kazatelny v münsteru před obecným lidem a že se urozeným paním nabídla přednost",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "43",
+ "strany": [
+  "43"
+ ],
+ "odstavce": [
+  {
+   "text": "Als nů dis ordnungen vnd Satzungen wider ernüwert vnd gesworen wurden / da hatt man lüt darzů geordnet / die daruff lůgen solten / vnd sunderlich der Gericht schriber / Gros weibel vnd die anndern gemeinen weibel alle / die semlichs an die heiligen swůren / vnd ouch das mit recht vertigen můsten Doch wart den Edlenn frowen darjnne ein billicheit vnd vorteil vorbehalten / das si sich mit Berlin / Siden / Edlem gesteine / Gold vnd vech / mit annderm nach irem geuallen / us zeichen Vnd aber bi dem mess der Spitzen vnd Swentzen / Namlich die Swentz ein gemund vff dem herde / vnd die Spitz an den Schůchen / eins vordern gleichs[?] lang an den vingern / Vnd nit lenger / nach Innhalt der Satzung / vnd als annder blibe[n] vnd tragen soltent / vnd wart ouch semlichs an ofnem Cantzel vor aller menglichem gelesen / vnd anndern gemeinen frowe[n] Solicher vorteil / als dauor gesundert / vnd us gescheiden ist verbotten",
+   "preklad": "Když pak byla tato nařízení a ustanovení znovu obnovena a odpřisáhnuta, byli k tomu určeni lidé, kteří na ně měli dohlížet, a to zvláště soudní písař, velký biřic a všichni ostatní obecní biřici; ti to přísahali na svaté [ostatky] a museli to také soudně vymáhat. Urozeným paním v tom však byl vyhrazen náležitý ohled a přednost, že se smějí podle své libosti odlišovat perlami, hedvábím, drahým kamením, zlatem, kožešinami a jinými věcmi. Měly však zůstat u [stanovené] míry špiček a vleček a nosit je jako ostatní, totiž vlečky na píď po zemi a špičky na střevících v délce předního článku prstu, a ne delší, podle znění ustanovení. A to se také přede všemi četlo veřejně z kazatelny a ostatním prostým ženám byla taková přednost, jak je výše zvlášť vyňata a vymezena, zakázána."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„gemund“ = píď, „glich“ = článek prstu (glosář). Vlečka smí přesahovat po zemi o píď, špička střevíce jen o délku předního článku prstu.",
+  "„vech“ = kožešina (Feh, veverčí kožešina); Bern 3 (kap. 42) tu podle svého přepisu překládá „bohatě zlatem“ – A 5 má výslovně zlato a kožešinu. „Berlin“ = perly, v A 5 čteno bez [?].",
+  "„mit recht vertigen“ = soudně stíhat (rechtfertigen); v A 5 bez [?], Bern 3 má nejisté „rechtvertigen[?]“."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

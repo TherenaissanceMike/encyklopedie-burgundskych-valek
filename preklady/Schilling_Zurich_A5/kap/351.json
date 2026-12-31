@@ -1,0 +1,24 @@
+{
+ "cislo": 351,
+ "nadpis": "Von einem heissen vnd warmen Sumer",
+ "nadpis_preklad": "O horkém a teplém létě",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "896",
+ "strany": [
+  "896",
+  "897"
+ ],
+ "odstavce": [
+  {
+   "text": "Darnach in dem nechsten Jare nach der Romfart wart gar ein heisser vnd türrer Sumer / Inmass das merenteils / alle beche vnd brunnen / vff dem lande / vnd ouch in etlichen Stetten abgingen / Dann es me dann in zwölf oder dritzechen wochen aneinandern / nie geregnet / vnd was ouch da zwüsche[n] vast heiss / Doch so wart von gots gnaden ein gůt Jar / an win korn vnd allen früchten / vnd sunderlich So wart der win vast gůt / vnd vmb ein rechten pfennig geben /",
+   "preklad": "Potom v nejbližším roce po římské pouti bylo velmi horké a suché léto, takže téměř všechny potoky a studny na venkově a také v některých městech vyschly, neboť déle než dvanáct nebo třináct týdnů po sobě vůbec nepršelo, a přitom bylo také velmi horko. Přesto byl z Boží milosti dobrý rok na víno, obilí a všechny plodiny; a zvláště víno bylo velmi dobré a prodávalo se za slušnou cenu."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„türrer Sumer“ = suché (dürres) léto; Bern 3 (kap. 403) má „türer“ (drahé).",
+  "„in dem nechsten Jare nach der Romfart“ – po „římské pouti“ 1478 by šlo o léto 1479 (vyvozeno, mimo přepis); Bern 3 bez zmínky o „římské pouti“ ukazuje spíš na léto 1478. Data neopravuji.",
+  "Věta o zvlášť dobrém víně v Bernu 3 chybí."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

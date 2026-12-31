@@ -1,0 +1,23 @@
+{
+ "cislo": 48,
+ "nadpis": "Das man dem fürsten von österich von disen dingen gar treffenlichen schreip",
+ "nadpis_preklad": "Jak se rakouskému knížeti o těchto věcech velmi důrazně napsalo",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "98",
+ "strany": [
+  "98",
+  "99"
+ ],
+ "odstavce": [
+  {
+   "text": "Man schreib ouch von stund an hertzog Sigmunde von österich / die wile er nů in des hertzogen von Burgunn schirm were / vnd der Von höwdorff den eidgno[sse]n die iren nider geworfen / Inen das ir genomen / vnd ein teil schantlich ertöt het / Das er dann den eidgno[sse]n semlichen freuel ableite / Vnd darzů denen von Schafhusen / nach Innhalt der richtung vor waltzhůt troffen / angendes gnůg tete / Vnd ob er das tůn wolt oder nit / angendes darumbe den eidgno[sse]n sin entlich antwurt gebe / Dem nach hatten ouch die von Bern vnd annder eidgno[sse]n / iren vorhoff die Stett am Rine / vnd annder ir passen vnd ortslos besetzet / Vnd allen iren Verwanten von Rotwil / Santt gallen / Schaffhusen AppentZel vnd anndern die alle willig warent / treffenlichen geschriben / Jederman gerüst zů sinde / als lüte die Je meintent Solichem der fürsten gewalt / zů rettunge des iren mannlichen widerstant zů tůnde / vnd sich erzoügen als ir frommen vordern ouch dicke getan hattent",
+   "preklad": "Ihned se také napsalo vévodovi Zikmundovi rakouskému: protože je nyní pod ochranou burgundského vévody a von Heudorf Spřísežencům přepadl jejich lidi, vzal jim jejich majetek a část z nich potupně usmrtil, ať tedy Spřísežencům tento zločin odčiní a k tomu ať ihned dostojí vůči Schaffhausenským obsahu narovnání uzavřeného před Waldshutem. A ať to chce udělat, nebo ne, ať o tom dá Spřísežencům ihned svou konečnou odpověď. Potom také Bernští a ostatní Spříseženci obsadili své předpolí, města na Rýně, i své další průsmyky a pohraniční pevnosti a všem svým spojencům v Rottweilu, Sankt Gallen, Schaffhausenu, Appenzellu a jiným, kteří byli všichni ochotni, důrazně napsali, aby byl každý vyzbrojen a připraven, jakožto lidé, kteří mínili takové moci knížat na záchranu svého [majetku] mužně vzdorovat a zachovat se, jak to jejich stateční předkové také často činili."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„vorhoff“ = předpolí (předsunuté území); A 5 čte zřetelně, Bern 3 (kap. 65) má [?]. „Stett am Rine“ = tzv. lesní města Rheinfelden, Säckingen, Laufenburg a Waldshut (mimo přepis).",
+  "„passen vnd ortslos“ = průsmyky a pohraniční pevnosti (ortslos)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

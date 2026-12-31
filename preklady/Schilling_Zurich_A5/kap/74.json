@@ -1,0 +1,25 @@
+{
+ "cislo": 74,
+ "nadpis": "Das der hertzog von Burgunn wider vom lande für / vnd die vorgenanten botten mit stoltzen worten ab wiset",
+ "nadpis_preklad": "Že vévoda burgundský opět odjel ze země a výše zmíněné posly odbyl pyšnými slovy",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "145",
+ "strany": [
+  "145",
+  "146"
+ ],
+ "odstavce": [
+  {
+   "text": "Do nů die vorgenanten botten / Semliche sachen an den hertzogen von Burgunn hatten bracht / als dann die Instruction hieuor wiset / Da wart Inen wenig gůter antwurt noch Vstrags Vnd wurden uff die zite Im fürer nach ze riten / mit stoltzen worten ab gewisen / Vnd als man meinte er solt etwas zites bliben / vnd das vnd annders Im lande zů gůtem bringen / Da ruste er sich heimlichen zů / vnd machte sich den nechsten us dem lande / wider heim gen Burgunn / vnd lies aber da den Hagenbach nach sinem můtwillen richsnen /",
+   "preklad": "Když tedy výše zmínění poslové přednesli vévodovi burgundskému tyto věci, jak je výše uvádí instrukce, dostalo se jim málo dobré odpovědi i vyřízení. A tehdy jim bylo pyšnými slovy odepřeno jet za ním dál [?]. A když si lidé mysleli, že nějaký čas zůstane a přivede tuto i jiné věci v zemi k dobrému konci, potajmu se vypravil a nejkratší cestou odtáhl ze země zase domů do Burgundska. Hagenbacha tam však po sobě nechal vládnout podle jeho svévole."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Instrukce poslů viz předchozí kapitolu. Karel Smělý projížděl Horními zeměmi (Alsasko, Breisach) na přelomu let 1473/1474 (mimo přepis).",
+  "„Vstrags“ = vyřízení, rozhodnutí (ustrag).",
+  "Na rozdíl od Bernu 3 (kap. 91) chybí v A 5 u Hagenbacha nejasný přídomek „das witen Swin“; A 5 má jen „den Hagenbach“.",
+  "„wurden uff die zite Im fürer nach ze riten mit stoltzen worten ab gewisen“ (odst. 1): nejspíš jim bylo odepřeno jet za vévodou dál; méně pravděpodobné je „byli odbyti s tím, ať za ním jedou dál“."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

@@ -1,0 +1,22 @@
+{
+ "cislo": 201,
+ "nadpis": "Das gar vil Lands herren vnd annder denen von Bernn vnd den anndern Stetten ir Slussel engegen trůgent vnd sich ouch an si willeclichen ergabent",
+ "nadpis_preklad": "Jak velmi mnoho zemských pánů a jiných přinášelo Bernským a ostatním městům své klíče naproti a ochotně se jim také vzdalo",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "415",
+ "strany": [
+  "415",
+  "416"
+ ],
+ "odstavce": [
+  {
+   "text": "So brachten ouch etlich landsherren vnd annder / Ir Slussel zů iren Stetten vnd Slossen / vnd antwurtent die den houptluten vnd Swůren Inen / Etlich liessent sich ouch brantschatzen . So wurden ouch etlich Slos do zwischen ingenomen vnd verbrönt",
+   "preklad": "Také někteří zemští páni a jiní přinesli klíče od svých měst a hradů, předali je hejtmanům a přísahali jim. Někteří se také vykoupili výpalným. Mezitím bylo také několik hradů obsazeno a spáleno."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Kapitola navazuje na poslední větu kap. 200. Proti Bernu 3 (kap. 237) chybí v textu A 5 upřesnění „hejtmanům z Bernu a jiným“; A 5 má jen „houptluten“."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

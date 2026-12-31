@@ -1,0 +1,24 @@
+{
+ "cislo": 76,
+ "nadpis": "Das der genante von Hagenbach sins můtwillens nit abstan wolte",
+ "nadpis_preklad": "Že jmenovaný von Hagenbach nechtěl od své svévole upustit",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "147",
+ "strany": [
+  "147",
+  "148"
+ ],
+ "odstavce": [
+  {
+   "text": "Wo ouch die eidgno[sse]n oder ir zůgewanten / mit yemand ir widersechern oder vienden Zů tagen kament / zů Costentz oder andern enden So nam der selbe von Hagenbach sich des alwegen / wider die eidgno[sse]n us freueler getürstikeit an / mit hochen vnd scharpfen tröw worten vff sinen herren von Burgunn darumb man Im aber nit vil gab / Doch kurtz was alles s[…]gieren tůn vnd lan / dem glich / vnd us solicher hochmütigen[?] freuelkeit siner getäten / Das er ye alle herren Stette vnd gemeinden / verachtet vnd des gemüts was durch sin valschen übungen vnd anslege / die eidgnosschaft zů zerstören / vnd sinem herren das heilig Rich vnd tütsch nacion / vndertenig zů machen / Als des zem dickern male sin eigen wort / zügnüss gabent Wann das der almechtig ewig gotte / So kein bossheit vngestraft latt / Semlichs durch sin barmhertzig mittel fürkomen / vnd Inn vallen lassen wolt / Zů verderben in der grůb / die er anndern gemacht hatt /",
+   "preklad": "Kdykoli také Spříseženci nebo jejich spříznění s některými svými protivníky či nepřáteli přišli na jednání do Kostnice nebo na jiná místa, týž von Hagenbach se toho ze zpupné opovážlivosti vždy ujal proti Spřísežencům, s vysokomyslnými a ostrými výhrůžkami, při nichž se opíral o svého pána burgundského. Na to se však mnoho nedalo. Zkrátka, všechno jeho [vládnutí], konání i nekonání tomu bylo podobné. A z takové pyšné zpupnosti svých činů vždy pohrdal všemi pány, městy a obcemi a měl v úmyslu svými falešnými pletichami a záměry zničit Spříseženstvo a podmanit svému pánu Svatou říši a německý národ, jak o tom mnohokrát svědčila jeho vlastní slova. Jenže všemohoucí věčný Bůh, který žádnou zlobu nenechá bez trestu, tomu chtěl svým milosrdným prostředkem zabránit a nechat ho padnout a zahynout v jámě, kterou vykopal jiným."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„s[…]gieren“ – místo setřené (viz okraje s. 147); podle poznámky k přepisu snad „sin regieren“ = jeho vládnutí; přeloženo „[vládnutí]“.",
+  "A 5 čte „Doch kurtz was alles …“ (= zkrátka), kde Bern 3 (kap. 93) má „doch kreich was“; A 5 také čte zřetelně „getürstikeit“ (opovážlivost) a „des gemüts“.",
+  "Obraz jámy podle Žalmu 7,16 / Přísloví 26,27 (mimo přepis)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

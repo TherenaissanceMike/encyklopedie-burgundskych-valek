@@ -1,0 +1,26 @@
+{
+ "cislo": 44,
+ "nadpis": "Das der hertzog von Burgunn daruff den eidgno[sse]n gar hochmüticlichen schreip",
+ "nadpis_preklad": "Jak burgundský vévoda nato Spřísežencům velmi zpupně napsal",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "94",
+ "strany": [
+  "94",
+  "95"
+ ],
+ "odstavce": [
+  {
+   "text": "Diser sachen vnd des hertzogen von österich nam sich der hertzog von Burgunn an / über das doch die eidgno[sse]n Semlichs / Vmb deheiner siner vordern noch Inn / nie verdienet hatten Vnd über vnd wider das / Sin vatter hertzog phillippus loblicher hocher gedechtnüss vnd er / mit den Erbern Stetten Zürich Bernn / friburg vnd Sollottern / In ewiger / Verschribner vereynung warent / Das doch deheim fürsten eren noch wirden halb zů tůnde zimpt / Vnd schreip daruff den selben handel / vnd was er mit dem fürsten von österich / wider die eidgno[sse]n beslossen / vnd wie er den in sinen schirm / vnd sunderlich wider die Switzer genome[n] hette / mit hochen verachtung / gemeinen eidgno[sse]n stoltzmüticlichen von Stetten vnd lenndern / die man nampt die Switzer / vnd endrette den iren gewonlichen Tittel / des si von altem har von sinem vatter vnd anndern / biderben fürsten herren vnd Stetten / vertragen / wie wol si dennocht von gnaden gottes / der selben endrung vnenteret waren dennocht můstent si von Im also gesmecht werden / dann in der selben missiue zem dritten mal / Vnd an drin orte[n] geschriben stůnd / Das er den hertzogen von österich Sunders wider die Switzer / in sinen schirm genomen hette",
+   "preklad": "Těchto věcí a rakouského vévody se burgundský vévoda ujal, ačkoli si to Spříseženci u žádného z jeho předků ani u něho nikdy nezasloužili, a také navzdory tomu, že jeho otec, vévoda Filip chvályhodné a vznešené paměti, i on byli s ctihodnými městy Curychem, Bernem, Fribourgem a Solothurnem ve věčném, písemně sepsaném spolku. Něco takového se přece pro žádného knížete, má-li dbát na čest a důstojnost, nesluší. A nato o tomto jednání napsal: co proti Spřísežencům s rakouským knížetem ujednal a jak ho přijal pod svou ochranu, a to zvláště proti Švýcarům. S velkým pohrdáním psal zpupně všem Spřísežencům jako „městům a zemím, které se nazývají Švýcaři“ a změnil jim jejich obvyklý titul. Toho byli od jeho otce i od jiných poctivých knížat, pánů a měst odedávna ušetřeni. Ačkoli z Boží milosti touto změnou o čest nepřišli, museli od něho přece takovou potupu snášet. V témže listu totiž stálo třikrát a na třech místech napsáno, že rakouského vévodu přijal pod svou ochranu zvláště proti Švýcarům."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Úmluva Filipa Dobrého s Curychem, Bernem, Fribourgem a Solothurnem z roku 1467 (mimo přepis).",
+  "Oslovení „Switzer“ (Švýcaři) místo obvyklého titulu „eidgno[sse]n“ (Spříseženci) chápali Spříseženci jako urážku; Schilling zdůrazňuje, že stálo v listě třikrát.",
+  "A 5 čte zřetelně „endrette“, „vnenteret“ a „gesmecht“, kde Bern 3 (kap. 61) má nejistá čtení.",
+  "„missiue“ = list, poslaný dopis (missiva).",
+  "„des si … vertragen“ – „vertragen“ s 2. pádem = být něčeho ušetřen (stejně kap. 155 a 372); jiný možný výklad: „titul, který jim … přiznávali“."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

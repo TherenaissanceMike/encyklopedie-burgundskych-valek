@@ -1,0 +1,27 @@
+{
+ "cislo": 330,
+ "nadpis": "Wie der Bischoff vnd lantlüt von wallis / denen von Bernn von der sach wegen gar ernstlich schribentt",
+ "nadpis_preklad": "Jak biskup a zemští příslušníci z Valais psali kvůli té věci Bernským velmi naléhavě",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "821",
+ "strany": [
+  "821",
+  "822",
+  "823"
+ ],
+ "odstavce": [
+  {
+   "text": "Grosmechtigen Strenngen vesten fürsichtigen wisen besundern lieben güten frunde vnd getrüwen puntgnossen / vnnser fruntlich willig dienst / vnd was wir eren vnd gůtz vermügent Siend üwer fürsichtikeit von vnns alwegen zů voran enbotten vnd bereit / Lieben getrüwen puntgno[sse]n / wir vernemen / wie zerstörlicher vnwill / zweytrecht / vnd stösse vff erstanden . sind / Zwüschen üwer lieben vnd gůten fruntschaft / vnd anndern üwern zů gewanten / an eim / Vnd den Strengen vesten üwern eidgno[sse]n vnd iren zů gewanten / annders teils / die vnns vnd gemeiner landschaft / von gantzen trüwen vnd hertzen / nit lieb / Sunder leid sind / vnd gott den almechtigen / Sin liebe můter vnd alles himelsch her / darum bitten das semlich stösse versechen vnd vermitten werden / dann soltent die des wir entsitzen ein fürgang haben / So wer das ein vrsach üwer vnd vnnser aller zerstörung / vnd erfröwen vnnser vienden / der zemal vil wurden / Darumb sunder lieben gůten frunde vnd getrüwen puntgno[sse]n / bitten wir uch / als ir selbs / mit üwer grossen vernunft / die ir von gůter gedechtnüss har gebrucht hand / aber bruchen wellent / vnd ob ützit an den sachen gelegen were / in dem besten verkomen wellent / Wir schriben ouch in glicher mass vnnsern verwanten So wir vernement zů friburg sin / ouch einem Ratt daselbs / vnd bitten üch mit ernst / ob üch bedücht / der sach halb das wir oder vnnser landschaft / ützit darzů tůn solten oder möchten / das nutz brecht / Vns bi disem botten tag vnd nacht wellen lassen wissen / wann womit wir üch vnd gemeiner eidgnosschaft / zů willen nutz vnd eren möchten werden / teten wir vnd gemein vnnser landschaft mit gantzem wille[n] gernn / mit hilff des almechtigen gottes / der vnns alle in frid vnd eren behüt / vnd in sinem schirm lange zit hab / Datum ex Castro n[ost]ro maiorie die ultima februarij Anno lxxvij^o",
+   "preklad": "Velmocní, urození, pevní, prozíraví, moudří, obzvláště milí dobří přátelé a věrní spojenci. Naše přátelské ochotné služby a vše čestné a dobré, čeho jsme schopni, buďtež vaší prozíravosti od nás vždy předem nabídnuty a připraveny. Milí věrní spojenci, slyšíme, jak zhoubná nevole, rozbroje a spory povstaly mezi vámi, našimi milými a dobrými přáteli, a jinými vám spřízněnými na jedné straně a urozenými, pevnými vašimi Spříseženci a jim spřízněnými na straně druhé. To nám a celé naší zemi z celé věrnosti a srdce není milé, nýbrž je nám toho líto, a prosíme všemohoucího Boha, jeho milou matku a všechno nebeské vojsko, aby takovým sporům bylo zabráněno a aby se jim předešlo. Neboť kdyby došlo k tomu, čeho se obáváme, byla by to příčina zkázy vás i nás všech a potěšení našich nepřátel, kterých by pak bylo velmi mnoho. Proto, obzvláště milí dobří přátelé a věrní spojenci, prosíme vás, abyste i sami znovu užili svého velkého rozumu, jehož užíváte, kam až sahá dobrá paměť, a kdyby na těch věcech něco bylo, v nejlepším úmyslu tomu předešli. Píšeme stejně také našim spřízněným, o nichž slyšíme, že jsou ve Fribourgu, a také tamní radě. A naléhavě vás prosíme, kdyby se vám zdálo, že bychom my nebo naše země v té věci měli nebo mohli něco učinit, co by přineslo užitek, dejte nám to ve dne i v noci po tomto poslovi vědět. Neboť čímkoli bychom mohli být vám a celému Spříseženstvu k vůli, užitku a cti, to bychom my a celá naše země s plnou ochotou rádi učinili, s pomocí všemohoucího Boha, jenž nás všechny opatruj v míru a cti a drž nás dlouhý čas ve své ochraně. Dáno na našem hradě Majoria posledního dne února léta [14]77."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Biskupem sionským byl tehdy Walter Supersaxo (mimo přepis).",
+  "„lantlüt von wallis“ = zemští příslušníci (obyvatelé země) Valais; Walliští byli spojenci (puntgnossen) Bernu, ne členy Spříseženstva.",
+  "List se týká sporu kolem „Bláznivého života“ (Saubannerzug) mezi Bernem a jeho spojenci na jedné a vnitřními místy na druhé straně (kap. 321–329). Souběžnou kapitolu Bern 3 nemá.",
+  "„die ultima februarij anno lxxvij“ = 28. 2. 1477 (juliánský kalendář). „ex Castro n[ost]ro maiorie“ = hrad Majorie v Sionu, sídlo biskupa (mimo přepis).",
+  "„als ir selbs“ – smysl nejistý (snad „jak sami umíte“); přeloženo „abyste i sami … užili“."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

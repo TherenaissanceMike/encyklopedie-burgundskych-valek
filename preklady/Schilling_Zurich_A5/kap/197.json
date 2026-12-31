@@ -1,0 +1,23 @@
+{
+ "cislo": 197,
+ "nadpis": "Das Montenach Cudriffin vnd annder Slos gewunnen vnd erobert wurde[n]",
+ "nadpis_preklad": "Jak byly získány a dobyty Montagny, Cudrefin a další hrady",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "400",
+ "strany": [
+  "400",
+  "401"
+ ],
+ "odstavce": [
+  {
+   "text": "Nů als die von Bernn vnd friburg byeinanndern zů Betterlingen lagent / do gewunnent die iren do zwischen etlich Stett vnd Slösser / namlich Montenach Cudriffin vnd annder / ein teil mitt dem Swert die anndern ergabent sich / vnd swůren ouch den beiden Stetten",
+   "preklad": "Když tedy Bernští a Fribourgští leželi společně v Payerne, získali jejich lidé mezitím několik měst a hradů, totiž Montagny, Cudrefin a další, některé mečem; ostatní se vzdaly a také přísahaly oběma městům."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„Montenach“ = Montagny (u Payerne), „Cudriffin“ = Cudrefin (na Neuchâtelském jezeře) (mimo přepis).",
+  "Rozdíl proti Bernu 3 (kap. 232): A 5 nemá závěrečnou větu o množství pobitých nepřátel."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

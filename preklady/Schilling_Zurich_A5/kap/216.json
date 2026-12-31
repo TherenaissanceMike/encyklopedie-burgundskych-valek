@@ -1,0 +1,25 @@
+{
+ "cislo": 216,
+ "nadpis": "Das die Statt vifis ingenomen Vnd geplundert wartt /",
+ "nadpis_preklad": "Jak bylo město Vevey zabráno a vypleněno",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "455",
+ "strany": [
+  "455",
+  "456",
+  "457"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd als man in der wätt was / do zugent etlich from lüte von ober sibental vnd anndern enden gen vifis vnd wolten Inen ouch dancken der smäch vnd schanden Do si denen von Bernn iren herren vnd anndern zů mengen malen mit worten vnd werken erbotten vnd ouch vncristenlich sachen von Inen gemolet vnd vffgeslagen hattent / vnd nament darumb die Statt in vnd plundertent die / Darnach wart die selbe Statt aber gewunnen vnd verbrent / des glich annder Stette vnd Slösser in der selben art ouch / Vnd wurden darinne gar vil lüten erslagen vnd ertött vnd wart Inen ir rechter verdienter lon / dann si sich gar bosclich gehalten / vnd iren gantzen trost vff den hertzogen von Burgunn gesatzt hatten / Vnd woltent die von Bernn noch die iren nit schetzen ·",
+   "preklad": "A když bylo [vojsko] ve Vaudu, táhli někteří stateční lidé z Horního Simmentalu a z dalších končin do Vevey a chtěli se jim také odvděčit za potupu a hanbu, které [Veveyští] mnohokrát slovy i skutky učinili Bernským, jejich pánům, a dalším, a také za nekřesťanské věci, které o nich namalovali a vyvěsili. A proto město zabrali a vyplenili je. Potom bylo totéž město znovu dobyto a spáleno a stejně tak i další města a hrady v tomtéž kraji. A bylo v nich ubito a usmrceno velmi mnoho lidí a dostalo se jim jejich pravé, zasloužené odměny, neboť se chovali velmi zle a veškerou svou naději vložili do vévody burgundského a nechtěli si vážit ani Bernských, ani jejich lidí."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„vifis“ = Vevey (něm. Vivis). Tažení do Vaudu v říjnu 1475; pozdější dobytí a vypálení Vevey v červnu 1476 po bitvě u Murtenu (mimo přepis).",
+  "Rozdíl proti Bernu 3 (kap. 255): A 5 jmenuje jen Horní Simmental „a jiná místa“, Bern 3 navíc Saanen a „jiná bernská panství“.",
+  "„vncristenlich sachen … gemolet vnd vffgeslagen“ – zřejmě hanlivé obrázky a nápisy na Bernské."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

@@ -1,0 +1,31 @@
+{
+ "cislo": 189,
+ "nadpis": "Hienach vindet man den krieg mit dem Grafen von Röymont / vnd von was vrsach wegen man die wätt in nam / vnd was do Von denen von Bern vnd anndern gehandelt wart /",
+ "nadpis_preklad": "Dále najdete válku s hrabětem z Romontu, z jaké příčiny byl zabrán Vaud a co v tom vykonali Bernští a jiní",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "383",
+ "strany": [
+  "383",
+  "384"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd als nů die hertzogin von Safoy in steter übunge vnd anreitzung was / gar mit mengerley sachen / wider die von Bernn vnd friburg / es were mit dem durchzug der Lamparten / oder anndrer heimlicher vnd offenbarlicher tücken / vnd smachheiten / damit die ewigen geswornen punde von ir gebrochen / vnd gantz vernicht wurden",
+   "preklad": "Když tedy vévodkyně savojská stále vyvíjela úsilí a popouzela Bernské a Fribourgské velmi rozmanitými věcmi, ať průtahem Lombarďanů, nebo jinými tajnými i zjevnými úskoky a potupami, čímž byly věčné odpřisáhnuté smlouvy z její strany porušeny a zcela zničeny,"
+  },
+  {
+   "text": "Do werent die von Bernn vnd von friburg mit dem hus von Safoy alweg gernn in der alten gůten früntschaft vnd bi iren geswornen punden bliben / Vnd wurdent si erbarmen die Jungen kinde vnd fürsten von Safoy / die aber des regiments nit gewaltig warent / dann die hertzogin das mit etlichen / der si nit vil eren in der hand hatt / durch die selbe[…1] wart gar schantlich vnd übel geregiert / alles zů schaden vnd abbruch des vorgenanten hertzogtůmus / das des gar menigualticlichen durch ir vntrüw vnd verreterie willen / engolten hat als man harnach vindet / Dann si zů allen ziten mit iren vngetrüwen bösen räten daruff stůnd vnd ging / wie si die von Bernn vnd annder eidgnos[sen] hette mögen in des wütrichs vnd blůt vergiessers des Burgunners gewalt bringen / das ir von gotz gnaden nit geriett",
+   "preklad": "byli by přesto Bernští a Fribourgští vždy rádi zůstali s domem savojským ve starém dobrém přátelství a při svých odpřisáhnutých smlouvách. Bylo jim líto mladých dětí a knížat savojských, která však neměla vládu ve své moci. Neboť vévodkyně ji držela v rukou s některými lidmi, kteří jí nedělali mnoho cti, a skrze tytéž lidi se vládlo velmi hanebně a zle, všechno ke škodě a újmě zmíněného vévodství, které na to pro její věrolomnost a zradu mnohonásobně doplatilo, jak najdete dále. Neboť po všechny časy se svými nevěrnými zlými rádci usilovala o to, jak by mohla Bernské a ostatní Spřísežence dostat do moci toho ukrutníka a prolévače krve, Burgunďana, což se jí z Boží milosti nezdařilo."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„die wätt“ = Vaud (Waadt). Hrabě z Romontu = Jakub Savojský (Jacques de Savoie), pán Vaudu, bratr zesnulého vévody Amadea IX., švagr vévodkyně Jolandy (mimo přepis).",
+  "„die Jungen kinde vnd fürsten von Safoy“ = nezletilý vévoda Filibert I. a jeho sourozenci (mimo přepis).",
+  "„das mit etlichen / der si nit vil eren in der hand hatt“ = vládu držela v rukou s některými lidmi, kteří jí nedělali mnoho cti („der si nit vil eren“ je vsuvka bez slovesa). Za „durch die selbe“ je v přepisu nečitelné místo […1]; smysl je jasný („durch die selben“).",
+  "Rozdíl proti Bernu 3 (kap. 224): tam vévodkyně vládne „podle své vlastní vůle“ a vévodství trpí „pro její nevěrnost a jiné věci“; A 5 má „vntrüw vnd verreterie“ = věrolomnost a zradu.",
+  "„lampartern“ = Lombarďané (průtah lombardských žoldnéřů Savojskem k Burgunďanům).",
+  "Odstavec „Do werent die von Bernn …“ začíná v rukopisu iniciálou D (s. 383/11); překlad rozdělen podle ní (8. 12. 2026)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

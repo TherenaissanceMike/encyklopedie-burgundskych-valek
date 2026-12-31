@@ -1,0 +1,24 @@
+{
+ "cislo": 159,
+ "nadpis": "Das die von Bernn denen von Strassburg gar fruntlich zů sagten / als harnach statt /",
+ "nadpis_preklad": "Že Bernští to Štrasburským velmi přátelsky přislíbili, jak stojí dále",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "313",
+ "strany": [
+  "313",
+  "314"
+ ],
+ "odstavce": [
+  {
+   "text": "Solich bitt vnd vermanen der frommen Statt Von Strassburg / ward denen von Bernn zů hertzen gan / vnd wurden betrachten / den grossen costen müg vnd arbeit / So dann ein Statt von Strassburg zů allen ziten mit Inen vnd anndern eidgno[sse]n gehebt hett / Vnd besunders von des wegen / das der von Bern koufleüt vnd annder von eidgno[sse]n in kurtzen ziten durch si mit gar grossem costen entschüt vnd erlöst warent worde[n] Als si dann der von höiwdorff vff dem Rine / nider geworffen vnd gevangen hatt / Von der vnd ander sachen vnd gůteten wegen / vnd öuch darumb si als wol als annder / mit dem hertzogen von Burgunn in offner vientschaft stůnden / vnd dem kriege gern ein ende hetten geben / do sagtent si denen von Strassburg gar fruntlichen zů / Si wolten Inen einen gůten zů schůp vnd hilff tůn / Vnd doch nit me dann von vier hundert mannen nach irem begeren Sold nemen Vnd was si Inen darüber santen do woltent si von Inen keins Soldes / des Inen die von Strassburg gar grossen danck sagten Vnd also zugent die von Bernn von stund an Tusent wol gewapneter vnd Streitbarer mannen mit einem venli us Vnd gabent denen zů einem houptman herr niclausen von Diesbach Rittern / vnd nament doch nit me Soldes / Dann von vier hundert mannen als vor statt Desglich gaben Inen die von Sollottern ouch annderthalb hundert man vmb Sold mit einem vennli / Die waren ouch bi denen von Bernn / Vnd hatten miteinandern lieb vnd leid / als si dann yewelten getan hand /",
+   "preklad": "Tato prosba a výzva poctivého města Štrasburk šly Bernským k srdci. Uvážili velké náklady, námahu a práci, které město Štrasburk vždy s nimi a s jinými Spříseženci mělo, a zvláště to, že kupci z Bernu a jiní ze Spříseženstva byli před krátkým časem jeho zásluhou a s velmi velkými náklady vysvobozeni a vykoupeni, když je [pán] von Heudorf na Rýně přepadl a zajal. Kvůli tomu i kvůli jiným věcem a dobrodiním, a také proto, že oni stejně jako jiní byli s vévodou burgundským v otevřeném nepřátelství a rádi by válku ukončili, přislíbili Štrasburským velmi přátelsky, že jim poskytnou dobrou posilu a pomoc. Přitom ale chtěli brát žold jen na čtyři sta mužů, podle jejich žádosti, a za ty, které jim pošlou navíc, od nich nechtěli žádný žold. Za to jim Štrasburští velmi děkovali. A tak Bernští ihned vytáhli s tisícem dobře vyzbrojených a bojeschopných mužů s jedním praporcem a dali jim za hejtmana pana Niclause von Diesbach, rytíře. Žold však nebrali na víc než na čtyři sta mužů, jak stojí výše. Stejně tak jim Solothurnští dali za žold také sto padesát mužů s jedním praporcem. Ti byli také u Bernských a sdíleli s nimi dobré i zlé, jak to činívali odedávna."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„der von höiwdorff“ = Heudorf (pan Bilgrin, viz kap. 40 a 69); o přepadení kupců na Rýně a jejich vysvobození Štrasburskými viz kap. 50–54.",
+  "„einen gůten zů schůp vnd hilff“ = dobrou posilu a pomoc. „yewelten“ = odedávna.",
+  "„Streitbarer mannen“ = bojeschopných mužů; „venli“ = praporec (pracovní doplněk glosáře)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

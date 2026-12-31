@@ -1,0 +1,156 @@
+{
+ "cislo": 125,
+ "nadpis": "Hienach statt ein lied von dem vorgenant[en] zug vnd Streite / wie es zů Erikoret ergangen ist",
+ "nadpis_preklad": "Zde stojí píseň o výše jmenovaném tažení a boji, jak se to u Héricourtu událo",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "228",
+ "strany": [
+  "228",
+  "229",
+  "230",
+  "231",
+  "232",
+  "233",
+  "234",
+  "235"
+ ],
+ "odstavce": [
+  {
+   "text": "Nů wil ich aber singen / vnd tichten ob ich kan / Gott well das vnns gelinge / damit so heb ich an / hertzog Sigmund von österrich / der hatt sich wol besinnet / als es wil duncken mich",
+   "preklad": "Nyní chci opět zpívat / a skládat, budu-li umět. / Bůh dej, ať se nám to zdaří, / a tak tedy začínám. / Vévoda Zikmund rakouský / ten si to dobře rozmyslel, / jak se mi zdá."
+  },
+  {
+   "text": "Er hatt den pund verstricket / Es was vast an der zit / Damit hatt er erkicket / Sin land vnd ouch sin lut / die sach man alle trurig stan / Si vorchten also sere / Das si Inn můsten lan",
+   "preklad": "Pevně se spojil ve spolek, / byl na to nejvyšší čas. / Tím oživil / svou zemi i své lidi. / Bylo je vidět, jak všichni smutně stojí, / tak velmi se báli, / že ho budou muset opustit."
+  },
+  {
+   "text": "Er hatt sich lassen richten / Mit den eidgenossen gůt / den alten krieg. lassen slichten / danck hab das edel blůt / wann si sind ouch gar fromelüt / das hört man von Inn sagen / in allen landen wit /",
+   "preklad": "Dal se smířit / s dobrými Spříseženci / a starou válku dal urovnat. / Dík buď té urozené krvi! / Vždyť jsou to také velmi řádní lidé, / to je o nich slyšet vyprávět / široko ve všech zemích."
+  },
+  {
+   "text": "Der pund der wart verslossen / gar heimlich vnd gar still / das hatt gar menchen verdrossen / der darumb wist nit vil / der yetz wol sicht die rechten mer / Wie man zů samen zuchet / von allen landen her /",
+   "preklad": "Spolek byl uzavřen / velmi tajně a velmi tiše. / To mnohého velmi mrzelo, / kdo o tom mnoho nevěděl; / ten teď dobře vidí, oč vskutku jde, / jak se táhne dohromady / ze všech zemí."
+  },
+  {
+   "text": "Do heim wil nieman bliben / das ist ein frömder synn / Si haben můt vertriben / den hertzog von Burgynn / Man spricht er si ein solicher man / Vnd was er hüt verheisset / Morn si er brüchig dran /",
+   "preklad": "Doma nechce nikdo zůstat, / to je podivná mysl. / Mají v úmyslu vyhnat / vévodu burgundského. / Říká se, že je to takový muž: / co dnes slíbí, / to zítra poruší."
+  },
+  {
+   "text": "Ein zug ist zů samen keret / Im Suntkow überal / der huff hatt sich gemeret / vor Erikoret Im tal / Vil me dann xviij^m man / vil karren vnd vil wägen / Das ichs nit zellen kan /",
+   "preklad": "Vojsko se sešlo / všude v Sundgau, / houf se rozmnožil / před Héricourtem v údolí, / mnohem víc než 18 000 mužů, / mnoho kár a mnoho vozů, / že je nedokážu spočítat."
+  },
+  {
+   "text": "Der edel Bischoff kame / Mit Strassburg also gůtt Slettstatt er mit Im name / die warent alle gemůt / Si hattent all rott angeleit / Die von Colmar kament gezogen / In rott vnd blaws becleit",
+   "preklad": "Urozený biskup přišel / s dobrým Štrasburkem, / Sélestat vzal s sebou; / ti byli všichni odhodlaní, / všichni si oblékli červené. / Colmarští přitáhli / oděni v červeném a modrém."
+  },
+  {
+   "text": "Von keisersperg die clůgen / die kament dar zů hand / Ein liferie si an trůgen / vnd alsant ein gewant / desglichen Breisach an dem Rin / die zwischen Strassburg vnd Basel / die kament alle dahin",
+   "preklad": "Z Kaysersbergu ti úhlední / tam přišli hned, / nosili jednu livrej / a všichni týž oděv, / právě tak Breisach na Rýně. / Ti mezi Štrasburkem a Basilejí, / ti všichni tam přišli."
+  },
+  {
+   "text": "Lob hör ich friburg iechen / die warent gar wol gemůt / Man hatt si gernn gesechen / Ir harnesch der was gůt / Es was gar ein hübsche schar / wo si Im volck vmb zugen / man nam ir eben war /",
+   "preklad": "Slyším vzdávat chválu Freiburgu, / ti byli velmi dobré mysli, / každý je rád viděl, / jejich zbroj byla dobrá. / Byl to velmi pěkný oddíl; / kde mezi lidem procházeli, / každý na ně dobře hleděl."
+  },
+  {
+   "text": "Villingen kam gar balde In wiss vnd ouch in blow vnd waltzhůt mit dem walde / becleit in swartzes da / vnd lindow in wisses vnd ouch in grün / Von Basel kam gezogen / Gar menig man so kün /",
+   "preklad": "Villingen přišel velmi brzy, / v bílém a také v modrém, / a Waldshut se Schwarzwaldem / tam byl oděn v černém / a Lindau v bílém a také v zeleném. / Z Basileje přitáhl / velmi mnohý tak smělý muž."
+  },
+  {
+   "text": "Darzů Swoben vnd vil annder Stett / Schaffhusen Rotwil vnd Meinstett / Solt ich loben ir ist vil / Überlingen vnd Biberach / Rauespurg kam gegangen / Costentz man ouch do sach",
+   "preklad": "K tomu Švábové a mnohá jiná města, / Schaffhausen, Rottweil a Meinstett [?]; / kdybych je měl chválit, je jich mnoho. / Überlingen a Biberach, / Ravensburg přikráčel, / také Kostnici tam bylo vidět."
+  },
+  {
+   "text": "Zurich mit grossem schalle / Switz Sollottern vnd Bernn / vnd frowenfelt kam balde / Glarus Zug vnd lutzern / vnd sust us Switz vil annder Stett / die eidgnossen můs man loben wer si gesechen hett /",
+   "preklad": "Curych s velkým halasem, / Schwyz, Solothurn a Bern, / i Frauenfeld přišel brzy, / Glarus, Zug a Luzern, / a jinak ze Švýcar mnoho jiných měst. / Spřísežence musí chválit, / kdo je viděl."
+  },
+  {
+   "text": "Vff si tett man vast lůgen / es was von volck ein kern / Vil harnesch si an trůgen / man sach si komen gernn / Si worent all starck lang vnd gros / Im her han ich nit gesechen / von grösse ir genoss",
+   "preklad": "Na ně se velmi hledělo, / bylo to jádro lidu. / Nosili mnoho zbroje, / rádi je viděli přicházet. / Byli všichni silní, vysocí a velcí, / ve vojsku jsem neviděl / velikostí jim rovné."
+  },
+  {
+   "text": "Ein wagenburg wart geslagen / vor Erikoret so satt / Vil zelt sach man vff ragen / als ob es wer ein Statt / darnach grůb man die buchsen in / darus schos man gar sere / durch die muren hin",
+   "preklad": "Vozová hradba byla postavena / před Héricourtem tak pevně, / mnoho stanů bylo vidět čnít, / jako by to bylo město. / Potom se zakopala děla / a z nich se velmi silně střílelo / skrz zdi dovnitř."
+  },
+  {
+   "text": "Das hatt die walchen verdrossen / vnd ouch die lamp[ar]tare / das man so vil hatt geschossen / xx^m kament dare / Vnd woltent die wagenburg gewunnen han / Do man ir Innen ist worden / do blies man frölich dran /",
+   "preklad": "To rozmrzelo Vlachy / a také Lombarďany, / že se tolik střílelo. / Přišlo jich tam 20 000 / a chtěli dobýt vozovou hradbu. / Když se o nich dozvěděli, / tu se vesele zatroubilo k útoku."
+  },
+  {
+   "text": "Der reisig zug ilt balde / Si warent gar gemůt / vnd sachentz vor dem walde / Glitzern Im harnesch gůtt / Si ranten zů Inn in sneller il / das fůs volck zoch gar balde / Ir was ouch also vil",
+   "preklad": "Jízdní oddíl rychle spěchal, / byli velmi odhodlaní / a viděli je před lesem / blýskat se v dobré zbroji. / Hnali se k nim v rychlém spěchu, / pěší táhli velmi brzy za nimi, / i těch bylo tak mnoho."
+  },
+  {
+   "text": "Wer hinden nach ist gangen / der wer gern der vorderest gesin / Si hatten gros verlangen / als zů den walche[n] hin / Si liffen als der si hett geiagt / Als vil ist ir darkomen / man sach ir keinen verzagt /",
+   "preklad": "Kdo šel vzadu, / ten by byl rád býval nejpřednější, / velice toužili / [dostat se] tam k Vlachům. / Běželi, jako by je někdo hnal, / tolik jich tam přišlo, / nebylo vidět ani jednoho zbabělého."
+  },
+  {
+   "text": "Die frommen eidgenossen / die sumtent sich nit lang / Streitens si sich vermassen / Ich lobs in minem gesang / Si nament zů hilff Sant vrsen schon / Vnd der von Bernn wortzeichen / Sant vintzentzen rüftentz an",
+   "preklad": "Řádní Spříseženci / se dlouho nemeškali, / odvážili se boje. / Chválím je ve svém zpěvu. / Vzali si na pomoc svatého Ursa / a jako heslo Bernských / vzývali svatého Vincence."
+  },
+  {
+   "text": "Do man die walchen sach vff brechen / Das also mechtig her / do geriett man si erstechen / do fluchent si so sere / des kament si in grosse nott / Vil me dann zwentzig hundert / die wurdent geslagen tott /",
+   "preklad": "Když uviděli Vlachy dávat se na odchod [?], / to tak mocné vojsko, / tu je začali probodávat. / Tu tak velmi utíkali, / z toho se dostali do velké nouze. / Mnohem víc než dvacet set / jich bylo pobito."
+  },
+  {
+   "text": "Si lagen in den hursten / Im veld vnd an der strass / nach streichen begond si tursten / man sach si also blos / Sy wurden all gezogen ab / Vff karren vnd vff wegen / leit man do iro hab /",
+   "preklad": "Leželi v křoví, / v poli i u cesty, / po ranách začali žíznit. / Bylo je vidět tak nahé, / byli všichni svlečeni. / Na káry a na vozy / se tam naložil jejich majetek."
+  },
+  {
+   "text": "Des mag man sich wol frowen / durch stochen wart ir hut / zerhacket vnd zerhowen / als ob si werent krut / wol me dann einer milen lang / Vand man si erstochen ligen / was Inen ein grosse schand",
+   "preklad": "Z toho se člověk může dobře radovat, / probodána byla jejich kůže, / rozsekána a rozřezána, / jako by byli zelí. / Jistě víc než míli daleko / je nalézali probodené ležet; / to jim byla velká hanba."
+  },
+  {
+   "text": "Man hatt Inen angewunnen Ir wagenburg vnd ir Spis / Vnd si darus getrungen / des hand die Berner pris / vnd darzů annder fromme lut / Was man Inn hat angewunnen / das leit man in die büt /",
+   "preklad": "Dobyli na nich / jejich vozovou hradbu a jejich jídlo / a vytlačili je odtamtud. / Za to mají Bernští chválu / a k tomu i jiní řádní lidé. / Co se na nich dobylo, / to se vložilo do kořisti."
+  },
+  {
+   "text": "Ir wart gar vil geuangen / erstochen me dann man went / vil glenen vnd ouch stangen / die lagent do zerrent / als ob si werent dar gespreit / Ir ist nie keiner dar komen / der vor streichen wer gefreyt",
+   "preklad": "Bylo jich zajato velmi mnoho, / probodeno víc, než se míní. / Mnoho kopí (glenen) a také tyčí / tam leželo rozházeno, / jako by je tam byli rozestlali. / Žádný z nich tam nepřišel, / kdo by byl před ranami uchráněn."
+  },
+  {
+   "text": "Do man erstach die Summe / vnd lagen in blůtes floss / do kert man sich wider vmbe / Gen Erikort zů dem Sloss Vnd schos man noch vil me daran / Von den die Statt solt entschuttet sin / die lagen uff dem plan /",
+   "preklad": "Když byl ten počet probodán / a leželi v proudech krve, / tu se obrátilo zase zpátky / k Héricourtu k hradu / a znovu se na něj mnoho střílelo. / Ti, od nichž mělo být město vyproštěno, / leželi na pláni."
+  },
+  {
+   "text": "Sy wurden des bald Innen / Zů Erikort in dem Sloss / do stůnden si an den zynnen / vnd růften ein friden harus / vnd batent durch got mit worten süss / Das man si wolt vffnemen / vnd Inen das leben lies /",
+   "preklad": "Brzy se o tom dozvěděli / v Héricourtu na hradě, / tu stáli na cimbuří / a volali ven o mír / a prosili pro Boha sladkými slovy, / aby je vzali na milost / a nechali jim život."
+  },
+  {
+   "text": "Der adel der was gütig / vnd ouch darzů stet / Sy woltent nit sin wütig / Der bitt so man Inn tet / Vierd / halb hundert lies man zem Slos harus / das venli vo[n] österriche / Stackt man zem höchsten us /",
+   "preklad": "Šlechta byla dobrotivá / a k tomu také stálá, / nechtěla být zuřivá / k prosbě, kterou jí přednesli. / Tři sta padesát jich pustili z hradu ven. / Rakouský praporec / vystrčili na nejvyšším místě."
+  },
+  {
+   "text": "Vil kürisser was darunder / mit aller iro hab / Es ist ein seltzen wunder / das man si nit zoch ab / man nam Inn weder gros noch clein / Do man das Sloss besatzte / do zoch man wider heim",
+   "preklad": "Bylo mezi nimi mnoho těžkých jezdců (kürisser) / se vším svým majetkem. / Je to podivuhodný div, / že je nesvlékli [z odění]. / Nevzali jim nic velkého ani malého. / Když se hrad obsadil, / táhlo se zase domů."
+  },
+  {
+   "text": "Tusent vnd vierhundert Jar / Vnd vier vnd Sibentzig man zalt / Sider Cristus geburt für war / Do man die walchen valt / vff Sonnentag nach Sant martins tag / nit verre von Erikorte do ist beschechen die slacht /",
+   "preklad": "Tisíc a čtyři sta let / a sedmdesát čtyři se počítá / od Kristova narození, to je jisté, / když byli poraženi Vlaši. / V neděli po dni svatého Martina / nedaleko od Héricourtu, / tam se stala ta bitva."
+  },
+  {
+   "text": "Der vns dis lied hatt gedicht / von disem zug so clůg / der was selber bi der geschicht / do man die walchen erslůg / Vitt weber ist ouch er genant / Zů friburg Im Brissgowe / ist er gar wol erkant / Amen",
+   "preklad": "Kdo nám tuto píseň složil / o tomto tažení tak důmyslně, / ten byl sám u té události, / když byli pobiti Vlaši. / Jmenuje se Vit Weber, / ve Freiburgu im Breisgau / je velmi dobře znám. Amen."
+  },
+  {
+   "text": "Darnach als der Streit vnd Slacht vor Erikort ergangen vnd beschechen was / do lagent in dem Stetlin zů Sant Bolliten etwas lamparter vnd Bickarten das zů verhüten / die selben hatten gar vil armer priestern vnd puren vom Sunckow darjnn herticlich geuangen / Als die selben schölmen dis ding vernament / do entblundertent si das Stettlin vnd die armen lute miteinandern / vnd stiessen / Das mit füre an vnd wart gantz verbrönt / vnd die armen geuangne[n] als vnschuldig marterer ouch / vnd zugent also schantlich vnd vnerlich von dannen",
+   "preklad": "Potom, když boj a bitva před Héricourtem proběhly a skončily, leželi v městečku Saint-Hippolyte nějací Lombarďané a Pikarďané, aby je střežili. Ti v něm tvrdě drželi velmi mnoho ubohých zajatých kněží a sedláků ze Sundgau. Když se tito darebáci o tom dozvěděli, vyplenili dohromady městečko i ubohé lidi a [městečko] zapálili. A bylo zcela spáleno a s ním i ubozí zajatci jako nevinní mučedníci. A tak odtud odtáhli hanebně a nečestně."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Píseň Veita Webera (Vitt weber) z Freiburgu im Breisgau, který byl podle poslední sloky u bitvy sám. V rukopisu psána jako próza, každá sloka se zdobenou iniciálou; přeloženo po slokách bez rýmu.",
+  "„vff Sonnentag nach Sant martins tag“ 1474 = 13. 11. 1474 (juliánský kalendář).",
+  "Čísla v písni ponechána, jak stojí: přes 18 000 mužů spojeného vojska, 20 000 nepřátel, „Vil me dann zwentzig hundert“ = mnohem víc než 2 000 padlých, 350 propuštěných z hradu. Bern 3 (kap. 145) má v 19. sloce „wol me dann drithalb tusent“ (přes 2 500).",
+  "Odchylky A 5 od Bernu 3: sl. 2 „verstricket“ (uzavřel, svázal; Bern 3 „versterket“ posílil) a zřetelné „erkicket“ (= erquicket, potěšil); sl. 5 „Si haben můt vertriben“ (mají v úmyslu vyhnat; Bern 3 „mit“) a „Morn si er brüchig dran“ (zítra to poruší; Bern 3 „trurig“ = lituje); sl. 6 „huff“ (Bern 3 „züg“); sl. 8 „clůgen“ (úhlední, pěkně vystrojení; též chytří; Bern 3 „tügen“); sl. 15 „do blies man frölich dran“ (troubilo se; Bern 3 „gieng man“); sl. 16 „als zů den walche[n] hin“; sl. 19 „do fluchent si“ (prchali; Bern 3 „schucken[?]“); sl. 20 „hursten“ (křoví; Bern 3 „wüsten“) a „blos“ (holí, svlečení; Bern 3 „blass“); sl. 24 „die Summe“ (ten počet; Bern 3 „Bůbe“) a „Von den die Statt solt entschuttet sin“; sl. 29 „so clůg“ (Bern 3 „reng[?]“).",
+  "„xviij^m“ a „xx^m“ – A 5 čte číslice zřetelně (18 000, 20 000).",
+  "„lamp[ar]tare“ – nejisté čtení v přepisu, smysl Lombarďané; „gütig“ (Bern 3 „günstig“), přeloženo „dobrotivá“.",
+  "„Friburg“ (sl. 9) – mezi hornorýnskými městy patrně Freiburg im Breisgau (domov autora), mohl by však jít i o Fribourg.",
+  "„Meinstett“ (sl. 11) – město neurčeno; možná jen zkomolené „menig Stett“ (mnohá města), neověřeno (Bern 3 „Menistet[?]“); ponecháno s [?]. „waltzhůt mit dem walde“ = Waldshut se Schwarzwaldem, tj. lesní města na Horním Rýně (mimo přepis).",
+  "„us Switz vil annder Stett“ – „Switz“ zde zřejmě v širším smyslu Švýcary. Sv. Urs = patron Solothurnu, sv. Vincenc = patron Bernu (mimo přepis); „wortzeichen“ = heslo, bojový pokřik.",
+  "„so clůg“ (sl. 29) – mluvnicky může patřit k tažení i k básníkovi; přeloženo „důmyslně“ (složil).",
+  "„Sant Bolliten“ – A 5 čte zřetelně (Bern 3 „[?]“); snad Saint-Hippolyte na Doubsu (mimo přepis). Závěrečný prozaický odstavec: A 5 uvádí zajaté jen „ze Sundgau“ (Bern 3 „vom Sunckow vnd andern enden har“).",
+  "Kapitola o 300 Bernských do Montbéliardu (Bern 3, kap. 146) v A 5 chybí; je jen na pozdějším vloženém listu 234a/b („aus der Berner Copia p. 577“), který se nepřepisuje.",
+  "Nové čtení ze skenu (kontrola 8. 12. 2026) se od dřívějšího liší: rechten → vechten; Gar → Bar; ragen → wagen[?]; glitzern → Glitzern; brechen → berchen[?]; stochen wart → stochen wart; erstochen → erstorchen; friden → seiden; Vil kurisser → Vil kürisser. Překlad ponechán podle dřívějšího čtení; tvary s [?] jsou nejisté (písař spojuje l+i tak, že vypadá jako „a“, a e/r/c se snadno zamění)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

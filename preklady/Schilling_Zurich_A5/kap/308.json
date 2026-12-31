@@ -1,0 +1,27 @@
+{
+ "cislo": 308,
+ "nadpis": "Das etlich knechte von eidgnossen Zů Basel gar Jemerlichen ertruncken",
+ "nadpis_preklad": "Jak se v Basileji velmi bídně utopili někteří knechti Spříseženců",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "764",
+ "strany": [
+  "764",
+  "765"
+ ],
+ "odstavce": [
+  {
+   "text": "Vff dem vorgenanten dornstag als dero von Bernn lüte hin weg zugent / Warent etlich knecht von Basel vnd anndern eidgno[sse]n / ouch vom hertzogen von lothringen vmb Sold bestalt / mit Im ze ziechen / vnd wolten von Basel bis gen Brisach vff dem Rin varen / vnd als si in die Schiff gingentt do warent si můtig / Vnd trungen als vast darin das ein Schiff von vile der lüten zerbrach vnd vnderging / vnd wart die angst vnd not als gros / das leider ob hundert endlicher mannen / Vn[d] mit Inen etlich dirnen ertruncken / der wurden nachmalen bi viertzigen wider funden / Do das der hertzog von lothringen vernam / der dazemal ouch zů Basel was / Do wart er gantz betrübet / vn[d] weinet bitterlichen das es menglich sach / Darumb das si in sinem dienste / als yemerlich warent vmbkomen / vnd was selber an ir begrebde / vnd bezalt alles das darüber ging / Er gab ouch denen So ir werinen Im Rine verlorn hatten für die selben ob zweyhundert güldin / Es retten ouch etlich von den selben / denen gott usgeholfen hatt / Inen wer recht beschechen / vnd hetten semlich gros vngefelle / vmb gott wol verdienet / dann si werent merenteils in der heiligen fronuasten / in ofnen frowen hüsern / vnd hinder dem Spil gelegen Vnd werent in mengem tage in nie kein kilchen kome[n] Daran alle fromen lüte gedencken / vnd den almechtigen ewigen gotte zů allen ziten / vnd sunderlich in semlichen kriegs nöten vor ougen haben süllentt So mag Inen destminder misslingen / Vnd sol nieman zwiueln / hetten die gůten knecht / ouch mer gots vorcht gehebt / Er wer Inen leider nit als übel ergangen / der ewig gott welle sich über die selen erbarmen",
+   "preklad": "Ve výše řečený čtvrtek, kdy lidé Bernských odtáhli, byli také někteří knechti z Basileje a od jiných Spříseženců vévodou lotrinským najati za žold, aby s ním táhli, a chtěli jet z Basileje až do Breisachu po Rýně. A když vstupovali do lodí, byli rozpustilí a tlačili se dovnitř tak silně, že se jedna loď pro množství lidí rozlomila a potopila. Úzkost a nouze byla tak velká, že se bohužel utopilo přes sto zdatných mužů a s nimi některé ženštiny. Asi čtyřicet se jich potom zase našlo. Když se to dozvěděl vévoda lotrinský, který byl tehdy také v Basileji, velmi se zarmoutil a hořce plakal, takže to viděl každý, protože v jeho službě tak bídně zahynuli. Sám byl na jejich pohřbu a zaplatil všechno, co to stálo. Také dal těm, kteří v Rýně ztratili své zbraně, za ně přes dvě stě zlatých. Někteří z těch, kterým Bůh pomohl ven, také říkali, že se jim stalo po právu a že si takové velké neštěstí u Boha dobře zasloužili. Neboť prý ve svatý kvatembr leželi z větší části ve veřejných nevěstincích a u hry a mnoho dní nepřišli do žádného kostela. Na to mají pamatovat všichni poctiví lidé a mít všemohoucího věčného Boha před očima po všechny časy a zvláště v takové válečné nouzi; pak se jim může tím spíše vyhnout nezdar. A nikdo nemá pochybovat, že kdyby ti dobří knechti také měli více bázně Boží, nebylo by se jim bohužel tak zle vedlo. Věčný Bůh ať se smiluje nad jejich dušemi."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Čtvrtek 19. 12. 1476 (srov. kap. 307). Brisach = Breisach.",
+  "„můtig“ = rozjaření, rozdovádění; B3 368 má na tomto místě jiný text (v překladu B3 „rozjaření vínem“ a nejisté „temigen[?]“). A 5 o víně výslovně nemluví.",
+  "„endlicher mannen“ = zdatných mužů; „dirnen“ = děvečky, ženy (doprovod tažení; mohou to být i nevěstky – výklad nejistý).",
+  "„werinen“ = zbraně, výzbroj. Počty „ob hundert“, „bi viertzigen“, „ob zweyhundert güldin“ podle textu.",
+  "„heilige fronuasten“ = kvatembr (suché dny); adventní kvatembr 1476 připadl na 18., 20. a 21. 12. (mimo přepis). „ofne frowenhüser“ = veřejné nevěstince; „hinder dem Spil“ = u (hazardní) hry.",
+  "Pro reenactory: část žoldnéřů měla jet po Rýnu na lodích; přetížení jedné lodi při nalodění stálo přes sto mužů – a kronikář to vykládá jako Boží trest za nevěstince a hru v postních dnech kvatembru."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

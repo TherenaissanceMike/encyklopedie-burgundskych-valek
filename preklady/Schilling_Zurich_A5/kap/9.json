@@ -1,0 +1,23 @@
+{
+ "cislo": 9,
+ "nadpis": "Das etlich von zürich vnd Switz vor einem Sloss genant Sweighusen schaden enpfingen",
+ "nadpis_preklad": "Že někteří z Curychu a Schwyzu utrpěli škodu před hradem zvaným Schweighouse",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "21",
+ "strany": [
+  "21",
+  "22"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd als nů die von zürich vnd annder eidgno[sse]n ouch vmb zugen / Vnd wůsten vnd branten was si funden / Da lüffen etlich von Inen vngeordneter sach / für ein Sloss genant Sweighusen / Vnd wolten das mit einem sturm vnderstanden han ab ze louffen / vnd hatten aber kein büchsen noch anndern züg / damit si sich konden oder mochten behelfen / vnd als si an das Sloss kament / Da wurde[n] ir leider bi viertzechnen erschossen vnd vmb bracht vnd gar vil wund vnd übel gewüst / Dann si hatten heis wasser darjnn zü gerüst / das schuttent si harus / damit si gar übel verbrönt wurd[en] Vnd als die von Bernn semlich sachen vernamen / da warent si daran / das man von stund an das Sloss verhüten solt / damit nieman darin noch daruss möcht komen / vnd ordnetent angends Tusent gewapneter mannen zů denen von zürich Vnd Switz / In meynung das Slos mit gewalt Ze erobren vnd den schaden rechen / Do was der herr mitt wib vnd kinden / vnd allem sinem gesinde heimlich dannen gezogen / Vnd hatt ouch den vassen mit dem win die boden us gestossen / vnd vil Swinen in dem Sloss ertött / das man alles nachmalen vand vnd sach",
+   "preklad": "A když nyní Curyšští a jiní Spříseženci také táhli kolem a pustošili a vypalovali, co našli, vyběhli někteří z nich bez řádu k hradu zvanému Schweighouse a chtěli se pokusit vzít ho náhlým útokem. Neměli však ani děla, ani jinou výzbroj, kterou by si dokázali nebo mohli pomoci. A když přišli k hradu, bylo jich tam bohužel asi čtrnáct zastřeleno a zabito a velmi mnoho zraněno a zle zohaveno, neboť [obránci] v něm měli připravenou horkou vodu; tu vylévali ven a jí byli [útočníci] velmi zle opařeni. A když se o takových věcech dozvěděli Bernští, usilovali o to, aby se hrad hned střežil, aby nikdo nemohl dovnitř ani ven, a ihned určili tisíc ozbrojených mužů ke Curyšským a Schwyzským s úmyslem dobýt hrad násilím a pomstít škodu. Tu však pán s ženou, dětmi a veškerou svou čeledí už tajně odtáhl. Také vyrazil sudům s vínem dna a v hradu pobil mnoho sviní; to všechno se potom našlo a vidělo."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Sweighusen = Schweighouse (Schweighausen) u Thannu (určení mimo přepis, nejisté).",
+  "A 5 nemá zmínku Bernu 3 (kap. 15) o padlých čeledínech („etlich ir dienen[?]“)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

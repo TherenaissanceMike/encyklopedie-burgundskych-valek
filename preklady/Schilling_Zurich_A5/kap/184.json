@@ -1,0 +1,22 @@
+{
+ "cislo": 184,
+ "nadpis": "Das dero von Bernn vnd ander Soldn[er] So zů Jungÿ / vnd in den anndern Slossen lagent / etwas roubes nament",
+ "nadpis_preklad": "Že žoldnéři Bernských a jiných, kteří leželi v Jougne a na ostatních hradech, získali nějakou kořist",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "365",
+ "strany": [
+  "365",
+  "366"
+ ],
+ "odstavce": [
+  {
+   "text": "In disen sachen allen hattent die vier Stett / Bern Lutzern friburg vnd Sollottern / ir knecht Vnd Soldner in den Slossen / Granson / orba vnd Jungÿ ligen / die selben knechte / vnd besunders die so Zů Jungÿ lagent / zugent gar dicke in Burgunn mitt wenig lüten / dann es ein rechte strass in Burgunn was / vnd brachten ze mengen malen vil grosser roüben vnd gůtes / von veche vnd anndern dingen mit Inen harus / das si vnnder einandern teilten vnd beschach Inen von gotz gnaden nit /",
+   "preklad": "Během všech těchto událostí měla čtyři města, Bern, Luzern, Fribourg a Solothurn, své knechty a žoldnéře na hradech Grandson, Orbe a Jougne. Tito knechti, a zvláště ti, kteří leželi v Jougne, velmi často táhli s malým počtem lidí do Burgundska, neboť tudy vedla přímá cesta do Burgundska. Mnohokrát odtamtud s sebou přivezli velmi mnoho velké kořisti a majetku, dobytka i jiných věcí. To si mezi sebou rozdělili a z Boží milosti se jim nic nestalo."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„Jungÿ“ = Jougne (Doubs), hrad na cestě z Vaudu do Franche-Comté (mimo přepis)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

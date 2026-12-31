@@ -1,0 +1,23 @@
+{
+ "cislo": 250,
+ "nadpis": "Das die von Switz vor dannen zugent vnd ouch die von Thun mit iren panern gar ein verren weg von Eidgnossen / vnd vor den veinden in ordnung hieltent",
+ "nadpis_preklad": "Že Schwyzští a také Thunští se svými korouhvemi táhli napřed, velmi daleko od Spříseženců, a stáli v šiku před nepřáteli",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "535",
+ "strany": [
+  "535",
+  "536",
+  "537"
+ ],
+ "odstavce": [
+  {
+   "text": "In dem zugent die fromen eidgno[sse]n von Switz / vnd mit Inen die von Thun die dero von Bern sind mit iren panern ob famerkü hin in / einen verren weg von allem volck / vnd hielten do uff einer höche das man si lang für viend schatzt / Ze stund kamend die viend gegen Inen vnd erzougten / sich gar mechticlich / also das ein geschrey harab für famerkü kam / die fromen lute vnd eidgno[sse]n von Switz vnd ouch die von Thun / werent von den vienden angreiffen vnd litten nott /",
+   "preklad": "Mezitím stateční Spříseženci ze Schwyzu a s nimi Thunští, kteří patří k Bernským, vytáhli se svými korouhvemi nahoru nad Vaumarcus, daleko od všeho ostatního lidu. A postavili se tam na výšině, takže je [ostatní] dlouho považovali za nepřátele. Hned nato přišli proti nim nepřátelé a ukázali se ve velmi velké síle, takže se dolů před Vaumarcus donesl křik, že stateční muži a Spříseženci ze Schwyzu a také Thunští jsou napadeni nepřáteli a jsou v nouzi."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Thun patřil Bernu (bernské panství, mimo přepis). Text souběžný s Bernem 3, kap. 290."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

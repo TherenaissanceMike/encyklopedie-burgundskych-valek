@@ -1,0 +1,25 @@
+{
+ "cislo": 139,
+ "nadpis": "Hienach statt geschriben die sach von ponterlin / vnd wie am ersten etlich knecht dahin luffen vnd Statt vnd Slos mitt dem Sturm gar Ritterlichen gewunnen",
+ "nadpis_preklad": "Níže je zapsána záležitost s Pontarlier a jak tam nejprve přiběhli někteří knechti a město i hrad velmi rytířsky dobyli útokem",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "260",
+ "strany": [
+  "260",
+  "261",
+  "262"
+ ],
+ "odstavce": [
+  {
+   "text": "Nů darnach zů usgendem mertzen in dem vorgenante[n] Jare Machtent sich aber etlich hantuest lute vnd gůt gesellen zů samen / von Bernn Lutzernn Sollottern vnd annder / das ir bi dritzechen hundert wurden / Vnd zugen aber in Burgunn bis gen ponterlin / Vnd sturmten von stund an die selben Statt / vnd gewunne[n] die mit dem Swert vnd gewalt / Do lüffent die Burgunner in das Slos das in der Statt gelegen / vnd gar starck was / vnd vermeintent sich darinne ze werren / Also griffent si ouch gar bald das Slos an / Vnd lüffent Ritterlichen daran / vnd wart die nott vnd angst als gros / das si das Slos mit dem Sturm vnd grossen arbeiten ouch gewunnen / vnd würdent in der Statt vnd dem Slos vmb bracht vnd erstochen ob dreithalb hundert mannen / Es wart ouch darinne gar gros mercklich gůt / an barem gelt / Silber geschirr vnd annderm erobert vnd gewunnen / vnd aber gar vnglich geteilt Als man das nachmalen von mengem gůten gesellen hort clagen / Vnd die wile man das Slos sturmte / do ritten die Burgunner vnd annder / mit grossen huffen vor der Statt / vnd erzougten sich Inen In meynung das si das Slos behalten vnd sich nit ergeben solten So wurdent si von Inen entschütt Das si ouch gern hetten / getan / Es mocht si aber nit helfen / vnd wart also Ritterlichen gewunnen",
+   "preklad": "Potom, koncem března výše uvedeného roku, se opět dali dohromady někteří zdatní lidé a dobří druhové z Bernu, Luzernu, Solothurnu a další, takže jich bylo asi třináct set. Táhli znovu do Burgundska až k Pontarlier, hned na to město zaútočili a dobyli je mečem a násilím. Burgunďané utekli do hradu, který ležel ve městě a byl velmi pevný, a chtěli se v něm bránit. [Knechti] však velmi brzy napadli i hrad a rytířsky se na něj vrhli. Nouze a tíseň byla tak velká, že i hrad dobyli útokem a s velkou námahou. Ve městě a na hradě bylo zabito a ubodáno přes půl třetího sta [250] mužů. Bylo tam také ukořistěno a získáno velmi mnoho značného majetku v hotových penězích, stříbrném nádobí a jiném. Rozděleno to však bylo velmi nerovně, jak bylo později slyšet od mnoha dobrých druhů, kteří si stěžovali. A zatímco se útočilo na hrad, jezdili Burgunďané a jiní ve velkých houfech před městem a ukazovali se obráncům s úmyslem, aby hrad drželi a nevzdávali se, že je vysvobodí. To by také rádi udělali, nemohlo jim to však pomoci, a tak byl [hrad] rytířsky dobyt."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„zů usgendem mertzen“ 1475 = koncem března 1475 (juliánský kalendář).",
+  "„dreithalb hundert“ = 250; „bi dritzechen hundert“ = asi 1300.",
+  "„gůt gesellen“ = dobří druhové (glosář). Nestejné dělení kořisti Schilling výslovně zaznamenává."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

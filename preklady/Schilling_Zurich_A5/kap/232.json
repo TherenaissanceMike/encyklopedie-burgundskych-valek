@@ -1,0 +1,27 @@
+{
+ "cislo": 232,
+ "nadpis": "Das die von Bernn mit der paner vnd gantzer macht gen Iferdun zugentt",
+ "nadpis_preklad": "Jak Bernští táhli s korouhví a celou mocí do Yverdonu",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "492",
+ "strany": [
+  "492",
+  "493",
+  "494"
+ ],
+ "odstavce": [
+  {
+   "text": "Dis mortlichen sachen vnd verräterie wurden angends gen Bernn kund vnd zů wissen getan / Am Samstag nach mittem tag vmb das ein / als das dauor am fritag in der nacht beschechen was Also snell vnd von stund an / wurdent gesampnet Rete vnd zwey hundert / denen semlich sachen gar nache zů hertzen gingent / Vnd wart angends beslossen vnd geratten / mit der paner vnd gantzer macht gen Iferdun zů ziechen / vnd die fromen lüte zů entschütten Vnd besechen was Inen angelegen were / Vnd wart für einen gemeinen vnd obristen houptman geordnet / vnd usgezogen peterman von wabern / vnd fůrt die paner Anthoni archer ein venner / Von dem erbern hantwerck der pfistern / dem was für ein houptman vnd ratt zů geben vnd geordnet / Gilian achshalm ouch ein venner / von dem erbern hanttwerck der Smiden / Vnd zugen also morndes am Sonnentag frů / in dem namen der heiligen driualtikeit von statt / mit souil lüten als man dann dazemal in der snelle mocht haben / vnd was yederman frölich vnd begirlich die frommen lüte zů enttschütten / vnd was gar us der massen kalt / vnd lag ein grosser sne / vnd zoch man desselben tages bis gen Murten / vnd e / man bis gen Gümynen kam / Do kament mere vnnder wegen / wie mannlich sich die frommen gesellen zů Iferdun gehalten Vnd das Slos mit gewalt noch Innhatten . Vnd das die viend gar schantlichen abgezogen warent daran sich die von Bernn nit keren / vnd ye dartzů tün woltent / damit die fromen lüte entschüt Vnd nit witer über fallen wurden / dann es vmb si alles vol vienden / vnd aber ir macht clein was / Vnd zoch man also am mentag bis gen Betterlingen die selben sich in disen dingen gar fromclichen gehalten Vnd das am aller ersten gen Bernn vnd friburg / verkundt / ouch den knechten von Iferdun hilff vnd trost nach allem irem vermügen zů gesagt hatten / Darnach zoch man gen Iferdun in die Statt / Vnd als bald denen von Bernn Semlich mortlich sachen kund getan wurden / vnd si das vernament / da schribent si das von stund an gen lutzern / vnd Sollottern / die dann die iren ouch do ligen hatten / als das in einem brieff harnach geschriben statt /",
+   "preklad": "Tyto vražedné věci a zrada byly hned oznámeny a dány na vědomí do Bernu, v sobotu po poledni v jednu hodinu, když se to stalo předtím v pátek v noci. A tak byly rychle a ihned shromážděny Malá rada a Rada dvou set, kterým šly takové věci velmi blízko k srdci. A hned bylo usneseno a uraděno táhnout s korouhví a celou mocí do Yverdonu a statečné lidi vyprostit a podívat se, co je tíží. A za společného a nejvyššího hejtmana byl ustanoven a vybrán Peterman von Wabern a korouhev nesl Anthoni Archer, praporečník z počestného řemesla pekařů. Jako hejtman a rádce mu byl dán a přidělen Gilian Achshalm, rovněž praporečník, z počestného řemesla kovářů. A tak nazítří v neděli časně ráno vytáhli ve jménu svaté Trojice z města s tolika lidmi, kolik se jich tehdy v rychlosti dalo sebrat. A všichni byli radostní a dychtiví statečné lidi vyprostit. A bylo nesmírně zima a ležel veliký sníh. A téhož dne se táhlo až do Murtenu. A než se přišlo do Gümmenen, došla cestou zpráva, jak mužně se stateční druhové v Yverdonu drželi a že hrad ještě mocí drží a že nepřátelé velmi hanebně odtáhli. Tím se Bernští nedali odvrátit a chtěli rozhodně přispět k tomu, aby stateční lidé byli vyproštěni a nebyli dál přepadáni, neboť kolem nich bylo všude plno nepřátel, a jejich síla byla přitom malá. A tak se v pondělí táhlo až do Payerne. Tamní se v těchto věcech zachovali velmi statečně a jako úplně první to oznámili do Bernu a Fribourgu a také knechtům v Yverdonu přislíbili pomoc a oporu podle všech svých možností. Potom se táhlo do Yverdonu do města. A jakmile byly Bernským takové vražedné věci oznámeny a oni to zvěděli, hned to psali do Luzernu a Solothurnu, kteří tam tehdy měli také své lidi, jak to stojí psáno níže v jednom listu."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Sobota po vražedné noci: podle listu v kap. 233 „sobota po sv. Hilariovi“ 1476. Bern 3 (pozn. ke kap. 270) klade příchod zprávy na sobotu 13. 1., odchod bernského vojska na neděli 14. 1. a příchod do Payerne na pondělí 15. 1. 1476 (jul.); k nesouladu s datem listu viz kap. 233.",
+  "A 5 uvádí jen „peterman von wabern“ bez titulu; Bern 3 (kap. 270) má „herr Peterman von Wabern Ritter“. Jméno „Anthoni archer“ čte A 5 bez nejistoty (Bern 3 Archer[?]).",
+  "„Rete vnd zwey hundert“ = Malá rada a Rada dvou set; „pfistern“ = pekaři.",
+  "Pořadí Murten – Gümmenen je zeměpisně zvláštní (Gümmenen leží na cestě z Bernu před Murtenem); ponecháno, jak stojí, stejně jako v Bernu 3.",
+  "„Betterlingen“ = Payerne."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

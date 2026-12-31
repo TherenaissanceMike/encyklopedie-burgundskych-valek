@@ -1,0 +1,32 @@
+{
+ "cislo": 312,
+ "nadpis": "Das die von Bernn vnd annder eidgno[sse]n in des hertzogen leger vnd wagenburg zugen / vnd darjnn gros gůt / darzů essen vnd trincken gnůg funden",
+ "nadpis_preklad": "Jak Bernští a jiní Spříseženci vtáhli do vévodova ležení a vozové hradby a našli v nich velký majetek a k tomu dost jídla a pití",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "772",
+ "strany": [
+  "772",
+  "773",
+  "774"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd also zugent die von Bernn ouch annder eidgno[sse]n Vnd gewanten / mit Inen widerumb in des hertzogen wagenburg vnd leger / vnd warent mit gewalt darjnne bis an den dritten tag / nach semlicher herStritten recht vnd gewonheit / Vnd wart do dem hertzogen von Burgunn aber angewunnen / Hundert vnd dryg büchsen / Zwo gros houptbüchsen / Sechs büchsen darus man Stein schüsset / grösser dann eins yeglichen mans houpt / das annder warent als Stein Vnd Slangen büchsen / Darzů wart Im vnd den sinen ouch angewunnen / alles ir Gold / Silber cleider / Siden gewant / ross harnesch vnd annders vnd ouch vil paner vnd zeichen / das si dann von rechter angst vnd nott hinder Inen haben müssen lassen",
+   "preklad": "A tak táhli Bernští a s nimi také jiní Spříseženci a spříznění opět do vévodovy vozové hradby a ležení a drželi je mocí až do třetího dne podle práva a zvyku takových polních bitev. A tehdy bylo vévodovi burgundskému opět ukořistěno sto tři děl: dvě velká obléhací děla (bombardy), šest děl, z nichž se střílejí kameny větší než hlava kteréhokoli muže; ostatní byla děla na kamenné koule a serpentiny. K tomu bylo jemu a jeho lidem také ukořistěno všechno jejich zlato, stříbro, šaty, hedvábné oděvy, koně, zbroj a jiné věci a také mnoho korouhví a znamení, které za sebou museli nechat ze skutečné úzkosti a nouze."
+  },
+  {
+   "text": "Vnd als man am morgen die waltstatt beritten vnd besechen / vnd man die toten abgezogen / Do hatt man überslachen / das ob Sechs tusent manne[n] der vienden vmbkomen / vnd von gottes gnaden erslagen sind / Darunder ist durch die grundlose barmhertzikeit gottes des almechtigen / Der gros blůtvergiesser der hertzog von Burgunn selber bliben / vnd annder die rechtschuldigen mit Im / des man gott dem almechtigen vnd allem himelschen here / billich lob / ere vnd danck sagen / vnd des in gantzer danckberkeit niemer mere vergessen sol / dann er das durch sin götliche barmhertzikeit selber getan / vnd den grossen mechtigen wütrich nider geslagen / vnd vallen lassen In die grůben die er anndern gemacht hatt /",
+   "preklad": "A když bylo ráno objeto a prohlédnuto bojiště a mrtví byli svlečeni, tu se spočítalo, že nepřátel zahynulo a z milosti Boží bylo pobito přes šest tisíc mužů. Mezi nimi zůstal [ležet] z bezedného milosrdenství všemohoucího Boha sám velký krveprolévač, vévoda burgundský, a s ním jiní, ti skuteční viníci. Za to se má všemohoucímu Bohu a všemu nebeskému vojsku právem vzdávat chvála, čest a dík a v plné vděčnosti se na to nemá už nikdy zapomenout. Neboť on to svým božským milosrdenstvím učinil sám, srazil toho velkého, mocného ukrutníka a nechal ho padnout do jámy, kterou vykopal jiným."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Souběžně Bern 3, kap. 373 a 374: A 5 má obojí v jedné kapitole, bez zvláštního nadpisu o nalezení mrtvého vévody.",
+  "„nach semlicher herStritten recht vnd gewonheit“ = podle práva a zvyku polních bitev: tři dny na bojišti na znamení vítězství.",
+  "103 děla podle textu. A 5 čte zřetelně „Sechs büchsen“ (šest děl na kameny větší než hlava), kde Bern 3 má nejisté „Steck[?] büchsen“ – výrazný rozdíl rukopisů.",
+  "„paner vnd zeichen“ = korouhve a znamení (polní znamení, praporce).",
+  "Přes 6000 padlých nepřátel podle textu (píseň v kap. 318 uvádí 8000). Tělo Karla Smělého bylo nalezeno až 7. 1. 1477 (mimo přepis).",
+  "„niemer mere vergessen“ = nikdy víc nezapomenout. Tahy by dovolily i čtení „meiner“, rozhodl smysl."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

@@ -1,0 +1,25 @@
+{
+ "cislo": 17,
+ "nadpis": "Das man mit einer macht vor waltzhůt vff die fütre zoch",
+ "nadpis_preklad": "Že se před Waldshutem táhlo s vojenskou mocí na pícování",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "32",
+ "strany": [
+  "32",
+  "33"
+ ],
+ "odstavce": [
+  {
+   "text": "Uff Sant Bartholomeus tag des vorgenanten Jares zugent die von Bernn mit einem vennli Vnd acht hundert mannen vff die fütre / vnd kament die von vre vnd vnnderwalden mit zweyhundert mannen ouch zů Inen / vnd als si in das nechst dorff kament Da warent der vienden bi zweyhunderten zů ross vnd etlich zů fůs in dem selben dorff / Vnd warent etlich knecht vmb roubens willen vor dannen gelouffen / vnd wart einer von Bernn wund vnd einer geuangen / Also namend die viend angendes die flůcht / das man si zů fůs nit wol mocht erylen Vnd wurden ir dennocht etlich erstochen / darzů geuangen vnd etwie menger wund / Vnd als nachmalen von den vienden offenlichen gerett wart / So was der schreck vnd die flůcht als gantz vnnder si komen / hette man vertruckt vnd fürgezogen / man hette die letze mit gewalt / vnd alles das si do / hatten gewunnen /",
+   "preklad": "Na den svatého Bartoloměje výše jmenovaného roku táhli Bernští s praporcem a osmi sty muži na pícování a přišli k nim také ti z Uri a Unterwaldenu s dvěma sty muži. A když přišli do nejbližší vsi, bylo v ní asi dvě stě nepřátel na koních a někteří pěší. Několik knechtů odtud předtím vyběhlo za loupením; jeden z Bernu byl raněn a jeden zajat. Tu se nepřátelé hned dali na útěk, takže je pěšky nebylo dobře možné dohonit. Přesto jich bylo několik probodeno, k tomu [někteří] zajati a nemálo raněno. A jak se potom od nepřátel veřejně říkalo, padl na ně takový strach a dali se na takový útěk, že kdyby se bylo přitlačilo a táhlo dál, byl by se násilím dobyl zátaras a všechno, co tam měli."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Den sv. Bartoloměje = 24. 8. 1468 (středa; juliánský kalendář, výpočet mimo přepis).",
+  "„vor waltzhůt“ v rubrice = od Waldshutu / před Waldshutem (z ležení); „fütre“ = píce, pícování.",
+  "A 5 uvádí „mit einem vennli Vnd acht hundert mannen“ (s praporcem a osmi sty muži); Bern 3 (kap. 32) má „Bernští a další s praporcem“ bez počtu.",
+  "„hette man vertruckt“ – A 5 čte zřetelně „vertruckt“ (dotlačit, tlačit vpřed), kde Bern 3 má nejisté „vorteneckt[?]“."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

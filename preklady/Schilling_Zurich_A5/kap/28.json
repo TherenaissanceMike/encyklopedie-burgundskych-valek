@@ -1,0 +1,24 @@
+{
+ "cislo": 28,
+ "nadpis": "Das der Bischoff von Basel / der Marggraff von Röteln vnd annder von der sach wegen gen Bernn kament / vnd in trüwen arbeitent",
+ "nadpis_preklad": "Že kvůli té věci přijeli do Bernu basilejský biskup, markrabě z Röttelnu a jiní a věrně se [o smír] snažili",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "44",
+ "strany": [
+  "44",
+  "45"
+ ],
+ "odstavce": [
+  {
+   "text": "Vff semliche wort So dann allenthalben gerett vnd gebrucht wurdent / das in der Statt Bernn einn[?] misshelle vnd zweyunge sin solt / kament gen Bernn die hochwirdigen vnd hochgebornen fürsten vnd herren / herr Johanns von gottes gnaden Bischoff zů Basell der was einer von vennyngen / Vnd herr Růdolff Marggraff von hochberg Graff zů welschem nüwenburg / herr zů Röteln vnd Susenburg Gubernator zů lützelburg [etc] der ein ewig burgrecht mit der Statt von Bern hatt / darzů der erbern Stetten botten / von Basel Friburg Sollottern Biell vnd annder / als getrüw herren vnd frunde / Denen dann semlich zweytrecht vnd Irrungen in gantzen trüwen leid warent / Vnd begerten an die von Bernn / Räte vnd zweyhundert / Inen der sachen zů vertrüwen / vnd annder gůt mittel darjnne zů sůchen / damit man bi friden vnd einhellikeit möcht bliben / mit gar vil fruntlicher worten vnd erbietens / das menglich wol erkant / das Inen die ding vast zů hertzen gingent / Also wart Inen von Räten Vnd burgern vast gedancket / vnd wurden Inen die gemachten Satzungen vnd ordnungen vor gelesen / vnd zů erkennen geben / warumb die gemacht vnd angesechen weren / Vnd das man dauon eren halb / nach dem die dann werent gesworen / nit wol könde noch möcht stan / Vnd wurden also dazemal gütlichen von Bernn gewiset / wie wol si nit gernn dannen schieden / vnd lieber gesechen das man Inen geuolget hette",
+   "preklad": "Kvůli takovým řečem, které se tehdy všude vedly a šířily, že prý je ve městě Bernu nesvornost a rozkol, přijeli do Bernu velmi důstojní a vysoce urození knížata a páni: pan Johans, z Boží milosti biskup basilejský, který byl jedním z rodu von Venningen, a pan Rudolf, markrabě z Hachbergu, hrabě z vlašského Neuchâtelu (Neuchâtelu), pán na Röttelnu a Sausenbergu, gubernátor v Lucembursku atd., který má s městem Bernem věčné měšťanské právo (burgrecht). K tomu [přijeli] poslové počestných měst Basileje, Fribourgu, Solothurnu, Bielu a další, jako věrní páni a přátelé, kterým byly takové rozepře a spory upřímně líto. Žádali Bernské, Malou radu a Radu dvou set, aby jim tu věc svěřili a [nechali je] hledat v ní jiné dobré prostředky, aby se dalo zůstat v míru a svornosti. Činili to s tak mnoha přátelskými slovy a nabídkami, že každý dobře poznal, že jim ty věci velmi leží na srdci. Rady a měšťané jim tedy velmi poděkovali. Vydaná ustanovení a nařízení jim byla předčítána a bylo jim dáno na vědomí, proč byla vydána a stanovena a že se od nich se ctí nedá a nemůže dobře ustoupit, když už byla odpřisáhnuta. A tak byli tehdy z Bernu přívětivě odbyti, ačkoli neodjížděli rádi a raději by byli viděli, kdyby se jich poslechlo."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Biskup Johann von Venningen (basilejským biskupem 1458–1478, mimo přepis). A 5 v rubrice: „der Bischoff von Basel“; Bern 3 (kap. 44) „můj pán basilejský“.",
+  "Markrabě Rudolf von Hochberg (Hachberg-Sausenberg), hrabě neuchâtelský – „welschem nüwenburg“ = Neuchâtel na rozdíl od Neuenburgu na Rýně; Susenburg = Sausenberg; lützelburg = Lucembursko (mimo přepis).",
+  "„Räte vnd zweyhundert“ = Malá rada a Rada dvou set (glosář); „Räte vnd burger“ = radní a měšťané (tytéž dva sbory)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

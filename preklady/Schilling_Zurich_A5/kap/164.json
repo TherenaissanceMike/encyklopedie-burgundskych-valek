@@ -1,0 +1,23 @@
+{
+ "cislo": 164,
+ "nadpis": "Das die armen lüt von lila frowen vnd man wider in die Statt kamentt",
+ "nadpis_preklad": "Že se ubozí lidé z L'Isle, ženy i muži, vrátili zpátky do města",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "321",
+ "strany": [
+  "321",
+  "322"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd als man von lila zoch / Do wurden von Bernn vnd anndern gewanten etlich bütmeister vnd knechte do gelassen / das si das erobret gůt gen Basel vertigen vnd ouch us dem korn brott bachen / vnd dem volck nach schicken solten / Dann man an Spis mangel hatt / So was es ouch allenthalben in der vienden land / dz man nit wol mocht darzů komen / In dem do kament gar vil frowen vnd kinde wider gen lila / vnd reitten ouch der vienden vil vmb die Statt / Also zugent die selben ouch darus vnd stiessent die Statt an / Vnd zugent mit gewerter hand von dannen / do erlaschen die frowen das füre / vnd fundent dennoch den merteil gůts darjnne",
+   "preklad": "A když se z L'Isle odtáhlo, nechali tam Bernští a jiní spříznění několik správců kořisti a knechtů, aby dobytý majetek dopravili do Basileje a také napekli z obilí chléb a poslali ho za vojskem. Byl totiž nedostatek jídla a všude v nepřátelské zemi to bylo tak, že se k němu dalo těžko dostat. Mezitím se do L'Isle vrátilo velmi mnoho žen a dětí a kolem města také jezdilo mnoho nepřátel. Proto i tito [ponechaní muži] z města odtáhli, zapálili je a odešli odtud se zbraní v ruce. Ženy pak oheň uhasily a přesto ve městě ještě našly větší část majetku."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„mit gewerter hand“ = se zbraní v ruce, bráníce se. Bern 3 (kap. 190) má navíc, že se probili „ode všech nepřátel“.",
+  "Miniatura (s. 321): ženy s dětmi a nůší se vracejí do L'Isle, uvnitř stopy ohně."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

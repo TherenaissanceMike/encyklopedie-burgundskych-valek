@@ -1,0 +1,24 @@
+{
+ "cislo": 166,
+ "nadpis": "Das aber etlich knechte von nidow vnd von Bielle zwey starck Slos gewunnen",
+ "nadpis_preklad": "Že opět několik knechtů z Nidau a Bielu dobylo dva silné hrady",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "323",
+ "strany": [
+  "323",
+  "324"
+ ],
+ "odstavce": [
+  {
+   "text": "Darnach gewunnent die von Nidow vnd vn Biele / ouch miteinandern zwey starck Slos mit dem Sturm das ein genant Munby / Vnd noch eins / darjnn was gar vil gůts / des nament si als vil si dannen bringe[n] möchtent / vnd teiltent das vnnder einandern Vnd richtent darnach die beiden Slos zů himel",
+   "preklad": "Potom dobyli Nidauští a Bielští, také společně, útokem dva silné hrady; jeden se jmenoval Munby [?] a k tomu ještě jeden. Bylo v nich velmi mnoho majetku. Vzali ho tolik, kolik mohli odnést, a rozdělili si ho mezi sebou. A potom poslali oba hrady k nebi."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„vn Biele“ = von Bielle (Biel/Bienne); písařská zkratka.",
+  "„Munby“ – určení nejisté, ponecháno podle pramene. Bern 3 (kap. 192) čte „Annoy/Amroy“ a místo Nidau a Bielu jmenuje knechty z Bernu, Solothurnu a Fribourgu a dodává, že probodli asi dvacet nepřátel; A 5 to nemá.",
+  "„richtent … zů himel“ = doslova „poslali k nebi“, tj. vypálili (oheň a dým stoupaly k nebi); miniatura (s. 323) ukazuje hořící hrad."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

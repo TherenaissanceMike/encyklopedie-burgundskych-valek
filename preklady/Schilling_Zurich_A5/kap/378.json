@@ -1,0 +1,23 @@
+{
+ "cislo": 378,
+ "nadpis": "Von einem grossen winde /",
+ "nadpis_preklad": "O velké vichřici",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "964",
+ "strany": [
+  "964",
+  "965"
+ ],
+ "odstavce": [
+  {
+   "text": "Darnach als die wasser grösse gůter mass vergange[n] was / vmb winechten des vorgenanten Jares kam gar ein vnsaglicher grosser wind / in der nacht / Als mechtig vnd vngehür / das sich niemant desglich kond oder mocht versynnen / Der warff vil kilchen turn / vff dem lande vnd in den dörffern vnd sunders merenteils alle helm daruff / vnd darzů gar vil hüser vnd Schüren / Des glichen an mengen orten gantz welde darnider / Darzů ouch gar vil berender bömen / Vnd verdarp ouch vil veches in den hüsern vnd Schüren / die da nider viele[n] das menglich darab schrecken vnd gros verwundern hatt / dann die von lutzern vnd annder lender von eidgno[sse]n / clagten desselben winds schaden vnd verlust vil me / dann die wasser grösse / Vnd sunderlich die berenden frůchtbaren böme / darumb si merenteils kamend / Des glich beschach ouch zů ober Vnd nidersibental / vnd in anndern dero von Bernn lenndern vnd gebieten / grosser schad / der almechtig ewig gotte / welle vnns fürbas daruor behüten",
+   "preklad": "Potom, když velké vody z dobré části pominuly, přišel kolem Vánoc zmíněného roku v noci nevýslovně velký vítr, tak mocný a strašlivý, že si nikdo na nic podobného nedokázal vzpomenout. Na venkově a ve vesnicích shodil mnoho kostelních věží a zvláště z větší části všechny jejich střešní helmice, k tomu velmi mnoho domů a stodol. Stejně tak na mnoha místech [porazil] celé lesy a k tomu také velmi mnoho plodících stromů. V domech a stodolách, které se zřítily, zahynulo i mnoho dobytka, takže se toho každý lekal a velmi se divil. Luzernští a jiné země Spříseženců si totiž na škody a ztráty z tohoto větru stěžovali mnohem víc než na velkou vodu, zvláště kvůli rodícím ovocným stromům, o které z větší části přišli. Podobně velká škoda vznikla i v Obersimmentalu a Niedersimmentalu a v jiných zemích a územích Bernských. Kéž nás před tím všemohoucí věčný Bůh napříště ochrání."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„vmb winechten des vorgenanten Jares“ = kolem Vánoc 1480 podle textu (25. 12. 1480 bylo pondělí, juliánský kalendář).",
+  "„helm“ = přilby věží (jehlancové střechy); „berender bömen“ = plodonosné (ovocné) stromy; „ober Vnd nidersibental“ = Obersimmental a Niedersimmental (Horní a Dolní Simmental). „an mengen orten“ = na mnoha místech (ne kantony)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

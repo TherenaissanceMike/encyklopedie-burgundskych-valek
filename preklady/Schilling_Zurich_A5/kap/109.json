@@ -1,0 +1,27 @@
+{
+ "cislo": 109,
+ "nadpis": "Das die hertzogin von Saffois vff dem tage der gen lutzern gesetzt wart mengerley an bringen lies / daran am letsten gantz nit was .",
+ "nadpis_preklad": "Že vévodkyně savojská dala na sněmu stanoveném do Luzernu přednést rozličné věci, z nichž nakonec nebylo vůbec nic",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "199",
+ "strany": [
+  "199",
+  "200"
+ ],
+ "odstavce": [
+  {
+   "text": "In dem nů gemein eidgnossen in beladunge diser sach vff dem vorgenanten tage zů lutzern warent Do kamend der hertzogin von Saffois treffenlichen Rete vff den selben tag gen lutzern / Namlich herr Anthoni[us] tschampion president / Humbertus Ceriat herr ze Combremont vnd annder / Vnd mit vil vnd allerley süsser vnd gůter worten / darhinder doch als man das am letsten hören wirt nützit annders dann alle betrügnüss was / wann si alwegen daruor / vnd ouch noch dennocht die lamparter vnd annder frömd völcker zů hilff dem hertzogen von Burgunn hatt lassen in ir land ziechen / vnd ouch dar durch / wie wol der krieg noch nit angangen was / Do erbuttent sich die selben botten / Zwor mit valschem hertzen vnd annders nit / ob es den eidgnos[sen] geuellig were / So wolt si sich gein dem hertzogen von Burgunn vermögen / das er sich wider die eidgnos[sen] nit wurde flechten noch annemen / Daruff danckt man ir gütlich / vnd rett man aber mit den selben botten souil das si wol verstůnden / das die eidgnos[sen] an semlichem durchzuge der lamparten vnd anndern völckern ein gros missuallen hatten / angesechen die ewigen gesworne[n] bunde / die si mit denen von Bernn / die dann semlichs vmb das hus von Saffois nie verdienet hatten Dis wart von den selben botten / mit verdackten worten verantwurt / vnd seiten ouch den eidgnossen offenlichen zů das solich durch ziechen niemer mer beschechen / vnd das die ewigen punde an denen von Bernn / Vnd anndern iren eidgnos[sen] vnd gewanten / vestenclich gehalten werden soltent / Vnd ob man des begerte Do[?] wolt die hertzogin von Saffois ir lib vnd gůt / wid[er] den hertzogen von Burgunn vnd zů den eidgnossen setzen / das aber alles am letsten durch si vergessen wart / vnd nit gehalten / als man hienach bas hören vnd vernemen wirt /",
+   "preklad": "Když se nyní všichni Spříseženci na výše jmenovaném sněmu v Luzernu zabývali touto věcí, přijeli na týž sněm do Luzernu znamenití radové vévodkyně savojské, totiž pan Anthoni Tschampion, prezident, Humbertus Ceriat, pán na Combremontu, a jiní. A přišli s mnoha rozličnými sladkými a dobrými slovy, za nimiž však, jak o tom nakonec uslyšíte, nebylo nic jiného než samý podvod. Neboť [vévodkyně] předtím stále, a i tehdy ještě, nechávala Lombarďany a jiné cizí národy procházet do své země i skrze ni na pomoc vévodovi burgundskému, ačkoli válka ještě nezačala. Titíž poslové se nabídli, vskutku s falešným srdcem a nijak jinak, že kdyby se to Spřísežencům líbilo, chtěla by [vévodkyně] u vévody burgundského dosáhnout toho, aby se proti Spřísežencům do ničeho nezaplétal ani nepouštěl. Za to se jí laskavě poděkovalo. A znovu se s týmiž posly mluvilo tolik, že dobře pochopili, že Spříseženci mají velkou nelibost v takovém průtahu Lombarďanů a jiných národů, vzhledem k věčným přísežným spolkům, které [vévodkyně má] s Bernskými; ti si něco takového od savojského domu nikdy nezasloužili. To titíž poslové zodpověděli zastřenými slovy a také Spřísežencům veřejně přislíbili, že k takovému průtahu už nikdy nedojde a že věčné spolky s Bernskými a s jejich ostatními Spříseženci a spřízněnými se mají pevně dodržovat. A kdyby si toho přáli, chtěla by vévodkyně savojská nasadit život i majetek proti vévodovi burgundskému a po boku Spříseženců. Na to všechno však nakonec zapomněla a nedodržela to, jak níže lépe uslyšíte a dozvíte se."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Nadpis: A 5 čte zřetelně „an bringen liess“ (dala přednést), kde Bern 3 (kap. 127) má nejisté „anbötten[?]“.",
+  "Vévodkyně Savojská = Jolanda (Yolande) Francouzská, regentka Savojska, sestra Ludvíka XI. (mimo přepis). „Anthoni[us] tschampion“ = snad Antoine Champion, předseda savojské rady; „Humbertus Ceriat“ = Humbert Cerjat, pán na Combremontu ve Vaud (mimo přepis).",
+  "„flechten“ (Bern 3 „slechten[?]“); smysl „zaplétat se, vměšovat se“.",
+  "„die ewigen gesworne[n] bunde / die si mit denen von Bernn“ – věta je v originále neúplná (chybí sloveso, snad „hatt“); „si“ vztaženo k vévodkyni a doplněno „[vévodkyně má]“.",
+  "„mit verdackten worten“ = zastřenými, vyhýbavými slovy (Bern 3 překládá „rozvážnými“).",
+  "Nové čtení ze skenu (kontrola 8. 12. 2026) se od dřívějšího liší: ziechen → reichen[?]. Překlad ponechán podle dřívějšího čtení; tvary s [?] jsou nejisté (písař spojuje l+i tak, že vypadá jako „a“, a e/r/c se snadno zamění)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

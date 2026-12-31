@@ -1,0 +1,23 @@
+{
+ "cislo": 241,
+ "nadpis": "Das die von friburg Solotern vnd Biell mit iren panern ouch uszugent",
+ "nadpis_preklad": "Že se svými korouhvemi vytáhli také Fribourgští, Solothurnští a Bielští",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "510",
+ "strany": [
+  "510",
+  "511"
+ ],
+ "odstavce": [
+  {
+   "text": "Darzů zugen ouch die von Friburg Sollotern vnd Biell / us ouch mit iren paneren vnd gantzen machten Vnd beliben also zů Murten vnd in der selben gegne ze erwarten / bis die anndern eidgnos[sen] vnd gewanten ouch harnach kemend / die ouch die von Bernn me dann ein mal manten / vnd schriben als dann Zem teil harnach geschriben statt",
+   "preklad": "K tomu vytáhli také Fribourgští, Solothurnští a Bielští, rovněž se svými korouhvemi a s veškerou mocí. A zůstali tak v Murtenu a v tomtéž kraji, aby vyčkali, až za nimi přijdou i ostatní Spříseženci a spříznění. Ty také Bernští více než jednou vyzvali a psali jim, jak je zčásti napsáno dále."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Biell = Biel/Bienne. „manten“ = vyzývali ke spojenecké pomoci. Za nadpisem ani v textu žádná miniatura.",
+  "Nové čtení (11. 12. 2026): „beliben“ 511/3 (dříve „bliben“), význam stejný."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

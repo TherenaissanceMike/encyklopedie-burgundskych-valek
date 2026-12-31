@@ -1,0 +1,43 @@
+{
+ "cislo": 353,
+ "nadpis": "Hienach stand die sachen vnd ansprachen von dem krieg ze Bellentz",
+ "nadpis_preklad": "Zde následují příčiny a nároky války u Bellinzony",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "898",
+ "strany": [
+  "898",
+  "899",
+  "900"
+ ],
+ "odstavce": [
+  {
+   "text": "Da man zalt von gottes gebürt Tusent vierhundert Sibentzig vnd acht Jare / Erhůp sich ein stoss / zwüschent den hertzogen von Meyland an einem / vnd denen von vre am anndern teil / Von vrsach wegen / das die von vre meinten / d[a]z den iren von liffinen / Von den vorgenanten hertzoge[n] von Meylant / vnd den iren / etwas gewalts vnd vnrechts beschech / in disen hienach genempten stucken .",
+   "preklad": "Když se od Božího narození počítalo tisíc čtyři sta sedmdesát osm let, vznikl spor mezi vévody milánskými na jedné a Urijskými na druhé straně z té příčiny, že se Urijští domnívali, že se jejich lidem z Leventiny od zmíněných vévodů milánských a jejich lidí děje jisté násilí a bezpráví, a to v těchto dále uvedených věcech."
+  },
+  {
+   "text": "Namlichen am ersten / So were in irem lande liffinen ein probstie gelegen / genant zem Clösterli die selb probstie hette einer von Meylant / an iren willen ze Rome erworben / vnd vnderstande an sich ze ziechen / das aber Inen nit geuellig were / vnd ouch nit meinten ze vertragen /",
+   "preklad": "Totiž předně: v jejich zemi Leventině prý leží proboštství zvané Clösterli. Totéž proboštství získal kdosi z Milána v Římě bez jejich souhlasu a snažil se je strhnout na sebe. To se jim však nelíbilo a také neměli v úmyslu to strpět."
+  },
+  {
+   "text": "Das annder So vnderstünde ein Bischoff von Meyland / oder von der selben art / wann der haruss in liffinen / in die selbe probstie des Clösterlis keme / So müsten die vndertanen daselbs / Im vnd allen denen / die er mit Im brechte / ein köstlich mal geben / das die von vre fürrer ouch nit me liden noch vertragen woltent /",
+   "preklad": "Za druhé si prý biskup z Milána nebo někdo z téhož kraje osoboval toto: kdykoli přijede do Leventiny, do téhož proboštství Clösterli, musejí tamní poddaní dát jemu a všem, které s sebou přivede, nákladnou hostinu. To Urijští také nechtěli déle snášet ani trpět."
+  },
+  {
+   "text": "Das dritt stucke / So werent etlich von liffinen die hettent güter in der herschaft Bellentz oder vmb Meylant ligen / die selben güter / werent vo[n] den hertzogen / oder den iren beladen worden / d[a]z si dauon Jerlich zwen duccaten Stür oder tell můsten geben / das si ouch nit wolten vertragen",
+   "preklad": "Třetí věc: někteří lidé z Leventiny prý mají statky v panství Bellinzona nebo u Milána. Tytéž statky vévodové nebo jejich lidé zatížili, takže z nich musejí každoročně dávat dva dukáty berně nebo daně. To také nechtěli strpět."
+  },
+  {
+   "text": "Das vierde stuck / So werent von der hertzogen vnndertanen / Den iren von liffinen vier kesten böme / in irem lande abgehöwen vnd d[a]z heimlich vnderstanden / darumb si ouch wandel Vnd bekerung begertent",
+   "preklad": "Čtvrtá věc: poddaní vévodů prý jejich lidem z Leventiny pokáceli v jejich zemi čtyři kaštany a učinili to potají. Za to také žádali náhradu a nápravu."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Bellentz = Bellinzona; Liffinen = Leventina, údolí poddané Uri; „die von vre“ = Urijští. „hertzogen von Meyland“ – v textu množné číslo; vládl nezletilý Gian Galeazzo Sforza za poručnictví matky Bony Savojské (mimo přepis).",
+  "Rozdíl proti Bernu 3: B3 kap. 405 jen obecně zmiňuje násilí a bezpráví a odkazuje na „jiné knihy Bernských“; A 5 vypisuje všechny čtyři sporné body.",
+  "„zem Clösterli“ – proboštství (doslova „u Klášterka“), ponecháno podle pramene; bližší určení jsem nedohledával.",
+  "„oder von der selben art“ – „někdo z téhož kraje“; „art“ = krajina, okolí, stejně jako v kap. 216, 262, 301 a 374. „köstlich mal“ = nákladná hostina (při vizitaci, srov. kap. 356).",
+  "„Stür oder tell“ = berně nebo daň (telle = daň); „wandel Vnd bekerung“ = odčinění a náprava."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

@@ -1,0 +1,23 @@
+{
+ "cislo": 149,
+ "nadpis": "Das man für orban zoch vnd die Statt ingenomen vnd gewunnen wart /",
+ "nadpis_preklad": "Že se táhlo před Orbe a město bylo zabráno a dobyto",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "278",
+ "strany": [
+  "278",
+  "279"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd als dann Granson Statt vnd Slos / vnd darzů annder Slösser wie dauor statt ingenomen vnd gewunnen / do wurden die von Bernn vnd annder bi Inen zů ratt / das man gen orban / das ouch den vorgenanten herren zů gehorte / ziechen / vnd das mit der hilff des almechtigen gottes erobern wolt / Vnd die wile man dennocht Im leger zů Granson lag / Do schicktent die von Bernn heimlich gen orban das si sich ergebent / vnd Inen selber vor grossem komber Vnd vngeuelle werent / Vnd tatent das darumb das der armen lüten vff dem lande ouch wurd geschonet / das slůgent die von orba zwirent ab vnd woltens nit tůn / Also brachent die von Bernn vnd annder mit Inen vff vnd zugent gen orba / vnd do si zů der Statt kamend / do gingent Inen die in der Statt engegen vnd ergabent sich an die von Bernn / Vnd erbuttent sich Inen zů sweren vnd hulden / also das man si bi iren husern vnd dem iren schirmt vnd behielt / das Inen ouch zů gesagt wart / Aber die Edlenn vnd ander So in dem Slos warent / woltent sich nit ergeben / Vnd do si marckten vnd sachen / das sich die in der Statt ergeben hatten / Da stiessent si die Statt mit füre an das es vast bran / Do luffen gůt gesellen von Bernn vnd annder dar / vnd hulfen löschen / doch zerging das füre nit on grossen schaden / dann gar vil gůter husern darjnn verbrunnen",
+   "preklad": "Když byly město a hrad Grandson a k tomu další hrady zabrány a dobyty, jak stojí výše, usnesli se Bernští a ostatní, kteří byli u nich, že potáhnou k Orbe, které také patřilo výše uvedenému pánovi, a že je s pomocí všemohoucího Boha dobudou. A zatímco se ještě leželo v ležení u Grandsonu, poslali Bernští tajně do Orbe, aby se vzdali a sami se uchránili velkého soužení a neštěstí. Udělali to proto, aby byli ušetřeni také chudí lidé na venkově. Orbeští to dvakrát odmítli a nechtěli to udělat. Bernští a ostatní s nimi tedy vyrazili a táhli k Orbe. A když přišli k městu, šli jim ti z města naproti, vzdali se Bernským a nabídli, že jim budou přísahat a složí hold, budou-li ochráněni a ponecháni při svých domech a při svém majetku. To jim také bylo přislíbeno. Šlechtici a jiní, kteří byli na hradě, se však vzdát nechtěli. A když zpozorovali a uviděli, že se lidé ve městě vzdali, zapálili město, takže silně hořelo. Přiběhli tam dobří druhové z Bernu a jiní a pomohli hasit, oheň však neskončil bez velké škody, neboť tam shořelo velmi mnoho dobrých domů."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„orban / orba“ = Orbe. „zwirent“ = dvakrát.",
+  "Útok na hrad Orbe následuje v další kapitole."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

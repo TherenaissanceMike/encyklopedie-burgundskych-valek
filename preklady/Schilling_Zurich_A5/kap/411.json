@@ -1,0 +1,23 @@
+{
+ "cislo": 411,
+ "nadpis": "Vonn einer telle So die von Bernn in der Statt vnd uf dem land anleiten",
+ "nadpis_preklad": "O dani, kterou Bernští vypsali ve městě i na venkově",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "1031",
+ "strany": [
+  "1031"
+ ],
+ "odstavce": [
+  {
+   "text": "Als man nů hieuor gehört hat / wie dann die von Bernn vnd von friburg gemeinen eidgno[sse]n von Stetten vnd lendern / vnd ouch denen von Sollottern / Von der vorgenanten Ingenomenen herschaften / Stetten vnd Slossen wegen / Zwentzig tusent güldin geben müsten / nach lut der bericht darumb gemacht / Also angendes darnach am herbsten des vorgenanten lxxxiiij Jares / leiten die von Bernn vnnder Inen selbs in der Statt / vnd ouch in allen iren herschafften vnd den vier lantgerichten / ein telle an / vnd bezalten damit iren teil semlicher schulden / vnd annders / vnd was yederman willig / damit man den eidgno[sse]n nit zinsen müst",
+   "preklad": "Jak bylo už výše slyšet, Bernští a Fribourgští museli všem Spřísežencům z měst a zemí a také Solothurnským dát kvůli výše jmenovaným zabraným panstvím, městům a hradům dvacet tisíc zlatých podle znění smíru, který byl o tom uzavřen. Hned potom, na podzim výše jmenovaného [14]84. roku, Bernští vypsali sami mezi sebou ve městě a také ve všech svých panstvích a ve čtyřech zemských soudních okrscích daň a zaplatili jí svůj díl tohoto dluhu a další věci. A každý byl ochotný [platit], aby se Spřísežencům nemusel platit úrok."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„telle“ = daň (vypsaná dávka). „bericht“ = smír, tj. narovnání z kap. 407. „am herbsten“ = na podzim (také v době vinobraní).",
+  "„den vier lantgerichten“ = čtyři bernské zemské soudní okrsky (Seftigen, Sternenberg, Zollikofen, Konolfingen – mimo přepis).",
+  "Bern 3 pro tato léta souběžný text nemá."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

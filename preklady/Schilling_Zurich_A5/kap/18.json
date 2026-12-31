@@ -1,0 +1,24 @@
+{
+ "cislo": 18,
+ "nadpis": "Das die Statt waltzhůt nit destminder zů allen ziten genötiget wartt",
+ "nadpis_preklad": "Že město Waldshut bylo nicméně po celou dobu tísněno",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "33",
+ "strany": [
+  "33",
+  "34"
+ ],
+ "odstavce": [
+  {
+   "text": "Man hatt aber nit destminder die Statt waltzhůt by vier oder fünff wuchen belegert / vnd doch vor vnd . nach allerley angriff vnd Scharmutzens Vff dem Swartzwald / an der letzi / ze Tüngen Ze Bondorff / ouch vor der Statt waltzhůt vnd an anndern enden beschechen / do man merglich roupgůt den vienden genomen vnd ir ouch vil ertött hatt / als dann hieüor ouch zem teil gemelt ist Vnd aber dabi vnnder allen malen / etlich knecht von eidgnossen / ouch vmbkomen / die merenteils sich selber damit verwarlosetent / das si iren houptlüten nit gehorsam sin / Vnd mit vnordnungen den vienden / ze wit in iren vorteil gan / vnd si gantz verachten woltent / Das aber selten nutz oder ere bringet / wann wie starck / wie gewaltig / oder wie manlich einer ist / So sol doch von götlicher vnd natürlicher ordnung niemant sinen viend als gantz verachten / Dann was man mit gůter ordnunge tůt / das mag kum übel geratten / wo man ouch in gehorsami lebet / do ist die craft gottes / wann doch gehorsami die obriste tugent ist /",
+   "preklad": "Město Waldshut však bylo nicméně asi čtyři nebo pět týdnů obléháno a předtím i potom přitom docházelo k rozmanitým útokům a šarvátkám na Schwarzwaldu, u zátarasu, u Tiengenu, u Bonndorfu, také před městem Waldshutem a na jiných místech. Tehdy bylo nepřátelům odňato značné množství kořisti a také jich bylo mnoho pobito, jak je o tom výše zčásti i zmínka. Přitom však při všech těch příležitostech zahynuli také někteří knechti Spříseženců. Ti si to většinou zavinili sami svou nedbalostí tím, že nechtěli být poslušni svých hejtmanů, bez řádu se pouštěli příliš daleko tam, kde byli nepřátelé ve výhodě, a zcela jimi pohrdali. To však málokdy přináší užitek nebo čest. Neboť ať je kdo jakkoli silný, jakkoli mocný nebo jakkoli zmužilý, podle božského i přirozeného řádu přece nikdo nemá svým nepřítelem tak zcela pohrdat. Co se totiž dělá v dobrém řádu, sotva může dopadnout zle. A kde se žije v poslušnosti, tam je síla Boží, neboť poslušnost je přece nejvyšší ctnost."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„genötiget“ v rubrice = tísněno (genötigt), shodně s Bernem 3 (kap. 33).",
+  "Tüngen = Tiengen (Waldshut-Tiengen), Bondorff = Bonndorf im Schwarzwald (mimo přepis). „letzi“ = zátaras nepřátel.",
+  "„sich selber verwarlosetent“ = sami se zanedbali, přivodili si zkázu vlastní nedbalostí."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

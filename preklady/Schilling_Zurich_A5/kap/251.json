@@ -1,0 +1,22 @@
+{
+ "cislo": 251,
+ "nadpis": "Das die von Bernn vnd annder eidgno[sse]n von famerkü zugent / vnd mit den viende[n] gar mannlichen an viengen Scharmutze[n]",
+ "nadpis_preklad": "Že Bernští a ostatní Spříseženci táhli od Vaumarcus a velmi chrabře začali s nepřáteli šarvátku",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "537",
+ "strany": [
+  "537",
+  "538"
+ ],
+ "odstavce": [
+  {
+   "text": "Als bald man das vernam / do kart sich von stund an die paner von Bernn vnd friburg / gegen denen vo[n] Switz vnd Thun / vnd lies man das Slos famerkü stan / Vnd zoch yederman von statt / ein teil zů den panern von Bernn vnd friburg / vnd der annder teil vnnder dem Slos hin / do man ouch die viend bald ansichtig wart / vnd hatt yederman grossen ernst vnd flis / die viend anzegriffen / Vnd kamend also an beiden enden an si / vnd iaigten si am ersten durch den berg nider bis zůr Carthus / do zwischen ouch menger sin leben verlor / die man wol gesach in den gassen vnd an den strassen ligen / desglich wart etlicher von eidgno[sse]n ouch wund vnd verwůst /",
+   "preklad": "Jakmile se to uslyšelo, korouhve Bernu a Fribourgu se ihned obrátily ke Schwyzským a Thunským a hrad Vaumarcus nechali být. A každý vyrazil z místa, jedna část ke korouhvím Bernu a Fribourgu a druhá část dole pod hradem. Tam také nepřátele brzy spatřili a každý měl velké odhodlání a snahu na ně zaútočit. A tak se k nim dostali na obou stranách a nejprve je hnali dolů po hoře až ke kartouze. Přitom také mnohý ztratil život; bylo je dobře vidět ležet na úzkých cestách i na silnicích. Rovněž byli někteří ze Spříseženců raněni a zohaveni."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„zůr Carthus“ = ke kartouze, patrně La Lance (mimo přepis). „verwůst“ = zmrzačen, těžce poraněn."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

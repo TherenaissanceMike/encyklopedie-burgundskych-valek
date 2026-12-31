@@ -1,0 +1,26 @@
+{
+ "cislo": 100,
+ "nadpis": "Das der von hagenbach mit dem Swert vor aller menglichem gericht wart /",
+ "nadpis_preklad": "Že byl von Hagenbach přede všemi popraven mečem",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "177",
+ "strany": [
+  "177",
+  "178",
+  "179"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd darnach wart er dem hencker beuolhen / Vnd an einer gemeinen richtstatt / do man dann semlich übeltetig lute gewonlichen richtet / wart Im desselben tages sin houpt abgeslagen / wie wol er nach sinem verdienen als ouch dauor gemelt ist / eins strengern todes wirdiger gewesen wer / Haran man billich gedencken / Sich nieman sins gewaltes in hochuart zů vast über heben / dann alwegen das so gotte vnd dem rechten dienet on verachtung / vnd dennocht mit zimlicher erbermde menglich bruchen sol / Er wart ouch als demütig do man Inn verurteilt vnd us fůrt / das er yederman durch gottes vnd siner lieben můter magt marien willen / batt vnd anrůft das man Im vergeben vnd gott für in bitten wolt / Do durch menig mensch zů erbermde mit Im bewegt / Vnd wart gen hagenbach gefürt vnd zů sinen vordern bestatt Zů disem rechten wurden ouch der eidgnossen halbs[?] / vnd in ir aller namen gesatzt / Von Bernn herr peterman von wabern Ritter / vnd von lutzern heinrich hassfüret beid alt Schulth[esse]n / Es was ouch der gröste lanttag der in den selben landen ye gehalten wart / vnd was das nit vnbillich wann yederman ein gros verwundern ab des wütrichs . geuangnüsse vnd sinem wesen hatt / Der almechtig ewig gott welle sich dennocht nach minem begeren über die arme sele erbarmen vnd ir die ewig růw verlichen",
+   "preklad": "A potom byl předán katovi a na obecném popravišti, kde se takoví zločinci obvykle popravují, mu byla téhož dne sťata hlava, ačkoli by si byl podle svých zásluh, jak je také výše řečeno, zasloužil tvrdší smrt. Na to se má právem pamatovat a nikdo se nemá ve své moci příliš povyšovat v pýše, nýbrž každý má vždy bez pohrdání činit to, co slouží Bohu a právu, a přitom s náležitým milosrdenstvím. Když ho odsoudili a vedli ven, byl také tak pokorný, že každého pro Boha a jeho milou Matku, Pannu Marii, prosil a žádal, aby mu odpustili a prosili za něj Boha. Tím byl mnohý člověk pohnut k soucitu s ním. A byl odvezen do Hagenbachu a pohřben u svých předků. Do tohoto soudu byli také za Spřísežence a jménem jich všech posazeni z Bernu pan Peterman von Wabern, rytíř, a z Luzernu Heinrich Hassfurter, oba bývalí starostové. Byl to také největší zemský soud, jaký se kdy v těch zemích konal, a nebylo to neprávem, neboť každý se velmi divil ukrutníkovu zajetí a jeho chování. Všemohoucí věčný Bůh kéž se přesto podle mého přání smiluje nad jeho ubohou duší a propůjčí jí věčný odpočinek."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Poprava proběhla 9. 5. 1474 večer v Breisachu (mimo přepis).",
+  "„hencker“ = kat. Hagenbach = rodové sídlo v Sundgau (Horní Alsasko) (mimo přepis).",
+  "A 5 čte jméno „hassfüret“ (přeloženo Hassfurter; Bern 3, kap. 118: „hasfurter“) a navíc uvádí „beid alt Schulth[esse]n“ = oba bývalí starostové; Bern 3 to nemá.",
+  "„bruchen sol“ = má činit (Bern 3 „bedencken“)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

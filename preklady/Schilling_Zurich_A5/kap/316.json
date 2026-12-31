@@ -1,0 +1,46 @@
+{
+ "cislo": 316,
+ "nadpis": "Der herren namen / So am Stritt Ze nanse erslagen wurden /",
+ "nadpis_preklad": "Jména pánů, kteří byli zabiti v bitvě u Nancy",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "781",
+ "strany": [
+  "781",
+  "782"
+ ],
+ "odstavce": [
+  {
+   "text": "Item am ersten der Grosmechtig vnd dürlüchtig fürst / herr karolus hertzog zů Burgunn",
+   "preklad": "Item: nejprve velkomocný a osvícený kníže, pan Karel, vévoda burgundský."
+  },
+  {
+   "text": "Denne ein grosser mechtiger landsherr / genant der von wieners /",
+   "preklad": "Dále velký, mocný zemský pán zvaný von Wieners [?]."
+  },
+  {
+   "text": "Denne herr Jacop Galiet herr von Arragoss",
+   "preklad": "Dále pan Jacob Galiet, pán z Arragoss [?]."
+  },
+  {
+   "text": "Denne herr Jacop Galmeit Capitan von Engelant /",
+   "preklad": "Dále pan Jacob Galmeit, kapitán z Anglie."
+  },
+  {
+   "text": "Denne herr friderich von flers des pfallentzgrafen Capitan /",
+   "preklad": "Dále pan Fridrich von Flers, kapitán falckraběte."
+  },
+  {
+   "text": "Darzů vil annder mechtiger herren / Ritter vnd knechte / der namen ich nit weis / dann sin rechter adel / merenteils aller bi Im erslagen wart",
+   "preklad": "K tomu mnoho jiných mocných pánů, rytířů a panošů, jejichž jména neznám, neboť jeho pravá šlechta byla z větší části všechna zabita u něho."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Souběžně Bern 3, kap. 379 (tam nadpis „zem teil“ = zčásti). Jména ponechána podle pramene; [?] zde označuje nejisté určení osoby či místa, čtení A 5 je jisté až na „wieners“, kde písmo nerozliší n a u.",
+  "„von wieners“ – Bern 3 čte „Mienery[?]“; určení neznámé.",
+  "„Jacop Galiet herr von Arragoss“ – Bern 3 má „pán a hrabě z Arragossen“; snad condottiere Jacopo Galeota, který však podle jiných pramenů bitvu přežil (domněnka, mimo přepis).",
+  "„Jacop Galmeit Capitan von Engelant“ – Bern 3 navíc „hrabě“; určení nejisté.",
+  "„friderich von flers“ – Bern 3 čte „Fleck[?]“. Nad „Capitan“ drobný tah, snad Capitän; přeloženo „kapitán“."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

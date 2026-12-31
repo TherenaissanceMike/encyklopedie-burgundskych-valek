@@ -1,0 +1,27 @@
+{
+ "cislo": 105,
+ "nadpis": "Das der hertzog von Burgunn mit gantzer macht das land ab fur die Statt Nüss zoch",
+ "nadpis_preklad": "Že vévoda burgundský táhl s veškerou mocí dolů zemí před město Neuss",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "192",
+ "strany": [
+  "192",
+  "193"
+ ],
+ "odstavce": [
+  {
+   "text": "Do nů der vorgenant Römsch keiser vnd ouch der hertzog von Burgunn langezit bieinandern warent / Zů Trier vnd an anndern enden / vnd der genant hertzog dem keiser Innamen des heiligen Römschen Riches gehuldet vnd gesworen hatt / wider das Rich noch sin glider kein beschedigunge ze tůnde noch furzenemen Vnd gar fruntlich miteinandern lebtent / das man offenlichen von Inen rett / Si woltent ir kinde zů samen geben / vnd das möcht nit wendig werden / do schiedent si wider voneinandern Vnd also glich in kurtzem darnach vnderstůnd der hertzog von Burgunn / durch sin eignen gewalt vnd on recht / etwas mit dem Bistům von Cöln anzefachen / vnd dasselb wider sin alt herkomen vnd friheit zů trucken / vnd damit den heiligen Stůl von Rome vnd das Römsch rich zů beswechen Do Im das nach sinem willen nit mochte verlangen / do zoch er balde mit grosser macht vnd gewalt / fur die Statt Nüss die dem Bistům von Cöln verwant vnd ouch ein Rich Statt was Vnd slůg von stund an sin leger dafur Do hatt er sinen eid / den er dauor dem keiser kurtzlichen gesworen hatt / wider das Römsche rich nit ze tůnde / gar slechtiklichen gehalten vnd gar wenig betrachtet / Das der Bischoff von Cölne ouch ein kurfurst des heiligen Richs ist",
+   "preklad": "Když nyní výše jmenovaný římský císař a také vévoda burgundský byli dlouhý čas pospolu v Trevíru i na jiných místech a řečený vévoda císaři jménem Svaté říše římské složil hold a přísahal, že proti říši ani jejím členům neučiní ani nepodnikne nic ke škodě, a když spolu žili velmi přátelsky, takže se o nich veřejně mluvilo, že chtějí své děti dát dohromady a že se to již nezvrátí, tu se zase od sebe rozešli. A hned nato v krátké době se vévoda burgundský z vlastní moci a bez práva pokusil něco začít s kolínským biskupstvím, utiskovat je proti jeho starým zvyklostem a svobodě, a tím činit příkoří svatému římskému stolci a římské říši. Když se mu to nemohlo podařit podle jeho vůle, táhl brzy s velkou mocí a silou před město Neuss, které bylo spojeno s kolínským biskupstvím a bylo také říšským městem, a ihned před ním rozbil své ležení. Tu svou přísahu, kterou nedlouho předtím císaři složil, že proti římské říši nic neučiní, dodržel velmi špatně a pramálo uvážil, že kolínský biskup je také kurfiřtem Svaté říše."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„das land ab“ = dolů po zemi (po Rýně). Setkání Fridricha III. a Karla Smělého v Trevíru, září–listopad 1473; zamýšlený sňatek Maxmiliána s Marií Burgundskou (uskutečněn 1477) (mimo přepis).",
+  "A 5 čte zřetelně „langezit“ (dlouho), kde Bern 3 (kap. 123) má nejisté „angzit[?]“.",
+  "„Bischoff von Cölne“ – v textu biskup; ve skutečnosti kolínský arcibiskup Ruprecht Falcký, kvůli jehož sporu s kapitulou Karel zasáhl (mimo přepis). Ponecháno podle textu.",
+  "Obléhání Neussu trvalo od 29./30. 7. 1474 do června 1475 (mimo přepis).",
+  "„das möcht nit wendig werden“ = nemohlo to být zvráceno, nemohlo z toho sejít (srov. kap. 75 „wart … wendig“ = bylo odvráceno); patří k tomu, co se veřejně říkalo. K sňatku za Karlova života nedošlo (mimo přepis).",
+  "„beswechen“ = obtížit, činit příkoří (Bern 3 „beswerden“)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

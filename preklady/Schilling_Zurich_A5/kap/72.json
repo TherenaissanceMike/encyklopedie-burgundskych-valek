@@ -1,0 +1,23 @@
+{
+ "cislo": 72,
+ "nadpis": "Das die vorgenanten botten vor dem hertzogen von Burgunn gar lang vff iren knüwen můstent ligen",
+ "nadpis_preklad": "Že výše zmínění poslové museli před vévodou burgundským velmi dlouho klečet na kolenou",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "135",
+ "strany": [
+  "135",
+  "136"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd als nů uff semlich schriben / die vorgenante[n] botten von Bernn vnd annder / In gemeiner eidgno[sse]n namen / zem hertzogen von Burgun kament / vnd meintent einen gnedigen gütigen h[er]rn zů vinden / da fundent si mer hochuart dann demütikeit / vnd můstent gar lange bi einer halben stunde vor Im knüwen / dann der von hagenbach Im alzit necher / dann annder in oren lag / vnd Inn nutz gůtz vnderwist / Also hattent die botten in einer versigelten Instruction / was si mit dem hertzogen reden vnd an Inn bringen soltent / als dann die selbe Instruction harnach von wort ze wort statt / dabi man wol mag verstan / das die von Bernn vnd annder eidgno[sse]n / gern bi friden weren bliben / vnd an Inen nit erwant /",
+   "preklad": "A když po tomto psaní přijeli výše zmínění poslové z Bernu a ostatní jménem všech Spříseženců k vévodovi burgundskému a domnívali se, že najdou milostivého a dobrotivého pána, našli víc pýchy než pokory a museli před ním klečet velmi dlouho, asi půl hodiny. Von Hagenbach mu totiž neustále ležel v uších blíž než jiní a nenavedl ho k ničemu dobrému. Poslové měli v zapečetěné instrukci, co mají s vévodou mluvit a co mu mají přednést, jak tato instrukce dále stojí slovo od slova. Z ní lze dobře poznat, že Bernští a ostatní Spříseženci by byli rádi zůstali v míru a že na nich to neselhalo."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Pro reenactory: půlhodinové klečení poslů před vévodou uvádí Schilling jako doklad Karlovy pýchy a ponížení Spříseženců.",
+  "A 5 uvádí posly „z Bernu a jiné“, Bern 3 (kap. 89) výslovně z Bernu, Fribourgu a Solothurnu."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

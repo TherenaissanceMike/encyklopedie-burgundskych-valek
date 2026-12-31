@@ -1,0 +1,29 @@
+{
+ "cislo": 295,
+ "nadpis": "Wie vil lüten vor Murten erslagen wurdent vnd vmb kament",
+ "nadpis_preklad": "Kolik lidí bylo před Murtenem pobito a zahynulo",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "682",
+ "strany": [
+  "682",
+  "683"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd also zugent die von Bernn vnd yederman mit iren panern wider heim / Vnd was Inen in allen dingen von gottes gnaden gar wol Vnd glücklichen ganngen / dem man ouch die ere geben vnd sich nieman des über heben sol / Also wurdent die von Bernn von stund an / zů Ratt das man die toten libe / So dennocht in dem velde vnd in dem Sewe vnuergraben warent / Als vil man dero vinden mocht sůchen / vnd vergraben / Vnd wurden lüte darzů geordnet / die das tůn solten /",
+   "preklad": "Bernští a všichni ostatní tedy táhli se svými korouhvemi zase domů. Z Boží milosti se jim ve všech věcech dařilo velmi dobře a šťastně; za to má také náležet čest Bohu a nikdo se tím nemá vynášet. Bernští se pak hned usnesli, že se mrtvá těla, která dosud ležela nepohřbená na poli a v jezeře, mají vyhledat, kolik se jich jen najde, a pohřbít. Byli k tomu určeni lidé, kteří to měli vykonat."
+  },
+  {
+   "text": "Also wurden der toten lüten funden vnd ze samen getragen / us dem wasser vnd uff dem velde / Die dann vergraben wurden / Die man schatzt vnd überslůg / ob xxvj^m mannen / Der wurden In zwo grůben xviij^m geleit / Darunder on allen zwiuel vil grosser landsherren / Von Burgunn / Saffoÿ Lamparten / vnd anndern landen / darzů annder Grafen fryen herren / Ritter vnd knechten gewesen sind / als man nachmalen wol vernomen hatt / Wie wol ir namen harjnn nit verschriben stand / So ist doch kuntlich vnd am tage / das allein us der Graffschaft von Burgunn / ob funftzechen hundert edler vmbkomen sind / Als die iren selber clagt hand / Der almechtig ewig gotte / welle Inen allen die ewig růwe verlichen",
+   "preklad": "Mrtví tedy byli nalezeni a sneseni z vody i z pole a potom pohřbeni. Odhadli a spočítali je na více než 26 tisíc mužů. 18 tisíc z nich bylo uloženo do dvou jam. Bylo mezi nimi beze vší pochyby mnoho velkých zemských pánů z Burgundska, Savojska, Lombardie a jiných zemí a k tomu další hrabata, svobodní páni, rytíři a panoši, jak se potom dobře zvědělo. Ačkoli tu jejich jména nejsou zapsána, je přece známé a zjevné, že jen z hrabství burgundského zahynulo přes patnáct set urozených, jak to oplakávali sami jejich lidé. Všemohoucí věčný Bůh ať jim všem popřeje věčného odpočinutí."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Souběžně Bern 3, kap. 353.",
+  "Čísla podle A 5 (římské číslice): „xxvj^m“ = 26 000 mrtvých, z nich „xviij^m“ = 18 000 ve dvou jamách. Výrazný rozdíl: Bern 3 píše, že do dvou jam byli uloženi všichni (26 000). Moderní odhady burgundských ztrát jsou výrazně nižší (řádově 8 000–12 000; mimo přepis) – nesoulad, čísla ponechána.",
+  "A 5 „ob funftzechen hundert edler“ = přes 1500 šlechticů; Bern 3 vyjmenovává „Grauen / fryen / ritter vnd knecht“. Graffschaft von Burgunn = hrabství Burgundské (Franche-Comté), na rozdíl od vévodství.",
+  "Z kostí padlých byla později postavena murtenská kostnice (mimo přepis)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

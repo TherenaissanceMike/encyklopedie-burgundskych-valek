@@ -1,0 +1,30 @@
+{
+ "cislo": 15,
+ "nadpis": "Das etlich der eidgnossen knechte von den vienden erstochen wurde[n]",
+ "nadpis_preklad": "Že někteří knechti Spříseženců byli nepřáteli probodeni",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "29",
+ "strany": [
+  "29",
+  "30"
+ ],
+ "odstavce": [
+  {
+   "text": "Es lüffen ouch us dem leger etlich vngehorsam knecht / on ordnung die warent von Bernn / vre / Vnd vnnderwalden hinus gegen der letze da die viend warent / in das korn / vnd woltent das ab meygen / Vnd damit fütern / vnd stůnden also in iren wamsslen vnd hembden / vnd ein teil gantz abgezogen / Da kament die viend mit gantzer macht von der letze harus gerant / vnwissender dingen / vnd erstachen einliff Der warent Sechs von vnderwalden / des glich wurdent der ritern ouch etlich von Inen erstochen / vnd vmbbracht /",
+   "preklad": "Z ležení také vyběhli někteří neposlušní knechti bez řádu – byli z Bernu, Uri a Unterwaldenu – ven k zátarasu, kde byli nepřátelé, do obilí. Chtěli je kosit a krmit jím [koně], a tak tam stáli v kabátcích a košilích, část úplně svlečená. Tu se nepřátelé se vší mocí vyhnali ze zátarasu, aniž o tom [knechti] věděli, a probodli jedenáct mužů; z nich bylo šest z Unterwaldenu. Rovněž oni několik jezdců probodli a zabili."
+  },
+  {
+   "text": "Des glich geschach ouch an einem anndern tag / das etlich knecht von Bernn / vnd sunderlich us dem lantgericht von zollikofen / die warent ab dem frenisperg / Sich in die garten vor der Statt waltzhůt zů růr an die Bollwerck machten vnd verslůgen Vnd meinten nit das Inen die viend ützit tůn soltent / vnd entslieffen also an der warmen Sonnen / vnd hatten ir werinen neben sich geleit / Als nů des die in der Statt Innen wurdent Da slichent si heimlich harus über die Bolwerck / Vnd fundent die gůten gesellen slaffen / vnd erstachen ir etlich mit iren eigenen werinen / etlich wurden ouch gar übel wund die daruon kament / Dis han ich darumb harin gezogen / das yederman in semlichen kriegs sachen vnd legern / gůt sorg habe vnd niemant sin viend versmachen noch verachten sol /",
+   "preklad": "Podobně se také jiného dne stalo, že se někteří knechti z Bernu, a zvláště ze zemského soudního okrsku Zollikofen – byli z Frienisbergu –, vydali do zahrad před městem Waldshutem a uložili se těsně u bolverků (předsunutých bašt). Nemysleli si, že by jim nepřátelé mohli něco udělat, a tak usnuli na teplém slunci a své zbraně si položili vedle sebe. Když to nyní ti ve městě zpozorovali, vyplížili se tajně ven přes bolverky, našli ty dobré druhy spící a několik jich probodli jejich vlastními zbraněmi. Někteří, kteří odtud vyvázli, byli také velmi zle zraněni. Uvedl jsem to zde proto, aby každý měl v takových válečných věcech a v ležení dobrou ostražitost a nikdo svého nepřítele nepodceňoval ani jím nepohrdal."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„der ritern“ – A 5 zde čte jasně „ritern“ (jezdci, tj. nepřátelští jezdci), kde Bern 3 (kap. 29) má nejisté „vitern[?]“; A 5 tak potvrzuje, že i několik nepřátel padlo.",
+  "Druhý odstavec odpovídá samostatné kapitole 30 Bernu 3; A 5 jej připojuje bez rubriky a navíc uvádí, že knechti byli „ab dem frenisperg“ (od Frienisbergu, klášter a obec v bernském okrsku Zollikofen, mimo přepis).",
+  "„lantgericht von zollikofen“ = zemský soudní okrsek Zollikofen (jeden ze čtyř bernských lantgerichtů, mimo přepis).",
+  "„letze“ = zátaras (polní opevnění nepřátel před Waldshutem); „wamsslen“ = kabátce (wams).",
+  "„zů růr“ – doslova „na dotek“, tedy těsně k bolverkům. Na skenu (s. 30, ř. 15) je na konci zřetelné r, stejné jako ve slově „der“; čtení „růw“ (odpočinek) rukopis nepodporuje."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

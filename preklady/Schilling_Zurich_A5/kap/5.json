@@ -1,0 +1,26 @@
+{
+ "cislo": 5,
+ "nadpis": "Das die viend vor Mülhusen mitt gantzer macht in den reben lagen / vnd Inen dryg absag brieff / von Bernn / Sollottern vnd friburg / durch der selben Stetten botte offenlichen geantwurt wurden",
+ "nadpis_preklad": "Že nepřátelé leželi se vší mocí před Mulhouse ve vinicích a byly jim veřejně předány tři opovědní listy z Bernu, Solothurnu a Fribourgu po poslech těchto měst",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "13",
+ "strany": [
+  "13",
+  "14",
+  "15"
+ ],
+ "odstavce": [
+  {
+   "text": "Do nů dis sachen vnd Scharmutzen am fritag am bach vergangen warent / da zugent Die viend aber am Samstag frů mit gantzer macht vnd gewalt für Mülhusen / vnd verslůgent sich vff den berg vnd darhinder in die reben / Vnd verwůsten aber die Jungen reben / die wider vff ganngen warent / vnd verbranten die alle / Vnd schunden die frůchtbaren böme / vnd was si vorhin hatten gelassen / das wart da alles verderbt / d[a]z doch den vngloübigen zů vil were gewesen / Ich geswigen / das ein cristen mensch dem anndern das tün sol / doch weis der almechtig gott / nach siner götlichen gerechtikeit / einem ieglichen wol zelonen / Also lüffen dennocht etlich knecht / von Mülhusen haruss / vnd scharmutzten mit Inen den gantzen tag / Darnach am mentag frů kament si aber mitt macht für die Statt / vnd verwůsten die reben vnd was si funden / Vnd hatten ir buren zů gerüst / die vingen an d[a]z korn ab meygen / ouch böme vnd reben abhowen / Do beslos man zů Mülhusen alle tor / vnd wolt man nieman zů Inen lassen / dennoch lüffen etliche gesellen mit hantbüchsen vnd annder zů Inen hinuss Vnd Scharmutzten mit Inen / bis das ein grosser regen kam / der si zů beiden siten ab treip / Das was wol vmb mittag In dem da kamen dryg botten / von Bernn Friburg vnd Sollottern die brachten von den drin Stetten / dryg offen absag brieff / in drin langen stecken / Vnd antwurten die herr Thüringen von halwill dem lantuogt / der besampnet von stund an die obriste[n] die er bi Im hatt / vnd lies sin trumeter angends vff blasen / vnd zoch yederman mit sneller yle von dannen /",
+   "preklad": "Když nyní tyto věci a šarvátky v pátek u potoka pominuly, táhli nepřátelé v sobotu časně ráno znovu s celou mocí a silou před Mulhouse, rozmístili se na kopci a za ním ve vinicích a znovu zpustošili mladou révu, která opět vyrašila, a všechnu ji spálili. Ovocné stromy oloupali z kůry, a co předtím nechali, to tam bylo všechno zničeno. To by bylo příliš i na nevěřící, natož aby to křesťan dělal druhému. Všemohoucí Bůh však ve své božské spravedlnosti umí každému dobře odplatit. Přesto z Mulhouse vybíhali někteří knechti a po celý den s nimi sváděli šarvátky. Potom v pondělí časně ráno přišli [nepřátelé] znovu s [vojenskou] mocí před město a zpustošili vinice a co našli. Měli také připravené své sedláky; ti začali kosit obilí a také kácet stromy a révu. V Mulhouse tehdy zavřeli všechny brány a nechtěli k nim nikoho pustit. Přesto k nim několik druhů s ručnicemi a jiných vyběhlo ven a sváděli s nimi šarvátku, dokud nepřišel velký déšť, který obě strany rozehnal. To bylo asi kolem poledne. Vtom přišli tři poslové z Bernu, Fribourgu a Solothurnu. Ti přinesli od těch tří měst tři otevřené opovědní listy na třech dlouhých holích a předali je panu Thüringu von Hallwil, zemskému fojtovi. Ten hned shromáždil nejvyšší [velitele], které měl u sebe, a svému trubači dal ihned zatroubit k odchodu. A každý odtud táhl ve velkém spěchu pryč."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Pondělí vypovězení nepřátelství = patrně 20. 6. 1468 (den před tažením z kap. 6; odvozeno mimo přepis).",
+  "„herr Thüringen von halwill“ = Thüring von Hallwil, rakouský zemský fojt (určení mimo přepis).",
+  "„in drin langen stecken“ – listy byly doručeny zastrčené v rozštěpených holích, jak bylo u opovědních listů zvykem.",
+  "A 5 má „hatten ir buren zů gerüst“ (měli připravené své sedláky), Bern 3 (kap. 10) má v tomto místě „káry“; A 5 také nemá loupání kůry révy."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

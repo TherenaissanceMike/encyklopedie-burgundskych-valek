@@ -1,0 +1,27 @@
+{
+ "cislo": 281,
+ "nadpis": "Das die veind vnderstůnden die beiden Brucken / Louppen vnd Gümynen mit gewalt in ze nemen / vnd ze gewynnen .",
+ "nadpis_preklad": "Že se nepřátelé pokusili násilím obsadit a dobýt oba mosty, Laupen a Gümmenen",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "637",
+ "strany": [
+  "637",
+  "638",
+  "639",
+  "640"
+ ],
+ "odstavce": [
+  {
+   "text": "Do nů der vorgenante hertzog von Burgunn Murte[n] die Statt als mechticlichen belegen / vnd an allen orten vmbgeben hatt das nieman darus noch darin mocht komen / Vsgenomen den Se hattent die von Murten Inn als vorstatt / Vnd / e / die paner von Bernn usgezogen was / kamentt die viend mit grossem volck zů ross vnd fůss / die man vff Sechs tusent man schatzt / an die Bruck gen louppen vnd woltent die ingenomen vnd gewunnen han / Des glich die Bruck zů Gumynen / ouch mit einer semlichen grossen macht / Also lüffent die Soldner von Bernn vnd annder gůtt gesellen / von louppen harus / Vnd ouch ein priester von nüweneck / der sich gar manlich vnd wol hielt was ouch bi Inen / Des glich schickt man von stund an endlich lute / büchsen vnd anndern gezüg von Bernn / an beide Brucken / die wartent sich als ritterlichen / das si Inen die beiden Brucken / mit grosser angst vnd nott vorhielten / Vnd kament leider etlich von Bernn vmb / Des glich wurdent der vienden ouch vil erstochen / vnd erschossen / das si darnach nit me lust dar ze komen / Sy vingen ouch arm frowen Jung vnd alt vnd ertoten die Des glich ertotent si Jung clein kind ouch Vnd verbrantent denen von Bernn vnd friburg / etwie menig dorff vnd höffe / namlich kertzers vnd ander / Vnd tribent grossen můtwillen vnd hochuart / daru[m] ouch etlichen ir rechter lon vnd Sold wart / Zů Arberg / Inss vnd anndern enden / do ir vil erslagen vnd erstochen wurden / vnd gewunnen Inen ouch gar vil rossen vnd annders an / Die not wart ouch an den beiden brucken als gros vnd wert als lang / das die mere gen Bernn kament / Also ving man an in der Statt stürme[n] vnd wert der Sturm me dann ein stund an ein / andern / vnd můst yederman an der Crützgassen gewapnet sin / Doch geriett es von gottes gnaden wol / vnd beliben die Brucken beid stan /",
+   "preklad": "Když tedy výše jmenovaný burgundský vévoda tak mocně oblehl město Murten a obklopil je ze všech stran, že nikdo nemohl ven ani dovnitř – až na jezero, které, jak stojí výše, ovládali Murtenští –, přišli nepřátelé, ještě než vytáhla bernská korouhev, s velkým množstvím jízdního i pěšího lidu, odhadovaným na šest tisíc mužů, k mostu do Laupen a chtěli jej obsadit a dobýt. A stejně tak s podobně velkou mocí i most v Gümmenen. Tu vyběhli z Laupen ven bernští žoldnéři a jiní dobří druhové a byl s nimi také jeden kněz z Neueneggu, který se držel velmi mužně a dobře. Z Bernu také ihned poslali k oběma mostům zdatné lidi, děla a další výzbroj. Ti se bránili tak rytířsky, že oba mosty s velkou tísní a námahou před nepřáteli uhájili. Bohužel přitom přišli o život i někteří z Bernu. Také z nepřátel jich bylo mnoho ubodáno a zastřeleno, takže potom už neměli chuť tam chodit. Zajímali také ubohé ženy, mladé i staré, a zabíjeli je a stejně tak zabíjeli i malé děti. A Bernským a Fribourgským vypálili nemálo vesnic a dvorů, jmenovitě Kerzers a jiné, a počínali si velmi svévolně a zpupně. Proto se také některým z nich dostalo spravedlivé odplaty a žoldu u Aarbergu, Ins a na jiných místech, kde jich bylo mnoho pobito a ubodáno, a získali na nich také velmi mnoho koní a jiných věcí. Tíseň u obou mostů byla také tak velká a trvala tak dlouho, že se zpráva o ní donesla do Bernu. Začali tedy ve městě zvonit na poplach, zvonilo se přes hodinu bez přestání a všichni museli stát ozbrojeni v ulici Kreuzgasse. Z Boží milosti to však dobře dopadlo a oba mosty zůstaly stát."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Útoky na mosty v Laupenu a Gümmenen podle A 5 ještě před vytažením bernské korouhve (tj. před 12. 6. 1476). Souběžně Bern 3, kap. 329.",
+  "„nüweneck“ = Neuenegg, „kertzers“ = Kerzers (Chiètres); „Arberg“ = Aarberg, „Inss“ = Ins (Anet) – určení mimo přepis. Bern 3 zde čte nejisté „Oberberg[?] / Liß[?]“; čtení A 5 je zřetelné a dává jasný smysl.",
+  "Rozdíly proti Bernu 3: A 5 „ertotent si Jung clein kind ouch“ = zabíjeli i malé děti; „erslagen vnd erstochen“ místo nejistého „erstorben[?]“; zvonění „me dann ein stund“ = víc než hodinu (Bern 3 „celou hodinu“); počet „vff Sechs tusent“ = odhadem šest tisíc.",
+  "„stürme[n]“ = zvonit na poplach; „Crützgassen“ = Kreuzgasse, hlavní shromaždiště v Bernu (mimo přepis); „Soldner“ = žoldnéři."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

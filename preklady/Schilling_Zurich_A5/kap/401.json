@@ -1,0 +1,30 @@
+{
+ "cislo": 401,
+ "nadpis": "Das der kung von Franckrich genant ludowicus starp",
+ "nadpis_preklad": "Že zemřel francouzský král zvaný Ludowicus",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "1004",
+ "strany": [
+  "1004",
+  "1005"
+ ],
+ "odstavce": [
+  {
+   "text": "Do man zalt von gottes gebürt Tusent vierhund[er]t achtzig vnd drü Jare / in dem ougsten Starp der aller cristenlichest / durlüchtigest vnd vnüberwintlichest fürst vnd herr herr ludwig kung Ze franckenrich / der denen von Bernn vnd andern gemeinen eidgno[sse]n / In disen vergangnen Burgunschen kriegen vnd dauor / gar vil eren vnd gůts getan / vnd Inen ouch gros gůt vnd merglich gelt geben hat / damit si merenteils alle Ir zins vnd schulden bezalt vnd abgelöst / vnd ouch die vorgerürten kriege alle darus beharret / vnd den hertzogen von Burgunn vnd annder ir viend ze tode geslagen / vnd sich damit von Inen mannlichen entschütt / vnd erwert haben / als hieuor in diser Cronick luter stat / der almechtig gott welle Im gnedig vnd barmhertzig sin /",
+   "preklad": "Když se počítalo od Božího narození tisíc čtyři sta osmdesát tři let, zemřel v srpnu nejkřesťanštější, nejjasnější a nejnepřemožitelnější kníže a pán, pan Ludvík, král francouzský. Ten Bernským a všem ostatním Spřísežencům v těchto minulých burgundských válkách i předtím prokázal velmi mnoho cti a dobra a dal jim také velký majetek a značné peníze, z nichž z větší části zaplatili a splatili všechny své úroky a dluhy a také z toho vydrželi všechny zmíněné války a pobili burgundského vévodu a jiné své nepřátele a tím se jich zmužile zbavili a ubránili se jim, jak to výše v této kronice jasně stojí. Všemohoucí Bůh mu rač být milostivý a milosrdný."
+  },
+  {
+   "text": "Darnach ist herr karolus des vorgenanten kung ludwigs löblicher gedechtniss / rechter vnd elicher Sůn / der dann vorhin telfin gewesen ist / kung Ze franckenrich worden / der hat sich angendes gein den von Bernn vnd anndern gemeinen eidgno[sse]n von Stette[n] vnd lendern / durch sin treffenlichen räte gar fruntlich erbotten / vnd begert gemeiner eidgno[sse]n botten zů Im ze vertigen So well er die fruntlich vereynung vnd annders mit Inen ernüwern / als Im dann das von sinem herrnn vnd vatter beuolhen wer / das man nů getan / vnd hat daruf gemeiner eidgno[sse]n botten von Stetten vnd lenndern zů sinen kunglichen gnaden mit friburg vnd Sollottern geuertiget / die sind erlichen enpfangen vnd wol begabet worden / vnd sind glich dem nach des kungs treffenlichen botten ouch härus kome[n] vnd was in disen dingen gemacht vnd beslossen ist das vindet man harnach",
+   "preklad": "Potom se francouzským králem stal pan Karel, vlastní manželský syn zmíněného krále Ludvíka chvályhodné paměti, který byl předtím dauphinem. Ten se hned vůči Bernským a všem ostatním Spřísežencům z měst a zemí prostřednictvím svých významných radních velmi přátelsky nabídl a žádal, aby k němu vypravili posly všech Spříseženců; že s nimi chce obnovit přátelskou úmluvu i jiné věci, jak mu to prý jeho pán a otec přikázal. To se tedy udělalo a k jeho královské milosti byli nato vypraveni poslové všech Spříseženců z měst a zemí s Fribourgem a Solothurnem. Byli čestně přijati a dobře obdarováni. A hned potom sem přijeli také významní poslové krále. A co bylo v těchto věcech uzavřeno a ujednáno, to se najde níže."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Ludvík XI. zemřel 30. 8. 1483 (mimo přepis); Schilling uvádí jen „in dem ougsten“ (v srpnu) 1483 – v souladu.",
+  "„fürst vnd herr herr ludwig“ – obě slova „herr“ jsou v rukopisu (ověřeno při čtení): první patří k „fürst“ (kníže a pán), druhé ke jménu (pan Ludvík).",
+  "„herr karolus … der dann vorhin telfin gewesen ist“ = Karel VIII., dříve dauphin (mimo přepis). „fruntlich vereynung“ = přátelská úmluva (obnova spolku Spříseženců s Francií, mimo přepis).",
+  "„gros gůt vnd merglich gelt“ – narážka na francouzské penze a subsidie Spřísežencům za burgundských válek (mimo přepis).",
+  "Bern 3 pro tato léta souběžný text nemá."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

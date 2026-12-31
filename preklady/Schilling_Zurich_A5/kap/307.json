@@ -1,0 +1,30 @@
+{
+ "cislo": 307,
+ "nadpis": "Das die von Bernn dem hertzogen von lothringen gar ein erlich volck mit einem vennlin schicktent vnd santent",
+ "nadpis_preklad": "Jak Bernští vypravili a poslali vévodovi lotrinskému velmi úctyhodný počet lidu s jedním praporcem",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "762",
+ "strany": [
+  "762",
+  "763"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd also schickt man von stund an ein erlich vnd manlich volck mit einem vennlin hinweg / denen wurdent für houptlüt geben vnd zů geordnett Brandolf vom Stein vnd Gilian von rumlingen Vnd zugen also mit einem vennli von Bernn uss vff dornstag vor dem heiligen winecht tage / Des vorgenanten Jares / vnd versampnetent sich in der Statt Basel / dahin ouch annder eidgnossen kament Vnd bliben also daselbs / bis ir von Bernn / vnd and[er]n eidgno[sse]n bi acht tusent mannen wurdent / Do gap . man yeglichem uff sinen Sold zwen guld[in]",
+   "preklad": "A tak byl hned vyslán úctyhodný a udatný lid s jedním praporcem. Za hejtmany jim byli dáni a přiděleni Brandolf vom Stein a Gilian von Rümlingen. Vytáhli tedy s jedním praporcem z Bernu ve čtvrtek před svatým dnem Vánoc výše řečeného roku a shromáždili se ve městě Basileji, kam přišli i jiní Spříseženci. A zůstali tam, dokud jich z Bernu a od ostatních Spříseženců nebylo asi osm tisíc mužů. Tu byly každému dány na jeho žold dva zlaté."
+  },
+  {
+   "text": "Es wart ouch ein Fromer man vom Ratt von Bern namlich vrban von můlron zů Inen gen Basel geschickt / etwas mit den fromen lüten die hin weg zugent zů reden / vnd Inen ir sachen helfen ordnen der selb von můlron / zoch mit Inen von Basel bis in lothringen / an den Stritt / sins eignen willens vnd wolt sich über ein von Inen nit scheiden / vnd bewert sich do als ein fromer Berner / Als dann sin vordern vor langen Jaren in der Statt nöten / an dem Stritt zů louppen vnd anndern enden ouch getan hand / das man in den alten Cronicken wol vindet",
+   "preklad": "Do Basileje byl k nim také poslán jeden poctivý muž z bernské rady, totiž Urban von Mülron, aby s poctivými lidmi, kteří táhli pryč, o něčem promluvil a pomohl jim uspořádat jejich věci. Tento von Mülron táhl z vlastní vůle s nimi z Basileje až do Lotrinska do bitvy, vůbec se od nich nechtěl odloučit a osvědčil se tam jako poctivý Berňan, tak jak to před dávnými lety činili také jeho předkové v nouzi města, v bitvě u Laupenu i na jiných místech, což lze dobře najít ve starých kronikách."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Čtvrtek před Vánocemi 1476 = 19. 12. 1476 (Vánoce 25. 12. byly středa; juliánský kalendář).",
+  "„rumlingen“ – nejisté čtení (pět minim za r). A 5 má „Gilian“, B3 367 „Bilian“ – ponecháno podle přepisu; snad Bilgeri von Rümlingen (mimo přepis, nejisté).",
+  "„zwen guld[in]“ = dva zlaté jako záloha na žold.",
+  "Rozdíly proti B3: nadpis A 5 má „mit einem vennlin“ (s praporcem), B3 „mit einem venner“ (s praporečníkem). A 5 uvádí Mülrona jako muže „vom Ratt“ (z rady), B3 jako tehdejšího praporečníka. Jméno „můlron“ v A 5 jednotné.",
+  "„über ein … nit“ = vůbec ne, za nic. Bitva u Laupenu 1339 (mimo přepis)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

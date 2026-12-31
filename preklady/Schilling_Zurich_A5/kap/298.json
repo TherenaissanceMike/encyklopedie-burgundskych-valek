@@ -1,0 +1,29 @@
+{
+ "cislo": 298,
+ "nadpis": "Das etlich lamparter So von dem Streit zů Murten entrunnen / zů Jenff erslagen vnd ertrenckt wurden",
+ "nadpis_preklad": "Že někteří Lombarďané, kteří unikli z bitvy u Murtenu, byli v Ženevě pobiti a utopeni",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "701",
+ "strany": [
+  "701",
+  "702",
+  "703"
+ ],
+ "odstavce": [
+  {
+   "text": "Es kament ouch etlich lamparter vom Streitt ze Murten mit ylender flůcht gen Jenff / Vnd meintent do sicher sin / vnd von nieman witer bekumbert noch geschediget werden / Do das der Bischoff von Jenff vernam / Do tette er Inen ein merglichen widerstant / Vnd alle die So über die bruck zů Jenff ritten / Vnd sunderlich von lampartern / die můsten ouch alle mit iren verdackten rossen über ab Sprengen / Vnd also in dem Rotten / vnder den mülinen Jemerlich verderben / Darzů wurden ouch in der Statt etlich erstochen vnd erslagen / das man dazemal eigentlichen rett / Ir werent ob hunderten vmbkomen / das was ir rechter verdienter lon",
+   "preklad": "Také někteří Lombarďané přišli na spěšném útěku z bitvy u Murtenu do Ženevy a mysleli, že tam budou v bezpečí a že je nikdo nebude dál sužovat ani jim škodit. Když se to dozvěděl ženevský biskup, postavil se jim na rázný odpor. Všichni, kdo jeli v Ženevě přes most, a zvláště Lombarďané, museli i se svými koňmi v bardách skočit dolů a žalostně tak zahynuli v Rhôně pod mlýny. K tomu byli někteří ubodáni a pobiti i ve městě, takže se tehdy určitě říkalo, že jich zahynulo přes sto. To byla jejich pravá, zasloužená odměna."
+  },
+  {
+   "text": "Vnd also nach semlichen geschichten allen / wart durch den aller Cristenlichesten küng von franckrich an die von Bernn vnd annder eidgno[sse]n in allen gnaden vnd trüwen souil gesůcht vnd geworben das von sins werbens vnd begerens wegen / gar ein grosser tag / Von allen eidgno[sse]n vnd zůgewante[n] zů friburg in der Statt gehalten vnd geleist wart / von des hertzogthůms vnd hus von Safoÿ / ouch dero von Jenff vnd annder sachen wegen / Dahin ouch der Ammyral vnd annder herren Von franckenrich / darzů der hertzog von lothringen in eigner persone / Vnd annder kament / Vnd tatent die von Bernn vnd friburg / von ir selbs vnd annder eidgno[sse]n / wegen / Dis nachgenempten clagen / wider die hertzogin vnd das hus von Safoÿ ouch wider die von Jenff vnd annder Als harnach statt /",
+   "preklad": "Po všech těchto událostech se pak nejkřesťanštější francouzský král se vší přízní a věrností tolik ucházel u Bernských a ostatních Spříseženců a tolik na ně naléhal, že se kvůli jeho snaze a žádosti konalo velmi velké jednání všech Spříseženců a spřízněných ve městě Fribourgu. Šlo na něm o vévodství a dům savojský, také o Ženevské a o jiné záležitosti. Přijeli tam i admirál a další páni z Francie, k tomu vévoda lotrinský osobně a jiní. A Bernští a Fribourgští tam za sebe i za ostatní Spřísežence vznesli následující žaloby proti vévodkyni a savojskému domu, také proti Ženevským a dalším, jak stojí dále."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Souběžně Bern 3, kap. 358 (odst. 1–2).",
+  "Odst. 1: „in dem Rotten“ = v Rhôně (švýc. Rotten = Rhôna, protékající Ženevou); A 5 čte zřetelně, Bern 3 má nejisté „votten[?]“. „verdackte ross“ = koně v bardách. „ob hunderten“ = přes sto (počet podle Schillinga, neověřováno). Biskup ženevský = Jan Ludvík Savojský (mimo přepis).",
+  "Odst. 2: sněm ve Fribourgu (červenec–srpen 1476, mimo přepis); „Ammyral“ = admirál Francie (patrně Ludvík, bastard Bourbonský, mimo přepis); vévoda Lotrinský = René II. A 5 má navíc „von sins werbens vnd begerens wegen“ (na jeho žádost a přání) a „des hertzogthůms vnd hus von Safoÿ“. Žaloby následují v dalších kapitolách."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

@@ -1,0 +1,30 @@
+{
+ "cislo": 39,
+ "nadpis": "Hienach statt mit wie vil pferden die fürste[n] vnd herren zů Regenspurg in geritten sind /",
+ "nadpis_preklad": "Zde následuje, s kolika koňmi knížata a páni do Řezna vjeli",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "87",
+ "strany": [
+  "87",
+  "88",
+  "89"
+ ],
+ "odstavce": [
+  {
+   "text": "Item der Bischoff von Mentz / der Marggraff von Brandenburg / vnd der hertzog von Mechelburg kament miteinandern vnd hatten xj^c pferde Denne der Stetten bottschaften hattent iij^c lx pferde Denne der legatt kam mit lxv pferden Denne hertzog wolfgang von Müncheim[?] C pferde Denne der Bischoff von Trier kam mit iij^c pferden Denne der Bischoff von Eystetten mit C xx pferden Denne der Bischoff von Saltzburg vnd passow iij^c lx pferd Denne der Bischoff von Trient mit C pferden Denne der Bischoff von Spire mit l pferden Denne der Bischoff von Brixen mit xxx pferden Denne der Bischoff von Basel mit xl pferden Denne der Bischoff von ougspurg mit xl pferden Denne der Bischoff von Gürck mit xviij pferde[n] Denne der Bischoff von kiensse mit xxj pferden Die weltlichen Fürsten vnd herren /",
+   "preklad": "Item: biskup z Mohuče, markrabě braniborský a vévoda meklenburský přijeli společně a měli 1100 koní. Dále: poselstva měst měla 360 koní. Dále: legát přijel s 65 koňmi. Dále: vévoda Wolfgang z Mnichova se 100 koňmi. Dále: biskup z Trevíru přijel s 300 koňmi. Dále: biskup z Eichstättu se 120 koňmi. Dále: biskup ze Salcburku a [biskup] z Pasova s 360 koňmi. Dále: biskup z Tridentu se 100 koňmi. Dále: biskup ze Špýru s 50 koňmi. Dále: biskup z Brixenu s 30 koňmi. Dále: biskup z Basileje se 40 koňmi. Dále: biskup z Augsburgu se 40 koňmi. Dále: biskup z Gurku s 18 koňmi. Dále: biskup z Chiemsee s 21 koňmi. Světská knížata a páni:"
+  },
+  {
+   "text": "Item der keiser mit sinen herren vnd dienern Vnd anndern Stetten die bi Im sind mit xviij^c pferden Denne hertzog ludwig mit xiij^c pferden Denne hertzog Albrecht von Munchen mit iiij^c pferden Denne hertzog ott vnd sin brůder mit iiij^c xv pferde[n] Denne Graff Eberhart von wirtenberg mit ij^c lxv pferd Denne die Räte von Burgunn mit xx pferden Denne der Abt von waltsaxen mit xx pferden Denne die botten von Meylant mit viij pferden Denne der lantgraff von pfrem mit xx pferden Denne des hertzogen von Sachsen räte mit xvj pferden Denne die botten von venedie mit xliiij pferden Denne der Marggraff von Baden vnd der von wirtenberg kament miteinandern mit iij^c xxxv pferde[n] Denne der lantgraff von hessen mit iiij^c pferden Denne annder herren Ritter vnd knecht mit iij^M pferden Darzů vil annder personen Geistlich vnd weltlich von mannen vnd frowen / der selben sind vnzalich gewesen .",
+   "preklad": "Item: císař se svými pány a služebníky a s dalšími městy, která jsou u něho, s 1800 koňmi. Dále: vévoda Ludwig s 1300 koňmi. Dále: vévoda Albrecht z Mnichova se 400 koňmi. Dále: vévoda Ott a jeho bratr se 415 koňmi. Dále: hrabě Eberhart z Württembergu s 265 koňmi. Dále: burgundští radové s 20 koňmi. Dále: opat z Waldsassenu s 20 koňmi. Dále: poslové z Milána s 8 koňmi. Dále: lankrabě z Pfreimdu [?] s 20 koňmi. Dále: radové saského vévody s 16 koňmi. Dále: poslové z Benátek se 44 koňmi. Dále: markrabě bádenský a [hrabě] z Württembergu přijeli společně s 335 koňmi. Dále: lankrabě hesenský se 400 koňmi. Dále: jiní páni, rytíři a panoši s 3000 koňmi. K tomu mnoho dalších osob, duchovních i světských, mužů i žen; těch bylo bezpočet."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Počty jsou v rukopisu římskými číslicemi (např. xj^c = 1100, iij^m = 3000), v překladu převedeny na arabské. Mezinadpis „Die weltlichen Fürsten vnd herren“ stojí v A 5 uvnitř prvního odstavce, proto zůstává na jeho konci.",
+  "Součet podle přepsaných čísel: duchovní 2704, světští 8043, celkem 10 747 koní. Pozdější ruka připsala na okraj s. 89 „Summ 10076“ (nesoulad, ponecháno).",
+  "Rozdíly proti Bernu 3 (kap. 56): mohučská skupina A 5 1100, Bern 3 1160 [?]; města A 5 360, Bern 3 365 [?]; vévoda Ludvík A 5 1300, Bern 3 1600 [?]; A 5 „Bischoff von Brixen“ (30 koní), kde Bern 3 má „Frysen[?]“ (Freising); u císaře A 5 „anndern Stetten die bi Im sind“ (jinými městy), Bern 3 „andern bi im wonende“ (jinými, kteří jsou u něho). Ponecháno podle A 5.",
+  "Určení (mimo přepis): Gurck = Gurk v Korutanech; kiensse[?] = Chiemsee; Waltsaxen = klášter Waldsassen; „lantgraff von pfrem[?]“ = lankrabě z Leuchtenbergu sídlící v Pfreimdu; „hertzog ott vnd sin brůder“ = snad Ota II. Falcko-Mosbašský; „hertzog ludwig“ = Ludvík Bohatý Bavorsko-Landshutský; „Mechelburg“ = Meklenbursko."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

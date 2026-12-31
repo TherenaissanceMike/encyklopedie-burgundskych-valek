@@ -1,0 +1,25 @@
+{
+ "cislo": 11,
+ "nadpis": "Das viertzig man von eidgno[sse]n / me dann zwey hundert reisiger ab dem veld slůgen",
+ "nadpis_preklad": "Že čtyřicet mužů ze Spříseženců porazilo a zahnalo z pole více než dvě stě jezdců ve zbroji",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "22-1",
+ "strany": [
+  "22-1",
+  "23"
+ ],
+ "odstavce": [
+  {
+   "text": "In dem selben zuge / wurden ouch viertzig man von etlichen orten der eidgno[sse]n / geordnet / Die warent den merteil von lutzern vnd iren gebieten Vnd solten etwas wines vnd Spis wägen / den eidgno[sse]n von Mülhusen harus beleiten / Vnd nach füren / Also vnnder wegen vnd in witem velde / kament si me dann zwey hundert reisiger an / Vnd vmbgaben die Inmassen / das si ir meinten gewiss sin / Aber die selben frommen lüte / nament den almechtigen gott zů hilf / vnd als ir frommen vordern stůndent si ab ze füs / vnd wartent sich als ritterlich / das der vienden etlich edel vnd annder von Inen erstochen wurden / Vnd die anndern namen ein schantlich flucht / vnd behůben also die viertzig man / das veld mit eren / das von gottes gnaden Ir keinem zem leben nit beschach / dann einer von Glarus der hies heini schůler / der bleip vff der waldstatt tod / Vnd verluren ouch etwas rossen nach dem si dann zů fůs warent abgestanden In dem zugent si wider gen Mülhusen / dann si nitt wistent / war ir herren vnd obren warent komen / Vnd als die selben ir herren das vernamen / die bis gen hesingen haruff warent gezogen / Do schickten si von stund an / funftzechen hundert man gen Mülhusen / die iren zů reichen / Die von Bern waren ouch bis hinder altkilch gezogen / vnd da si dis vernamen / wie es den viertzig mannen ergangen / vnd das ouch der iren noch etlich ze Mülhusen warent / da zugent si von stund an mit aller macht gen Mülhusen / vnd funden die funftzechen hundert man von eidgno[sse]n ouch da / die selben zugen morndes wider hinweg zů den iren / Vnd wurden die von Bernn vnd Sollottern ze Ratt das si Mülhusen mitt etlichen Soldnern besetzen vnd Im namen gottes ouch wider heim ziechen / vnd zů ratt werden wolten / was Inen vnd annderen eidgno[sse]n in disen sachen fürrer ze tůnde wer",
+   "preklad": "Na tomto tažení bylo také určeno čtyřicet mužů z několika míst (kantonů) Spříseženstva; ti byli většinou z Luzernu a jeho území. Měli doprovodit z Mulhouse ven a přivézt za Spříseženci několik vozů vína a jídla. Cestou v širém poli na ně přijelo více než dvě stě jezdců ve zbroji a obklíčili je tak, že si mysleli, že je mají jisté. Ale tito stateční lidé si vzali na pomoc všemohoucího Boha, jako jejich stateční předkové sesedli a postavili se pěšky a bránili se tak rytířsky, že několik nepřátel, urozených i jiných, probodli. Ostatní se dali na hanebný útěk. A tak těch čtyřicet mužů se ctí udrželo pole a z Boží milosti nikdo z nich nepřišel o život kromě jednoho z Glarusu, který se jmenoval Heini Schuler; ten zůstal na bojišti mrtev. Ztratili také několik koní, protože předtím sesedli a bojovali pěšky. Mezitím táhli zase k Mulhouse, neboť nevěděli, kam se poděli jejich páni a představení. A když se to dozvěděli tito jejich páni, kteří už odtáhli nahoru až k Hésingue, hned poslali patnáct set mužů do Mulhouse, aby jejich lidi přivedli. Bernští také už došli až za Altkirch. A když se dozvěděli, jak se těm čtyřiceti mužům vedlo a že i někteří jejich lidé jsou ještě v Mulhouse, táhli hned se vší mocí k Mulhouse a našli tam také těch patnáct set mužů Spříseženců; ti nazítří odtáhli zase pryč ke svým. A Bernští a Solothurnští se uradili, že Mulhouse osadí několika žoldnéři a ve jménu Božím potáhnou také zase domů a poradí se, co by měli oni a jiní Spříseženci v těchto věcech dál činit."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„nach füren[?]“ – nejisté čtení, smysl „dovézt za [vojskem]“.",
+  "„vff der waldstatt“ – patrně psáno místo „walstatt“ (bojiště); přeloženo „na bojišti“. Bern 3 (kap. 20) uvádí, že Heini Schuler byl probodnut.",
+  "hesingen = Hésingue, altkilch = Altkirch (určení mimo přepis).",
+  "„ritterlich“ = udatně (i o neurozených pěších)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

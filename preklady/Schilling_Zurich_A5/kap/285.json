@@ -1,0 +1,30 @@
+{
+ "cislo": 285,
+ "nadpis": "Das der hertzog von lothringen vnd annder mit Im ouch dar kamentt",
+ "nadpis_preklad": "Že tam přišel také vévoda lotrinský a jiní s ním",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "650",
+ "strany": [
+  "650",
+  "651"
+ ],
+ "odstavce": [
+  {
+   "text": "Darzů kam ouch eigens willens vnd vngemant der durlücht fürste herr Reinhart hertzog Zů lothringen in eigner persone / vnd mit Im vier Grafen von Bitsch vnd von linyngen / Vff zwey hundert pferde / vnd ilt tag vnd nacht damit er zem schimpff möchte komen / als man an sinen lüten vnd rossen wol sach / Es kam ouch dar gar ein erlicher reisiger zug / von beiden Bischöffen vnd Stetten Strassburg vnd Basel / darzů Graff Osswalt von Tierstein lantuogt / Innamen / des hertzogen von österrich / ouch Colmar Sletstatt / Vnd annder herren vnd from lüte",
+   "preklad": "K tomu přišel také z vlastní vůle a nevyzván osobně jasný kníže, pan Reinhart, vévoda lotrinský, a s ním čtyři hrabata z Bitsche a z Leiningenu, asi se dvěma sty koňmi. A spěchal ve dne v noci, aby stihl tu zábavu [bitvu], jak bylo na jeho lidech a koních dobře vidět. Přišel tam také velmi úctyhodný jízdní oddíl od obou biskupů a měst Štrasburku a Basileje, k tomu hrabě Oswald von Tierstein, zemský fojt, jménem vévody rakouského, také Colmar, Sélestat a další páni a stateční lidé."
+  },
+  {
+   "text": "Der Graff von Gryers mit den sinen zů Ross vnd fůs kam ouch gar erlichen vnd wol erzuget / desglich die von Rotwil / Schaffhusen / Sant Gallen Appentzel / vnd annder tatent nach irem vermugen vnd nach gelegenheit der sach ouch ir aller bestes",
+   "preklad": "Přišel také hrabě z Gruyère se svými lidmi, jízdními i pěšími, velmi čestně a dobře vyzbrojen. Stejně tak Rottweilští, Schaffhausenští, Sanktgallenští, Appenzellští a další učinili podle svých možností a podle toho, jak věc vyžadovala, také všichni to nejlepší, co mohli."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Souběžně Bern 3, kap. 334–336 (Bern 3 má tři kapitoly, A 5 jednu).",
+  "„Reinhart“ = René II., vévoda lotrinský (mimo přepis). „vngemant“ = nevyzván ke spojenecké pomoci (manen).",
+  "A 5 má „vier Grafen“ zřetelně (Bern 3 „vier[?]“), ač jmenuje jen dvě hrabství. „linyngen“ = Leiningen, Bitsch = Bitche / Zweibrücken-Bitsch (mimo přepis). A 5 „Vff zwey hundert pferde“ = asi dvě stě koní; Bern 3 „me dann“ = přes dvě stě.",
+  "„zem schimpff“ – schimpf = hra, žert; ironické označení bitvy (srov. píseň Veita Webera v Bernu 3).",
+  "Oswald von Thierstein, zemský fojt vévody Zikmunda Rakouského v Předních zemích (mimo přepis). Gryers = Gruyères, Rotwil = Rottweil, Sant Gallen = St. Gallen."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

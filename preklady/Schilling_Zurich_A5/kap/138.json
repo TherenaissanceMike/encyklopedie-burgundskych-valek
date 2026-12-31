@@ -1,0 +1,25 @@
+{
+ "cislo": 138,
+ "nadpis": "Das aber etlich knecht von Bernn Vnd von Sollottern einen grossen roup namen vnd etlich bickarten erstachent",
+ "nadpis_preklad": "Že někteří knechti z Bernu a Solothurnu opět vzali velkou kořist a ubodali několik Pikarďanů",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "259",
+ "strany": [
+  "259",
+  "260"
+ ],
+ "odstavce": [
+  {
+   "text": "Item aber in der palm wuchen des vorgenanten Jares machtent sich etlich knecht von Bernn vnd Von Sollottern der ouch nit vil was / zů samen Vnd zugent für nüwenburg hin in vnd mit namen bis für den Turen / den si ouch in namen vnd mit gewalt Innhatten vnd nament do ouch ein grossen roup ob Siben hundert houpt gehirnts vechs / Darzů vil Schaffe vnd annders / vnd kament etlich Burgunder vnd Bickart an si / Scharmutzten miteinandern Vnd wolten Inen den roup wider nemen Also gewunnent si Inen die flůcht an vnd erstachent viiij pickart vnd brachtent den roup mit Inen Vs dem lande vnd beschach Inen von gots gnaden nit",
+   "preklad": "Item: V Květném týdnu výše uvedeného roku se někteří knechti z Bernu a Solothurnu, kterých také nebylo mnoho, opět dali dohromady a táhli kolem Neuchâtelu dovnitř [do země], a to až k věži [Turen] [?], kterou také zabrali a násilím ji drželi. I tam vzali velkou kořist, přes sedm set kusů hovězího dobytka, k tomu mnoho ovcí a jiné věci. Tu na ně narazili někteří Burgunďané a Pikarďané, svedli spolu šarvátku a chtěli jim kořist zase vzít. [Knechti] je však přinutili k útěku, ubodali 9 Pikarďanů, kořist s sebou odvedli ze země a z Boží milosti se jim nic nestalo."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Květný týden 1475 = 19.–25. 3. 1475 (juliánský kalendář).",
+  "„nüwenburg“ = Neuchâtel (mimo přepis). „den Turen“ – v A 5 čteno bez [?], určení nejisté (věž, tvrz?); přeloženo „věž [Turen]“, Bern 3 (kap. 161) má rovněž „Turen“.",
+  "„viiij pickart“ = 9 Pikarďanů.",
+  "„den Turen“ (věž, kterou knechti zabrali a drželi) je snad Tour Bayard u Saint-Sulpice ve Val-de-Travers, střežící cestu z Neuchâtelu do Pontarlier (mimo přepis, určení nejisté)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

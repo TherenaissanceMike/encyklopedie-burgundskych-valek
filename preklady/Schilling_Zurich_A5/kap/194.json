@@ -1,0 +1,26 @@
+{
+ "cislo": 194,
+ "nadpis": "Das die von Bernn den Marggrafen von Röteln iren burger mantentt",
+ "nadpis_preklad": "Že Bernští vyzvali [ke spojenecké pomoci] markraběte z Röttelnu, svého měšťana",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "394",
+ "strany": [
+  "394",
+  "395"
+ ],
+ "odstavce": [
+  {
+   "text": "Dem hochgebornen herren / herrenn Růdolfen Marggrauen von hochperg / Grauen zů nuwenburg / hern zů Röteln vnd Susenburg / vnnserm sundern gnedigen herren vnd getruwen mitburger / Enbieten wir der Schulthes Rätt vnd burgere der Statt Bern / vnnser willig dienst / Vnd tůnd üwern gnaden zů wissen / das der Graff von Röymont mit gewalt / Vnd vneruolget aller rechten / vnnser burger / Vachen mürden vnd in geuangnüss werffen lassen . hatt Vnd sus vil annder můtwille vnd vnbillicheit mit uberziechen der vnnsern vnnderstannden / Also das wir getrungen werden vnns gegen Im / in gegen were zů setzen / vnd die vnnsern / vnnser land vnd lüte zů retten Harumb vnd die wile solichs zů beschirmunge / vnnser lannden vnd lüten on mittel dient / So manen wir üwer hochgeboren gnade mit gar ernstlichem flis / So hoch wir mögen / das ir die uwern zůr Lanndern vnd an anndern ennden / wo die gesessen sind / zů ros vnd fůs zů rüsten / mit vnnser paner zů ziechen / vnnser ere land lute vnd gůt / helffen befryen / vnd die frömden völcker / die vnns allen zů verderben in solichen lannden sind abtriben / Dann wir ouch dem Grauen von Röymont / vnnser vientschaft vnd gegenwere / darzů wir mit sinem hochmůt getrungen werden / verkündt haben Datum vnder vnnserm ingetruckten Insigel an Samstag vor Galli Anno lxxv^to",
+   "preklad": "Vysoce urozenému pánu, panu Rudolfovi, markraběti z Hachbergu, hraběti z Neuchâtelu, pánu z Röttelnu a Sausenbergu, našemu zvláště milostivému pánu a věrnému spoluměšťanu, my, starosta, radní a měšťané města Bernu, vzkazujeme svou ochotnou službu a dáváme vaší milosti na vědomí, že hrabě z Romontu dal mocí a bez jakéhokoli soudního řízení naše měšťany chytat, vraždit a vrhat do vězení. A také podnikl přepadáním našich lidí mnoho jiné svévole a bezpráví, takže jsme donuceni postavit se proti němu na obranu a zachránit své lidi, svou zemi i poddané. Proto, a protože to bezprostředně slouží k ochraně našich zemí a lidí, vyzýváme vaši vysoce urozenou milost s velmi vážnou naléhavostí, jak nejvýše můžeme, abyste své lidi v Le Landeronu a na jiných místech, kde sídlí, vystrojili na koni i pěšky, aby táhli s naší korouhví, pomohli zachránit naši čest, zemi, lidi a majetek a zahnat cizí válečný lid, který je v oněch zemích nám všem ke zkáze. Neboť jsme také hraběti z Romontu oznámili své nepřátelství a obranu, k nimž jsme jeho zpupností donuceni. Dáno pod naší přitištěnou pečetí v sobotu před svatým Havlem roku [14]75."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Rudolf z Hochbergu, markrabě, hrabě z Neuchâtelu (Nuwenburg), pán Röttelnu a Sausenbergu (Susenburg), bernský spoluměšťan (burgrecht).",
+  "„zůr Lanndern“ = patrně Le Landeron, městečko v hrabství Neuchâtel (mimo přepis); v A 5 čteno bez [?], v Bernu 3 nejisté.",
+  "„vneruolget aller rechten“ = bez jakéhokoli soudního řízení (doslova „neprovedena žádná práva“).",
+  "Sobota před sv. Havlem (16. 10.) 1475 = 14. října 1475 (juliánsky; 16. 10. 1475 připadl na pondělí) – týž den jako list v kap. 193.",
+  "„manen“ = vyzvat ke spojenecké pomoci; „paner“ = korouhev."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

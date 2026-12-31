@@ -1,0 +1,24 @@
+{
+ "cislo": 45,
+ "nadpis": "Das der hertzog von Burgunn etliche der eidgno[sse]n offen viend in sinen schirm nam",
+ "nadpis_preklad": "Jak burgundský vévoda přijal pod svou ochranu některé otevřené nepřátele Spříseženců",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "95",
+ "strany": [
+  "95",
+  "96"
+ ],
+ "odstavce": [
+  {
+   "text": "Von stund an nam er ouch herr Bernnharten von Eptingen / der eidgno[sse]n offen viend / Vnd darzů annder ir widerwertigen / vnd sunderlich den von höwdorff / von dem dann dis krieg vnd Irrungen aller meist komen waren / in sinen schirm / als er das ouch den eidgno[sse]n hochmüticlichen schreip Vnd gestattet ouch das der selbe von höwdorff / über den friden vor waltzhůt troffen / Vnd wider alle billicheit / Darnach bald als etlich dero von Bernn kouflüt / vnd annder Der eidgnossen von Stetten vnd lenndern / in der vast messen den Rine hinab gen franckfurt varen wolten / mit hilff sins lantuogts / vnd des von Geroltzecke / vff des heiligen Richs strassen des rines / die selben kouflüt nider warff Inen ir barschaft vnd hab nam / ouch etlich mortlich vom leben zem tode bracht / Vnd si geuangen gen Schuttern in des von Geroltzeck Statt fůrt / als man das harnach witer hören wirt /",
+   "preklad": "Ihned také přijal pod svou ochranu pana Bernharta von Eptingen, otevřeného nepřítele Spříseženců, a k tomu další jejich protivníky, zvláště pana von Heudorf, od něhož tato válka a spory především vzešly, jak to také Spřísežencům zpupně napsal. A dopustil také, aby týž von Heudorf přes mír uzavřený před Waldshutem a proti všemu právu brzy potom, když chtěli někteří bernští kupci a jiní [kupci] Spříseženců z měst i zemí jet na postní trh po Rýně dolů do Frankfurtu, s pomocí jeho zemského fojta a pána von Geroldseck tyto kupce na Rýně, na silnici Svaté říše, přepadl, vzal jim jejich hotovost a zboží, některé také vražedně připravil o život a [ostatní] odvedl jako zajatce do Schutternu, do města pána von Geroldseck, jak o tom bude později slyšet podrobněji."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„höwdorff“ = Bilgeri von Heudorf, nepřítel Schaffhausenu a Spříseženců (mimo přepis); jméno sjednoceno s dřívějšími kapitolami jako Heudorf.",
+  "„vast messen“ = postní veletrh (Fastenmesse) ve Frankfurtu nad Mohanem.",
+  "„sins lantuogts“ = zemský fojt vévody Burgundského, Peter von Hagenbach (viz kap. 49); Geroldseck = páni z Hohengeroldsecku, Schuttern v Ortenau (mimo přepis)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

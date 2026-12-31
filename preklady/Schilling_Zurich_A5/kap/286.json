@@ -1,0 +1,25 @@
+{
+ "cislo": 286,
+ "nadpis": "Das die von zurich mit ir paner vnd gantzer macht ouch harnach kament",
+ "nadpis_preklad": "Že potom přišli také Curyšští se svou korouhví a celou mocí",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "651",
+ "strany": [
+  "651",
+  "652",
+  "653"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd als nů die fromen hantuesten lüte vnd eidgno[sse]n die von zurich / ouch mit ir paner vnd gantzer macht usgezogen vnd uff den füssen warent / do wurdent die sachen dester lenger verzogen / vnd wolt man vm[b] eren vnd trüwen willen ir erwarten / Als si ouch des begerten / vnd ouch gar balde trostlich vnd manlich harnach kament / Do zwüschen waren alle houptlüt / venner vnd Rete von Stetten vnd lendern / darzů von anndern puntgnossen vnd zů gewanten / tag vnd nacht byeinandern / Zů bedencken vnd ratslagen wie si die sachen nach eren angriffen vnd handlen wolten / Dann si alwegen in fursorgen warent / der hertzog Vnd die rechtschuldigen wurden Inen entrynnen / als vorhin vor Granson ouch beschechen was Vnd wurden des miteinandern einhelliclichen zů Ratt / das si in dem namen gottes vnd mit siner götlichen hilff / den rechten herren am ersten angreiffen / Vnd den Inmassen hinder zeichen wolten / das er Inen nit möcht entrynnen Dann si meinten ob si ioch den herren von Röymont / der sin leger hie disent halb Murten / ouch mechticlichen geslagen hatt / Am ersten angreiffen vnd erslügen / do wurden der hertzog vnd annder rechtschuldigen zů flůcht bewegt / Vnd müsten die armen vnd vnschuldigen liden / d[a]z ouch nach wissheit vnd vernunft gar mannlich Vnd erlich angesechen was .",
+   "preklad": "A když tedy stateční, zdatní lidé a Spříseženci z Curychu také vytáhli se svou korouhví a celou mocí a byli na pochodu, věci se o to déle pozdržely a kvůli cti a věrnosti na ně chtěli počkat. Žádali o to totiž i oni sami a také velmi brzy srdnatě a mužně dorazili. Mezitím byli všichni hejtmani, praporečníci a radní z měst a zemí a k tomu i z ostatních spojenců a spřízněných dnem i nocí pospolu, aby uvážili a poradili se, jak chtějí věc se ctí začít a provést. Měli totiž stále obavu, že jim vévoda a skuteční viníci uniknou, jak se to stalo už předtím u Grandsonu. A společně se jednomyslně usnesli, že chtějí ve jménu Božím a s jeho božskou pomocí nejprve zaútočit na pravého pána a obejít ho zezadu tak, aby jim nemohl uniknout. Mysleli si totiž, že kdyby nejprve zaútočili na pána z Romontu, který se se svým ležením také mocně položil tady na této straně Murtenu, a zabili ho, dali by se vévoda a ostatní skuteční viníci na útěk a museli by trpět ubozí a nevinní. To bylo také podle moudrosti a rozumu velmi mužně a čestně rozhodnuto."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Souběžně Bern 3, kap. 337. „hantuesten“ = zdatní.",
+  "„den Inmassen hinder zeichen“ – A 5 čte zřetelně (Bern 3 nejisté „hinnassen[?]“) = obejít ho tak, aby… „puntgnossen vnd zůgewanten“ = spojenci a spříznění.",
+  "Pán (hrabě) z Romontu = Jakub Savojský, hrabě z Romontu, velitel burgundského oddílu na severovýchodní straně Murtenu (mimo přepis)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

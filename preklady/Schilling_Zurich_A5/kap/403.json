@@ -1,0 +1,27 @@
+{
+ "cislo": 403,
+ "nadpis": "Wann vnd zů welchen ziten das Closter zů den barfůssen us gebuwen wart",
+ "nadpis_preklad": "Kdy a v které době byl dostavěn klášter u bosáků",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "1007",
+ "strany": [
+  "1007",
+  "1008"
+ ],
+ "odstavce": [
+  {
+   "text": "Als man zalt von der gebürt vnnsers lieben herrnn vnd behalters Jh[es]u Cristi Tusent vierhundert achtzig vnd drü Jar / vmb Sant andres tag / wart das closter vnd wirdig Gotzhus zů den barfůssen / gantz us gebüwe[n] namlich die kirchen / der Crützgang / torment vnd alle annder gebüw / uswendig vnd Innwendig / als es dann nůzemal statt / Vnd was in den ziten Gardian herr hans kung / der den buw gar tapferlich zů hannden / nam vnd grossen ernst vnd flis darzů hat / dann er gar ein erlicher frommer priester was / vnd büwt me dann vier Jar aneinandern daran / vnd was darüber büwmeister ludwig hübschi / der darnach der Statt werckmeister wart darumb das er den selben buw so bald us bereit vnd gefürdert hatt / Die von Bernn gaben ouch von dem Seckel vnd der Statt gůt / durch gottes willen daran gros merglich gelt vnd anndern züg / desglich annder from biderb lüte ouch tatent / Dann uf die selben zite der erwirdig herr Jacop damp / der dann in den vergangnen romfärten als hieuor stat / geprediet hat / lessmeister was / vermant vnd bat ein gemeind als ernstlich / das si des an dem buw wol genussen / Si möchten es annders nit haben verbracht",
+   "preklad": "Když se počítalo od narození našeho milého Pána a Spasitele Ježíše Krista tisíc čtyři sta osmdesát a tři léta, kolem dne svatého Ondřeje, byl zcela dostavěn klášter a ctihodný dům Boží u bosáků, totiž kostel, křížová chodba, dormitář a všechny ostatní stavby zvenčí i uvnitř, jak nyní stojí. V té době byl kvardiánem pan Hans Kung. Ten se stavby velmi rázně ujal a věnoval jí velkou péči a píli, neboť to byl velmi úctyhodný, řádný kněz, a stavěl na ní více než čtyři roky bez přestání. Stavebním mistrem nad tím byl Ludwig Hübschi, který se potom stal městským stavitelem, protože tu stavbu tak brzy dohotovil a uspíšil. Bernští na ni také pro Boha dali z pokladny a z městského majetku mnoho peněz a další potřeby a stejně tak činili i jiní řádní, poctiví lidé. V té době byl totiž lektorem důstojný pan Jacob Damp, který kázal při minulých římských poutích, jak stojí výše, a ten obec tak naléhavě vybízel a prosil, že z toho [bosáci] měli při stavbě velký užitek; jinak by ji nebyli mohli dokončit."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Svatý Ondřej = 30. 11. 1483 (neděle; juliánský kalendář, výpočet mimo přepis).",
+  "„barfůssen“ = bosáci, tj. františkáni (minorité); bernský františkánský klášter stál v místě dnešní Univerzitní knihovny (mimo přepis).",
+  "„Gardian“ = kvardián (představený františkánského konventu); „torment“ = dormitář (ložnice řeholníků); „lessmeister“ = lektor (učitel teologie v konventu), jako v kap. 389.",
+  "„büwmeister ludwig hübschi … der Statt werckmeister“ – patrně Ludwig Hüpschi, bernský městský stavitel (mimo přepis); jméno ponecháno podle pramene.",
+  "„Jacop damp“ = týž kazatel jako v kap. 379 a 389 („Jacobus Damp“).",
+  "Bern 3 pro tato léta souběžný text nemá."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

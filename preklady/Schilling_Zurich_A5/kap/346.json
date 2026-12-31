@@ -1,0 +1,21 @@
+{
+ "cislo": 346,
+ "nadpis": "Der brieff vnd verschribunge / wie sich die hertzogin vnd gemein landschaft von Safoy / enziechen vnd begeben / aller der gerechtikeit / die si an ein Statt von friburg bishar gehebt hand",
+ "nadpis_preklad": "List a úpis, jímž se vévodkyně a celá savojská země zříkají a vzdávají všech práv, která až dosud měly na město Fribourg",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "883r",
+ "strany": [
+  "883r",
+  "883v",
+  "884r",
+  "884v",
+  "885"
+ ],
+ "odstavce": [],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Rubrika bez textu: Schilling nechal pro listinu volné strany 883r (zbytek)–884v, text však nebyl zapsán.",
+  "„enziechen“ = zříkají se."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

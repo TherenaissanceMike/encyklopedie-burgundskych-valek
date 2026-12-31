@@ -1,0 +1,24 @@
+{
+ "cislo": 46,
+ "nadpis": "Das der hertzog von Burgunn etlich sin Räte zů gemeinen eidgno[sse]n gen lutzern schickte / die ouch gar hochmüticlich mit Inen retten",
+ "nadpis_preklad": "Jak burgundský vévoda poslal některé své rady ke všem Spřísežencům do Luzernu a ti s nimi také mluvili velmi zpupně",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "96",
+ "strany": [
+  "96",
+  "97"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd darnach an dem nechsten mitwochen nach dem meytag / do man von der gebürt vnnsers lieben herren ihesu Cristi zalt / Tusent Vier hundert Sibentzig vnd vier Jare / Schickte der selbe hertzog von Burgunn zwen treffenlicher Ritter siner Räten vnd sinen herolt / für gemeiner eidgno[sse]n botten gen lutzern / zů dem vorgenanten übermütigen schriben / das er den eidgnossen getan hat / mit sinen Credentz brieffen Vnd lies mit den eidgno[sse]n reden / wie er den fürsten von österich / ouch den von höwdorff vnd annder / des fürsten land vnd lüte in sinen schirm genomen / vnd ouch wie er die Graffschaft pfirt verpfent hette / Vnd were daruff ie sin will vnd meynung / das die eidgno[sse]n mit dem fürsten von österich / ouch dem von höwdorff Vnd anndern den sinen nützit vnfruntlichs fürnement / Vnd ob die eidgno[sse]n mit Inen ützit zů tůnde hettent / das si dann des zů recht oder fruntlichen tagen / Vff Inn kement / So wolt er darjnne sin bestes handlen / Dann wo man dis nit tete / So müste er si zů irem rechten schirmen / Vnd wolt si ouch nit verlassen",
+   "preklad": "A potom, nejbližší středu po prvním máji, když se od narození našeho milého Pána Ježíše Krista počítalo tisíc čtyři sta sedmdesát čtyři let, poslal týž burgundský vévoda dva významné rytíře ze svých radů a svého herolda před posly všech Spříseženců do Luzernu, a to navíc k výše zmíněnému zpupnému dopisu, který Spřísežencům napsal. [Vyslal je] se svými pověřovacími listy a dal Spřísežencům říci, že přijal pod svou ochranu rakouského knížete i pana von Heudorf a jiné, knížetovu zemi a lidi, a také že vzal do zástavy hrabství Pfirt. A že je proto jeho vůle a mínění, aby Spříseženci proti rakouskému knížeti ani proti panu von Heudorf a ostatním jeho lidem nepodnikali nic nepřátelského. A kdyby s nimi Spříseženci něco měli, ať se s tím obrátí na něho k soudnímu nebo přátelskému jednání, a on v tom udělá, co bude v jeho silách. Pokud by se tak nestalo, musel by je chránit při jejich právu a také by je nechtěl opustit."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Středa po 1. máji 1474 = 4. 5. 1474 (juliánský kalendář; 1. 5. 1474 byla neděle; výpočet mimo přepis).",
+  "„Credentz brieffe“ = pověřovací listy poselstva; „fruntliche tage“ = přátelské (smírčí) sněmy, tj. jednání mimo řádný soud.",
+  "Na rozdíl od Bernu 3 (kap. 63) nemá A 5 v této kapitole vsuvku o „velmi pyšných slovech“; pyšnost uvádí jen nadpis."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

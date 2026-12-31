@@ -1,0 +1,24 @@
+{
+ "cislo": 271,
+ "nadpis": "Das man zů Röymont vor der Statt gar herticlich an einen turn Sturmt",
+ "nadpis_preklad": "Že se v Romontu před městem velmi tvrdě útočilo na jednu věž",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "608",
+ "strany": [
+  "608",
+  "609"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd als man in die vor Statt kam / do stünd gar ein mechtiger turn bi der Statt / do luffen etlich endlich lute an / vnd sturmten den / vnd werte der selb Sturm eben lang / Dann die in dem turn / Sich ouch mannlichen hielten / vnd ritterlichen warten / Doch tet man Inen als not / das man mit gewalt durch die muren in brach / vnd vnnden in den turn kam / Dennocht was der turn vngewunnen / dann er gar vest mit gewelben was / eins ob dem andern / Vnd als sich nů das lang verzoch bis an dem abend / Do trungen etlich vast dannen / Aber die fromen lute bi dem turn / do die das gesachen / da griffen si die ding gar hart an / vnd wart der turn als . vast genött / das si darjnn gnaden begerten / Vnd wurden also vff / vnd ein teil us dem turn genome[n] In dem wart geheissen die vor Statt brönnen / als dauor statt / do die in dem turn das gesachen / Do slůgent si vmb / vnd woltent sich nit me ergeben dann si wol gesachent das man die sachen nit me beharren wolt / vnd wurden dennoch in dem turn etlich verbrönt vnd gewůst / Es wurden ouch etlich von Bernn leider erschossen / vnd etlich gar übel wund / Also zoch man dennocht gen friburg / vnd kam zů mitter nacht dar / vnd morndes zugent die von Bernn ouch wider heim .",
+   "preklad": "A když se přišlo do předměstí, stála tam u města velmi mocná věž. Na tu se rozběhlo několik zdatných lidí a útočilo na ni. Ten útok trval dosti dlouho, neboť ti ve věži se také drželi mužně a rytířsky se bránili. Přece se jim však způsobila taková tíseň, že se [útočníci] mocí prolomili zdmi a dostali se dole do věže. Věž přesto nebyla dobyta, neboť byla velmi pevná, s klenbami jednou nad druhou. A když se to pak dlouho protahovalo, až do večera, někteří velmi naléhali, aby se odešlo. Když to však uviděli stateční lidé u věže, chopili se věci velmi tvrdě a věž se dostala do takové tísně, že ti uvnitř žádali o milost. A tak byli přijati a část jich byla z věže vyvedena. Mezitím bylo poručeno zapálit předměstí, jak stojí výše. Když to ti ve věži uviděli, obrátili a už se nechtěli vzdát, neboť dobře viděli, že se ve věci už nechce vytrvat. A přesto byli někteří ve věži spáleni a zmrzačeni. Bohužel byli také někteří z Bernu zastřeleni a někteří velmi zle raněni. A tak se přece táhlo do Fribourgu a dorazilo se tam o půlnoci a nazítří táhli i Bernští zase domů."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Pokračování výpravy Bernských a Fribourgských k Romontu (vytáhli ve středu před Středopostní nedělí, viz kap. 270); souběžně Bern 3, kap. 317.",
+  "„endlich lute“ = zdatní, rázní lidé. „Vnd wurden also vff / vnd ein teil us dem turn genome[n]“ – „genome[n]“ patří k „vff“ i k „us“: „vffgenomen“ = přijati [na milost] po prosbě o milost (tak i v kap. 6, 150, 200 a 204) a část obránců „vsgenomen“ = vyvedena z věže.",
+  "„Do slůgent si vmb“ = obrátili [své rozhodnutí], tj. odvolali kapitulaci; „verbrönt vnd gewůst“ = spáleni (popáleni) a zmrzačeni; „gewůst“ se jinde v A 5 říká o zle zraněných (např. kap. 175 a 252)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

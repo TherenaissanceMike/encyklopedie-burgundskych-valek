@@ -1,0 +1,23 @@
+{
+ "cislo": 226,
+ "nadpis": "Das die von Iferdun an denen von Bern vnd den anndern Stetten bruchig wurde",
+ "nadpis_preklad": "Jak Yverdonští porušili přísahu Bernským a ostatním městům",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "478",
+ "strany": [
+  "478",
+  "479"
+ ],
+ "odstavce": [
+  {
+   "text": "Als nů die vier Stette / Bernn / Lutzern / Friburg vnd Sollottern die zwey Slos Granson vnd Iferdun / mit iren knechten vnd Soldnern besatzt / vnd dennoch nit vil luten darin getan hatten / dann si Inen an beiden enden gar wol getruwten / vnd meinten mit sunderheit die von Iferdun solten nit bruchig noch meyneidt werden / dann man ira gar vast hatt geschonet an irem libe vnd gůt / Man hatt Inen ouch die acht manne von ir Statt / die dann als bürgen in den vorgenanten vier Stetten / langezit gelegen warent / vff ir begeren vnd gůt vertrüwen wider heim gelassen / als hieuor zem teil ouch geschriben Statt / des gůten hattent si alles vergessen / Vnd leiten also vnder Inen allen gemeinlich / heimlich verreterie an / vnd gerieten betrachten vnd bedencken / wie si den Grauen von Röymont der vorhin ir herre gewesen / vnd bi dem hertzogen von Burgunn was / wider zů Inen in ir Statt heimlich bringen möchten / damit die Soldner vnd Semlich knecht von den vier Stetten / mortlich ertöt vnd vmb bracht wurden / dann der selben Soldnern nit me dann Sibentzig darinne warent / vnd lib vnd leben vnd alles ir vermügen in gantzen trüwen zů Inen satztent / damit si beschirmt möchten bliben / das verfing alles nit als harnach statt",
+   "preklad": "Když nyní čtyři města, Bern, Luzern, Fribourg a Solothurn, osadila dva hrady, Grandson a Yverdon, svými knechty a žoldnéři, nedala do nich přesto mnoho lidí. Důvěřovala jim totiž na obou místech velmi dobře a zvláště se domnívala, že Yverdonští přísahu neporuší ani se nestanou křivopřísežníky, neboť je na životech i majetku velmi šetřila. Také oněch osm mužů z jejich města, kteří tehdy dlouhou dobu leželi jako rukojmí ve výše jmenovaných čtyřech městech, jim na jejich žádost a v dobré důvěře pustila zase domů, jak je zčásti také napsáno výše. Na všechno to dobré [Yverdonští] zapomněli a tajně mezi sebou všichni společně zosnovali zradu a začali uvažovat a přemýšlet, jak by mohli hraběte z Romontu, který byl předtím jejich pánem a byl u vévody burgundského, tajně přivést znovu k sobě do svého města, aby byli žoldnéři a takoví knechti ze čtyř měst vražedně usmrceni a zahubeni. Těchto žoldnéřů tam totiž nebylo víc než sedmdesát; a ti za ně ve vší věrnosti nasazovali tělo i život a všechno, co mohli, aby [Yverdonští] mohli zůstat chráněni. To všechno nic nepomohlo, jak stojí níže."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„bürgen“ = rukojmí (ručitelé). Hrabě z Romontu = Jakub Savojský, pán Vaudu, v burgundských službách (mimo přepis).",
+  "Rozdíl proti Bernu 3 (kap. 264): A 5 končí větou „das verfing alles nit“ (nic to nepomohlo)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

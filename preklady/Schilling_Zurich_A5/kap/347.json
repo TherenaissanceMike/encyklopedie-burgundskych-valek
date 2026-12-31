@@ -1,0 +1,17 @@
+{
+ "cislo": 347,
+ "nadpis": "Das die von friburg wider an das rich kament / vnd an ir porten d[a]z heilig römsch riche / machen liessent /",
+ "nadpis_preklad": "Že se Fribourgští vrátili k říši a dali na své brány udělat [znak] Svaté říše římské",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "885",
+ "strany": [
+  "885"
+ ],
+ "odstavce": [],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Rubrika bez textu (s. 885). Odpovídá nadpisu B3 400, kde však následuje vyprávění; v A 5 je obsah podán už v kap. 345. A 5 má „machen liessent“ (dali udělat), Bern 3 „machen hiessen“ (přikázali udělat).",
+  "„d[a]z heilig römsch riche“ = [znak] Svaté říše římské, tj. říšský orel (mimo přepis)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

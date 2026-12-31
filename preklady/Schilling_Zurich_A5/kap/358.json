@@ -1,0 +1,25 @@
+{
+ "cislo": 358,
+ "nadpis": "Das gar vil redlicher gesellen an dem Gothart in dem Schne verdurbent vnd vmb kament /",
+ "nadpis_preklad": "Že velmi mnoho statečných druhů na Gotthardu zahynulo a přišlo o život ve sněhu",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "909",
+ "strany": [
+  "909",
+  "910",
+  "911"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd als man an den Gothart kam / da warent etlich můtwillig lüte vor dannen gelouffen / die machten ein geschrey vnd wolten nieman volge[n] wie vast man Inen das verbott / Also kam ein gros vngestüme Schne lowinen / oben von dem berg harin / darunder leider vil gůter gesellen kament / vnd wurdent verzuckt / etlich kament von gottes gnaden wider haruss / Die über nacht darjnne gelegen warent / vnd by dem leben bliben / Zwar das můst von sund[er]n gnaden vnd erbermde . / des almechtigen gottes beschechen / dann si än allen zwiuel grossen smertze[n] hatten erlitten / Etlich kament ouch harus lebendig / vnd sturbent darnach angends Aber der mer/ teil bleip leider darjnn tott / dann ir darnach vil funden wurden / vnd clagt nachmalen yederma[n] die sinen / die er verlorn hatt / der barmhertzig gotte / well Inen die ewig růw verliechen /",
+   "preklad": "A když přišli na Gotthard, byli tam někteří svévolní lidé, kteří běželi napřed. Ti dělali křik a nechtěli nikoho poslechnout, jakkoli přísně jim to zakazovali. Tu se shora z hory zřítila velká prudká sněhová lavina; pod ni se bohužel dostalo mnoho dobrých druhů a byli strženi. Někteří se z Boží milosti zase dostali ven, ačkoli v ní leželi přes noc, a zůstali naživu. Věru, to se muselo stát zvláštní milostí a slitováním všemohoucího Boha, neboť bezpochyby vytrpěli velké bolesti. Někteří se také dostali ven živí a hned potom zemřeli. Větší díl však v ní bohužel zůstal mrtvý, neboť jich potom bylo mnoho nalezeno. A později každý oplakával své, které ztratil. Kéž jim milosrdný Bůh propůjčí věčný odpočinek."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„gesellen“ = druhové (vojenští). „Schne lowinen“ = sněhová lavina; neštěstí při zpáteční cestě přes Gotthard (prosinec 1478, mimo přepis).",
+  "„verzuckt“ = strženi, uchváceni (Bern 3 kap. 410 čte „vermuckt[?]“). „än allen zwiuel“ = beze vší pochyby.",
+  "Pro reenactory: Schilling vinu přičítá svévolníkům, kteří se odpoutali od vojska a „dělali křik“; miniatura na s. 910 ukazuje vojáky zasypané lavinou."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

@@ -1,0 +1,23 @@
+{
+ "cislo": 148,
+ "nadpis": "Das die zwey gůten Slos Montangÿ vnd Tscharle ouch ingenome[n] vnd gewunne[n] wurd[en]",
+ "nadpis_preklad": "Že byly zabrány a dobyty také dva dobré hrady Montagny a Échallens",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "277",
+ "strany": [
+  "277",
+  "278"
+ ],
+ "odstavce": [
+  {
+   "text": "Darnach wurden ouch die zwey starcken Slos Montangy vnd Tscherle / von denen von Bernn vnd and[er]n iren gewanten gewunnen vnd ingenomen Die selben Slos ouch des vorgenanten herren von Tschettegion warent / vnd wurden ouch von denen von Bernn nach aller notdurft besetzt /",
+   "preklad": "Potom Bernští a další jejich spříznění dobyli a zabrali také dva pevné hrady, Montagny a Échallens. Tyto hrady rovněž patřily výše uvedenému pánu z Châteauguyonu a Bernští je také obsadili podle vší potřeby."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„Montangÿ“ = Montagny u Yverdonu (mimo přepis). „Tscharle“ (rubrika) / „Tscherle“ (text), Bern 3 (kap. 172) „Etscharles“ = nejspíš Échallens (mimo přepis).",
+  "„gewanten“ = spříznění (zügewanten)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

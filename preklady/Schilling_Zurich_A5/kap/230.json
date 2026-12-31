@@ -1,0 +1,38 @@
+{
+ "cislo": 230,
+ "nadpis": "Das der Graff von Röymond vnd ouch die von Iferdun mit jren wiben vnd kinden / vnd was si dannen bringen mochten / abzugen",
+ "nadpis_preklad": "Jak hrabě z Romontu a také Yverdonští odtáhli se svými ženami a dětmi a s tím, co mohli odnést",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "487",
+ "strany": [
+  "487",
+  "488",
+  "489",
+  "490"
+ ],
+ "odstavce": [
+  {
+   "text": "Also zoch der Graff von Röymont / der als man rett ouch wund worden was / mit allem sinem volcke schantlichen ab / Des glich zugent die […] mörder vnd verräter von Iferdun / mit iren wiben vnd kinden ouch hinweg / vnd nam yederman was er möcht geziechen oder getragen / vnd můsten alles ir gůtt vnd ouch die schön Statt hinder Inen lassen / Vnd also liffent die gesellen harus / vnd fundent gros gůt / in allen hüsern an Spis vnd allen anndern dingen /",
+   "preklad": "A tak hrabě z Romontu, který byl, jak se říkalo, také raněn, s celým svým lidem hanebně odtáhl. Stejně tak odtáhli pryč i ti vrazi a zrádci z Yverdonu se svými ženami a dětmi a každý vzal, co mohl utáhnout nebo unést; a museli za sebou zanechat všechno své jmění a také to krásné město. A tak druhové vyběhli ven a nalezli ve všech domech velké jmění, jídlo i všechny jiné věci."
+  },
+  {
+   "text": "Vnd wie wol si sich verwegen hatten in dem Slos / die zwen toten lichamen vnd ouch ein ross das darinn was zů essen / do wart Inen von gots gnaden ir truren in fröude verkert / Vnd e / nacht wart / do hattent si in dem Slos allerley cost / an gůter Spis vnd essen vnd trincken gnůg / vnd sich sust mit annderm gůt / Als wol gewermt vnd versechen / das Inen gar ein gůt bütt wart / das was nit vnbillich / dann si es wol verdienet hatten / Vnd blibent leider von den selben lüten tott / Si werent in betten oder sust erslagen einliff man / Aber der vienden zale So do vmb kament vnd erslagen wurdent / mocht man eigentlichen nit wissen / dann die merenteils von den iren hinweg getragen wurdent / Doch wart nachmalen von etlichen von Iferdun gerett / ir werent ob dreissig mannen erslagen worden / die in den gassen werent gelegen / dan als man nachmalen gen Iferdun kam / da lagent dennocht bi vier oder funffen in der Statt vnd in den graben / der almechtig ewig gotte / welle sich uber die armen selen alle erbarmen /",
+   "preklad": "A ačkoli byli v hradu odhodláni sníst ta dvě mrtvá těla a také koně, který tam byl, z Boží milosti se jim jejich zármutek obrátil v radost. A než nastala noc, měli v hradu všelijaké zásoby, dobrých pokrmů, jídla i pití dost, a i jinak se natolik dobře zahřáli [?] a zaopatřili dalším majetkem, že se jim dostalo velmi dobré kořisti. A nebylo to neprávem, neboť si to dobře zasloužili. A z těchto lidí bohužel zůstalo mrtvých, ať už byli zabiti v postelích nebo jinak, jedenáct mužů. Ale počet nepřátel, kteří tam zahynuli a byli pobiti, se nedal přesně zjistit, neboť většinu z nich odnesli jejich lidé pryč. Potom však někteří Yverdonští říkali, že jich bylo zabito přes třicet mužů, kteří leželi v ulicích. Když se totiž později přišlo do Yverdonu, leželi tam ještě asi čtyři nebo pět ve městě a v příkopech. Všemohoucí věčný Bůh se smiluj nade všemi těmi ubohými dušemi!"
+  },
+  {
+   "text": "Die von Lutzern hatten ouch langezit einen houptma[n] zů Iferdun gehebt / hies Albin von Sillinen / der hatt sich gar erlich bi Inen gehalten / der reit am dornstag vor der selben mort nacht dannen / vnd hatten Im die von Iferdun all gemeinlich geschenckt / vnd er Inen die letzi gelassen / dann sin herren ein anndern houptman an sin statt hatten geschickt / vnd wist von disen dingen gantz nit / Vnd als bald er gen Bernn kam vnd das vernam / do fůr er von stund an mit der paner von Bernn wider gen Iferdun",
+   "preklad": "Luzernští měli v Yverdonu dlouhou dobu také hejtmana, jmenoval se Albin von Silenen; ten se u nich choval velmi čestně. Ten odjel ve čtvrtek před onou vražednou nocí pryč a Yverdonští ho všichni společně obdarovali a on jim zanechal dar na rozloučenou, neboť jeho páni poslali na jeho místo jiného hejtmana. A o těchto věcech vůbec nic nevěděl. A jakmile přijel do Bernu a zvěděl to, hned táhl s bernskou korouhví zase do Yverdonu."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„die zwen toten lichamen … zů essen“ – sloveso „zů essen“ (jíst) má i Bern 3 (kap. 268); posádka se už chystala jíst své mrtvé druhy a koně.",
+  "„ir truren in fröude verkert“ = jejich zármutek se obrátil v radost (truren = zármutek).",
+  "Po slově „die“ (před „mörder“) je v rukopisu krátké slovo zamazané písařem – v překladu vynecháno.",
+  "Ztráty posádky: 11 mužů; nepřátel podle Yverdonských přes 30, v ulicích a příkopech však nalezeno „asi čtyři nebo pět“ – ponecháno, jak stojí.",
+  "„die letzi gelassen“ = zanechal dar na rozloučenou (letzi = dar či hostina na rozloučenou).",
+  "A 5 je proti Bernu 3 (kap. 268) kratší: chybí „ein edelman“ u Albina von Sillinen (Silenen), zmínka, že chtěl domů, a závěrečná pasáž o jeho lítosti a že by se vražda za jeho přítomnosti snad nestala. Albin von Silenen, lucernský hejtman (mimo přepis).",
+  "„vnd sich sust mit annderm gůt / Als wol gewermt vnd versechen“ – „gewermt“ je doslova „zahřátí“; obrazně asi „přišli si na své, dobře se opatřili kořistí“. Doslovný smysl (ohřáli se) nelze vyloučit."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

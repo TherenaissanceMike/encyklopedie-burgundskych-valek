@@ -1,0 +1,26 @@
+{
+ "cislo": 75,
+ "nadpis": "Das der von Hagenbach sich in keinen dingen gegen den eidgno[sse]n bessern wolt /",
+ "nadpis_preklad": "Že se von Hagenbach vůči Spřísežencům v žádné věci nechtěl polepšit",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "146",
+ "strany": [
+  "146",
+  "147"
+ ],
+ "odstavce": [
+  {
+   "text": "Aber nach abscheiden des hertzogen von Burgun was alwegen der vorgenante von Hagenbach mit etlichen sinen hetzhunden / in wachsender beharrung / sins můtwillens / Vnd fleis sich teglichen ze tůnde / alles das den eidgno[sse]n vnd iren zů gewanten zů schaden vnd vnstatten komen möchte / Wann er an der vorgeschribnen getatt / als den eidgno[sse]n ir kouflüte vff dem Rine geuangen / vnd ein teil ertöt wurden ouch gantz schuldig was / Da er sich als vnerberlich des von Höwdorfs vngerechten sachen / wider die eidgno[sse]n an nam / Durch des büberie vnd getatt / Sich danne merenteils / die krieg Im Sunckow / Im Elsas / Vor Waltzhůt vnd annderswo erhebt hattent / Vnd das durch den von Hagenbach nit vnderstanden wart / wann das die fromen lüte von Strassburg als dauor luter statt / mit grossem costen gezüge vnd lüten / für Schutteren vnd Hochen Geroltz ecke zugent / Vnd do die biderben lüte erlosten / Das doch ein gros trüwe vnd fruntschaft was / vnd man in künftigem niemer mer vergessen sol / wie wol den selben kouflüten Ir abgenomen gůt dazemal nit wider werden mochte So wart Inen das doch abgetragen / als man harnach hören wirt / Die von lutzern hattent sich ouch von irs burgers ludwig seilers wegen / der dann der kouflüten ouch einer was / mit ir troffenlichen macht / zů hilff denen von Strassburg zů gerüstet / Des glich annder eidgnossen ouch / das wart alles durch schriben dero von Strassburg wendig / das yederman da heim bleip .",
+   "preklad": "Po odjezdu vévody burgundského však výše zmíněný von Hagenbach s některými svými štvacími psy stále víc setrvával ve své svévoli a denně se snažil dělat všechno, co by mohlo Spřísežencům a jejich spřízněným přinést škodu a újmu. Vždyť i na výše popsaném činu, kdy byli Spřísežencům na Rýně zajati jejich kupci a část jich byla zabita, nesl plnou vinu, protože se tak nečestně ujímal nespravedlivých věcí [pána] von Heudorf proti Spřísežencům. Heudorfovým darebáctvím a činy totiž z větší části vznikly války v Sundgau, v Alsasku, před Waldshutem i jinde. A von Hagenbach tomu nezabránil; [kupce zachránilo] jen to, že stateční lidé ze Štrasburku, jak výše jasně stojí, vytáhli s velkým nákladem, s výzbrojí a s lidmi k Schutternu a Hohengeroldsecku a ty dobré lidi tam osvobodili. To byla přece velká věrnost a přátelství a v budoucnu se na to už nikdy nemá zapomenout. Ačkoli tehdy těmto kupcům nemohlo být vráceno jejich odňaté zboží, přece jim bylo nahrazeno, jak bude dále slyšet. Také Luzernští se kvůli svému měšťanu Ludwigu Seilerovi, který byl rovněž jedním z těch kupců, vyzbrojili se svou značnou mocí na pomoc Štrasburským, stejně tak i jiní Spříseženci. To všechno bylo odvráceno dopisem Štrasburských, takže každý zůstal doma."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„hetzhunden“ = štvací psi; Schillingova nadávka na Hagenbachovy pomocníky. Bern 3 (kap. 92) má „helfanden“ (pomocníky).",
+  "„des von Höwdorfs“ = Bilgeri von Heudorf, viz kap. 45 (mimo přepis).",
+  "„mit grossem costen gezüge vnd lüten“ – v A 5 „s náklady, výzbrojí a lidmi“; Bern 3 má v tomto místě „námahou a prací“.",
+  "Schuttern a Hohengeroldseck v Ortenau na pravém břehu Rýna (mimo přepis).",
+  "„nit vnderstanden“ = nepřekazil, nezabránil."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

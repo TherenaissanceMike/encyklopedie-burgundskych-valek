@@ -1,0 +1,24 @@
+{
+ "cislo": 381,
+ "nadpis": "Das die von Bernn den zechenden Ze köllikon kouften",
+ "nadpis_preklad": "Že Bernští koupili desátek v Köllikenu",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "968",
+ "strany": [
+  "968",
+  "969"
+ ],
+ "odstavce": [
+  {
+   "text": "In dem vorgenanten Jare / kouften die von Bern den zechenden zů köllikon / von ludwigen Von diesspach / vmb einlift halb hundert güldin Vnd leiten den zů anndern gulten an das Sloss lentzburg Also das ein vogt / welcher dann ye zů ziten In irem namen da ist / den mit anndern nützen Vnd zinsen verrechnen můss",
+   "preklad": "Ve zmíněném roce koupili Bernští od Ludwiga von Diesbach desátek v Köllikenu za půl jedenácta sta [1050] zlatých. Připojili jej k ostatním důchodům hradu Lenzburgu, takže fojt, který tam jejich jménem právě je, jej musí vyúčtovat spolu s ostatními výnosy a úroky."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„einlift halb hundert güldin“ = půl jedenácta sta, tj. 1050 zlatých (výklad počítání „po půlstech“).",
+  "„köllikon“ = Kölliken v Aargau; hrad Lenzburg byl sídlem bernského fojtství (mimo přepis). Jméno: A 5 „ludwigen Von diesspach“, psáno ustálenou podobou Diesbach.",
+  "„gulten“ = důchody (pevné platy z pozemků); „nützen Vnd zinsen“ = užitky a úroky."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

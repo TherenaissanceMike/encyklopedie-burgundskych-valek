@@ -1,0 +1,25 @@
+{
+ "cislo": 335,
+ "nadpis": "Das Arberg Statt vnd Slos miteinandern verbran .",
+ "nadpis_preklad": "Že Aarberg, město i hrad, úplně vyhořely",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "839",
+ "strany": [
+  "839",
+  "840"
+ ],
+ "odstavce": [
+  {
+   "text": "In dem vorgenanten Jare / vff des heiligen Crütz tag zů meyen / vmb die achtende stund vor mittag Als dann yederman in der kilchen was / Ging füre an in peter Cüntzis des venners hus Zů Arberg / Vnd verbran leider Statt vnd Slos mitteinandern / vnd alles das darjnne was / Von hussratt vnd allen anndern dingen Vnd wurdent vil armer luten do / dann nieman nit uskam / vsgenomen die kilchen vnd des priest[er]s hus bleip stan / Vnd was in denen ziten vogt zů Arberg / hanns von Grafenried / dem verbran in dem Slos was er hatt / Doch wart Im nachmalen von denen von Bernn etwas daran damit er sins schadens ergetzet wart / Man tett ouch den armen lüten doselbs gar mengerley vorteil / mit korn gelt / tůch / husratt vnd anndern dingen / Darzů hatt ouch die Statt / das wider ze büwen gar grossen schaden / vnd costen",
+   "preklad": "Ve výše zmíněném roce v den svatého Kříže v květnu, kolem osmé hodiny před polednem, když byli právě všichni v kostele, vypukl oheň v domě praporečníka Petera Cüntziho v Aarbergu. A bohužel shořely město i hrad úplně a všechno, co v nich bylo, domácí zařízení i všechny jiné věci. A mnoho lidí tam zchudlo, protože nikdo nic nezachránil. Stát zůstaly jen kostel a knězův dům. A fojtem v Aarbergu byl v té době Hans von Grafenried. Tomu shořelo v hradě, co měl. Později se mu však na to od Bernských něčeho dostalo, čímž byl za svou škodu odškodněn. Také tamním chudým lidem poskytli velmi mnohou pomoc obilím, penězi, suknem, domácím zařízením a jinými věcmi. K tomu mělo také město z toho, že se to muselo znovu postavit, velmi velké škody a útraty."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Den sv. Kříže v květnu (Nalezení sv. Kříže) 1477 = 3. 5. 1477 (juliánský kalendář).",
+  "Souběžně B3 397; text je téměř shodný. A 5 má navíc „zů Arberg“ u domu praporečníka a „gar grossen schaden vnd costen“.",
+  "„dann nieman nit uskam“ – doslova „neboť nikdo nevyšel ven“; podle souvislosti patrně nikdo nic nevynesl (o obětech text nemluví). „venner“ = praporečník; Peter Cüntzi.",
+  "„Darzů hatt ouch die Statt / das wider ze büwen gar grossen schaden vnd costen“: není jisté, které město se myslí: buď Bern jako vrchnost (předtím se mluví o jeho podpoře pohořelých), nebo vyhořelý Aarberg (tak se slova „Statt“ užívá výše v kapitole). Překlad nechává „město“."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

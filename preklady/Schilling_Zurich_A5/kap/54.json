@@ -1,0 +1,24 @@
+{
+ "cislo": 54,
+ "nadpis": "Das die von Strassburg von der vorgenante[n] sach wegen für hochen Geroltzeck zugent /",
+ "nadpis_preklad": "Že Štrasburští kvůli výše zmíněné věci vytáhli k Hohengeroldsecku",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "106",
+ "strany": [
+  "106",
+  "107"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd als nů Schuttern Statt vnd Slos des vorgenanten von Geroltzecke was / vnd in sinen handen stůnd / vnd er sich des von höwdorff ouch an nam / Vnd Im heimlichen zů schůp tett / darumb zugent die von Strassburg angends für sin Slos genant hochen Geroltzecke / vnd belagen das mit gantzer macht Vnd irem gezüge In meynung das zů erobern vnd zů iren handen zů bringen / des vnderwant sich der pfallentzgraff / von dem der von Geroltzecke belechnet was / Vnd wart die sach abgerett / vnd beid teil für den Römschen keiser betädinget / der von Geroltzecke getorst aber darnach die von Strassburg nit furnemen / vnd lies si gantz vnuerkumbert / er smecket wol das si die von Bern vnd annder eidgno[sse]n nit hetten verlassen als billichen was /",
+   "preklad": "A protože Schuttern, město i hrad, patřil výše zmíněnému pánovi von Geroldseck a byl v jeho rukou a protože se [tento pán] také ujímal toho von Heudorf a tajně mu pomáhal, vytáhli Štrasburští ihned k jeho hradu zvanému Hohengeroldseck a oblehli ho s celou svou mocí a se svou výzbrojí s úmyslem dobýt ho a dostat do svých rukou. Toho se ujal falckrabě, od něhož měl von Geroldseck své léno. Věc byla dohodou zastavena a obě strany byly smluvně odkázány před římského císaře. Von Geroldseck se však potom neodvážil Štrasburské [soudně] stíhat a nechal je zcela na pokoji. Dobře vycítil, že by je Bernští a ostatní Spříseženci neopustili, jak bylo také náležité."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Hohengeroldseck – hrad v Ortenau (Schwarzwald); falckrabě = Fridrich I. Vítězný (mimo přepis).",
+  "„betädinget“ = vyjednáváním (teding) odkázány.",
+  "„furnemen“ s předmětem osoby = právně stíhat, hnát před soud (srov. „vmb schulden … furnemen“ v kap. 58), tedy před císaře, k němuž byly obě strany odkázány."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

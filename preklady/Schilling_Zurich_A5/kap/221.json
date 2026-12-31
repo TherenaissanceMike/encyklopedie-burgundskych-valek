@@ -1,0 +1,23 @@
+{
+ "cislo": 221,
+ "nadpis": "Das der krieg zwüschen beiden teilen wid[er] anging / vnd einandern schedgettent",
+ "nadpis_preklad": "Jak válka mezi oběma stranami znovu začala a strany si navzájem škodily",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "466",
+ "strany": [
+  "466",
+  "467",
+  "468"
+ ],
+ "odstavce": [
+  {
+   "text": "Nů in disen dingen als die von Bernn meintent / die hertzogin vnd Safoÿer / Soltent semlichen abredunge[n] nach gangen sin / vnd den bestand gehalten haben / dan si gantz willig vnd geneigt warent / fruntlich oder rechtlich tag anzůsetzen / vnd sich in trüwen zů arbeiten damit die sachen hetten mögen zů gůtem ende komen Vnd schreibent darumb der hertzogin vnd Saffoÿern / das wolt alles nit helfen / vnd meinten ye mit den wallissern kriegen / vnd sunderlichen denen Von Bernn tůn vnd zůfügen / das Inen übel keme vnd leid were / als si ouch in mengerley weg tatent / dann si die lamparter vnd annder viend / mit grossen scharen stetes liessen durch ziechen / vnd sus mengerley zůschůp / vnd bistand dem hertzogen von Burgunn erzougten / das denen von Bernn vnd anndern eidgno[sse]n gar vnlidig vnd widrig was / darumb us den fruntlichen tagen / noch dem gemachten bestant nit wart Vnd griffen aber einandern zů beiden siten an wo si konden oder mochten",
+   "preklad": "Během těchto událostí se Bernští domnívali, že vévodkyně a Savojští taková ujednání splní a příměří dodrží, neboť [Bernští] byli zcela ochotni a nakloněni stanovit přátelské nebo soudní jednání a věrně se přičinit, aby věci mohly dojít k dobrému konci. A psali o tom vévodkyni a Savojským. To všechno nepomohlo a [Savojští] chtěli rozhodně s Walliskými válčit a zvláště Bernským činit a způsobovat to, co by jim bylo na škodu a k žalu. To také všelijak dělali, neboť stále nechávali Lombarďany a jiné nepřátele procházet ve velkých zástupech a i jinak prokazovali vévodovi burgundskému rozmanitou pomoc a podporu, což bylo Bernským a ostatním Spřísežencům velmi nesnesitelné a protivné. Proto z přátelských jednání ani z uzavřeného příměří nic nebylo a znovu na sebe z obou stran útočili, kde jen uměli nebo mohli."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Rozdíl proti Bernu 3 (kap. 259): A 5 nemá závěrečnou větu, že Walliským zmíněná města a hrady zůstaly."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

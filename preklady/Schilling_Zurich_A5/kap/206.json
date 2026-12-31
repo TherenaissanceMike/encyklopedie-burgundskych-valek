@@ -1,0 +1,24 @@
+{
+ "cislo": 206,
+ "nadpis": "Das sich die von Losann vnd annder Stett vnd Slos ouch ergabent / die wile man zů orban lag vnd sich brantschatzten",
+ "nadpis_preklad": "Jak se vzdali také Lausannští a další města a hrady a vyplatili se výpalným, zatímco se leželo v Orbe",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "430",
+ "strany": [
+  "430",
+  "431"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd die wile man also zů orben lag / da ergabent sich gar vil Stetten vnd Slossen an die von Bernn vnd die anndern Stette / Dann yederman Im lande erschrocke[n] vnd darzů komen / das kein widerstand me was / Es kament ouch gar vil lands herren vnd annder / von ir Stetten vnd Slössern wegen / die sich brantschatztent vnd ouch huldeten vnd swůren / zů handen der drig Stetten / Darzů kament ouch die von losann mit Ire treffenlichen botschaft von geistlichen vnd weltlichen gen orban / vnd brantschatztent sich vmb zwey tusent runsch guldin die ouch nachmalen von Inen bezalt vnd usgericht wurden / Dann si Inen gar ubel vorchte[n] nach dem dann gar menglich zů Inen hatten geflöcket do genussent si dennocht vnnser lieben frowen als wol billichen was / das Inen dazemal nit beschach",
+   "preklad": "A zatímco se takto leželo v Orbe, vzdalo se Bernským a ostatním městům velmi mnoho měst a hradů, neboť každý v zemi se polekal a došlo to tak daleko, že už nebyl žádný odpor. Přišlo také velmi mnoho zemských pánů a jiných kvůli svým městům a hradům; ti se vyplatili výpalným a také složili hold a přísahu do rukou tří měst. Kromě toho přišli do Orbe také Lausannští se svým významným poselstvem duchovních i světských a vyplatili se výpalným ve výši dvou tisíc rýnských zlatých, které také později zaplatili a vyrovnali. Měli totiž velký strach, protože si k nim velmi mnozí uklidili svůj majetek do bezpečí. Přece jen jim však prospěla Naše milá Paní, jak bylo jistě náležité, takže se jim tehdy nic nestalo."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Nové čtení (8. 12. 2026): celá rubrika stojí nad miniaturou ve třech řádcích; dřívější přepis bral její druhou část jako první odstavec. Překlad nadpisu je proto spojen.",
+  "„losann“ = Lausanne; „runsch guldin“ = rýnské zlaté.",
+  "„nach dem dann gar menglich zů Inen hatten geflöcket“ = protože k nim velmi mnoho lidí odvezlo (ukrylo) svůj majetek (flöchnen = uklidit do bezpečí). Bern 3 (kap. 242) má nejisté „gefröict[?]“; A 5 dává jasný smysl.",
+  "„genussent si … vnser lieben frowen“ – Lausanne ušetřeno kvůli tamnímu mariánskému chrámu (katedrála Notre-Dame, mimo přepis)."
+ ]
+}

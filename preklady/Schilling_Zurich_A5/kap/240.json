@@ -1,0 +1,26 @@
+{
+ "cislo": 240,
+ "nadpis": "Das die von Bernn mit ir offnen paner vnd gantzer macht gen Murten zugent die iren zů Granson zů entschütten",
+ "nadpis_preklad": "Že Bernští táhli s rozvinutou korouhví a s veškerou mocí do Murtenu, aby vysvobodili své lidi v Grandsonu",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "508",
+ "strany": [
+  "508",
+  "509",
+  "510"
+ ],
+ "odstavce": [
+  {
+   "text": "Do sich nů der hertzog von Burgunn mit also grosse[m] gewalt vnd macht für Granson gelegert / vnd die Statt gewunnen / ouch vorhin zwen Stürm nacheinand[er]n getan / das hatten die von Bernn wol vernomen / vnd zugen also mit ir paner vnd gantzer macht / fürderlich us bis gen Murten / Vnd warent ir houptlute herre Niclaus von Scharnachtal Ritter / dozemal Schulthes Vnd mit Im hanns von halwil gar ein frommer vnd türer edelman / der vorhin gar in mengem veltStritt in vngern Behem vnd an anndern enden gewesen was vnd sich gar wol vnd erlichen gehalten hatt / als man allenthalben von Im rett / der was der Von Bernn burger / vnd was vorhin ouch bi herre Niclausen von diespach zů ponterlin gewesen / Vnd hatt sich an dem selben ende ouch gar wol vnd erlich gehalten / darumb von siner mannheit vnd fromkeit wegen / do wart er einhelliclich für einen houptman zů dem von Scharnachtal geordnet / Vnd fůrt aber die paner hanns kutler ein venner / von dem erbern hantwerck der metzgern / dem wart für einen houptman zů geben vnd geordnet / ludwig brügler ouch ein venner / von dem erbern hantwerck der gerwern / Vnd was in dem selben zuge Schützen meister peter simon / die selben houptlüt vnd venner / mit anndern Reten vnd burgern / So Inen zů geordnet warent / sich in disen dingen gar erlich vnd wol hielten / vnd tag vnd nacht zů samen gingen / zů betrachten wie si die iren erlösen vnd entschütten möchten",
+   "preklad": "Když se tedy vévoda burgundský s tak velkou silou a mocí položil před Grandson a dobyl město a předtím také podnikl dva útoky po sobě, Bernští se to dobře dozvěděli. A vytáhli se svou korouhví a s veškerou mocí neprodleně až do Murtenu. Jejich hejtmany byli pan Niclaus von Scharnachtal, rytíř, tehdy starosta, a s ním Hans von Hallwil, velmi statečný a vzácný šlechtic, který už dříve v Uhrách, v Čechách a na jiných místech byl v mnohé polní bitvě a držel se tam velmi dobře a čestně, jak se o něm všude mluvilo. Ten byl bernským měšťanem a předtím byl také s panem Niclausem von Diesbach v Pontarlier a i na onom místě se držel velmi dobře a čestně. Proto byl pro svou chrabrost a statečnost jednomyslně určen za hejtmana po bok pana von Scharnachtal. Korouhev opět nesl Hans Kutler, praporečník z počestného řemesla řezníků. Tomu byl za hejtmana přidán a určen Ludwig Brügler, rovněž praporečník, z počestného řemesla koželuhů. A velitelem střelců byl na témž tažení Peter Simon. Tito hejtmani a praporečníci s dalšími radními a měšťany, kteří jim byli přiděleni, si při těchto událostech vedli velmi čestně a dobře a dnem i nocí se scházeli, aby uvažovali, jak by mohli své lidi osvobodit a vyprostit."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "A 5 × Bern 3 (kap. 278): u Hanse von Hallwil (v textu „hanns von halwil“) A 5 „gar ein frommer vnd türer edelman“ (šlechtic) bez „herr“, Bern 3 „herr … Ritter“; A 5 navíc „der was der Von Bernn burger“ (byl bernským měšťanem); Peter Simon v A 5 bez „ouch ein venner“.",
+  "„aber die paner“ – „opět“ ve smyslu „tentokrát zase“ (korouhev nesl znovu praporečník).",
+  "„Schulthes“ = starosta; „metzgern“ = řezníci; „gerwern“ = koželuzi.",
+  "„mit ir offnen paner“ (nadpis) = s rozvinutou korouhví, tj. tažení celé obce."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

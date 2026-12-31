@@ -1,0 +1,23 @@
+{
+ "cislo": 190,
+ "nadpis": "Das der Graff von Röymont in eigner persone gen Bernn kam / vnd Inen sin land vnd lüte vnd annders beualch",
+ "nadpis_preklad": "Že hrabě z Romontu osobně přijel do Bernu a svěřil jim svou zemi, lidi i ostatní",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "384",
+ "strany": [
+  "384",
+  "385"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd e / nů der krieg mit dem hertzogen von Burgunn angeuangen was / do kam der Graff von Röymond mit namen herr Jacob von Saffoÿ in eigner persone gen Bernn / vnd us vngetrüwem valschem hertzen / Als sich harnach wol erscheint / erbot er sich gar mit hochem flis vnd gůten worten / zů gantzem geuallen der Statt von Bernn / alles das ze tůnde vnd hanndlen / das Inen liep vnd geuellig were / Vnd gab Inen ze erkenne[n] er were des willens / etwas zites von lande ze riten / vnd sinen nutz vnd frommen schaffen / Vnd wolt an kein ende das wider die von Bernn / oder ir zůgewante[n] wer / Vnd ouch in keinen sachen wider si tůn / Sunder die ewigen geswornen punde / als ein glid des hus Von Safoy halten / Vnd beualch daruff denen von Bernn alles sin land vnd lüte in iren gůten schirm Des si sich mit truwen an nament / vnd sich keins argen / gein Im versachen / dann man Im gar köstlichen an win fleisch vischen / haber vnd anndern dingen schanckt / vnd schied also von Bernn / das man sich zů Im annders nit dann eren vnd gůts versach",
+   "preklad": "Ještě než válka s vévodou burgundským začala, přijel hrabě z Romontu, jménem pan Jakub Savojský, osobně do Bernu. A z nevěrného, falešného srdce, jak se potom dobře ukáže, se s velkou horlivostí a dobrými slovy nabídl, že bude k plné spokojenosti města Bernu dělat a vykonávat všechno, co by jim bylo milé a libé. Dal jim na vědomí, že má v úmyslu na nějaký čas odjet ze země a postarat se o svůj užitek a prospěch. Nechce však do žádných míst, která by byla proti Bernským nebo jejich spřízněným, a nechce také proti nim v žádných věcech jednat, nýbrž dodržovat věčné odpřisáhnuté smlouvy jako člen domu savojského. A nato svěřil Bernským celou svou zemi i lidi do jejich dobré ochrany. Té se s věrností ujali a nic zlého od něho nečekali, neboť mu velmi štědře darovali víno, maso, ryby, oves a jiné věci. A tak odjel z Bernu, že od něho nečekali nic jiného než čest a dobro."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Hrabě z Romontu odjel poté do služeb Karla Smělého (mimo přepis; srov. kap. 191).",
+  "„schanckt“ = obdarovali (čestný dar města vzácnému hostu ve víně a potravinách)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

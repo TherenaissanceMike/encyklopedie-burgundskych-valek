@@ -1,0 +1,31 @@
+{
+ "cislo": 128,
+ "nadpis": "Von einem zedel was in der obgenante[n] missiue verslossen der wiset als harnach statt",
+ "nadpis_preklad": "O lístku, který byl uzavřen ve výše uvedeném listu a zní, jak následuje",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "240",
+ "strany": [
+  "240",
+  "241"
+ ],
+ "odstavce": [
+  {
+   "text": "Getruwen lieben frunde / wir verkunden üch ouch hiemit / das der hertzog von Burgunn diser tagen einen sinen diener zů der Statt Nüss porten geschickt / der hatt begert Inn hin in zů lassen / das Im werden möchte des heiligen Santt küris wasser / ouch begert er etwas mit Inen zů reden von beuelchens wegen sins herren / Vnd also tett man Im der Statt porten vff / vnd wurden Im angendes vor der Statt die ougen verbunden / Vnd also blint vff das richthus in der Statt gefürt / Do begert er man wolt Im die ougen entbinden / vnd Im nit mer / dann vier oder funff der gewaltigesten in der Statt besechen / vnd mit Inen reden lassen / Das beschach do ving er an vnd rett die moynung / So im der hertzog beuolchen hatt das was also / das si die Statt Nüss Im wolten übergeben / So wolt er si gar gnediclichen enpfachen / Sy bi iren alten fryheiten vnd gůten gewonheiten lassen bliben / vnd si fürer gar hoch vnd mer fryen / mit gar vil gůter worten / Daruff gabent si Im ze antwurt Si möchten als balde iren ratt / byeinandern nit haben Er möcht aber wider hinuss keren zů sinem herren Vnd Im also sagen / wolte er ein antwurt haben vff sin anmůtung So möcht er den selben tag als er den botten in die Statt geschickt hette / anzaichnen / Do woltent si sich bedencken / vnd Im von dannenthin über ein Jare ein antwurt geben / Vnd schicktent in also mit verbundenen ougen wider von Inen mit Santt küris wasser / vnd keiner anndern antwurtt",
+   "preklad": "Věrní milí přátelé, tímto vám také oznamujeme, že burgundský vévoda v těchto dnech poslal k bráně města Neussu jednoho svého služebníka. Ten žádal, aby ho pustili dovnitř, aby mohl dostat vodu svatého Quirina, a také si s nimi přál o něčem promluvit z pověření svého pána. Otevřeli mu tedy městskou bránu, hned před městem mu zavázali oči a takto poslepu ho odvedli na radnici ve městě. Tu žádal, aby mu oči rozvázali a dovolili mu vidět nejvýš čtyři nebo pět nejmocnějších ve městě a promluvit s nimi. To se stalo. Začal tedy mluvit a vyřídil, co mu vévoda poručil. Znělo to takto: kdyby mu město Neuss vydali, přijal by je velmi milostivě, nechal by je při jejich starých svobodách a dobrých zvyklostech a nadto by jim udělil ještě větší a hojnější svobody; to vše s mnoha pěknými slovy. Na to mu dali odpověď, že svou radu nemohou tak rychle svolat dohromady. Může se však vrátit ven ke svému pánovi a vyřídit mu to takto: chce-li na svůj požadavek mít odpověď, ať si poznamená týž den, kdy posla do města poslal. Oni se rozmyslí a od toho dne za rok mu dají odpověď. A tak ho se zavázanýma očima zase od sebe poslali, s vodou svatého Quirina a bez jakékoli jiné odpovědi."
+  },
+  {
+   "text": "Dis han ich harin gezogen / darumb das all fromen Berner vnd hantuesten lüte / Ouch in semlichen sachen vnd uffsetzen / ouch dester bas wissen zů halten vnd zů regieren / dann man mit vernunft vnd beschidikeit in solichen kriegen gar vil erobern / das man suss nit ze wegen bringen mag",
+   "preklad": "Toto jsem sem zařadil proto, aby všichni stateční Bernští a zdatní lidé i v takových věcech a úkladech tím lépe věděli, jak se zachovat a jak si vést, neboť rozumem a rozvahou se v takových válkách dá získat velmi mnoho, čeho by se jinak dosáhnout nedalo."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Cedulka (zedel) byla vložena do kolínského listu Bernským (předchozí kapitola).",
+  "„Santt küris wasser“ = voda svatého Quirina, patrona Neussu; voda z jeho studánky platila za léčivou (mimo přepis).",
+  "Poslední věta („Dis han ich harin gezogen…“) je Schillingův vlastní komentář, ne součást kolínské cedulky.",
+  "„uffsetzen“ = úklady, léčky; „beschidikeit“ = rozvaha, rozumnost.",
+  "„über ein Jare“ = za rok (výsměšná odpověď); Bern 3 (kap. 150) má „über ein tage“. Ponecháno podle A 5.",
+  "Nové čtení (2026-12): „Dis han ich harin gezogen…“ začíná novým odstavcem."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

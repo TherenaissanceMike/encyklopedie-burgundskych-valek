@@ -1,0 +1,23 @@
+{
+ "cislo": 3,
+ "nadpis": "Das Tüdenheim von den zweyhund[er]t mannen verbrannt wartt",
+ "nadpis_preklad": "Že Didenheim byl těmi dvěma sty muži vypálen",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "7",
+ "strany": [
+  "7",
+  "8",
+  "9"
+ ],
+ "odstavce": [
+  {
+   "text": "Darnach zugent aber die Soldner von Bernn vnd Sollottern uss / darumb das si denen von Mülhusen / vnd sunderlich irem vech / möchten grass vnd fütre bringen Dann si alles ir veche / tag vnd nacht in der Statt / můsten haben vnd weiden Vnd torsten das nit haruss triben / dann es Ze ring vmb si alles vol vienden was / Vnd kamen also gen Tüdenheim in das dorff / das verbrantent si / vnd nament was da was Vnd zugent wider heim",
+   "preklad": "Potom žoldnéři z Bernu a Solothurnu znovu vytáhli, aby mohli Mulhouseským, a zvláště jejich dobytku, přivézt trávu a píci. Museli totiž všechen svůj dobytek mít a krmit dnem i nocí ve městě a neodvažovali se ho vyhnat ven, protože všude kolem nich bylo plno nepřátel. A tak přišli do vsi Didenheim, vypálili ji, pobrali, co tam bylo, a táhli zase domů."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Tudenheim = patrně Didenheim jz. od Mulhouse (určení mimo přepis)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

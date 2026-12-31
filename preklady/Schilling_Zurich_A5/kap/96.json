@@ -1,0 +1,21 @@
+{
+ "cislo": 96,
+ "nadpis": "Das der fürst von österrich sin Stette vnd land wider besatzt",
+ "nadpis_preklad": "Že kníže rakouský svá města a zemi zase obsadil",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "171",
+ "strany": [
+  "171"
+ ],
+ "odstavce": [
+  {
+   "text": "Der vorgenante fürst von österrich / als bald der wider zů beherschung der landen kam / Besatzt er nach willen vnd ratt der eidgnossen alle Stette Sloss vnd passen / gegen den Burgunschen vnd welschen landen nach aller nottdurfft Vnd was in dem vnd anndern sin sachen ze handlen vnd empter zů besetzen / der eidgnossen bitt vnd geuallen was des fleis er sich ze tůnde mit allen gnaden / Vnd verschůff ouch allenthalben mit den sinen / edeln vnd von / edeln / das si in aller liebe vnd früntschaft mit den eidgno[sse]n leben vnd alles das tůn soltent / das Inen liep were / Als si ouch dis tatent /",
+   "preklad": "Jakmile výše zmíněný kníže rakouský opět přišel k vládě nad zeměmi, obsadil podle vůle a rady Spříseženců všechna města, hrady a průsmyky proti burgundským a vlašským zemím, jak bylo třeba. A co bylo prosbou a přáním Spříseženců v tom i v jiných jeho záležitostech, které bylo třeba vyřídit, a při obsazování úřadů, to se snažil činit se vší milostí. A všude také u svých lidí, urozených i neurozených, zařídil, aby žili se Spříseženci ve vší lásce a přátelství a dělali všechno, co by jim bylo milé, což také činili."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Nadpis A 5 nemá „nach sinem gevallen“ (podle své vůle) jako Bern 3 (kap. 113)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

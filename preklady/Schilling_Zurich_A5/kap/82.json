@@ -1,0 +1,25 @@
+{
+ "cislo": 82,
+ "nadpis": "Das die von Bernn vnd ander eidgno[sse]n mit etlichen fürsten herren Vnd Stetten / ein fruntlich vereynung machte[n]",
+ "nadpis_preklad": "Že Bernští a ostatní Spříseženci uzavřeli s některými knížaty, pány a městy přátelský spolek",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "155",
+ "strany": [
+  "155",
+  "156",
+  "157"
+ ],
+ "odstavce": [
+  {
+   "text": "IN dem sich nů dis ding also begabent / Vnd teglichs gros warnungen kament / wie der hertzog von Burgunn mit aller siner macht vnd gezüge / harus in tütsche lande vnd das Elsas wolt / Vnd yederman an den selbe[n] enden in grossen sorgen was / die sach wurde Am ersten über si gan / Fůgtent sich beid Bischoff / Namlich der dürluchtig hochwirdig fürste / herr Ruprecht Bischoff zů Strassburg / pfallentzgraff bi Rine Vnd hertzog in peyern / Vnd ouch der hochwirdig fürst / Herr Johanns Bischoff zů Basel / der dann einer von vennynge[n] was / vnd darzů des vorgenanten heiligen Richs Stette Strassburg / Basel Colmar vnd Slettstatt zů samen / als die denen dann dis sweren vnd vngetrüwen loüffe / Leid vnd vnlidig warent / vnd wol wistent zů betrachten / w[a]z dann Inen vnd anndern tütschen des heiligen Richs glidern an disen dingen künfticlichen gelegen sin möchte / Vnd vnderrettent sich darumb so verr vnd witt / das si dis ding vnd ir anligen durch ir treffenlichen Rete / Vnd botten an gemein eidgno[sse]n / Als ir gůten frunde vnd nachburen / glider des heiligen richs / denen si dann ir fromkeit Vnd manlicheit halb / bas dann yemand anderm getrüwte[n] Vnd denen ouch wie vor zem teil gelütert ist / mengerley widerwertikeit / von dem hertzogen von Burgunn vnd sinem landtuogt / begegnet was / gruntlich bringen liessen Ir hilff vnd rats begertent / wie man solicher swerer sachen vnd des mannes / mit nutz vnd eren ab keme Vnd wart durch die selben fürsten vnd Stette als vil geworben / das si baten vnd begerten mit den eidgno[sse]n / in ein fruntlich vereynung zů komen / das ouch beschach vn[d] wart semlich vereynung zechen Jare gemacht / Vnd von allen teilen versigelt",
+   "preklad": "Když se tedy tyto věci takto udály a denně přicházely velké výstrahy, že vévoda burgundský chce se vší svou mocí a výzbrojí do německých zemí a do Alsaska, a každý v těch místech měl velké obavy, že ta věc postihne nejdřív jeho, sešli se oba biskupové, totiž osvícený a nejdůstojnější kníže, pan Ruprecht, biskup štrasburský, falckrabě rýnský a vévoda bavorský, a také nejdůstojnější kníže, pan Johans, biskup basilejský, který byl jedním z [rodu] von Venningen, a k tomu výše zmíněná města Svaté říše Štrasburk, Basilej, Colmar a Sélestat. Těm totiž byly tyto těžké a nevěrné události protivné a nesnesitelné a dobře dokázali zvážit, co by na těchto věcech jim i jiným německým členům Svaté říše mohlo v budoucnu záležet. A proto se domlouvali tak dlouho, až dali tyto věci i svou starost svými váženými radními a posly důkladně přednést všem Spřísežencům jako svým dobrým přátelům a sousedům, členům Svaté říše. Těm pro jejich poctivost a mužnost důvěřovali víc než komukoli jinému a také oni, jak je výše zčásti vysvětleno, zakusili od vévody burgundského a jeho zemského fojta mnohé protivenství. Žádali [Spřísežence] o pomoc a radu, jak se takových těžkých věcí a toho muže s užitkem a se ctí zbavit. A tato knížata a města tolik jednala, že prosila a žádala, aby mohla vstoupit se Spříseženci do přátelského spolku. To se také stalo a takový spolek byl uzavřen na deset let a všemi stranami zpečetěn."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„fruntlich vereynung“ = tzv. Dolní spolek (Niedere Vereinigung) alsaských biskupů a měst se Spříseženstvem, 1474 (mimo přepis); v textu jen „přátelský spolek“.",
+  "Ruprecht Falcký, biskup štrasburský 1440–1478; Johann von Venningen, biskup basilejský 1458–1478 (mimo přepis).",
+  "Bern 3 (kap. 99) má navíc „a zřízen“; A 5 končí „von allen teilen versigelt“."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

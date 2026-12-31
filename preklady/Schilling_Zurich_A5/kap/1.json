@@ -1,0 +1,24 @@
+{
+ "cislo": 1,
+ "nadpis": "Das die zweyhundert knecht / das schön dorff Brunstatt entblünderten vnd verbrante[n]",
+ "nadpis_preklad": "Že dvě stě knechtů vydrancovalo a vypálilo krásnou ves Brunstatt",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "4",
+ "strany": [
+  "4",
+  "5",
+  "6"
+ ],
+ "odstavce": [
+  {
+   "text": "Darnach wurden die houptlüt von Bernn vnd Sollottern / mit denen von Mülhusen zů Ratt vnd zugen an einem morgen frů / gen Brunstatt in das dorff / das was mit einem starcken wasser graben vmb geben / vnd kamen dar / das ir niema[n] Innen wart / dann die in dem Sloss vnd kilchturn schussent zů Inen / Si vingent aber nit destminder an / vnd entplünderten das dorff miteinanndern Vnd sturmten an den kilchdorff vnd turn / Vnd taten Inen als angst vnd nott / das si es vff gaben Vnd warent darjnne by zwentzig mannen / Die wurden gen Mülhusen geuangen gefürt / Man vand ouch gar vil gůtes in der kilchen Vnd dem turn / das man darin geflöcket hatt / Darzů funden si ouch in dem dorff vil wins / den fůrten si ouch mit Inen / Vnd morndes gewunnent si den vorhoff am Sloss / vnd nament ouch etliche[n] win darjnne / vnd verbranten das dorff gantz",
+   "preklad": "Potom se hejtmani z Bernu a Solothurnu uradili s Mulhouseskými a jednoho dne časně ráno táhli do vsi Brunstatt, která byla obehnána silným vodním příkopem. Přišli tam tak, že je nikdo nezpozoroval; jen ti v hradu a v kostelní věži na ně stříleli. Oni však přesto začali a společně ves vydrancovali. A zaútočili na opevněný kostelní dvůr (hřbitov) a na kostelní věž a způsobili jim takovou úzkost a tíseň, že je vzdali. Bylo v nich asi dvacet mužů; ti byli jako zajatci odvedeni do Mulhouse. V kostele a ve věži se také našlo velmi mnoho majetku, který tam byl uklizen do bezpečí. K tomu našli ve vsi i mnoho vína; to také odvezli s sebou. A nazítří dobyli předhradí u hradu, vzali v něm také nějaké víno a ves úplně vypálili."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„kilchdorff“, doslova „kostelní ves“ (patrně chybou písaře místo „kilchhoff“): přeloženo „opevněný kostelní dvůr (hřbitov)“ (rozhodnuto při lidské kontrole 29. 12. 2026).",
+  "Souběžně Bern 3, kap. 7; A 5 je o něco kratší (bez zmínky o odvezení majetku z předhradí)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

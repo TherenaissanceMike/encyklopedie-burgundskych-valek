@@ -1,0 +1,24 @@
+{
+ "cislo": 178,
+ "nadpis": "Das Blomont Statt vnd Slos von denen von Bernn vnd anndernn gantz Zerrissen / zerbrochen vnd verbrönt wart /",
+ "nadpis_preklad": "Že Bernští a jiní město a hrad Blâmont zcela strhli, rozbořili a vypálili",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "346",
+ "strany": [
+  "346",
+  "347"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd als nů die vorgenanten von Bernn vnd Sollottern vnd ouch annder gewanten mit iren panern vnd als grossen machten gen Blomont / Zů den iren komen warent / Do wurdent si von stund an ze Ratt / das man die Statt vnd das Slos gantz brechen / zerrissen vnd brönnen solt / Desglich schribe[n] ouch die von Bernn vnd Sol[…]tern den iren / Das man dauon nit solt scheiden […]s were dann vorhin gantz zerbrochen vnd gewu[…] / dann menglichem als grosser schaden vnd komber darus was beschechen das yederman das gernn tet / Also ving man an türen vnd muren slissen / vnd vnnder graben / vnd sunderlich vnnder grůb man die grossen starcken türne / vnd macht gros füre darunder / das die nider vielent / Man ving ouch an die hüser breche[n] vnd brönnen / vnd sunderlichen das Slos das gar us der massen starck / vnd kostlichen erbuwen was / daruff warent gar vil köstlicher vergulter knöpfen die kouftent die von Strassburg us der bütt / vnd fůrtent die mit inen heim / Do zwüschen wart ouch das gros gůt / das man zů Blomont gewunnen hatt ouch gebütet / des gar vil was / Vnd also wart die gůt Statt vnd Slos Blomont / gantz in grund / zerrissen / zerbrochen vnd verbrönt / Vnd als gantz gewůst / das es kumberlichen wider gebuwen oder gemacht mag werden",
+   "preklad": "Když tedy zmínění Bernští a Solothurnští a také ostatní spříznění se svými korouhvemi a s tak velkou mocí přitáhli k Blâmontu ke svým, hned se usnesli, že se město i hrad mají zcela rozbořit, strhnout a vypálit. Stejně tak napsali Bernští a Solothurnští svým lidem, že odtud nemají odejít, dokud nebude všechno dříve zcela rozbořeno a zpustošeno; neboť odtud všem vzešla tak velká škoda a trápení, že to každý dělal rád. Začali tedy strhávat a podkopávat věže a zdi. Podkopávali zvláště velké silné věže a dělali pod nimi velké ohně, takže se zřítily. Začali také bořit a pálit domy, a zvláště hrad, který byl nadmíru silný a nákladně vystavěný. Na něm bylo velmi mnoho skvostných pozlacených makovic. Ty koupili Štrasburští z kořisti a odvezli si je s sebou domů. Mezitím se také rozprodal jako kořist velký majetek, který se v Blâmontu získal a kterého bylo velmi mnoho. A tak bylo dobré město i hrad Blâmont zcela, až do základů strženo, rozbořeno a vypáleno a tak úplně zpustošeno, že je sotva půjde znovu vystavět nebo opravit."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Inkoustová skvrna na s. 347 zakrývá několik písmen („Sol[…]tern“, „[…]s were“, „gewu[…]“); doplněno podle smyslu (Solothurnští, „es were“ = dokud nebude, „gewůst“ = zpustošen – srov. konec kapitoly).",
+  "„knöpfen“ = makovice (zlacené koule) na věžích. A 5: „gar vil“ (velmi mnoho) makovic, které Štrasburští „kouftent us der butt“ (koupili z kořisti); Bern 3 uvádí šestnáct makovic, které Štrasburští „dostali“. Srov. píseň v kap. 183, sl. 6 („als gold ir obertach“).",
+  "„gebütet“ = rozprodáno jako kořist (výtěžek se dělil) (glosář: büt = kořist)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

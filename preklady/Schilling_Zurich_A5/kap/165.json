@@ -1,0 +1,23 @@
+{
+ "cislo": 165,
+ "nadpis": "Das die zwey Slos Nanlaratscha vnd Nan ouch gewunnen vnd ingenomen wurden",
+ "nadpis_preklad": "Že byly dobyty a obsazeny také dva hrady Nanlaratscha [?] a Nan [?]",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "322",
+ "strany": [
+  "322",
+  "323"
+ ],
+ "odstavce": [
+  {
+   "text": "Es wurden ouch die wile man zů Grangÿ lag / von dero von Bernn vnd anndern knechten von Eidgno[sse]n mit hilff dero von Strassburg / zwey starck Slos mit dem Sturm gewunnen / das ein genant Nanlaratscha das annder Nan / Die lagent by einandern / die wurde[n] geplundert / vnd darnach in füre geleit",
+   "preklad": "Zatímco se leželo u Granges, dobyli knechti z Bernu a od jiných Spříseženců s pomocí Štrasburských útokem také dva silné hrady; jeden se jmenoval Nanlaratscha [?], druhý Nan [?]. Ležely blízko sebe. Byly vypleněny a potom zapáleny."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Jména obou hradů ponechána podle pramene; určení nejisté (snad Nans u Rougemontu, Doubs – mimo přepis). Bern 3 (kap. 191) píše „Naularotscha“ a dodává, že se to stalo bez rozkazu a s bohatou kořistí; A 5 to nemá.",
+  "Miniatura (s. 322): dva hrady blízko sebe, levý hoří."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

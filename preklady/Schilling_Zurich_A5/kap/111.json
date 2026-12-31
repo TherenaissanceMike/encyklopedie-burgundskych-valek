@@ -1,0 +1,26 @@
+{
+ "cislo": 111,
+ "nadpis": "Das die in der nüwen vereynung an gemein eidgno[ssen] begerten / mit Inen ein herzug in ober Burgunn / vnd die selben land ze tůnde",
+ "nadpis_preklad": "Že členové nového [Dolního] spolku žádali všechny Spřísežence, aby s nimi podnikli válečné tažení do Horního Burgundska a do týchž zemí",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "201",
+ "strany": [
+  "201",
+  "202"
+ ],
+ "odstavce": [
+  {
+   "text": "Nů hatt man dauor gehöret / Den vngewarneten schantlichen vnd lasterlichen uberfall / Den dann Steffan von hagenbach / die Burgunner / lamparter Vnd annder vncristenlich völker / Im Suntkow hieuor begangen / vnd was můtwillens vnd vncristenlicher wercken / Si getan hatten / vnd wie si wider hinder sich in Burgunn gezogen warent / Begab es sich daruff d[a]z dem nach / teglichs gros warnungen kament / Das der hertzog von Burgunn abermals / In ober Burgund ein grossen mechtigen zug sampnet / der můt hett harus in das Sunckow vnd Elses zů brechen / Vnd aber d[a]z land zůuerhergen / vnd arm lüte ze machen / Vnd das ie des hertzogen von Burgunn anslag were / Alle die wile er do niden vor Nüss lege / das dann die sinen in ober Burgunn krieg wider die eidgno[ssen] / vnd ir zůgewanten mit teglicher anreitzung Inmass üben solten / damit si dester minder dem keiser / wider Im zů hilff komen möchten / Darumb dis zů furkomen / kamend des fürsten von österrich / ouch beider Bischoffen Von Strassburg vnd von Basel / vnd der selben Stetten / ouch Colmar vnd Slettstatt / der vereynung wisen treffenliche Rete / fürs gemein eidgnossen gen lutzern / Vnd begerte[n] von Inen hilff vnd rattes / wie man disen dingen widerstant tete / wann Inen vnlidig were diser vngewarnet[er] kriegen vnd teglicher uberfellen zů erwarten / So wurde ouch das den eidgno[ssen] gar kumberhaftig / Si alle mal nach Innhalt der vereynung zů entschütten / dauon wistent si nit bessers / dann das man einen gemeinen herzug / die wile dann der hertzog do niden vor Nüss lege / in ober Burgunn tete / Vnd růften darumb gemein eidgno[ssen] an / Inen damit hilflichen zů sin / wann si das an hilffe der eidgno[ssen] nit torsten noch wolten tůn noch vnnderstan /",
+   "preklad": "Již dříve jste slyšeli o neopověděném, hanebném a ohavném přepadení, které předtím spáchali Steffan von Hagenbach, Burgunďané, Lombarďané a jiné nekřesťanské národy v Sundgau, jakou zvůli a jaké nekřesťanské skutky páchali a jak zase odtáhli zpátky do Burgundska. Nato se přihodilo, že potom denně přicházela velká varování, že vévoda burgundský opět shromažďuje v Horním Burgundsku velké, mocné vojsko, které má v úmyslu vtrhnout sem do Sundgau a do Alsaska, znovu zemi zpustošit a uvrhnout lidi do bídy. A že vždy je záměrem vévody burgundského, aby po celou dobu, co by ležel tam dole před Neussem, jeho lidé v Horním Burgundsku vedli válku proti Spřísežencům a jejich spřízněným denním popichováním tak, aby tím méně mohli přijít na pomoc císaři proti němu. Aby se tomu předešlo, přijeli proto ke všem Spřísežencům do Luzernu moudří a znamenití radové knížete rakouského, také obou biskupů, štrasburského a basilejského, a týchž měst, i Colmaru a Sélestatu, členů spolku, a žádali od nich pomoc a radu, jak se těmto věcem postavit, neboť by pro ně bylo nesnesitelné vyčkávat neopověděných válek a každodenních přepadení. I Spřísežencům by bylo velmi obtížné pokaždé je podle znění spolkové smlouvy vyprošťovat. [Členové spolku] proto nevěděli nic lepšího, než aby se podniklo společné válečné tažení do Horního Burgundska, dokud vévoda leží tam dole před Neussem. A naléhali proto na všechny Spřísežence, aby jim v tom byli nápomocni, neboť bez pomoci Spříseženců se to neodvažovali a nechtěli učinit ani podniknout."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Nadpis: „ein herzug in ober Burgunn / vnd die selben land ze tůnde“ – „ze tůnde“ (podniknout) patří k „herzug“ (tažení); „die selben land“ = do týchž zemí.",
+  "„der nüwen vereynung“ = Dolní spolek. Horní Burgundsko = Svobodné hrabství Burgundsko (Franche-Comté) (mimo přepis).",
+  "„vngewarnet“ = bez varování, bez vypovězení nepřátelství; přeloženo „neopověděný“.",
+  "A 5 má „der můt hett … zů brechen“ (má v úmyslu vtrhnout); Bern 3 (kap. 129) „nüt[?] …“.",
+  "Nové čtení ze skenu (kontrola 8. 12. 2026) se od dřívějšího liší: Sunckow hieuor → Suntkow hieuor; vnlidig → vnlidig; růften → růsten. Překlad ponechán podle dřívějšího čtení; tvary s [?] jsou nejisté (písař spojuje l+i tak, že vypadá jako „a“, a e/r/c se snadno zamění)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

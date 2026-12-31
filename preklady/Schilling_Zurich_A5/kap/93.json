@@ -1,0 +1,24 @@
+{
+ "cislo": 93,
+ "nadpis": "Das der vorgenant von hagenbach an denen von Brisach gar schantlich vnd mortlichen wolt haben gehandlet",
+ "nadpis_preklad": "Že výše zmíněný von Hagenbach chtěl s Breisašskými naložit velmi hanebně a vražedně",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "167",
+ "strany": [
+  "167",
+  "168"
+ ],
+ "odstavce": [
+  {
+   "text": "Der almechtig ewig gott / als der dis menigueltig vnrecht lenger nit hatt wellen gestatten / Sunder den selben wütrich des stunde der räche hie was in die grůben siner vndätt die er anndern gemacht / vallen lassen hatt Vnd Im glich Lucifero durch sin vngerechte hochuart / von dem Stůle sins gewaltes absturtzen wolt / Hatt Im das alles gewalticlichen wellen vnnderziechen Wann darnach an dem heilige[n] österlichen tage / als yederman zů Brisach in der kilchen vnd man dennocht Im ampt der mess was / Gebott er allen burgern vnd tütschen bi iren eiden vnd penen des todes / das si angendz heim gingent zů Imbis essen / Vnd dann von stund an yederman / was von burgern oder tütschen were hinuss für die Statt in den Graben kement / wann er willen hette den Rine darin zů leiten / das si dester sicherer werent / Dis was sin verretterie vnd tett ouch das darum / So balde vnd die burger vnd tütschen für die Statt werent komen / So wolt er angendes die Statt / vnd alle hüser wib vnd kind mitt walchen besetzt / vnd also die burger vnd armen lute da vssen gelassen / vnd als Jemerlichen an lib eren vnd gůt verderbt haben",
+   "preklad": "Všemohoucí věčný Bůh už nechtěl toto rozmanité bezpráví déle dopouštět, nýbrž nechal tohoto ukrutníka, jehož hodina pomsty tu nadešla, padnout do jámy jeho zločinů, kterou vykopal jiným, a chtěl ho pro jeho nespravedlivou pýchu svrhnout z trůnu jeho moci jako Lucifera. Proto mu to všechno chtěl mocí odejmout. Potom totiž na svatý den velikonoční, když byl v Breisachu každý v kostele a ještě se konala mše, poručil [von Hagenbach] všem měšťanům a Němcům pod jejich přísahami a pod trestem smrti, aby šli hned domů k jídlu a potom aby hned každý, kdo je měšťan nebo Němec, přišel ven před město do příkopu, že do něj chce svést Rýn, aby byli tím bezpečnější. To byla jeho zrada a dělal to také proto, že jakmile by měšťané a Němci vyšli před město, chtěl hned město a všechny domy, ženy i děti obsadit Vlachy, a tak nechat měšťany a chudé lidi venku a bídně je připravit o život, čest a majetek."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Velikonoční neděle 1474 = 10. 4. 1474 (juliánský kalendář; rok mimo přepis).",
+  "A 5 čte „des stunde der räche hie was“ (sunde = Sünde, hřích: jehož hřích tu byl zralý k pomstě; nové čtení 167/21 potvrdilo „sunde“, ne „stunde“), Bern 3 (kap. 110) „des Sunde der rach nie was“ (jehož hřích nebyl nikdy pomstěn) – výrazný rozdíl, přeloženo podle A 5.",
+  "A 5 nemá na konci „gantz vnd gar“ (Bern 3)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

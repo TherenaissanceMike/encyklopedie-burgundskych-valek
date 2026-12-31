@@ -1,0 +1,24 @@
+{
+ "cislo": 223,
+ "nadpis": "Das der eidgnossen knechte gar menig mal in Burgunn zugent / vnd Inen gar grossen schaden vnd abbruch tatent /",
+ "nadpis_preklad": "Jak knechti Spříseženců velmi mnohokrát táhli do Burgundska a působili jim velmi velké škody a újmu",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "471",
+ "strany": [
+  "471",
+  "472",
+  "473"
+ ],
+ "odstavce": [
+  {
+   "text": "Nů kum ich wider uff den rechten grund vnd sach dis kriegs mit dem hertzogen von Burgunn / ouch denen von Bernn vnd allen iren eidgno[sse]n vnd gewanten in der nuwen eynung vergriffen / Der selb krieg nützit destminder offen stůnd / vnd schedigettent beid teile ein anndern wo si mochten / vnd sunderlich der eidgno[sse]n knechte / die gar dicke in Burgunn zugen / vnd si an irem libe vnd gůt angriffen / vnd grossen ab bruch vnd schaden tatent / an irem veche vnd anndern dingen / Do lag der hertzog von Burgunn dennoch mit sinem züge in lothringen / vor der Statt Nanse die er ouch bald darnach gewann / Darinne gar vil fromer luten von Rittern vnd knechten / vnd ouch annder warent / vom Sunckow Brissgow Vnd ouch anndern enden har / Denen man gar gernn geholfen vnd wie man vermöigen erlöst hette / Vnd wart darumb von den eidgnossen vnd allen anndern zůgewanten gar vil tagen geleist / zů Basel Lutzernn vnd anndern enden / zů betrachten wie man die ding furnemen vnd handlen wolt /",
+   "preklad": "Nyní se vracím opět k pravému základu a věci této války s vévodou burgundským a také s Bernskými a všemi jejich Spříseženci a spřízněnými, zahrnutými do Dolního spolku. Tato válka nicméně zůstávala otevřená a obě strany si navzájem škodily, kde mohly, a zvláště knechti Spříseženců, kteří velmi často táhli do Burgundska a útočili tam na životy i majetek a působili [Burgunďanům] velkou újmu a škodu na jejich dobytku a jiných věcech. Přitom vévoda burgundský stále ležel se svým sborem v Lotrinsku před městem Nancy, které také brzy potom získal. V něm bylo velmi mnoho statečných lidí, rytířů a panošů a také dalších, ze Sundgau, Breisgau a také z jiných končin, kterým by se bylo velmi rádo pomohlo a kteří by byli vysvobozeni, jak jen by to bylo možné. A Spříseženci a všichni ostatní spříznění kvůli tomu konali velmi mnoho jednání v Basileji, Luzernu a na dalších místech, aby uvážili, jak se do těch věcí pustit a jak v nich jednat."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„nuwen eynung“ = Dolní spolek. „veche“ = dobytek (A 5 jasně; Bern 3, kap. 261, nejisté).",
+  "Karel Smělý dobyl Nancy 30. 11. 1475 (mimo přepis); obránci města byli i lidé ze Sundgau a Breisgau."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

@@ -1,0 +1,28 @@
+{
+ "cislo": 97,
+ "nadpis": "Das die vier Stette am Rine der eidgnossen offen Slos sin süllent zů ewigen ziten /",
+ "nadpis_preklad": "Že čtyři města na Rýně mají být navždy otevřenými místy Spříseženců",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "171",
+ "strany": [
+  "171",
+  "172"
+ ],
+ "odstavce": [
+  {
+   "text": "Es ward ouch sunderlich in der bericht zwüschent dem fürsten vnd den eidgno[sse]n abgerett / vnd durch den fürsten versigelt / Das die vier Stette am Rine / walzhůt / louffenberg Seckingen vnd Rinuelden / der eidgno[sse]n offen Stette vnd Slos sin süllent in allen iren sachen vnd Zů ewigen ziten / Die übrigen sachen vnd was in der selben ewigen richtunge begriffen ist / vindet man ze lutzern Im wasserturn in einem brieff Mit der kunglichen maiestatt von franckenrich / vnd darzů mit beider parthien Insigel versigelt / Darumb ist nit not dis hie ze melden",
+   "preklad": "Ve smíru mezi knížetem a Spříseženci bylo také zvlášť ujednáno a knížetem zpečetěno, že čtyři města na Rýně, Waldshut, Laufenburg, Säckingen a Rheinfelden, mají být ve všech jejich záležitostech a navždy otevřenými městy a hrady Spříseženců. Ostatní věci a to, co je v tomto Věčném narovnání obsaženo, se najde v Luzernu ve Vodní věži v listině zpečetěné královskou majestátní pečetí Francie a k tomu pečetěmi obou stran. Proto není nutné to zde uvádět."
+  },
+  {
+   "text": "Als bald nů dis geschrey vnd geuangnüss des hagenbachs vnder den gemeinden herren vnd Stetten Edlem vnd anndern uskam / Hatt er sich wie vor zem teil gemelt ist / mit menglichem gehalten / das menian mit Im erbermde wolt haben / vnd was das wol müglich Wann er nit allein den gemeinen man / Sunder ouch die wirdig priesterschaft fröwen vnd Jungfrowen / In vil sachen zem dickern mal gesmecht hatt / Vnd geriett do yederma[n] sich sins vngeuells fröwen / vnd vmb ir smach Vnd vnrecht / So er begangen hatt / clagen vnd rechts gein Im begeren /",
+   "preklad": "Jakmile se tedy tato zvěst a [zpráva o] Hagenbachově zajetí roznesly mezi obcemi, pány a městy, urozenými i jinými, [ukázalo se, že] se ke každému choval, jak je zčásti výše zmíněno, tak, že s ním nikdo nechtěl mít slitování. A bylo to dobře možné, neboť mnohokrát v mnoha věcech potupil nejen prostého člověka, nýbrž také důstojné kněžstvo, ženy a panny. A tu se všichni začali radovat z jeho neštěstí a žalovat na potupu a bezpráví, kterých se dopustil, a žádat proti němu právo."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„offen Stette vnd Slos“ = otevřená města a hrady, tj. místa, do nichž mají Spříseženci kdykoli přístup a mohou je užít.",
+  "„wasserturn“ = Vodní věž v Luzernu, sloužila mj. jako archiv (mimo přepis).",
+  "A 5 má „beider parthien Insigel“ (pečeti obou stran; Bern 3, kap. 114: „aller partheien“), navíc větu „Darumb ist nit not dis hie ze melden“ a „Jungfrowen … gesmecht“ (panny … potupil; Bern 3 „töchtern … geswechet“)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

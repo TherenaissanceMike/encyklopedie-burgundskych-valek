@@ -1,0 +1,30 @@
+{
+ "cislo": 231,
+ "nadpis": "Das Brandolf vom Stein der ein houptman vff Granson was in dem selben zite ouch geuangen vnd hinweg gefürt wartt /",
+ "nadpis_preklad": "Jak byl v téže době zajat a odveden také Brandolf vom Stein, který byl hejtmanem na Grandsonu",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "490",
+ "strany": [
+  "490",
+  "491",
+  "492"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd als nů diser mortlicher anslag in der nacht / uber die fromen lüte zů Iferdun angetragen Zů glicher wise was ouch ein semlich valsch verreterie uber die So in dem Slos zů Granson warent angesechen vnd erdacht / dann in der Statt Granson ouch etliche verreter / in der selben hüser der vienden gar vil komen warent / vnd lagent in den stellen heimlich verborgen",
+   "preklad": "A když byl nyní té noci proti statečným lidem v Yverdonu osnován tento vražedný záměr, byla stejným způsobem naplánována a vymyšlena také taková falešná zrada proti těm, kteří byli na hradě v Grandsonu. Neboť i ve městě Grandsonu byli někteří zrádci; do jejich domů přišlo velmi mnoho nepřátel a leželi tajně skryti ve stájích."
+  },
+  {
+   "text": "Vnd als der houptman von Bernn / namlich Brandolf vom Stein / vnd die anndern knechte So bi Im in dem Slos warent / das gros geschrey Schiessen vnd getemer zů Iferdun horten / do marckten si glich wol / das etwas daran was / vnd das ir frunde vnd gesellen zů Iferdun litten / vnd wusten von stund an vff vnd bereitent sich zů der were / Also was der vorgenante houptman vom Stein gar bald bereit / vnd hies Im das tor vff tůn vnd ging snelliclichen in die Statt selb dritt / vnd. wolt die in der Statt ouch vff wecken vnd si warnen das si sich zů der were bereiten / vnd tet das in einer gůten erlichen meynung Vnd als er kam zů dem Closter der Barfůssen / Do warent die verräter do / vnd nament den vorgenanten houptman / vnd fůrten Im also geuangen für das Slos mit grossem gespötte vnd můtwillen / Vnd tröwten denen Im Slos / Sy wolten Inen iren houptman / vnd die andern knechte angesicht ir ougen hencken / oder aber si müsten Inen das Slos uber geben / vnd hatten ouch dem houptma[n] einen strick an den hals geworfen / das si in dem Slos erschrecken / vnd das dester / e / uber geben / Vnd zů iren hannden uber antwurten soltent / Das wolten / si nit tůn Do fůrtent si den houptman mit Inen hinweg / der lag langezit in Burgunn geuangen bis er nachmalen mit anndern geuangnen / an dem Stritt zů Granson wider erlöst wart Als harnach statt /",
+   "preklad": "A když bernský hejtman, totiž Brandolf vom Stein, a ostatní knechti, kteří byli s ním na hradě, slyšeli velký křik, střelbu a hřmot v Yverdonu, hned dobře poznali, že se něco děje a že jejich přátelé a druhové v Yverdonu trpí. A ihned vyskočili a chystali se k obraně. Výše jmenovaný hejtman vom Stein byl velmi brzy připraven, nechal si otevřít bránu a šel rychle do města, sám třetí, a chtěl lidi ve městě také probudit a varovat je, aby se připravili k obraně. A činil to v dobrém, poctivém úmyslu. A když přišel ke klášteru bosáků, byli tam zrádci a výše jmenovaného hejtmana zajali a vedli ho takto jako zajatce před hrad s velkým posměchem a svévolí. A těm na hradě vyhrožovali, že jim jejich hejtmana i ostatní knechty před jejich očima oběsí, anebo jim musí hrad předat. A hejtmanovi také hodili na krk provaz, aby se ti na hradě zděsili a tím spíše hrad vydali a odevzdali jim do rukou. To nechtěli udělat. Tu hejtmana odvedli s sebou pryč a ten ležel dlouhou dobu v Burgundsku jako zajatec, až byl potom s dalšími zajatci v bitvě u Grandsonu zase vysvobozen, jak stojí níže."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„in der selben hüser der vienden gar vil komen warent“ – A 5: do domů těch zrádců přišlo mnoho nepřátel (Bern 3 to formuluje jinak).",
+  "„selb dritt“ = sám třetí (se dvěma průvodci).",
+  "Klášter bosáků („Barfůssen“) = františkánský klášter v Grandsonu.",
+  "„kam“ v rukopisu zčásti zakryto inkoustovou skvrnou, čtení jisté."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

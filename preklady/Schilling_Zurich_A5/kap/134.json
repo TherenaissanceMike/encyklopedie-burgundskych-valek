@@ -1,0 +1,25 @@
+{
+ "cislo": 134,
+ "nadpis": "Als der hertzog von Burgunn am ersten vnd lothringen zoch vnd den hertzogen  vertreip vnd das land miteinandern in nam",
+ "nadpis_preklad": "Jak burgundský vévoda nejprve táhl do Lotrinska, vyhnal vévodu a celou zemi mu vzal",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "254",
+ "strany": [
+  "254",
+  "255"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd nach dem dann der hertzog von Burgunn also von Nüss was vertedinget worden vnd abgezogen do zoch er angendes mit freuelm gewalt in das hertzogtům von lothringen / vnd vertreip mit sinem gewalt / den frommen fürsten von lothringen / vnd nam im sin land in / der im nie kein leid hatt getan / Dann das er damit vermeint gemein tütsch nacion / Vnd besunders den alten loblichen pund der eidgnosschaft vnd ouch ir verwanten der nuwen vereynung zů vertriben / vnd si mit semlichem sinem fürnemen zů vertrucken als harnach statt / Also reitt der hertzog von lothringen mit etlichem sinen dienern Zem kung von franckenrich vnd was do lange zit . by im Vnd wart den kung als vil ermanen / vnd im mit semlicher grosser bitte ankeren / das es im dennocht als dem aller Cristenlichesten kung zů hertzen ging das er mit sinem volck dem hertzogen von Burgunn ein widerstant vnd gegen were tett / Des glichen die fürsten herren vnd Stette / der nuwen vereynung ouch tatent / vnd lies sich der kung des nit beturen / Dann er dem hertzogen von lothringen gar vil geltz gap vnd fürsatzt / vnd wart damit das hertzogtům von lothringen gar vast gewůst / vnd nacher me dann ein mal wider gewunnen vnd verloren / als harnach bas gelüteret wirt",
+   "preklad": "Když tedy byl burgundský vévoda takto vyjednáváním přiměn od Neussu odejít a odtáhl, táhl hned se svévolným násilím do lotrinského vévodství, svou mocí vyhnal statečného lotrinského knížete a zabral mu jeho zemi, ačkoli mu nikdy neudělal nic zlého. Tím vším totiž [burgundský vévoda] zamýšlel zahnat celý německý národ a zvláště starý chvályhodný spolek Spříseženstva i jejich spojence z nového spolku [Dolního spolku] a takovým svým počínáním je potlačit, jak následuje. Lotrinský vévoda tedy s některými svými služebníky odjel k francouzskému králi a byl u něj dlouhý čas. Krále tolik upomínal a s takovou velkou prosbou se na něj obracel, že to králi, jakožto tomu nejkřesťanštějšímu, přece jen šlo k srdci, takže se svým lidem burgundskému vévodovi kladl odpor a bránil se mu. Totéž učinili také knížata, páni a města nového spolku. A král toho nelitoval, neboť lotrinskému vévodovi dal a půjčil velmi mnoho peněz. Lotrinské vévodství tím však bylo velmi zpustošeno a potom více než jednou zase dobyto a ztraceno, jak bude níže lépe vyloženo."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Rubrika má „am ersten vnd lothringen“ místo „in lothringen“ (viz poznámku k přepisu); přeloženo podle smyslu „do Lotrinska“.",
+  "Vévoda Lotrinský = René II., francouzský král = Ludvík XI. (mimo přepis). Karel zabral Lotrinsko na podzim 1475, Nancy padlo 30. 11. 1475 (mimo přepis).",
+  "A 5 spojuje do jedné kapitoly to, co Bern 3 dělí na kap. 156 a 157; vypouští také „schantlich“ (hanebně) u odtažení od Neussu.",
+  "„lies sich der kung des nit beturen / Dann er …“ = král toho (nákladů) nelitoval, neboť … (srov. „kein costen … beturen lassen“ v kap. 266 a 356)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

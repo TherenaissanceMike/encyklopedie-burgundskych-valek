@@ -1,0 +1,25 @@
+{
+ "cislo": 196,
+ "nadpis": "Das Betterlingen von denen von Bern vnd friburg ouch gewunnen warett /",
+ "nadpis_preklad": "Jak ti z Bernu a Fribourgu získali také Payerne",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "398",
+ "strany": [
+  "398",
+  "399",
+  "400"
+ ],
+ "odstavce": [
+  {
+   "text": "Do sich nů die von Murten ergeben / Vnd beiden Stetten Bernn vnd friburg gesworen hatten / do zoch man morndes am Sonnentag gen Betterlingen In meynung das ze erobern / vnd in Zenemen / Also kament die erbern lüte in der Statt geistlich vnd weltlich / denen von Bernn vnd friburg engegen riten vnd gan / vnd ergabent sich ouch mitt allem dem rechten / So dann der Graff von Roymont an Inen gehebt hatt / Vnd swůrent Zů beider Stetten hannden / Also zoch das volcke alles gen Betterlingen / vnd bleip man den selben Sonnentag vnd mentag do / dann win vnd brotes gnůg do was / das můst ouch yederman bezalen Vnd nam man nieman nit / So was ouch dero von Bernn volck noch alles nit byeinandern / der beitet man ouch do / vmb das man zů samen komen / Vnd dester stercker vnd sicherlicher zeichen möcht Vnd die wile man do was vnd einandern erwartet / do wart man ouch betrachten / war man fürer zeichen vnd hanndlen wolt /",
+   "preklad": "Když se tedy Murtenští vzdali a oběma městům, Bernu a Fribourgu, přísahali, táhlo se nazítří v neděli k Payerne s úmyslem dobýt ho a zmocnit se ho. Tu ti úctyhodní lidé z města, duchovní i světští, vyjeli a vyšli Bernským a Fribourgským naproti a také se vzdali se všemi právy, která u nich měl hrabě z Romontu, a složili přísahu do rukou obou měst. Všechno vojsko pak táhlo do Payerne a zůstalo tam onu neděli a pondělí, neboť tam bylo dost vína a chleba. Každý to také musel zaplatit a nikomu se nic nebralo. Lid Bernských také ještě nebyl všechen pohromadě; i na ten se tam čekalo, aby se všichni sešli a mohli táhnout dál o to silnější a bezpečnější. A zatímco tam byli a čekali na sebe navzájem, začalo se také uvažovat, kam táhnout dál a co podniknout."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„Betterlingen“ = Payerne (něm. Peterlingen).",
+  "Neděle a pondělí = 15. a 16. října 1475 (juliánsky; odvozeno ze soboty 14. 10., mimo přepis).",
+  "Rozdíl proti Bernu 3 (kap. 231): tam vycházejí Payernští vstříc „se svými klíči“; A 5 klíče nezmiňuje."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

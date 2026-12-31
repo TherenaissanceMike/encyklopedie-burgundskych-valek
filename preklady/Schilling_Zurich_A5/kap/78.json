@@ -1,0 +1,25 @@
+{
+ "cislo": 78,
+ "nadpis": "Das vil frömdes volckes von lampartern vnd annderm harus in tütsche land kam / wider die von Bern vnd annder /",
+ "nadpis_preklad": "Že z Lombardie i odjinud přitáhlo do německé země mnoho cizího lidu proti Bernským a ostatním",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "150",
+ "strany": [
+  "150",
+  "151"
+ ],
+ "odstavce": [
+  {
+   "text": "IN disen dingen kamend den eidgno[sse]n teglich warnunge wie das von lamparten harus durch die Safoÿschen lande / vnd ouch die Etsch hertzog Sigmunds lande / vil scharen von Lamparten venediern vnd von Napels harus in tütsche lande zugent / dem hertzogen Von Burgunn zů hilff / wider die eidgno[sse]n / als man das ouch wol teglich sach / vnd die man vnder wilent wol mit gůtem glimpff gewent / vnd Inen den weg vndergangen / wo man annders / etwann den gemeinden vnd nit alwegen den gewaltigen geuolget hette / Wie wol das von den witzigen ouch Im besten angesechen was / vnd darumb beschach / das man des krieges nit ein anfang wurde / vnd man ouch annder gůt sachen damit dann etlich from lüte vmb gingent / mit dester bessern fůgen gehandlen möchte / vnd solichen Vngetruwen loüffen begegnen / Die selben walchen vnd lamparter als der vil harus kam / vnderstůnd nů der von Hagenbach mit bösen listen vnd verreterie in die Stett vnd Slos an dem Rine / gen Brisach Seckingen Rinuelden Luffenberg vnd waltzhůt zů legen Vnd die mit denen Inmassen zů besetzen / das er dero sicher were / damit vnd da durch sin herr von Burgun sinen ingang wider die eidgno[sse]n / vnd annder tütsch land gehaben / vnd do wibe vnd kind / nach sinem anslage verderben möchte / Des aber Im der selben Stette merenteils / vnd sunderlich die ob Basel am Rine nit gestatten / noch kein welsch oder frömde Soldner in lassen woltent / wann das si ye meintent in dem vnd anderm bi irem altem herkomen zů bliben / vnd sich nit witer trengen lassen / denn aber Inen das vom hertzogen von Burgunn zů gesagt verbriefet vnd versigelt were",
+   "preklad": "Mezitím přicházely Spřísežencům denně výstrahy, že z Lombardie přes savojské země a také přes Adiži, zemi vévody Zikmunda, táhne do německých zemí mnoho houfů Lombarďanů, Benátčanů a [lidí] z Neapole na pomoc vévodovi burgundskému proti Spřísežencům, jak to také bylo denně dobře vidět. A občas by je byli mohli s dobrým právem odvrátit a zastoupit jim cestu, kdyby se bylo někdy dalo na obce, a ne vždy na mocné. Rozumní to však také mysleli v dobrém a dělo se to proto, aby se sami nestali původci války a aby se s tím lepším právem mohly vyřizovat i jiné dobré věci, jimiž se zabývali někteří poctiví lidé, a čelit takovým nevěrným událostem. Tyto Vlachy a Lombarďany, když jich sem mnoho přišlo, se nyní von Hagenbach zlou lstí a zradou pokoušel rozmístit do měst a hradů na Rýně, do Breisachu, Säckingenu, Rheinfeldenu, Laufenburgu a Waldshutu, a obsadit je jimi tak, aby si jimi byl jistý. Tím by jeho pán burgundský získal přístup proti Spřísežencům a jiným německým zemím a mohl by tu podle svého záměru zahubit ženy a děti. To mu však většina těchto měst, a zvláště ta na Rýně nad Basilejí, nechtěla dovolit ani pustit dovnitř žádné vlašské či cizí žoldnéře. Chtěla totiž rozhodně v tom i v jiném zůstat při všem svém starém zvyku a nedat se nutit k ničemu většímu, než co jim vévoda burgundský přislíbil, písemně stvrdil a zpečetil."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Nadpis: A 5 má „wider die von Bern“ (proti Bernským), Bern 3 (kap. 95) „vnder die von Bernn“ (mezi Bernské). V nadpisu jsou díry v papíře (viz okraje s. 150).",
+  "„die Etsch“ = údolí Adiže v Tyrolsku, země vévody Zikmunda Rakouského (mimo přepis).",
+  "„den gemeinden … den gewaltigen“ – Schilling staví proti sobě obce (prostý lid) a mocné; „von den witzigen“ = od moudrých (rozvážných).",
+  "Čtyři lesní města na Rýně nad Basilejí: Rheinfelden, Säckingen, Laufenburg, Waldshut; Breisach leží pod Basilejí (mimo přepis)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

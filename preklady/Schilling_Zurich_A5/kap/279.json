@@ -1,0 +1,24 @@
+{
+ "cislo": 279,
+ "nadpis": "Das die von Bernn mit ir paner / an die Brug gen Gümynen / zer gegenwer zugen / vnd ir eidgnossen do erwartetent /",
+ "nadpis_preklad": "Že Bernští táhli se svou korouhví k mostu do Gümmenen do obranného postavení a čekali tam na své Spřísežence",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "632",
+ "strany": [
+  "632",
+  "633",
+  "634"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd also in dem namen der heiligen vnd hochen driualtikeit / ouch der himelschen kungin magt marien ein můter aller erbermde / Zugent die von Bernn us mit ir paner vnd gantzer macht was si dann dazemal gehaben mochtent / an vnsers herren fronlichamen abend des vorgenanten Jares mit dem genanten herr niclausen von Scharnachtal houptman / vnd bleip dazemal daheimen herr peterman von wabern Schulthes / dann er der Statt sachen můst helfen handlen vnd erwarten / bis die eidgno[sse]n vnd annder gewanten harzů kament / die zů vnderwisen was yederman tůn / vnd war man ziechen solt / Er kam aber nachmalen ouch gen Gümynen in das velt / vnd tett was einem fromen Ritter vnd houptman zů gehort /",
+   "preklad": "A tak ve jménu svaté a vznešené Trojice a také nebeské královny, panny Marie, matky všeho milosrdenství, vytáhli Bernští se svou korouhví a s celou mocí, kterou tehdy mohli mít, v předvečer svátku Božího těla výše řečeného roku s jmenovaným hejtmanem, panem Niclausem von Scharnachtal. Starosta, pan Peterman von Wabern, tehdy zůstal doma, neboť musel pomáhat vyřizovat věci města a čekat, až tam přijdou Spříseženci a ostatní spříznění, aby je poučil, co má kdo dělat a kam se má táhnout. Později však přišel do pole do Gümmenen i on a konal, co náleží statečnému rytíři a hejtmanovi."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„an vnsers herren fronlichamen abend“ 1476 = předvečer Božího těla, 12. 6. 1476 (Boží tělo 13. 6.). Souběžně Bern 3, kap. 327.",
+  "Nadpis A 5 jmenuje jen Spřísežence, Bern 3 i spřízněnce/spojence."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

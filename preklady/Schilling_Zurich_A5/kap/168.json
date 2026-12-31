@@ -1,0 +1,24 @@
+{
+ "cislo": 168,
+ "nadpis": "Das etlich von dem Sunckow vor dem Slos Gramont erstochen wurdent",
+ "nadpis_preklad": "Že někteří ze Sundgau byli ubodáni před hradem Gramont",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "325",
+ "strany": [
+  "325",
+  "326"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd als man dennocht ze Grangÿ lag / do lüffent by achtzig mannen us dem Sunckow miteinandern wider das Slos Gramont / vnd hatten ein vennlin by Inen vnd meinten ouch etwas eren in legen / Vnd als si nache zů dem Slos Gramont kament / Do hattent sich die viend mit einem grossen huffen zů ross versampnet / dann es gar ein Starck Slos / Vnd der viend vffenthalt was / Vnd brachent also vff vnd ranten an die selben vom Sunckow / vnd gewunne[n] Inen die flůcht an / vnd erstachen ir wol xviij / vnd iagten etlich in einen wiger die ouch darjnn ertruncken Werent si mit ordnunge vnd me luten gezogen / Vnd manlichen bestanden / So were Inen nit beschechen / Darum sol yederman daran gedencken / vnd sich in sölichen noten zů keiner flůcht niemer mer lassen bringen / dan werent die frommen eidgnossen vnd ir loblichen vordern in iren kriegen nit als hantuest vnd bestentlich gewesen Si werent vor langen ziten vertriben worden / Vnd nit zů semlichem glücke vnd eren komen / Der almechtig gotte well den armen selen / die also vmbkomen gnedig vnd erbarmhertzig sin",
+   "preklad": "A když se ještě leželo u Granges, vyběhlo asi osmdesát mužů ze Sundgau společně k hradu Gramont. Měli s sebou jeden praporec a mysleli, že si také dobudou nějaké cti. A když se dostali blízko k hradu Gramont, byli už nepřátelé shromážděni ve velkém houfu na koních, protože to byl velmi silný hrad a útočiště nepřátel. Vyrazili tedy a rozjeli se na ty ze Sundgau, obrátili je na útěk a ubodali jich dobrých 18. Několik jich také zahnali do rybníka a ti v něm utonuli. Kdyby byli táhli v šiku a s více lidmi a statečně obstáli, nic by se jim nestalo. Proto na to má každý pamatovat a v takové tísni se nikdy nedat obrátit na útěk. Neboť kdyby stateční Spříseženci a jejich chvályhodní předkové nebyli ve svých válkách tak zdatní a vytrvalí, byli by už před dávnými časy vyhnáni a nedošli by takového štěstí a cti. Všemohoucí Bůh ať je milostivý a milosrdný ubohým duším, které tak zahynuly."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„Gramont“ – A 5 v rubrice i textu; patrně hrad Grammont u Granges (Haute-Saône) (mimo přepis). Bern 3 (kap. 194) má na tomto místě Blamont a mluví o lidech ze Sundgau a Alsaska; má také závěrečnou větu o pozdější pomstě, kterou A 5 nemá.",
+  "„xviij“ = 18. „wiger“ = rybník. „vffenthalt“ = útočiště, opěrný bod. „gewunne[n] Inen die flůcht an“ = obrátili je na útěk.",
+  "A 5 „mit ordnunge vnd me luten“ (v šiku a s více lidmi); Bern 3 má nejisté „me siten[?]“."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

@@ -1,0 +1,29 @@
+{
+ "cislo": 192,
+ "nadpis": "Das der Graff von Röymont Vom hertzogen von Burgunnz harus kam vnd etlich tütsch karrer nider warff",
+ "nadpis_preklad": "Že hrabě z Romontu přijel od vévody burgundského a přepadl několik německých povozníků",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "390",
+ "strany": [
+  "390",
+  "391",
+  "392"
+ ],
+ "odstavce": [
+  {
+   "text": "In dem kam der Graff von Röymond selbs personlich mit etlichen den sinen in Saffoÿ vnd sin land die watt Vnd ving von stund an zwen tütsch karrer Von Nürenberg / denen nam er vil gůts / vnd fůrt das alles vnd ouch die karrer mit Im von dannen Er besatzt ouch alle Sin Stette vnd Slos in der wätt mit frömden vnd heimschen völckern vnd trost si gar wol Vnd meint ob Inen yemant ützit tůn / So wurde Inen der hertzog von Burgunnz mit gantzer macht zů hilff kommen / vnd si vor yederman entschütten vnd nit verlassen / dann er were als starck Vnd mechtig / das nieman wider in möcht tůn Vnd macht Inen damit ein semlichen trost vnd hertz / das si sich daran begonden verlassen / vnd daruff gar mengerley wider die von Bernn vnd friburg an vingent",
+   "preklad": "Mezitím přijel hrabě z Romontu sám osobně s některými svými lidmi do Savojska a do své země Vaudu. Hned zajal dva německé povozníky z Norimberka, vzal jim velký majetek a všechno, i ty povozníky, odvezl s sebou pryč. Osadil také všechna svá města a hrady ve Vaudu cizími i domácími lidmi a velmi dobře je povzbudil. Mínil, že kdyby jim chtěl někdo něco udělat, přijde jim vévoda burgundský s celou mocí na pomoc, přede všemi je vyprostí a neopustí, neboť je tak silný a mocný, že nikdo proti němu nic nezmůže. Tím jim dodal takovou útěchu a odvahu, že na to začali spoléhat a pouštěli se pak do velmi rozmanitých věcí proti Bernským a Fribourgským."
+  },
+  {
+   "text": "Vnd als nů dis sachen alle ergangen warent / Vnd die von Bernn vnd annder ir gewanten / gegen dem Grauen von Röymont / vnd den sinen glimpfs vnd eren gnůg erwaret / do hattent si sich mit iren machte[n] zů gerüst vnd versampnet / vnd das den eidgnossen ouch geschriben / das si zů Inen zugen / vnd das mit gůter ordnunge tetent / dann si wol hatten vernomen das die zů Jungÿ nit als gros nott noch trang hatten / Vnd beschach das darumb / das die von Bern vnd annder ir eidgnossen in disen dingen / mit wol bedachtem Ratt handlen / vnd ouch ir ere bewaren möchten Vnd also schicktent die von Bernn dem Grafen von Röymont iren absag brieff als harnach statt /.",
+   "preklad": "A když se tedy všechny tyto věci staly a Bernští a ostatní jejich spříznění vůči hraběti z Romontu a jeho lidem dostatečně uhájili své dobré jméno a čest, připravili se se svou mocí a shromáždili se. Napsali to také Spřísežencům, aby k nim táhli a činili to v dobrém řádu, neboť dobře slyšeli, že ti v Jougne nejsou v tak velké nouzi ani tísni. A stalo se to proto, aby Bernští a ostatní jejich Spříseženci mohli v těchto věcech jednat s dobře uváženou radou a také uchovat svou čest. A tak poslali Bernští hraběti z Romontu svůj opovědný list, jak stojí dále."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„karrer“ = vozkové, povozníci (norimberští obchodníci se zbožím na cestě přes Vaud). „nider warff“ v nadpisu = přepadl, zajal.",
+  "„harus“ v nadpisu = „sem ven“, tj. z Burgundska zpět do Vaudu.",
+  "„glimpfs vnd eren gnůg erwaret“ = dostatečně uhájili své dobré jméno a čest (Bern 3: „erwartet“). „absag brieff“ = list s vypovězením nepřátelství (absag)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

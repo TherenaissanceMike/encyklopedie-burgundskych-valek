@@ -1,0 +1,22 @@
+{
+ "cislo": 42,
+ "nadpis": "Das sich der kung des wider die Eidgnossen nit an nemen wolt /",
+ "nadpis_preklad": "Jak se král té věci proti Spřísežencům nechtěl ujmout",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "92",
+ "strany": [
+  "92"
+ ],
+ "odstavce": [
+  {
+   "text": "Do nů der kung dis werbung vnd clage / Des vorgenanten fürsten horte / Vnd er durch etlich personen der eidgnossen gůt gönner / die dann an dem kunglichem hofe warent / der eidgno[sse]n glimpfes vnd der rechten warheit vnnderricht wart / Vnd dabi betrachtet / das er vorhin mit gemeinen eidgno[sse]n in einer ewigen vnd verschribner verstentnüss / ouch was Im siner eren vnd der eidgno[sse]n halb / wo die wider Inn sin solten an der sachen gelegen was / wolt er sich des fürsten von österich wider die eidgno[sse]n nit anneme[n] / dann das er es alles den eidgno[sse]n kund tet / vnd dem fürsten gentziclichen abslůg / Vnd wart dennocht als vil durch sin kunglich gnade / etlicher nachuolgender vrsachhalb angenomen / vnd der fürst Im dienstlichen verpflicht / das der kung Im die wile er lebte / für ein Jerliche pension Zechen tusent francken verschreip / als man das hienach bas hören wirt /",
+   "preklad": "Když nyní král slyšel tuto žádost a žalobu výše jmenovaného knížete a když ho některé osoby na královském dvoře, příznivci Spříseženců, poučily o oprávněnosti Spříseženců a o skutečné pravdě, uvážil také, že je se všemi Spříseženci už dříve ve věčném a písemně sepsaném dorozumění, a rovněž co pro něj v té věci znamená jeho čest i Spříseženci, kdyby měli být proti němu. Nechtěl se proto rakouského knížete proti Spřísežencům ujmout, nýbrž to všechno Spřísežencům oznámil a knížeti to zcela odmítl. Přesto byl [kníže] z několika příčin, které následují, jeho královskou milostí přijat natolik a králi služebně zavázán tak, že mu král na dobu, co bude živ, písemně zaručil jako roční penzi deset tisíc franků, jak o tom bude dále slyšet podrobněji."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„ewigen vnd verschribner verstentnüss“ = věčné písemně stvrzené dorozumění Ludvíka XI. se Spříseženci (smlouva z Abbeville 1463, obnovená 1470; mimo přepis). „glimpf“ = oprávněnost, dobré právo.",
+  "Penze 10 000 franků ročně – podle Schillinga; číslo ponecháno podle textu."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

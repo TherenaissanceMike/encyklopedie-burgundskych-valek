@@ -1,0 +1,23 @@
+{
+ "cislo": 89,
+ "nadpis": "Das der genant hertzog von österrich mit den vorgenanten herren vnd Stetten ouch ein fruntlich vereynung macht /",
+ "nadpis_preklad": "Že jmenovaný vévoda rakouský také uzavřel s výše zmíněnými pány a městy přátelský spolek",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "163",
+ "strany": [
+  "163"
+ ],
+ "odstavce": [
+  {
+   "text": "Der fürste von österrich hertzog Sigmund hatt ouch von stund an zů merer sterckunge diser dingen / mit den vorgenanten fürsten vnd Stetten / vnd si mit Inn ein sunderbar vereynung gemacht / vnd nachmalen den hertzogen von lothringen / herrnn Rinharten / des lande vnd hertzogthům lothringen vnd daz westerrich / gar wol harus zem elses / vnd tütschen landen dienen / mit gunst der eidgnoss[en] / in die selbe vereynung ouch genomen",
+   "preklad": "Kníže rakouský, vévoda Zikmund, také hned pro větší posílení těchto věcí uzavřel s výše zmíněnými knížaty a městy, a oni s ním, zvláštní spolek. A později byl se svolením Spříseženců do téhož spolku přijat také vévoda lotrinský, pan Reinhart, jehož země a vévodství lotrinské a Westrich leží velmi vhodně sem k Alsasku a německým zemím."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„Rinharten“ = René II., vévoda lotrinský (mimo přepis); jméno ponecháno podle pramene.",
+  "Westrich = kraj mezi Lotrinskem, Sárskem a Falcí (mimo přepis).",
+  "A 5 má v nadpisu „fruntlich vereynung“ (přátelský spolek), Bern 3 (kap. 106) jen „vereynunge“."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

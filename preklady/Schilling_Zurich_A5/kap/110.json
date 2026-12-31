@@ -1,0 +1,25 @@
+{
+ "cislo": 110,
+ "nadpis": "Das die Statt Mumpelgarten von denen von Bernn / vnd von Sollottern Innamen gemeiner eidgnos[sen] in die eynung genomen wart /",
+ "nadpis_preklad": "Že město Montbéliard bylo Bernskými a Solothurnskými jménem všech Spříseženců přijato do spolku",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "200",
+ "strany": [
+  "200",
+  "201"
+ ],
+ "odstavce": [
+  {
+   "text": "Vff dem selben tage zů lutzernn / brachten ouch die von Bernn vnd von Sollottern an gemein eidgnos[sen] / Wie das die Statt Mumpelgart / So dann Graff heinrichen von wirtenberg / den der hertzog von Burgunn geuange[n] hette / zů gehorte / ouch begert in die eynung ze kommen vnd mit den tütschen zů leben / Dann si vil vnd mengerley anfechtung hetten von Burgunnern / das si sich den selben vnderwerffen soltent / Vnd nach dem man dann vff dem selben tage wart betrachten / Das Mumpelgart den eidgnos[sen] / vnd allem tütschem lande als wol gelegen / vnd ein rechter Slussel des landes / were / Do wart denen von Bernn vnd von Sollottern beuolchen vnd gewalt geben / das si die selbe Statt / Innamen gemeiner eidgno[ssen] in die nüwe vereynung nemen vnd das mit briefen vnd Siglen beuestnen solten / vnd ob das zů schulden keme / Soldner darin legen / wann es dann not tete / So woltent si die selben mit lib vnd mit gůte helfen entschütten / vnd niemer mer verlassen Also kamend die von Mumpelgart ouch in die vereynung das denen von Bernn vnd gemeinen eidgno[ssen] Zů meren malen wol erschossen hatt / als harnach statt /",
+   "preklad": "Na témže sněmu v Luzernu přednesli Bernští a Solothurnští všem Spřísežencům také to, že i město Montbéliard, které patřilo hraběti Heinrichovi württemberskému, jehož vévoda burgundský zajal, žádá, aby smělo vstoupit do spolku a žít s Němci. Neboť [Montbéliardští] čelili mnoha rozličným nátlakům od Burgunďanů, aby se jim podrobili. A když se pak na témže sněmu uvážilo, že Montbéliard leží pro Spřísežence i pro celou německou zemi velmi výhodně a že je pravým klíčem země, bylo Bernským a Solothurnským uloženo a dána jim moc, aby totéž město jménem všech Spříseženců přijali do nového [Dolního] spolku a potvrdili to listinami a pečetěmi. A kdyby k tomu došlo, měli do něj položit žoldnéře. A kdyby to pak bylo nutné, chtěli je [Spříseženci] pomoci životy i majetkem vyprostit a nikdy víc je neopustit. Tak vstoupili do spolku i Montbéliardští, což Bernským a všem Spřísežencům mnohokrát velmi prospělo, jak stojí níže."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„nüwe vereynung“ = Dolní spolek; v nadpisu a na konci jen „eynung/vereynung“ = spolek.",
+  "Hrabě Heinrich z Württemberka (pán Montbéliardu) byl zajat Burgunďany v roce 1474 (mimo přepis).",
+  "„ob das zů schulden keme“ = dojde-li k tomu, bude-li třeba (A 5 bez [?], Bern 3 kap. 128 s [?]).",
+  "Nové čtení ze skenu (kontrola 8. 12. 2026) se od dřívějšího liší: gefange[n] → geuange[n]. Překlad ponechán podle dřívějšího čtení; tvary s [?] jsou nejisté (písař spojuje l+i tak, že vypadá jako „a“, a e/r/c se snadno zamění)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

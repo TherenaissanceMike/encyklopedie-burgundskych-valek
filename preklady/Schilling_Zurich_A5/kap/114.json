@@ -1,0 +1,25 @@
+{
+ "cislo": 114,
+ "nadpis": "Der absag brieff als gemein eidgno[ssen] dem hertzogen von Burgunn vnd sinen Statthalteren vnd anwalten miteinandern abseiten",
+ "nadpis_preklad": "Opovědný list, kterým všichni Spříseženci společně vypověděli nepřátelství vévodovi burgundskému a jeho místodržícím a zástupcům",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "206",
+ "strany": [
+  "206",
+  "207"
+ ],
+ "odstavce": [
+  {
+   "text": "Dem durclüchtigen hochgebornen fürsten vnd herren herrn Karolen hertzogen zů Burgunn [etc] oder sinen Statthalteren vnd anwalten / wie die genempt / oder wo die gesessen sind / Enbieten wir Burgermeister / Schulth[esse]n Amman Rete vnd gantz gemeinden / des grossen punds ober tütscher landen / Namlich / Zürich Bernn lutzern Vre Switz / vnnderwalden / Zug vnd Glarus / Vnd darzů beid Stette Friburg vnd Solottern[?] / Das wir vff hoch vnd treffenlich gebott vnd vermanen des aller durlüchtigesten vnuberwintlichesten hochmechtigesten herren / herrn fridrichen römischen keisers / vnsers aller gnedigesten herren / dem wir als zůglidere des heiligen richs mit vnndertenikeit müssen begegnen ouch des durclüchtigen hochgebornen fürsten vnd hern herrn Sigmunden Ertz hertzogen zů österrich Vnd annder fürsten herren vnd Stetten / Zů vnns mit eynung gewant / An denen dann vnzimlich gewalt vnd trang / mit vil groben vnd vncristenlichen misshandeln fürgenomen sind vnd teglichs beschechent / Vch vnd allen den üweren wie die genant sind / vnnser offen vientschaft hiemit sagen vnd verkunden / für vns alle die vnnsern / vnd die so vnns zůuersprechen stand / Vnd was sich nů solicher vientschaft halb / gegen uch / Den üweren vnd gewanten / vnd helferen machen wirt / Es sie mit roup todslegen nam brand / angriffen / Vnd beschedigungen tag oder nacht / durch vnns die vnnsern vnnser gewanten vnd helfer / nieman usgesundert / damit wellen wir vnnser aller ere wol bewart haben / Vnd des zů vrkünde So haben wir / als wir yetz zů lutzern zů tagen gewesen sind / disen ofnen brieff mit vnnser vo[n] Bernn Insigel besiglen lassen / vnd ist ouch also besigelt Darunder wir vnns alle binden / Geben vnd beschechen vff zinstag vor Simonis vnd Jude Anno lxxiiij^to /",
+   "preklad": "Osvícenému, vysoce urozenému knížeti a pánovi, panu Karlovi, vévodovi burgundskému atd., nebo jeho místodržícím a zástupcům, ať se jmenují jakkoli a sídlí kdekoli, my, purkmistři, starostové, úředníci, rady a celé obce velkého spolku hornoněmeckých zemí, totiž Curychu, Bernu, Luzernu, Uri, Schwyzu, Unterwaldenu, Zugu a Glarusu, a k tomu obě města Fribourg a Solothurn, vzkazujeme: Že my na vznešený a naléhavý příkaz a výzvu nejjasnějšího, nepřemožitelného, velemocného pána, pana Fridricha, římského císaře, našeho nejmilostivějšího pána, jemuž jako členové Svaté říše musíme vycházet vstříc s poddaností, a také osvíceného, vysoce urozeného knížete a pána, pana Zikmunda, arcivévody rakouského, a jiných knížat, pánů a měst, kteří jsou s námi spojeni spolkem a proti nimž bylo podniknuto a denně se páchá nepatřičné násilí a útisk s mnoha hrubými a nekřesťanskými zločiny, vám a všem vašim, ať se jmenují jakkoli, tímto vypovídáme a oznamujeme své otevřené nepřátelství za sebe, za všechny naše a za ty, za které nám přísluší se zaručit. A cokoli se kvůli takovému nepřátelství proti vám, vašim, vašim spřízněným a pomocníkům přihodí, ať je to lup, zabíjení, loupež, požár, útoky a škody, ve dne nebo v noci, od nás, našich, našich spřízněných a pomocníků, nikoho nevyjímaje, tím chceme mít čest nás všech dobře ohrazenu. A na svědectví toho jsme dali tento otevřený list, když jsme byli nyní v Luzernu na sněmu, zpečetit naší pečetí, totiž bernskou, a je tak také zpečetěn; pod ní se všichni zavazujeme. Dáno a stalo se v úterý před Šimonem a Judou roku [14]74."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Schilling: úterý před sv. Šimonem a Judou (28. 10., v roce 1474 pátek) = 25. 10. 1474 (juliánský kalendář) – formální vypovězení války Burgundsku.",
+  "„Amman“ přeloženo „úředníci“; „des grossen punds ober tütscher landen“ = Velký spolek Horních německých zemí, úřední označení Spříseženstva v listinách.",
+  "„mit roup todslegen nam brand“ = loupeží, zabíjením, braním (kořisti), pálením – obvyklá formule listu vypovězení nepřátelství (absag brieff).",
+  "Nové čtení ze skenu (kontrola 8. 12. 2026) se od dřívějšího liší: oder → aller. Překlad ponechán podle dřívějšího čtení; tvary s [?] jsou nejisté (písař spojuje l+i tak, že vypadá jako „a“, a e/r/c se snadno zamění)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

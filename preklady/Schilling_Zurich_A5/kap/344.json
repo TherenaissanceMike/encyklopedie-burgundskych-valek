@@ -1,0 +1,24 @@
+{
+ "cislo": 344,
+ "nadpis": "Das die hertzogin von Saffoÿ mitt dem namen yolant die ein küngin von franckenrich was starp .",
+ "nadpis_preklad": "Že zemřela vévodkyně savojská jménem Yolant, která byla francouzskou královnou [královskou dcerou]",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "879",
+ "strany": [
+  "879",
+  "880"
+ ],
+ "odstavce": [
+  {
+   "text": "In dem vorgenanten Jare / Starp frow yolant ein hertzogin von Saffoÿ / die ein geborne kungin von franckenrich was / die selb hatt langezit das huss von Saffoÿ nach irs herren tott / durch sich selber Vnd etlich die ir fůglichen warent / In semlicher mass geregiert / das dauon nit vil gůtes kam / dann gros krieg vnd verhergrung des gantzen landes vnd hertzogthůms von Saffoÿ / dann si der vorgenanten kriegen von Burgunn / ein rechte vrsecherin / wider die Von Bernn / vnd annder ir eidgno[sse]n vnd zů gewanten gewesen / als dann das hieuor / me dann in einem stück / angezogen vnd gemelt / deshalb nit vil clag vmb si gesin / vnd ouch wol ze verkiesen ist .",
+   "preklad": "Ve výše jmenovaném roce zemřela paní Yolant, vévodkyně savojská, která byla rozená královna [královská dcera] francouzská. Ta po smrti svého pána dlouho spravovala dům savojský sama a [skrze] některé, kteří jí byli po vůli, a to takovým způsobem, že z toho mnoho dobrého nevzešlo, jen velká válka a zpustošení celé země a vévodství savojského. Neboť byla pravou původkyní výše jmenovaných burgundských válek proti Bernským a ostatním jejich Spřísežencům a spřízněným, jak se to výše uvádí a zmiňuje ve více než jedné kapitole. Proto pro ni nebylo mnoho nářku a také ji lze dobře oželet."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Souběžná kapitola Bern 3: B3 399. Rozdíly: A 5 „ein rechte vrsecherin“ (pravá původkyně), Bern 3 „vechterin“ (bojovnice); závěr A 5 „deshalb nit vil clag vmb si gesin / vnd ouch wol ze verkiesen ist“ (nebylo pro ni mnoho nářku a lze ji dobře oželet) je ostřejší než v Bernu 3 („mit vil clagens gewesen ist“).",
+  "„yolant“ = Jolanda (Yolanda) Francouzská, dcera Karla VII., sestra Ludvíka XI., vdova po vévodovi Amadeovi IX. (zemř. 1472); zemřela 29. 8. 1478 (vše mimo přepis). Jméno ponecháno podle pramene. „küngin von franckenrich“ doslova „francouzská královna“, přeloženo doslova s vysvětlením [královská dcera].",
+  "„In dem vorgenanten Jare“ – v A 5 navazuje na rok 1478 z kap. 341, což odpovídá datu její smrti (mimo přepis)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

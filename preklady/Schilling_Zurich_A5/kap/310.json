@@ -1,0 +1,24 @@
+{
+ "cislo": 310,
+ "nadpis": "Das der hertzog mit den eidgno[sse]n gen Santt niclaus port kam / vnd ir an dem selben ende vil erslagen wurden /",
+ "nadpis_preklad": "Jak vévoda se Spříseženci přišel k Saint-Nicolas-de-Port a jak jich na tomto místě bylo mnoho pobito",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "767",
+ "strany": [
+  "767",
+  "768",
+  "769"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd also zugent si gen Sant niclaus port / das der hertzog von Burgunn Innhatt / Vnd nament das angendes ritterlichen in / vnd erstachen der vienden ob hundert mannen zů ross vnd fůss vnd vingen do den ersten Stritt an / vnd meinten der hertzog solte an dem selben ende die sinen haben entschutt / er torst aber nit komen /",
+   "preklad": "A tak táhli k Saint-Nicolas-de-Port, které držel vévoda burgundský, hned je rytířsky dobyli a ubodali přes sto nepřátel, jízdních i pěších. Tím tam začali první boj a mínili, že vévoda [burgundský] na tomto místě přijde svým na pomoc. On se však přijít neodvážil."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„Sant niclaus port“ = Saint-Nicolas-de-Port jihovýchodně od Nancy, dobyto patrně 4. 1. 1477 (mimo přepis).",
+  "„zů ross vnd fůss“ = na koni i pěších. Text kapitoly končí na s. 768; dolní část listu 769 je odtržená."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

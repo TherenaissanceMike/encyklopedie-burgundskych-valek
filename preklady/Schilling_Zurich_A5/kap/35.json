@@ -1,0 +1,26 @@
+{
+ "cislo": 35,
+ "nadpis": "Das die vorgenanten herren alle mit iren gemachelen vnd töchtern / vnd mit etlichem irem anhang von der Statt Swůrentt",
+ "nadpis_preklad": "Že se výše řečení páni všichni se svými manželkami a dcerami a s některými svými přívrženci přísahou zavázali odejít z města",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "64",
+ "strany": [
+  "64",
+  "65"
+ ],
+ "odstavce": [
+  {
+   "text": "Do nů die vorgenanten herren vnd annder Edell mit iren gemacheln vnd etlichem irem anhang / nach Innhalt der Satzung usgesworen hatten vnd leisten můsten Da wart in allen eidgnossen vnd anndern Stetten / vnd sunderlich in dero von Bernn landen vnd gebieten allenthalben / gar vil worten gebrucht vnd offenliche[n] gerett / es werent misshell vnd gros zweyung in der Statt von Bernn / das dennocht von gots gnaden nit als gros was Also kament aber bald gen Bernn / gemeiner eidgnossen von Stetten vnd lendern treffenlichen / darzů annder erber botten / vnd bruchten in disen dingen gar grossen flis vnd ernst / damit si etwas gůtes hetten mögen schaffen Do wart Inen von Räten vnd burgern zů erkennen geben / das si mit den selben herren / kein sundern vnwillen noch misshell hettent Dann si werent mit recht von der Statt einen monat geuertiget / vnd wolten Inen gentziclichen vertrüwen / Wann der selbe monatt us were / das si dann wider zů Inen in die Statt kement / vnd mit Inen lieb vnd leid / als si yewelten getan hettent / Vnd wart ouch den selben botten gönnen d[a]z si zů Inen keren / vnd das zem aller besten zů erkennen gebe[n] möchtent / Das beschach von Inen in gůten trüwen / Vnd bestimptent den herren allen einen tag gen Künnytz vnd retten als vil mit Inen / das si Inen zůsagten / Wann der monat ir leistung us keme / So woltent si mit iren gemacheln all fruntlich vnd gütlich / wider gen Bernn zů dem Iren keren / vnd do gemeinen Räten vnd burgern vertrüwen man wurde si in semlichen sachen annders vnd bas bedencke[n] Vnd als der monatt ir leistung us kam / Do kament si alle miteinandern an der heiligen dryger kungen tag / wider gen Bernn riten / vnd wurdent dennocht von menglichem wol enpfangen",
+   "preklad": "Když se pak výše řečení páni a jiní urození se svými manželkami a některými svými přívrženci podle obsahu ustanovení přísahou zavázali odejít a museli do vyhnanství, vedlo se u všech Spříseženců a v jiných městech, a zvláště všude v zemích a územích Bernských, velmi mnoho řečí a veřejně se říkalo, že je v městě Bernu nesvornost a velký rozkol. Z Boží milosti však přece jen nebyl tak velký. Brzy pak přijeli do Bernu ve významném poselstvu poslové všech Spříseženců z měst i zemí a k tomu jiní počestní poslové a vynaložili v těchto věcech velmi velkou píli a horlivost, aby mohli způsobit něco dobrého. Rady a měšťané jim dali na vědomí, že k těmto pánům nechovají žádnou zvláštní nevoli ani s nimi nemají rozepři. Byli prý totiž soudně vykázáni na jeden měsíc z města a [Bernští] jim zcela důvěřují, že až tento měsíc uplyne, přijdou zase k nim do města a [ponesou] s nimi dobré i zlé, jak to činili odjakživa. Těmto poslům bylo také dopřáno, aby se k nim směli odebrat a co nejlépe jim to dát na vědomí. To oni v dobré věrnosti učinili, stanovili všem pánům jednání v Könizu a mluvili s nimi tolik, že jim [páni] přislíbili: Až uplyne měsíc jejich vyhnanství, chtějí se se svými manželkami všichni přátelsky a v dobrém vrátit zase do Bernu ke svému a důvěřovat tam všem radám a měšťanům, že na ně v takových věcech budou pamatovat jinak a lépe. A když měsíc jejich vyhnanství uplynul, přijeli všichni společně na den svatých Tří králů zase na koních do Bernu a každý je přece jen dobře přijal."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Rubrika patří obsahem k odstavci na konci kap. 34 (o odpřisáhnutí); stojí na s. 64 nad miniaturou soudní síně. Text kapitoly odpovídá Bernu 3 kap. 52.",
+  "„einen tag gen Künnytz“ – „tag“ zde = schůzka, jednání (ne sněm Spříseženstva). Künnytz = Köniz u Bernu (mimo přepis).",
+  "„usgesworen“ = odpřisáhli město, tj. přísahou se zavázali odejít z města na dobu trestu (leisten).",
+  "Den Tří králů = 6. 1. 1471, neděle (juliánský kalendář, výpočet mimo přepis). Rozsudek 29. 11. 1470 + měsíc vyhnanství odpovídá.",
+  "„gemeiner eidgnossen von Stetten vnd lendern … botten“ = poslové všech Spříseženců z měst a zemí."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

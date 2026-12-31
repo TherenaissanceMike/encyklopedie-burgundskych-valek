@@ -1,0 +1,25 @@
+{
+ "cislo": 383,
+ "nadpis": "Das die von Bernn die zechenden Zů kilchperg kouft haben",
+ "nadpis_preklad": "Že Bernští koupili desátky v Kirchbergu",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "969",
+ "strany": [
+  "969",
+  "970"
+ ],
+ "odstavce": [
+  {
+   "text": "In dem vorgenanten Jar / haben die von Bernn zů hannden ir Statt ewigen nachkomen / von dem abt vnd gemeinem Conuent zů Sels / kouft alle die zechende[n] zů kilchperg vnd vmb Burgdorf gelegen / So dann des vermelten Gotzhus gewesen / Vnd von der heiligen vnd hoch gelobten Santt Adelheiten / einer kungin von vngern harkomen sind / Vmb Sechsthalb tusent rünscher güldin / Darzů ouch die zwen zechenden zů wymiss vnd Röytingen mit den kilchensetzen / die ouch darzů gehören / Vmb fünff hundert güldin / vnd haben angesechen vnd geordnet das man alwegen / Semlich zechenden an korn vnd haber / in ir Statt gen Bernn füren / vnd annders niema[n] verkouffen sol / vmb das man es bi der Statt Zů vffenthalt / vnd beschirmunge eins gemeinen nutzes behalten mag /",
+   "preklad": "Ve zmíněném roce koupili Bernští do rukou svého města a jeho věčných nástupců od opata a celého konventu v Selzu všechny desátky v Kirchbergu a v okolí Burgdorfu. Ty patřily zmíněnému klášteru a pocházejí od svaté a vysoce chvalené svaté Adelheidy, královny uherské. [Koupili je] za pět a půl tisíce rýnských zlatých. K tomu [koupili] za pět set zlatých také dva desátky ve Wimmisu a v Reutigenu s podacím právem ke kostelům, které k nim také patří. A ustanovili a nařídili, že se tyto desátky v obilí a ovsu mají vždy vozit do jejich města Bernu a nikomu jinému se nemají prodávat, aby je bylo možné uchovat ve městě k výživě a k ochraně obecného prospěchu."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„Sechsthalb tusent rünscher güldin“ = půl šesta tisíce, tj. 5500 rýnských zlatých (výklad); za Wimmis a Reutigen „fünff hundert güldin“ = 500 zlatých.",
+  "„Sels“ = benediktinské opatství Selz (Seltz) v Alsasku, založené císařovnou Adelheidou (mimo přepis). Schilling ji nazývá „kungin von vngern“; Adelheida byla královnou italskou a římskou císařovnou, ne uherskou (nesoulad, mimo přepis).",
+  "„kilchperg“ = Kirchberg u Burgdorfu; „wymiss vnd Röytingen“ = Wimmis a Reutigen u vstupu do Simmentalu (určení mimo přepis). „kilchensetzen“ = podací (patronátní) práva ke kostelům (Kirchensatz).",
+  "„Gotzhus“ = klášter (Boží dům); „korn vnd haber“ = obilí a oves."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

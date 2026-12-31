@@ -1,0 +1,23 @@
+{
+ "cislo": 87,
+ "nadpis": "Das der hertzog von Burgunn Semach[?] gelt nit nemen wolt /",
+ "nadpis_preklad": "Že vévoda burgundský nechtěl tyto peníze přijmout",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "162",
+ "strany": [
+  "162",
+  "163"
+ ],
+ "odstavce": [
+  {
+   "text": "Darumb so wart das selb gelt zur vrsach / als ouch die götlich vnd recht was / genomen / Vnd vnder den vorgenanten Stetten / Strassburg Basel vnd iren zůgewanten / die dann das vff hoche verschribung des fürsten darluchent / vffbracht / vnd vor beslus der richtu[n]g vnd des ewigen fridens gen Basel geleit / Vnd ouch das dem hertzogen von Burgunn nach aller notdurft verkundt / der aber das nit nemen / Dann sunder als er meinte mit gewalt die verpfanten lande Innhaben vnd beherschen wolte",
+   "preklad": "Proto byly za důvod vzaty tyto peníze, což bylo také božské a spravedlivé. Sehnaly se mezi výše zmíněnými městy Štrasburkem, Basilejí a jejich spřízněnými, kteří je na vysoký úpis knížete půjčili, a před uzavřením narovnání a věčného míru byly uloženy v Basileji. Bylo to také se vším, co je třeba, oznámeno vévodovi burgundskému. Ten je však nechtěl přijmout, nýbrž chtěl, jak zamýšlel, držet zastavené země násilím a vládnout jim."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„zur vrsach … genomen“ = vzaty za důvod, totiž za onu „řádnou příčinu“, kterou hledali v kap. 86: složením zástavní sumy se země vyplácely.",
+  "„darluchent“ = dar-lihen, zapůjčili. A 5 má „des fürsten“ (jednotné číslo, tj. Zikmundův úpis); Bern 3 (kap. 104) má „der fürsten“ (knížat)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

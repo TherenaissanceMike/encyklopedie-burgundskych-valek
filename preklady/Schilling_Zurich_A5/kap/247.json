@@ -1,0 +1,25 @@
+{
+ "cislo": 247,
+ "nadpis": "Das die fromenlüte / vor Granson all erhenckt vnd in dem Sew ertrenckt wurd[en]",
+ "nadpis_preklad": "Že byli stateční muži před Grandsonem všichni oběšeni a utopeni v jezeře",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "532",
+ "strany": [
+  "532",
+  "533"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd also gingent si leider us dem Slos / vnd wurden in das Burgunsch here mit grossem geschrey vnd smach gefüret an der Esch mitwochen Alweg zechen oder zwentzig miteinandern an ein ort / vnd versachent sich nit anders / dann wie si uffgenomen werent / dabi solt es bliben sin / vnd si mit dem leben dannen komen / das mocht leider nit helfen / dann der verreter von Runtschan offenlichen rett / er hette . si wie sich die fromen lute in Granson vffgeben hettent / vnd alle erhenckt vnd ertrenckt werent / darab als nit vnbillich was menglich erschrack / vnd wart man den nocht den eren nach gedencken / wie man sich mit hilff des almechtigen gottes möcht gerechen / vnd mit gůter ordnung an den blůt vergiesser ziechen",
+   "preklad": "A tak bohužel vyšli z hradu a na Popeleční středu byli s velkým křikem a potupou vedeni do burgundského vojska, vždy deset nebo dvacet společně na jedno místo. A nečekali nic jiného, než že zůstane při tom, jak byli přijati, a že vyváznou s životem. To bohužel nepomohlo, neboť zrádce von Runtschan veřejně řekl, že … [zde v rukopisu chybí list] … jak se stateční muži v Grandsonu vzdali a že byli všichni oběšeni a utopeni. Nad tím se ne neprávem každý zděsil a začalo se pak přece podle cti přemýšlet o tom, jak by bylo možné se s pomocí všemohoucího Boha pomstít a v dobrém řádu táhnout na toho, kdo prolévá krev."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Popeleční středa 1476 = 28. 2. 1476 (Velikonoce 14. 4. 1476).",
+  "V A 5 chybí mezi s. 532 a 533 jeden list; text na s. 532 končí slovy „er hette“ a na s. 533 pokračuje „si wie sich die fromen lute in Granson vffgeben hettent“. Mezera je v překladu vyznačena „… [zde v rukopisu chybí list] …“; věta proto nedává souvislý smysl. Zlomky „er hette“ před mezerou a „si“ za ní se bez chybějícího textu přeložit nedají, proto jsou vynechané. Pozdější doplněk novověkou rukou (vložené listy 532a/b, „Berner Copia“) se nepřekládá.",
+  "Chybějící text odpovídá v Bernu 3 závěru kap. 285 (zrada kvůli staré křivdě od Solothurnských, přímluva hraběte z Romontu a Yverdonských, popravy ve čtvrtek a v pátek, přes 450 obětí) a začátku kap. 287 (tažení z Murtenu do Neuchâtelu, zpráva o popravách); kap. 286 Bernu 3 (příchod Spříseženců) v A 5 rovněž chybí. Pokračování textu na s. 533 („vnd wart man dennocht den eren nach gedencken…“) odpovídá konci kap. 287 Bernu 3 (mimo přepis A 5).",
+  "„Alweg zechen oder zwentzig miteinandern an ein ort“ – vždy po deseti či dvaceti na jedno místo. Místo „an der Esch mitwochen“ (na Popeleční středu) má Bern 3 (kap. 285) „an der erst mit worten“."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

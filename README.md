@@ -7,7 +7,8 @@ Dobové kroniky, deníky, sněmovní záznamy a depeše k burgundským válkám 
 ## Prameny a překlady
 | Kronika | Rukopis | Edice, ze které se překládá | Překlad |
 |---|---|---|---|
-| Diebold Schilling st., *Grosse Burgunderchronik* („Zürcher Schilling“) | Zürich, Zentralbibliothek, Ms A 5 | G. Tobler, Bern 1897–1901 | `preklady/Schilling_Zurich/kap/` (429 kapitol) |
+| Diebold Schilling st., *Grosse Burgunder Chronik* („Zürcher Schilling“) | Zürich, Zentralbibliothek, Ms A 5 | vlastní přepis celého rukopisu ze skenů e-manuscripta (s. 1–1036) | `preklady/Schilling_Zurich_A5/kap/` (kapitoly 0–415, zatím jen česky) |
+| Diebold Schilling st., *Grosse Burgunderchronik* („Zürcher Schilling“), starší překlad podle Toblerovy edice pro srovnání | Zürich, Zentralbibliothek, Ms A 5 | G. Tobler, Bern 1897–1901 | `preklady/Schilling_Zurich/kap/` (429 kapitol) |
 | Diebold Schilling st., *Amtliche Berner Chronik*, sv. 3 | Bern, Burgerbibliothek, Mss.h.h.I.3 (iluminace i ze sv. 1–2) | vlastní přepis rukopisu ze skenů e-codices | `preklady/Schilling_Bern3/kap/` (předmluva a 421 kapitol) |
 | Gerold Edlibach, *Zürcher- und Schweizerchronik* | Zürich, Zentralbibliothek, Ms A 75 | J. M. Usteri, Zürich 1847 | `preklady/Edlibach_Zurich/kap/` (53 kapitol, úsek 1468–1477) |
 | Peter von Molsheim, *Freiburger Chronik der Burgunderkriege* | Fribourg, BCU, Ms. L 2030 | A. Büchi, Bern 1914 | `preklady/Molsheim_Fribourg/kap/` (159 kapitol) |
@@ -33,7 +34,7 @@ Dobové kroniky, deníky, sněmovní záznamy a depeše k burgundským válkám 
 
 U každého pramene je vedle `kap/` (český překlad) i `kap_en/` s anglickým překladem. Web má přepínač jazyka CZ/EN; texty pramenů načítá po částech ze složky `rejstrik_data/`.
 
-Překlady vytvořila AI (Claude) z tištěných edic, Bern 3 a Luzerner Schilling z vlastního přepisu rukopisu. Prošly první korekturou, **proti rukopisům zatím ověřené nejsou**. Nejistá místa jsou označena `[?]`. Závazné odborné termíny jsou v `TERMINY.md`.
+Překlady vytvořila AI (Claude) z tištěných edic; Zürcher Schilling (Ms A 5), Bern 3 a Luzerner Schilling z vlastního přepisu rukopisu. Prošly první korekturou, **proti rukopisům zatím ověřené nejsou**. Nejistá místa jsou označena `[?]`. Závazné odborné termíny jsou v `TERMINY.md`.
 
 Iluminace se načítají přímo z digitálních knihoven [e-codices](https://www.e-codices.ch) a [e-manuscripta](https://www.e-manuscripta.ch).
 

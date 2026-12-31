@@ -1,0 +1,24 @@
+{
+ "cislo": 236,
+ "nadpis": "Das der hertzog von Burgunn sin leger für Granson slůg",
+ "nadpis_preklad": "Jak vévoda burgundský rozbil své ležení před Grandsonem",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "502",
+ "strany": [
+  "502",
+  "503",
+  "504"
+ ],
+ "odstavce": [
+  {
+   "text": "Darnach in kurtzen tagen als der vorgenant hertzog von Burgunn mit sinem gewalt vnd so grosser macht haruber in das land was komen / So slůg er sich angendes für die Statt vnd Slos Granson / mit souil lüten das es kum glouplichen ist / Es wurden ouch souil zelten Huser vnd hütten vff geslagen / das es nit annders was dann ein gros mechtig Statt / Vnd was das leger ze ring vmb gar witt vnd gros .",
+   "preklad": "Potom, za několik málo dní, když výše jmenovaný vévoda burgundský přišel se svou silou a tak velkou mocí sem do země, utábořil se hned před městem a hradem Grandsonem s tolika lidmi, že je to sotva uvěřitelné. Bylo také postaveno tolik stanů, domů a chýší, že to nebylo nic jiného než velké mocné město. A ležení bylo kolem dokola velmi rozlehlé a velké."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Proti Bernu 3 (kap. 274) chybí v A 5 závěrečná zmínka o trhu v táboře, o mocných kupcích, kteří táhli s vévodou, a o velké pýše mezi nimi. Spodní čtvrtina s. 502 zůstala prázdná, miniatura tábora je na s. 503.",
+  "Obléhání Grandsonu začalo kolem 19. 2. 1476 (mimo přepis)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

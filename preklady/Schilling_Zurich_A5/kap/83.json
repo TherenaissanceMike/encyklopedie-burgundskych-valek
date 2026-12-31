@@ -1,0 +1,29 @@
+{
+ "cislo": 83,
+ "nadpis": "Das hertzog Sigmund von österich dis sachen ouch wart betrachten vnd zů hertzen nemen",
+ "nadpis_preklad": "Že také vévoda Zikmund rakouský začal tyto věci zvažovat a brát si je k srdci",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "157",
+ "strany": [
+  "157",
+  "158"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd als nů der genant fürst von österrich dis alles geriett erschowen vnd Innen werden / das alles d[a]z so Im der hertzog von Burgunn zůgeseit vnd verschriben hatt / Vnwarhaft was / vnd das ouch er die armen lüte als harticlichen beswerte / vnd alles sin gemüte Vnd fürnemen wider die ere tütscher landen diente / Vnd sunderlichen das die eidgno[sse]n vmb ir beider tröwen nit Vil gabent / wann das si sich alle tag zůr gegen were als manlich vnd trostlich rustent / Vnd er besorgte / Wo Im das Spil mit dem Burgunschen hertzogen Velen das dann sin armen lüt vnd lande / nacher das Bad allein ustragen wurden / Da wart er als ein fromer fürste zů miltkeit bewegt / Vnd geriet in solich übergebunge / vnd sin armen lüte gerüwen / Vnd wart da erst bedencken / was gemeinen tütschen landen / Die doch an der küre des heiligen Riches vnd anndern wirden das hus österich vnd sin fürsten / yewelten vor andern geerett hatten / schadens vnd inbruchs an disem übergebe[n] Vnd fürnemen gelegen sin / Vnd das er dis on rucken vn[d] hilff der eidgnosschaft ye nit wider bringen möchte Vnd begonde da betrachten nit nützers noch bessers sin dann das er mit den eidgno[sse]n vnd si mit Im / in friden Vnd richtunge kement / So was ouch dis den eidgnossen ouch wol zů willen / die wile si doch in allen vergangne[n] kriegen vnd sachen / nie annders dann fridens / eren vnd rechts begertent",
+   "preklad": "A když tedy jmenovaný kníže rakouský toto všechno začal vidět a poznávat, že vše, co mu vévoda burgundský přislíbil a písemně stvrdil, bylo nepravdivé, že také on tak tvrdě zatěžuje chudé lidi a že celá jeho mysl a záměr slouží proti cti německých zemí, a zvláště že Spříseženci na výhrůžky jich obou mnoho nedají, protože se každý den tak mužně a s důvěrou strojí k obraně, a když se obával, že kdyby mu ta hra s burgundským vévodou nevyšla, odnesli by pak tu lázeň jen jeho chudí lidé a země, tu byl jako řádný kníže pohnut k milosrdenství. Začal litovat onoho postoupení i svých chudých lidí a teprve tehdy uvažoval, kolik škody a újmy by mohlo z tohoto odevzdání a počínání vzejít všem německým zemím, které přece dům rakouský a jeho knížata odjakživa ctily před jinými při volbě [hlavy] Svaté říše a dalšími hodnostmi, a že by to bez opory a pomoci Spříseženstva nijak nemohl napravit. A začal vidět, že není nic užitečnějšího ani lepšího, než aby on se Spříseženci a oni s ním došli k míru a narovnání. To bylo dobře po vůli také Spřísežencům, protože ve všech minulých válkách a záležitostech nikdy nežádali nic jiného než mír, čest a právo."
+  },
+  {
+   "text": "Dis was ein ordenlich mittel on allen zwiuel des heiligen geistes / Dann wo dis streng vnd vngerecht fürnemen / des hertzogen von Burgun vnd sins lantuogts / zwüschen disen beiden parthien / Die doch bi zwey hundert Jaren / Alwegen in dötlichen kriegen miteinandern gewesen warent / Vnd darumb dan Zů beiden siten / So menig můter kind ertöt worden was nit in geuallen / So were wol müglich gewesen / das sölich ewig richtunge niemer mer beschechen were /",
+   "preklad": "To bylo bez vší pochyby řádné zprostředkování Ducha svatého. Neboť kdyby toto tvrdé a nespravedlivé počínání vévody burgundského a jeho zemského fojta nevpadlo mezi tyto dvě strany, které přece spolu asi dvě stě let stále vedly smrtelné války, a proto bylo na obou stranách usmrceno tolik matčiných dětí, bylo by dobře možné, že by k takovému Věčnému narovnání nikdy nedošlo."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„geriett erschowen vnd Innen werden“ = začal vidět a poznávat (geraten s infinitivem = začít; srov. kap. 81, 186 a 202).",
+  "A 5 čte zřetelně „tröwen“ (výhrůžky), kde Bern 3 (kap. 100) má [?].",
+  "„an der küre des heiligen Riches“ – narážka na volbu Habsburků římskými králi a císaři (mimo přepis).",
+  "„bi zwey hundert Jaren“ – počet ponechán podle textu; Schilling počítá patrně od válek Habsburků s Lesními místy (mimo přepis)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

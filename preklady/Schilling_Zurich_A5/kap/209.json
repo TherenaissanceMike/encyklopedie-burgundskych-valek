@@ -1,0 +1,28 @@
+{
+ "cislo": 209,
+ "nadpis": "Das die von lutzernn vnd ander eidgno[sse]n ouch mit macht gen Morse kamentt",
+ "nadpis_preklad": "Jak Luzernští a další Spříseženci také s mocí přišli k Morges",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "434",
+ "strany": [
+  "434",
+  "435",
+  "436"
+ ],
+ "odstavce": [
+  {
+   "text": "In dem do kament ouch die von lutzern vnd etliche annder eidgno[sse]n / gar mit vil wol gewapneter vnd Streitbarer mannen zů denen von Bernn vnd andern Stetten / die wurden gar fruntlich vnd brüderlichen enpfangen / Vnd schickten ir wisen botten zů den Drin Stetten / Vnd wurden miteinandern zů Ratt gen Morse zů ziechen / vnd do der andern eidgno[sse]n ouch zů erwarte[n] Vnd fürrer rattslagen wie man den Grauen Von Röymont witer geschedigen vnd den dingen ende geben möcht / nach dem sich dann vil annder Stett vnd Slos namlich Röymond Milden / Rüw / vnd annder hatten ergeben / Do zoch man gen Morse in die Statt die hatt sich ouch vorhin ergeben / Vnd zugent die von lutzern in das Slos der Statt mit ir paner / Vnd allem irem volcke / Vnd die von Bernn Vnd die anndern zwo Stette Friburg vnd Sollottern / bliben aber in der Statt Morse / vnd kament alle darinne zů herberg / wie vil lüten do was / So vand man doch win vnd brott gnůg / das si ouch nach notdurft bruchtentt vnd niemans darinne schontent / Dann der Graff von Röymond was in zwein tagen darvor / mit einem mechtigen reisigen zuge zer Morse gelegen wol mit Drü tusent mannen / In willen vnd meynunge sich darinne mit den sinen vinden lassen / Vnd als balde er vernam vnd ein geschrey kam / wie es den sinen allenthalben ergangen was / Vnd das die von Bernn vnd annder eidgnossen / ouch zů Im zer Morse ziechen vnd Im besůchen woltent / do wart Im als not zů fliechen . das etlich iren houptharnesch vnd annder werinen hinder Inen liessen / Die man ouch vant / etlichen was ouch als angst zů fliechen / das si von rechtem schrecken vnd vorchten enent Jenff Im rotten ertruncken / Wie wol man dennoch vier mile bis gen Jenff hatt /",
+   "preklad": "Mezitím přišli k Bernským a k ostatním městům také Luzernští a někteří další Spříseženci s velmi mnoha dobře vyzbrojenými a bojeschopnými muži. Byli velmi přátelsky a bratrsky přijati a poslali ke třem městům své moudré posly. A společně se usnesli, že potáhnou k Morges, počkají tam i na ostatní Spřísežence a budou se dál radit, jak by se hraběti z Romontu dalo dále škodit a jak věci dovést ke konci, protože se už vzdalo mnoho dalších měst a hradů, totiž Romont, Moudon, Rue a jiné. Tak se táhlo do města Morges; to se také předtím vzdalo. A Luzernští vytáhli se svou korouhví a se vším svým lidem do městského hradu, ale Bernští a ostatní dvě města, Fribourg a Solothurn, zůstali v městě Morges a všichni v něm našli příbytek. Ať tam bylo lidí jakkoli mnoho, našlo se přece dost vína a chleba; toho také podle potřeby užívali a nikoho tam nešetřili. Hrabě z Romontu totiž dva dny předtím ležel v Morges s mocným jízdním oddílem, dobře o třech tisících mužů, s vůlí a úmyslem dát se tam se svými najít. A jakmile se dozvěděl a přišla pověst, jak se jeho lidem všude vedlo a že Bernští a ostatní Spříseženci chtějí táhnout do Morges i na něj a navštívit ho, měl s útěkem tak naspěch, že někteří po sobě zanechali své přilby a jiné zbraně, které se také našly. Někteří měli také při útěku takový strach, že se z pravého zděšení a obavy utopili za Ženevou v Rhôně, ačkoli je do Ženevy ještě čtyři míle."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„Morse“ = Morges; „Röymond“ = Romont; „Milden“ = Moudon; „Rüw“ = Rue; „Jenff“ = Ženeva; „rotten“ = Rhôna (něm. Rotten).",
+  "Rozdíl proti Bernu 3 (kap. 245): A 5 má „wol mit Drü tusent mannen“ = dobrých tří tisíc mužů, Bern 3 „me dann mit den tusent mannen“. Ponecháno podle A 5.",
+  "A 5 čte zřetelně „ertruncken“ (utopili se); Bern 3 má nejisté „erwuncken“.",
+  "„Im besůchen“ = navštívit ho – ironicky o vojenském tažení.",
+  "„houptharnesch“ = přilba; „reisigen zuge“ = jezdecký sbor.",
+  "„niemans darinne schontent“: „niemans“ je 2. pád (schonen + 2. pád), proto „nikoho tam nešetřili“ (při braní zásob); čtení „nikdo [zásobami] nešetřil“ by vyžadovalo „nieman“."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

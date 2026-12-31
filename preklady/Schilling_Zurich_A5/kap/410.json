@@ -1,0 +1,25 @@
+{
+ "cislo": 410,
+ "nadpis": "Von einer brunst an der herrnn gassen von egerden",
+ "nadpis_preklad": "O požáru v Panské ulici z Egerden",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "1030",
+ "strany": [
+  "1030",
+  "1031"
+ ],
+ "odstavce": [
+  {
+   "text": "Do man zalt von gottes gebürt / M / cccc / lxxxiiij Jare / an Sonnentag nach vnnser lieben frowen tag der liechtmess / als menglich in dem munster was vnd man das heilig fron ampt beging / vnd dennocht meren teils alle priester ob altar stůnden / ving es an brunnen / an der herrnn gassen von egerden / Vnd lüf yederman us der kirchen / vnd bleip darjnn / dann die priester allein / die můsten Inen selber dienen / vnd was gros not vnd arbeit / das man das füre verlasch es wer annders übel ergangen / vnd verbrunnen ouch etlich hüser",
+   "preklad": "Když se počítalo od Božího narození 1484 let, v neděli po Hromnicích, dni Naší milé Paní, když byli všichni v Münsteru, konala se svatá slavná mše a téměř všichni kněží ještě stáli u oltářů, začalo hořet v Panské ulici z Egerden. A všichni vyběhli z kostela a zůstali v něm jen kněží; ti si museli přisluhovat sami. Stálo velkou nouzi a práci oheň uhasit, jinak by to dopadlo zle; a několik domů také shořelo."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Datum: neděle po Hromnicích (2. 2. 1484, pondělí) = 8. 2. 1484 (juliánský kalendář). Letopočet je v rukopisu psán římsky: „M / cccc / lxxxiiij“.",
+  "„an der herrnn gassen von egerden“ – Herrengasse v Bernu; „von egerden“ patrně podle rodu (von) Egerden či jejich domu (mimo přepis); přesný smysl nejistý, ponecháno podle pramene.",
+  "„vnd bleip darjnn / dann die priester allein“ – v rukopisu chybí „nieman“ (nikdo); přeloženo podle smyslu „zůstali v něm jen kněží“. „die můsten Inen selber dienen“ = museli si (při mši) přisluhovat sami, bez ministrantů a lidu.",
+  "„heilig fron ampt“ = slavná (hlavní) mše. Bern 3 pro tato léta souběžný text nemá."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

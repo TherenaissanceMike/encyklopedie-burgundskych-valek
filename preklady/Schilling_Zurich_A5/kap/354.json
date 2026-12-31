@@ -1,0 +1,27 @@
+{
+ "cislo": 354,
+ "nadpis": "Das die von vre mit ir paner am ersten gen Liffinen zugent",
+ "nadpis_preklad": "Že Urijští táhli se svou korouhví jako první do Leventiny",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "900",
+ "strany": [
+  "900",
+  "901",
+  "902"
+ ],
+ "odstavce": [
+  {
+   "text": "Nů wart von der vnd annder sach wegen gar ein mercklicher vnwil / dann sich die von vre gar vast erclagten / das man Inen vmb die vnd annder sachen keins rechten wolt ingan / Vnd das si von den Lampartern wider billichs vast vmb getriben wurden / vnd wart me dann ein tag zů lutzern vnd anndern enden darumb gehalten / das mocht nit verfachen / dann das am ersten etlich můtwillig knechte / von vre Vnd anndern eidgno[sse]n / in das land liffinen lüffentt vnd vil vnrůwen in einem vnd dem andernn machtent / vnd anfiengen / als dann der selben fryheiten vnd můtwiller gewonheit ist / Vnd wie wol nů gemein eidgno[sse]n / me dann ein mal zů Ratt warent worden / vnd ouch mit denen vo[n] vre gerett hattent / der vorgenanten sachen halb keinen krieg anzefachen / vnd die iren vnd ander wider har heim ze manen / So wolt man suss in die ding gütlich tedingen / vnd die zů gůtem gebürlichem ende bringen / das mocht nit verfachen / dann das die von vre meinten / Inen so vil an disen sachen / mit den iren von liffinen gelege[n] sin / das si mit ir paner vnd aller ir macht / über den Gothart vnd die anndern gebirge zů den iren gen liffinen in die gegenwer zugent / vnd manten von stund an die von Bernn vnd ander eidgno[sse]n / mit iren machten zů Inen ze ziechen / vn[d] ir land vnd lüte helfen retten / Da wurden ze Bernn angends Rete vnd burger versampnet / vn[d] denen von vre zůgesagt / das man mit anndern eidgno[sse]n zů Inen ziechen / vnd si bis in den tott nit verlassen wolt / Vnd wurden von stund an houptlüt / namlich herr Adryan von Bůbenberg Ritter Schulthes / vnd herr wilhelm von diespach ouch Ritter / Sunders ouch peter bomgart[er] venner von dem erbern hantwerck der Smiden / usgezogen / dem wart für einen houptman zůgeben vnd geordnett / Bartholome hůber ouch ein venner von den pfistern / vnd wurden alle sachen nach notdurft angesechen vnd versorget /",
+   "preklad": "Kvůli této a jiným věcem vznikla velmi značná nevole, neboť si Urijští velmi stěžovali, že jim v této a jiných věcech nechce nikdo přistoupit na žádné soudní řešení a že je Lombarďané proti právu velmi sužují. A konal se o tom více než jeden sněm v Luzernu i jinde. To však nebylo nic platné, nýbrž nejprve někteří svévolní knechti z Uri a od jiných Spříseženců vběhli do země Leventiny, začali a působili tam mnoho nepokojů v tom i onom, jak je zvykem těchto dobrovolníků a svévolníků. A ačkoli se všichni Spříseženci více než jednou usnesli a také s Urijskými mluvili, aby kvůli zmíněným věcem nezačínali žádnou válku a své lidi i ostatní vyzvali k návratu domů, že se jinak bude ve věci přátelsky vyjednávat a že se přivede k dobrému a náležitému konci, nebylo to nic platné. Urijští totiž mínili, že jim na těchto věcech s jejich lidmi z Leventiny záleží tolik, že se svou korouhví a s veškerou svou mocí přetáhli přes Gotthard a ostatní hory ke svým do Leventiny, do obranného postavení. A hned vyzvali Bernské a ostatní Spřísežence, aby k nim přitáhli se svou mocí a pomohli zachránit jejich zemi a lidi. Tu byli v Bernu ihned svoláni [Malá] rada a měšťané a Urijským přislíbili, že k nim s ostatními Spříseženci potáhnou a že je až do smrti neopustí. A hned byli vybráni hejtmani, totiž pan Adrian von Bubenberg, rytíř, starosta, a pan Wilhelm von Diesbach, také rytíř, a k tomu ještě Peter Bomgarter, praporečník z počestného řemesla kovářů; tomu byl za hejtmana přidělen a ustanoven Bartholome Huber, také praporečník, od pekařů. A všechny věci byly podle potřeby uváženy a obstarány."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„paner“ = korouhev, „venner“ = praporečník, „houptlüt“ = hejtmani; „gegenwer“ = obranné postavení (na hranici proti Milánsku v Leventině).",
+  "„fryheiten vnd můtwiller“ = dobrovolníci (svobodné houfy) a svévolníci. „vmb getriben“ = honili sem a tam, sužovali (možné je i „vodili za nos“).",
+  "Osoby podle pramene: Adrian von Bubenberg, Wilhelm von Diesbach (mimo přepis). „Bartholome hůber“ – A 5 bez nejistoty; Bern 3 (kap. 406) má „hůber[?]“. Vztah „dem wart für einen houptman zůgeben“ (hejtman přidělený ke korouhvi praporečníka Bomgartera?) zůstává nejasný jako v Bernu 3.",
+  "Rozdíl proti Bernu 3: A 5 výslovně uvádí „knechty z Uri a jiných Spříseženců“ a cestu „přes Gotthard a ostatní hory“. Tažení k Bellinzoně: podzim 1478 (mimo přepis).",
+  "„bomgart[er][?]“ – konec jména je zkrácen háčkem (zkratka -er, méně pravděpodobně jen ozdoba)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

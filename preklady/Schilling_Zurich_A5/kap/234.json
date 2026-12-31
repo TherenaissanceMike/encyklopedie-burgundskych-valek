@@ -1,0 +1,31 @@
+{
+ "cislo": 234,
+ "nadpis": "Hienach vindet man von dem Streitt vor Granson mit dem hertzogen von Burgunn vnd was sich do zwischen macht vnd ouch wie der hertzog von nanse / do er das gewunnen hatt / in Saffoÿ kam ·",
+ "nadpis_preklad": "Níže se vypráví o bitvě před Grandsonem s vévodou burgundským a o tom, co se mezitím událo, a také jak vévoda od Nancy, když je dobyl, přišel do Savojska",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "498",
+ "strany": [
+  "498",
+  "499",
+  "500",
+  "501"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd do nů die beiden Stette Bernn vnd friburg Iferdun Statt vnd Slos mit den zweyhundert manne[n] besatzt hatten / vnd suss nieman von Iferdun do bleip weder von mannen frowen noch kinden Dann si nach der vergangnen mort nacht alle von danne[n] gewiche[n] vnd vertriben warent / Do wart das Slos Granson von denen von Bernn ouch wol besatzt / vnd ouch die Statt Vnd blibent die burger vnd armen lüte / merenteils alle in der Statt Granson / dann si sich vorhin erberlichen hatten gehalten / vnd getrüwt man Inen wol / Vsgenomen etlich die ouch dannen gewichen vnd vertriben warent / als si den houptman Brandolfen vom Stein ouch schantlichen verrätten vnd dannen gefürt hatten / Vnd also in kurtzem darnach als der hertzog von Burgunn / das hertzogthům von lothringe[n] gewunnen vnd zů sinen handen bracht hatt / Do zoch er angends haruff in ober Burgunn mit einem gar mechtigen volck / vnd kert von stund an in Saföyer land / die es ouch alle wider die von Bernn vnd ander eidgno[sse]n hatten / wider die geswornen ewigen punde darumb Inen von gottes gnaden ir rechter lon wart als man harnach in diser Cronick vindet / Der selb hertzog von Burgunn hatt ouch vorhin sin sachen mit dem Römschen keiser / dem küng von franckenrich Vnd anndern fürsten vnd herren In semlicher mass gestelt vnd zů gericht / das er meint an allen orten růwig zů sinde / vsgenomen gegen denen von Bern vnd anndern iren eidgno[sse]n vnd gewanten / meint er sich zů rechen vnd sinen můtwillen an Inen Zů volbringen ·",
+   "preklad": "A když nyní obě města, Bern a Fribourg, osadila město i hrad Yverdon dvěma sty muži a z Yverdonských tam jinak nikdo nezůstal, ani z mužů, ani z žen, ani z dětí, neboť po uplynulé vražedné noci všichni odtamtud ustoupili a byli vyhnáni, byl Bernskými dobře osazen také hrad Grandson a také město. A měšťané a poddaní zůstali z větší části všichni ve městě Grandsonu, neboť se předtím chovali čestně a dobře se jim důvěřovalo, kromě některých, kteří také odešli a byli vyhnáni, protože také hanebně zradili hejtmana Brandolfa vom Stein a odvedli ho odtamtud. A tak zakrátko potom, když vévoda burgundský získal vévodství lotrinské a dostal je do svých rukou, táhl hned sem nahoru do Horního Burgundska s velmi mocným lidem a ihned se obrátil do země Savojských. Ti také všichni drželi s ním proti Bernským a ostatním Spřísežencům, navzdory přísežnému věčnému spolku; za to se jim z Boží milosti dostalo jejich pravé odměny, jak se nalezne níže v této kronice. Týž vévoda burgundský také předtím své věci s římským císařem, králem francouzským a dalšími knížaty a pány uspořádal a připravil tak, že se domníval, že bude mít na všech místech klid. Jen Bernským a ostatním jejich Spřísežencům a spřízněným se zamýšlel pomstít a vykonat na nich svou svévoli."
+  },
+  {
+   "text": "Des glich sich die hertzogin von Saffoÿ vnd die gantz landschaft ouch nit spart / vnd tatent alles ir vermügen darzů / dann si hielten den hertzogen für iren rechten vnd gewaren messias / vnd meinten nit dz Im yeman möchte widerstan / als si das vorhin dick gerett / vnd denen von Bernn vnd anndern eidgno[sse]n vff sin zůkunft gar vast getröwt hatten /",
+   "preklad": "Stejně tak se nešetřila ani vévodkyně savojská a celá [její] země a činily k tomu všechno, co bylo v jejich moci. Považovaly totiž vévodu za svého pravého a skutečného Mesiáše a nemyslely si, že by mu někdo mohl odolat, jak to předtím často říkaly a Bernským a ostatním Spřísežencům jeho příchodem velmi vyhrožovaly."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„ober Burgunn“ = Horní Burgundsko (Franche-Comté). Nancy padlo v listopadu 1475 (mimo přepis).",
+  "Vévodkyně Savojská = Jolanda (Yolanda) Francouzská, regentka Savojska (mimo přepis).",
+  "A 5: „die hertzogin von Saffoÿ vnd die gantz landschaft“ (vévodkyně a celá země); Bern 3 (kap. 272) jen „a jiní“.",
+  "„gewaren messias“ = skutečného Mesiáše – Schillingův posměšek."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

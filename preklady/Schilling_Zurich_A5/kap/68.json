@@ -1,0 +1,26 @@
+{
+ "cislo": 68,
+ "nadpis": "Das der vorgenant hertzog Von Burgunn mit einem treffenlichen züg in das Sunckow vnd Elsas kam",
+ "nadpis_preklad": "Že výše zmíněný vévoda burgundský přijel se znamenitým sborem do Sundgau a Alsaska",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "129",
+ "strany": [
+  "129",
+  "130",
+  "131"
+ ],
+ "odstavce": [
+  {
+   "text": "Dis gestůnd also etwas zites / das die von Basel niemand vmb den zůsatz eruordertent / Vnd villicht nit als vast als vorhin / von den Burgunnern bekumbert wurdent / Bis darnach vmb der heiligen dryer kungen tag / kam der hertzog von Burgunn durch das munster tal / mit einem treffenlichen züge / vier oder funff tusent / harus gen Sant pülten Vnd da dannen gen Brisach / Da bleip er etlich tage die lande siner pfantschaft zů geschowen / mit erzoügen vil hochuart vnd gewalts / zoch er da wider vnd für / gegen Tann vnd in die selben art / vnd lies doch nieman nit beschechen / wann das er dem glich tett / als ob er etwas gůten zites Im lande bliben wolt / Von den Edlenn vnd etlichen hetzhunden der selben landen / vnd ouch des hegöws / die alwegen zwüschent der herschaft von österrich / vnd ouch den eidgno[sse]n zů vnfrid anreitzer gewesen warent / wart er wol enpfangen / Vnd des nieman zwiueln sol / Im von den selben wenig das zů frid der landen / vnd zů gůt dem gemeinen nutz oder den eidgno[sse]n / zů eren gedienen möcht / ingeblase[n] / Wann das si sin gemüte / das on das liechticlichen / Zů allen vntugenden vnd hochuart vff steig / mit vil vnd mengerley sachen vnd vnteten / die nacher Inen aller meist vff wůchsent / teglichs wider die eidgnosschaft bewegten / als si das vormalen dem fromen fürsten hertzog Sigmunden irem natürlichen herren ouch getan / Vnd zem dickern mal / Inn wider sinen willen / verfürt hattent / darjnne mer ir dienstgelt vnd eigner nutz dann die ere des fürsten / oder friden der landen / Von Inen angesechen wart /",
+   "preklad": "Tak to nějaký čas zůstalo, že Basilejští o posádku nikoho nežádali, a snad je Burgunďané neobtěžovali tolik jako předtím. Až potom kolem dne svatých Tří králů přijel vévoda burgundský údolím Munster se znamenitým sborem čtyř nebo pěti tisíc [mužů] ven k Saint-Hippolyte (Sankt Pilt) a odtud do Breisachu. Tam zůstal několik dní, aby si prohlédl země své zástavy, a předváděl [přitom] mnoho nádhery a moci. Táhl tam sem a tam, k Thannu a do téže krajiny, a přece nikomu nic udělat nenechal, jen si počínal tak, jako by chtěl v zemi nějaký pěkný čas zůstat. Šlechta a někteří štvací psi z týchž zemí a také z Hegau, kteří byli odjakživa podněcovateli nepokoje mezi rakouským panstvím a Spříseženci, ho dobře přivítali. A nikdo nemá pochybovat o tom, že mu titíž lidé našeptávali máloco, co by mohlo posloužit míru zemí a dobru obecného prospěchu nebo cti Spříseženců. Jeho mysl, která i bez toho snadno stoupala ke všem nectnostem a k pýše, totiž denně popouzeli proti Spříseženstvu mnoha rozličnými věcmi a zlými činy, které potom ze všech nejvíc dopadly na ně samé. Totéž předtím činili také poctivému knížeti vévodovi Zikmundovi, svému přirozenému pánovi, a častokrát ho proti jeho vůli svedli. Hleděli v tom víc na svůj služební plat a vlastní prospěch než na čest knížete nebo na mír zemí."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Tři králové = 6. 1., podle souvislosti 1474 (čtvrtek; Schilling rok neuvádí, výpočet mimo přepis).",
+  "„munster tal“ – určení nejisté; snad údolí Munster ve Vogézách nebo jiné údolí na cestě z Lotrinska do Alsaska (mimo přepis). „Sant pülten“ (A 5 čte zřetelně, Bern 3 kap. 85 „pilten [?]“) – snad St. Pilt, Saint-Hippolyte v Alsasku (mimo přepis); v překladu proto dnešní jméno s německou podobou v závorce.",
+  "„lande siner pfantschaft“ = Horní Alsasko a Sundgau, zastavené Zikmundem Rakouským Karlu Smělému smlouvou ze Saint-Omer 1469 (mimo přepis).",
+  "„hetzhunde“ = doslova štvací psi, tj. štváči; „dienst gelt“ = služné. A 5 nemá „houptlüten [?]“ a „hertstrichen [?]“ z Bernu 3."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

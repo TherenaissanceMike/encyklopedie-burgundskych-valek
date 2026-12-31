@@ -1,0 +1,24 @@
+{
+ "cislo": 157,
+ "nadpis": "Hienach statt geschriben von des zugs vnd reisen wegen gen Blomont vnd annder ende vnd was man in dem selben zuge Stett vnd Slossen gewan vnd erobert",
+ "nadpis_preklad": "Zde je napsáno o tažení a výpravách k Blâmontu a na jiná místa a o tom, jaká města a hrady byly na témže tažení získány a dobyty",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "310",
+ "strany": [
+  "310",
+  "311"
+ ],
+ "odstavce": [
+  {
+   "text": "Nů dem nach als die von Bernn vnd annder so by Inen vor Granson vnd an anndern enden gewesen wider heim komen warent / vnd ir sachen mit hilff des almechtigen gottes / gar wol geschaffet hatten / vnd Inen glücklich erganngen was / Vnd aber der krieg zwüschen Inen vnd Burgunn offen stůnd / do luffen nützit destminder gůt gesellen von Bernn vnd anndern eidgnos[sen] In Burgunn vnd an annder ende / ir veind zů schedigen / vnd taten Inen gar grossen schaden / mit merglichem berouben / vechs vnd annder dingen / ouch mit erstechen vnd vmbbringen gar vil luten / des glich nament si ouch etwan hin widerumb von Inen schaden / Als man dann in semlichen sachen erwarten můs / Es hatt ouch der kung von franckenreich ein merglichen reisigen zug wider lothringen ligen zů widerstand dem hertzogen von Burgunn / Der dann dem hertzogen von lothringen sin gantz hertzogthům mit gewalt vnd on recht angewunnen vnd dauon vertriben hatt .",
+   "preklad": "Bernští a jiní, kteří byli s nimi před Grandsonem a na jiných místech, se tedy vrátili domů. S pomocí všemohoucího Boha své věci velmi dobře vyřídili a dopadlo to pro ně šťastně. Válka mezi nimi a Burgundskem však dál trvala, a tak dobří druhové z Bernu a od jiných Spříseženců přesto vybíhali do Burgundska a na jiná místa škodit svým nepřátelům. Způsobili jim velmi velkou škodu značným loupením dobytka a jiných věcí a také tím, že velmi mnoho lidí ubodali a zabili. Stejně tak občas utrpěli škodu i oni od nich, jak to člověk v takových věcech musí čekat. Také francouzský král měl směrem k Lotrinsku ležet značný jízdní oddíl na odpor proti vévodovi burgundskému. Ten totiž vévodovi lotrinskému násilím a bez práva odňal celé jeho vévodství a vyhnal ho z něj."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Rubrika uvádí celý oddíl o letním tažení 1475 (Blâmont, L'Isle, Granges aj.); „Blomont“ = Blâmont (Doubs, u Montbéliardu) (mimo přepis).",
+  "„in dem“ v rubrice – „in“ dopsáno nad řádkem (viz poznámka k přepisu).",
+  "„merglichen reisigen zug“ = značný jízdní oddíl."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

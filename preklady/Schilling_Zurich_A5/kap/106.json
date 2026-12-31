@@ -1,0 +1,25 @@
+{
+ "cislo": 106,
+ "nadpis": "Das die von Cöln gar gůt hantuest lute in die Statt Nüss schicktent",
+ "nadpis_preklad": "Že Kolínští poslali do města Neuss velmi dobré, zdatné lidi",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "193",
+ "strany": [
+  "193",
+  "194",
+  "195"
+ ],
+ "odstavce": [
+  {
+   "text": "Als bald die von kölne das vernament / do schicktent si gar treffenliche hantuest lute gen nüss Vnd ving man von stund an tag vnd nacht in der selben Statt wercken / vnd sich gein dem hertzogen von Burgunn manlich zů rüsten Vnd meinten Im was mit gottes vnd des himelfürsten Sant kuris hilff / der dann ir rechter patron ist einen wider stand ze tůnde / bis si us sinem gewalt von dem Römschen keiser / ouch anndern fürsten herren vnd Rich Stetten möchtent entschutt werden / vnd tatent Im gar grossen widerstant / mit schiessen Scharmutzen vnd anndern / Er ving ouch mit Inen vil stürmen vnd annder sachen an Vnd als man das us gewarer kuntschaft hatt / So wurdent etlich tage ob funff hundert büchsen steinen / gros vnd clein in die Statt geschossen / Si wartent sich ouch gar manlich vnd tatent dem hertzogen grossen widerstand vnd abbruch mit vmb bringen vnd erstechen vil lüten / als man harnach witer hören wirt /",
+   "preklad": "Jakmile se o tom Kolínští dozvěděli, poslali do Neussu velmi znamenité, zdatné lidi. A v témže městě se ihned začalo dnem i nocí pracovat a mužně se připravovat proti vévodovi burgundskému. A mínili, že mu s pomocí Boží a pomocí nebeského knížete svatého Quirina, který je jejich pravým patronem, budou klást odpor, dokud by je z jeho moci nemohl vyprostit římský císař i jiná knížata, páni a říšská města. A kladli mu velmi velký odpor střelbou, šarvátkami a jinak. [Vévoda] proti nim také podnikl mnoho ztečí a jiných věcí. A jak je známo ze spolehlivých zpráv, bylo některé dny do města vystřeleno přes pět set dělových kamenů, velkých i malých. [Obránci] se také bránili velmi mužně a působili vévodovi velký odpor a újmu tím, že pobili a probodli mnoho lidí, jak o tom níže ještě uslyšíte."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Nadpis: A 5 má „hantuest lute“ (zdatné, statné lidi), Bern 3 (kap. 124) „houptlüte“ (hejtmany).",
+  "„Sant kuris“ = sv. Quirin, patron Neussu.",
+  "„ob funff hundert büchsen steinen“ = přes pět set kamenných koulí z děl za den; počet ponechán podle textu."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

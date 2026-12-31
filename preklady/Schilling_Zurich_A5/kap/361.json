@@ -1,0 +1,27 @@
+{
+ "cislo": 361,
+ "nadpis": "Das die von Bernn vnd annder eidgno[sse]n aber ir Soldner gen liffinen zů denen von vre schickte[n]",
+ "nadpis_preklad": "Že Bernští a ostatní Spříseženci opět poslali do Leventiny k Urijským své žoldnéře",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "915",
+ "strany": [
+  "915",
+  "916"
+ ],
+ "odstavce": [
+  {
+   "text": "Als nů der vorgenant bestand usging / da was die sach dennocht nit bericht / dann die hertzogin vnd die iren meinten alweg nit ze geben / Da manten die von vre / aber die von Bernn vn[d] annder gemein eidgno[sse]n / darzů die von Sollott[er]n vnd friburg / Inen semlichen zůsatz wider Ze schicken / damit si ir land vnd lüte möchten behalte[n] vnd nit darumb kement / Also schicktent die von Bernn vnd annder gemein eidgno[sse]n ir lüte wider dar / in der zale als vorstatt / die lagentt aber lang da / Vnd wart nit dester minder durch die kunglich botschaft gearbeit / darzů wurde[n] ouch gar vil tagen / zů lutzern vnd an anndern enden geleist / das verfieng alles nit / bis d[a]z am letsten der kung von franckenrich / sich der sach als vast vnderwant vnd an nam / vnd sich ouch der hertzogin mechtig macht / das ein frid vnd richtung gemacht wart / Also das die hertzogin gemeinen eidgno[sse]n an iren costen vnd schaden ze Stür můst geben vnd usrichten xxiiij^m runsch güldin / Darzů wart ouch ein nüwe bericht vnd verstentnüss / zwüschen der hertzogin vnd gemeinen eidgno[sse]n gemacht / mit des kungs willen / vnd wart von allen teilen vffgericht vnd besigelt / vnd wurden ouch die alten Cappittel alle ernüwert / vnd gar luter gemacht / nach lut der briefen / die dann darumb ze lutzern Im wasser turn / zů gemeiner eidgno[sse]n handen ligen",
+   "preklad": "Když zmíněné příměří vypršelo, nebyla věc přesto urovnána, neboť vévodkyně a její lidé stále nehodlali nic dát. Tu Urijští znovu vyzvali Bernské a všechny ostatní Spřísežence a k tomu i Solothurnské a Fribourgské, aby jim takovou posádku zase poslali, aby si mohli udržet svou zemi a lidi a nepřišli o ně. A tak tam Bernští a všichni ostatní Spříseženci zase poslali své lidi v počtu, jak stojí výše, a ti tam opět dlouho leželi. A nicméně se o to královské poselstvo dále namáhalo. K tomu se také konalo velmi mnoho sněmů v Luzernu i na jiných místech. To všechno nebylo nic platné, až se nakonec věci velmi rázně ujal a chopil francouzský král a také vzal na sebe jednat za vévodkyni, takže byl uzavřen mír a narovnání tak, že vévodkyně musela všem Spřísežencům dát a vyplatit jako příspěvek na jejich náklady a škody 24 tisíc rýnských zlatých. K tomu byla z králova svolení také učiněna mezi vévodkyní a všemi Spříseženci nová dohoda a dorozumění a všechny strany ji vystavily a zpečetily. A všechny staré smluvní články (kapituláty) byly také obnoveny a velmi jasně stanoveny podle znění listin, které o tom leží v Luzernu ve Vodní věži k rukám všech Spříseženců."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„Sollott[er]n“ – konec jména je zkrácen (zkratka -er-); Solothurn.",
+  "„xxiiij^m runsch güldin“ = 24 000 rýnských zlatých (shodně B3 kap. 412, kde je i zmínka o pozdějším přípisku s 26 000).",
+  "„sich der hertzogin mechtig macht“ – doslova „zmocnil se vévodkyně“, tj. vzal na sebe jednat za ni na vlastní odpovědnost.",
+  "„die alten Cappittel“ = staré kapituláty (smluvní články), tj. dřívější smlouvy Spříseženců s Milánem; mír s Milánem uzavřen 1480 (mimo přepis).",
+  "„wasser turn“ = Wasserturm v Luzernu, kde byl uložen spříseženecký archiv.",
+  "B3 kap. 412 zmiňuje i požadavek Spříseženců 100 000 dukátů; A 5 ho neuvádí."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

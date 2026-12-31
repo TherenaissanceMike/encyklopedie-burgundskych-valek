@@ -1,0 +1,22 @@
+{
+ "cislo": 23,
+ "nadpis": "Das die Statt vndersewen gantz miteinandern verbran",
+ "nadpis_preklad": "Že město Unterseen celé vyhořelo",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "39",
+ "strany": [
+  "39"
+ ],
+ "odstavce": [
+  {
+   "text": "Darnach in dem anndern Jare an einem fritag nach dem meytag / am morgen frů / vmb die zwey nach mitternacht / ging füre vff zů vndersewen / vnd verbrant leider die Statt ze grunde / was in der Ringmuren stůnd / des die armen lüte zů grossem verderplichem schaden kament / Aber die von Bernn ir herren / tatent Inen gros stüre / das si wider mochten gebüwen Si machtent Inen ouch ein nüw koufhus das gar vil costet / vnd annder gros hilff die si Inen tatent",
+   "preklad": "Potom v následujícím roce, v pátek po prvním máji, časně ráno kolem druhé hodiny po půlnoci, vypukl v Unterseenu oheň a město, vše, co stálo uvnitř hradební zdi, bohužel do základu vyhořelo. Ubohým lidem tím vznikla veliká, zhoubná škoda. Bernští, jejich páni, jim však poskytli velkou podporu, aby mohli znovu stavět. Postavili jim také nový kupecký dům, který stál velmi mnoho, a prokázali jim i jinou velkou pomoc."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„in dem anndern Jare“ – patrně v následujícím roce po 1468 (kap. 22), tj. 1469; 1. 5. 1469 bylo pondělí, pátek po něm tedy 5. 5. 1469 (juliánský kalendář, výpočet mimo přepis). Výklad „anndern Jare“ nejistý.",
+  "A 5 čte „koufhus“ zřetelně (kupecký dům, tržnice); Bern 3 (kap. 38) má nejisté „kofhus[?]“."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

@@ -1,0 +1,29 @@
+{
+ "cislo": 146,
+ "nadpis": "Das die von lutzern ouch gar trostlich Zů denen von Bernn für Granson kament",
+ "nadpis_preklad": "Že i Luzernští přišli Bernským velmi povzbudivě na pomoc před Grandson",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "273",
+ "strany": [
+  "273",
+  "274",
+  "275"
+ ],
+ "odstavce": [
+  {
+   "text": "Aber die frommen hantuesten lüte von lutzern / hattent sich zitlichen darzů gerüst gen ponterlin zů ziechen / vnd die iren vnd annder helfen entschutten / Vnd wie wol Inen die von Bernn schribent / das die iren vnd annder von ponterlin gezogen / vnd nit not were / dz si fürer zeichen soltent dann si mit ir paner ouch wider us Burgunn werent kummen / do bewisten si sich dennoch als getrüw frunde / vnd sprachen wir sind von vnnsere getruwen frunden vnd eidgno[sse]n wegen von Bernn Vs gezogen / vnd wellen ouch zů Inen ziechen / vnd mit Inen sterben vnd genesen / Vnd zugent also mit Ir paner vnd einem gar erlichen wol gewapneten volcke . gar snelliclichen zů denen von Bernn / vnd woltent sich nieman lassen wenden / bis si zů Inen für Granson kamen do hieltent si sich in allen trüwen mit Inen / das man gegen Inen ouch niemer mer vergessen sol / dann si dz eigens willens tatent",
+   "preklad": "Stateční a zdatní lidé z Luzernu se pak včas připravili, že potáhnou k Pontarlier a pomohou vyprostit své i ostatní lidi. A ačkoli jim Bernští psali, že jejich i ostatní lidé z Pontarlier odtáhli a že není nutné, aby táhli dál, neboť i oni se svou korouhví už přišli z Burgundska zpět, prokázali se přece jako věrní přátelé a řekli: „Vytáhli jsme kvůli svým věrným přátelům a Spřísežencům z Bernu a chceme také k nim táhnout a s nimi zemřít i přežít.“ Táhli tedy se svou korouhví a s velmi úctyhodným počtem dobře ozbrojeného lidu velmi rychle k Bernským a nikým se nechtěli dát obrátit zpět, dokud k nim nepřišli před Grandson. Tam s nimi drželi ve vší věrnosti, což se jim také nikdy nemá zapomenout, neboť to udělali z vlastní vůle."
+  },
+  {
+   "text": "Vnd also von stund an richtent die von Bernn Ir buchsen die si bi Inen hatten / an das closter zen Barfůsse[n] desglich do richten die von Basel ir buchsen ouch daran Vnd wart gar endelich darin geschossen / vnd von and[er]n gewercket / Darzů schickten ouch die von Bernn us dem velde vmb ir grossen houptbuchsen / damit man semlichs möcht beschiessen / die wurden ouch Inen angendes nach geschicket",
+   "preklad": "A tak Bernští hned namířili děla, která měli u sebe, na klášter u bosáků. Stejně tak na něj namířili svá děla i Basilejští. Velmi horlivě se do něj střílelo a jiní pracovali. K tomu Bernští také poslali z pole pro svá velká obléhací děla (bombardy), aby se takové místo dalo ostřelovat. Ta byla za nimi také hned poslána."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„trostlich“ v rubrice = povzbudivě, k útěše (spojencům).",
+  "„houptbuchsen“ = velká obléhací děla (bombardy), glosář. „gewercket“ = pracovalo se (obléhací práce).",
+  "„das si fürer zeichen soltent“: „zeichen“ je patrně písařská záměna za „ziechen“; přeloženo „táhli dál“."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

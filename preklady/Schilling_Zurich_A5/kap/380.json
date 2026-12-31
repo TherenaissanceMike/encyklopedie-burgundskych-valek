@@ -1,0 +1,21 @@
+{
+ "cislo": 380,
+ "nadpis": "Von grossen winden /",
+ "nadpis_preklad": "O velkých větrech",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "968",
+ "strany": [
+  "968"
+ ],
+ "odstavce": [
+  {
+   "text": "Da man zalt von der gebürt Cristi Tusent vierhundert achtzig vnd ein Jar / Sind aber gar gros wind komen / zwüren oder drüstund nach einandern / Im Sumer vnd winter / die haben ouch als hieuor statt gar merglichen vnd vnsaglichen schaden getan / mit nider werffen vil glocken hüsern / türnen vnd andern gebüwen / vnd sunderlich in den welden vnd höltzern die an etlichen orten / merenteils nider geuallen vnd zů schanden komen / So sind ouch nach der vorgenante[n] wasser grösse / noch mer grosser wasser flüssen komen in tütschen vnd welschen lannden / das alles grossen schaden bracht hatt / der ewig barmhertzig gott / well vnns fürbas dauor behüten /",
+   "preklad": "Když se od narození Krista počítalo tisíc čtyři sta osmdesát jedna let, přišly opět velmi velké větry, dvakrát nebo třikrát po sobě, v létě i v zimě. Také ony způsobily, jak stojí výše, velmi značnou a nevýslovnou škodu tím, že strhly mnoho zvonic, věží a jiných staveb, a zvláště v hvozdech a lesích, které na některých místech z větší části popadaly a přišly nazmar. Po výše jmenované velké vodě přišlo také v německých a vlašských zemích ještě víc velkých povodní. To všechno přineslo velkou škodu. Kéž nás před tím věčný milosrdný Bůh napříště ochrání."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„zwüren oder drüstund“ = dvakrát nebo třikrát; „glocken hüsern“ = zvonice; „höltzern“ = háje, menší lesy."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

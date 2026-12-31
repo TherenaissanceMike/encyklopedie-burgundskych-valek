@@ -1,0 +1,24 @@
+{
+ "cislo": 115,
+ "nadpis": "Das die von Bernn den absag brieff mitt irem ritenden botten hin weg schicktent /",
+ "nadpis_preklad": "Že Bernští odeslali opovědný list po svém jízdním poslovi",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "207",
+ "strany": [
+  "207",
+  "208",
+  "209"
+ ],
+ "odstavce": [
+  {
+   "text": "Diser absag brieff wart von einem ritenden botten von Bernn / Innamen gemeiner eidgno[sse]n gen Blomont gefüret vnd den Statthaltern vnd houptlüten über antwurt die nament Im den brieff ab Vnd schicktent den selben brief angends dem hertzogen von Burgunnis[?] gen Nüss in das leger do er dann lag / der wart darab gantz übel content vnd entsetzt / vnd als gar entrüst / das er von rechtem Zorn / in einer langen gůten wile nit reden wolt / Vnd als er anfing reden / do sprach er in grossem hitzigem zorn vnd gantz wütende / O Berna Berna / vnd troüte[?] denen in sunderheit / als dann das nachmalen von den sinen offenlich gerett[?] wart",
+   "preklad": "Tento opovědný list dopravil jízdní posel z Bernu jménem všech Spříseženců do Blâmontu a předal ho místodržícím a hejtmanům. Ti od něho list převzali a hned jej poslali vévodovi burgundskému k Neussu do ležení, kde právě ležel. Ten jím byl velmi rozladěn a otřesen a tak velice rozhněván, že samým hněvem po hezky dlouhou chvíli nechtěl mluvit. A když začal mluvit, řekl ve velkém, prudkém hněvu a celý zuřivý: „Ó Berna, Berna!“ A zvlášť Bernským vyhrožoval, jak o tom potom jeho lidé veřejně mluvili."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„content“ – francouzské slovo v německém textu (spokojený); „O Berna Berna“ – vévodova slova v románské podobě jména.",
+  "Nadpis A 5 je kratší než v Bernu 3 (kap. 133), který dodává „vévodovým zmocněncům do Burgundska“."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

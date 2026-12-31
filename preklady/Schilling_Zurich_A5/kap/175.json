@@ -1,0 +1,26 @@
+{
+ "cislo": 175,
+ "nadpis": "Das der vorgenant herr niclaus von diespach in dem selben zuge starp",
+ "nadpis_preklad": "Že zmíněný pan Niclaus von Diesbach v témže tažení zemřel",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "338",
+ "strany": [
+  "338",
+  "339",
+  "340"
+ ],
+ "odstavce": [
+  {
+   "text": "Als man nů hieuor gehöret hatt / wie herr niclaus von diespach der türe Ritter / als ein houptman mit den tusent gewopneter mannen / usgezogen was / Do wart er des ersten tages als man gen Lila kam / von einem ross an einem bein gar übel gewůst / Vnd zoch aber nit destminder mit dem volck gen Blomont / vnd vnnderwiset das in allen sachen gar mit gůten trüwen vnd hielt gůt ordnunge Vnd wie kranck er was / do sůchtent dennocht alle houptlüt von Strassburg vnd anndern enden Ratt zů Im / vnd wart Im ouch in allen sinen Reten vnd anslegen vast geuolget / dann er gar ein türer wiser vnd vffsetziger Ritter zů kriegen / vnd was ouch sin kranckheit Jederma[n] leit / Vnd als man dann in dem lande allenthalben von der pestelentzien vast starp / vnd ein grosser sterbott was / do slůg leider vngeuell darzů / das in der selb prest ouch an sties / Do er das befant / do lies er sich Zů dem Bischoff von Basel gen Borrentrut füren / Vnd starp do am dritten tage / der almechtig gott welle sich über die sele erbarmen / Dauon erschrack yederman Im leger / vnd sunderlich dero von Bernn volck / Vnd schribent das ouch angendes gen Bernn / do was es ouch yederman leit / Vnd als man sin begrebde am morgen beging / do zoch man angendes nach der begrebt / mit der paner us / mit den dritthalb tusent mannen als vorstatt /",
+   "preklad": "Už jste slyšeli, jak pan Niclaus von Diesbach, znamenitý rytíř, vytáhl jako hejtman s tisícem ozbrojených mužů. Hned prvního dne, když přitáhli k L'Isle, mu kůň velmi zle poranil nohu. Přesto však táhl s lidem k Blâmontu, ve všech věcech ho velmi věrně vedl a udržoval dobrý řád. A třebaže byl nemocný, všichni hejtmané ze Štrasburku i odjinud k němu chodili pro radu a ve všech jeho radách a záměrech se jím také velmi řídili, neboť to byl velmi znamenitý, moudrý a ve válce důvtipný rytíř; a jeho nemoc také všechny mrzela. V zemi tehdy všude velmi umírali na mor a byla velká morová rána, a tu se k tomu bohužel přidalo neštěstí, že táž nákaza postihla i jeho. Když to zpozoroval, dal se odvézt k basilejskému biskupovi do Porrentruy a tam třetího dne zemřel. Všemohoucí Bůh se smiluj nad jeho duší! Všichni v ležení se toho zhrozili, a zvláště lid z Bernu. Hned to také napsali do Bernu a i tam to všechny zarmoutilo. A když se ráno konal jeho pohřeb, vytáhli hned po pohřbu s korouhví a s dvěma a půl tisíci mužů, jak stojí výše."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„Borrentrut“ = Porrentruy (Pruntrut), sídlo basilejského biskupa. Niclaus von Diesbach zemřel v Porrentruy 7. 8. 1475 (mimo přepis).",
+  "„vffsetziger“ = doslova lstivý, vynalézavý (ve válečných úskocích); zde pochvalně, proto „důvtipný“. „prest“ = nemoc, nákaza; „sterbott“ = nákaza, mor (hromadné umírání).",
+  "Poslední věta: pohřeb se konal patrně v Bernu a korouhev vytáhla hned poté (viz kap. 173 a 176).",
+  "Miniatura (s. 339): nemocného Diesbacha vezou na nosítkách mezi dvěma koňmi."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

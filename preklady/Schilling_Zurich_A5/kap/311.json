@@ -1,0 +1,36 @@
+{
+ "cislo": 311,
+ "nadpis": "Der Stritt vor nanse darjnne der hertzog von Burgunn vnd annder mit Im erslagen wurdentt",
+ "nadpis_preklad": "Bitva před Nancy, v níž byl zabit vévoda burgundský a jiní s ním",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "769",
+ "strany": [
+  "769",
+  "770",
+  "771"
+ ],
+ "odstavce": [
+  {
+   "text": "Also morndes am Sonnentag vor der heiligen dryger kungen tag Zoch der vorgenante hertzog von lothringen / vnd mit Im die von Bernn vnd annder eidgno[sse]n vnd gewante In dem namen der heiligen hochen driualtikeit / vm die achtende stunde / vor mittem tage / Von Santt Niclaus port / gegen dem hertzogen von Burgun vnd gen nanse zů / vnd was yederman frölich vnd gantz vnerschrocken / dann si alle von hertzen begerten die fromen lüte in nanse zů entschütten oder alle darumb zů sterben /",
+   "preklad": "A tak nazítří v neděli před svatým dnem Tří králů táhl výše řečený vévoda lotrinský a s ním Bernští a jiní Spříseženci a spříznění ve jménu svaté vznešené Trojice okolo osmé hodiny před polednem ze Saint-Nicolas-de-Port proti vévodovi burgundskému a směrem k Nancy. A každý byl veselý a zcela neohrožený, neboť všichni ze srdce toužili poctivé lidi v Nancy vyprostit, nebo kvůli tomu všichni zemřít."
+  },
+  {
+   "text": "Do das der hertzog von Burgunn vernam / do zoch er mit allem sinem volcke vnd züge / Vs sinem leger / vnd ruckt Inen engegen vff ein halbe mile / bis an einen starcken graben vnd dicken hag / do hatt er in einem engen wege sin geschütze namlich bi drissig Slangen büchsen hin gericht Vnd nach dem dann die von Bernn vnd annder eidgno[sse]n des vor Strits begert vnd darumb gebette[n] hatten / Do zugent si gestrax nebent zů an den hertzogen von Burgunn vnd sin volck / Vnd trungen durch […]en selben dicken hag als mechticlich vnd ye einer dem anndern nach / dann der hag als dicke was / das si mit grossen arbeiten Dar durch kament / vnd můsten etlich ir langen Spies vnd annder werinen / in dem selben hage lassen ligen / vnd kament also aneinandern /",
+   "preklad": "Když se to dozvěděl vévoda burgundský, vytáhl se vším svým lidem a děly ze svého ležení a postoupil jim vstříc na půl míle až k silnému příkopu a hustému živému plotu. Tam dal v jedné úzké cestě namířit svá děla, totiž asi třicet serpentin. A protože Bernští a jiní Spříseženci toužili po prvním boji [v předvoji] a prosili o něj, táhli rovnou ze strany na vévodu burgundského a jeho lid. A drali se tímto hustým živým plotem tak mocně, stále jeden za druhým, neboť plot byl tak hustý, že se skrze něj dostali s velkou námahou a někteří museli nechat své dlouhé píky a jiné zbraně ležet v témž plotě. A tak se střetli."
+  },
+  {
+   "text": "Der hertzog von Burgunn vnd die sinen / Staltent sich am ersten gegen Inen gar manlichen zů were / vnd was der angriff gar us der massen hartt mit Schiessen vnd allen anndern werlichen dinge[n] Aber die von Bernn vnd annder eidgno[sse]n mit Inen / trungen als manlich vnd mechticlichen in si das si doch am letsten die flůcht namen / Vnd gewunnen Inen bald das starck leger vnd wagenburg an / das der hertzog als vestenclichen gemacht hat vnd was darjnne was / vnd iagten Inen nach den gantzen tag bis in die nacht / wol vff vier milen / Do zwüschen wurden gar vil lüten erslagen zů ross vnd fůs / Vnd ertruncken ouch gar vil in den wassern von grosser angst vnd not wegen",
+   "preklad": "Vévoda burgundský a jeho lidé se jim nejprve velmi udatně postavili na odpor a útok byl nadmíru tvrdý, se střelbou a všemi jinými bojovými prostředky. Avšak Bernští a s nimi jiní Spříseženci se do nich tlačili tak udatně a mocně, že se [nepřátelé] přece nakonec dali na útěk. A brzy jim dobyli silné ležení a vozovou hradbu, kterou vévoda tak pevně zbudoval, i co v ní bylo, a pronásledovali je po celý den až do noci, dobré čtyři míle. Mezitím bylo pobito velmi mnoho lidí, jízdních i pěších, a velmi mnoho se jich také z velké úzkosti a nouze utopilo ve vodách."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Schilling: neděle před Třemi králi = 5. 1. 1477 (juliánský kalendář), den bitvy u Nancy; „vmb die achtende stunde vor mittem tage“ = kolem osmé hodiny dopoledne.",
+  "Souběžně Bern 3, kap. 372; obsah se v podstatě shoduje.",
+  "„hag“ = živý plot, trnité křoví (slovo může znamenat i ohradu); „Slangen büchsen“ = serpentiny (glosář); „des vor Strits begert“ = žádali o čelo útoku (předvoj boje).",
+  "„gestrax nebent zů“ = rovnou ze strany, z boku; přeloženo doslova. Že hlavní švýcarský voj obešel burgundské postavení lesem z boku, je údaj z literatury (mimo přepis).",
+  "„durch […]en selben dicken hag“ – papír natržený, „den“ doplněno smyslem jako „tímto“. „werinen“ = zbraně; „do zwüschen“ = mezitím.",
+  "Pro reenactory: knechti nechávali dlouhé píky uvíznuté v hustém živém plotě – praktická mez pikového šiku v členitém terénu."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

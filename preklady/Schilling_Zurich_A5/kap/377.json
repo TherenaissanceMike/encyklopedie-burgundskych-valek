@@ -1,0 +1,21 @@
+{
+ "cislo": 377,
+ "nadpis": "Von einem erdbidem",
+ "nadpis_preklad": "O zemětřesení",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "964",
+ "strany": [
+  "964"
+ ],
+ "odstavce": [
+  {
+   "text": "Vff Samstag nach vincula petri des vorgenanten Jares / da dennocht die wasser gar gros warentt kam ein erdbidem am morgen frů / vmb die dritte stunde nach mitternacht / vnd erschutt sich alles durch einanndern /",
+   "preklad": "V sobotu po svátku Petra v okovech zmíněného roku, když byly vody ještě velmi velké, přišlo časně ráno, kolem třetí hodiny po půlnoci, zemětřesení a všechno se skrz naskrz otřáslo."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Sobota po sv. Petru v okovech (úterý 1. 8.) = 5. 8. 1480 (juliánský kalendář, výpočet mimo přepis)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

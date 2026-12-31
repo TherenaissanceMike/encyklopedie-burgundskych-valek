@@ -1,0 +1,22 @@
+{
+ "cislo": 22,
+ "nadpis": "Wann vnnser lieben frowen Cappel vnd ouch das Beinhus gebüwen wart",
+ "nadpis_preklad": "Kdy byla postavena kaple Naší milé Paní a také kostnice",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "39",
+ "strany": [
+  "39"
+ ],
+ "odstavce": [
+  {
+   "text": "Do man zalt Tusent vierhundert Sechtzig Vnd acht Jare / nach der gebürt vnnsers lieben herren Jhesu Cristi / wart vnnser lieben frowen Cappelle von nüwem vff gebüwen vnd gemacht / Vnd wart die alt Cappel vnd schůl dannen gebrochen Vnd das gebein von den toten / in dem Beinhus darunder / ouch gar ordenlich geleit / vnd wart von biderben luten vil gelts an die Cappellen vffgenomen / Doch hatt die Statt von Bern des gar merglichen costen / vnd beturet si des gantz nit / Des si die himel kungin magt maria wol ergetzen mag Vnd warent Büwmeister der selben Cappel Jacob clos Vnd Tilman ein scherer burger zů Bernn / die ouch darzů grossen ernst vnd flis hatten /",
+   "preklad": "Když se psal rok tisíc čtyři sta šedesát osm po narození našeho milého Pána Ježíše Krista, byla nově vystavěna a zhotovena kaple Naší milé Paní. Stará kaple a škola byly zbořeny a odklizeny a kosti mrtvých byly v kostnici pod ní také velmi pořádně uloženy. Od poctivých lidí se na kapli vybralo mnoho peněz, přesto s ní mělo město Bern značné výdaje. Vůbec jich však nelituje; vždyť je za to nebeská královna, panna Maria, může dobře odškodnit. Stavebními mistry této kaple byli Jacob Clos a Tilman, bradýř [?], měšťané bernští, kteří na to také vynaložili velkou horlivost a píli."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„scherer“ = holič, ranhojič. A 5: „Jacob clos / Vnd Tilman ein scherer burger zů Bernn“; Bern 3 (kap. 37) mluví o „mistru Tilmanovi“ a o „dvou bernských měšťanech“ a má navíc „podle jeho přání“ – A 5 tato slova nemá.",
+  "Kaple P. Marie s kostnicí u bernského minsteru (mimo přepis)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

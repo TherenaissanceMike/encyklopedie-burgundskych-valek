@@ -1,0 +1,23 @@
+{
+ "cislo": 14,
+ "nadpis": "Das etlich us dem leger an den Swartzwalt zugent /",
+ "nadpis_preklad": "Že někteří z ležení táhli na Schwarzwald",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "28",
+ "strany": [
+  "28",
+  "29"
+ ],
+ "odstavce": [
+  {
+   "text": "IN dem do man also vor waltzhůt lag / Do zugent etliche endlich knecht / vff den Swartzwalt / vnd kament gar in ein schön dorff genant Bondorff / vnd über vielent das an einem morgen frů / vnd erstachent darjnne Sechtzechen buren vnd nament bi viertzigen geuangen Vnd gewunnen Inen ir vennlin an / vnd me dann Sechs hundert houpt vechs das brachtent si alles in das läger gen waltzhůt / vnd teiltent das vnnder einandern",
+   "preklad": "Zatímco se takto leželo před Waldshutem, táhlo několik zdatných knechtů na Schwarzwald a přišlo do velmi krásné vsi zvané Bonndorf. Přepadli ji jednoho dne časně ráno a probodli v ní šestnáct sedláků a asi čtyřicet jich zajali. Ukořistili jim jejich praporec a více než šest set kusů dobytka. To všechno přivedli do ležení před Waldshut a rozdělili si to mezi sebou."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„endlich knecht“ = zdatní, rychlí knechti. Bern 3 (kap. 28) má „někteří Bernští a další“ a „více než čtyřicet zajatců“, A 5 „bi viertzigen“ (asi čtyřicet).",
+  "Bondorff = Bonndorf im Schwarzwald (mimo přepis); „houpt vechs“ = kusů (hlav) dobytka."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

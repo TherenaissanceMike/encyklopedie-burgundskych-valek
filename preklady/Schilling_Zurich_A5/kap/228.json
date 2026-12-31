@@ -1,0 +1,24 @@
+{
+ "cislo": 228,
+ "nadpis": "Wie sich die vorgenanten knechte in dem Slos hielten / vnd was si tatent",
+ "nadpis_preklad": "Jak se výše jmenovaní knechti drželi v hradu a co činili",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "482",
+ "strany": [
+  "482",
+  "483",
+  "484"
+ ],
+ "odstavce": [
+  {
+   "text": "Als si nů in das Slos warent komen / do was gantz nit darinne weder essen noch trincken clein noch gros Si erfragten ouch einandern / do hatt nieman weder Spis noch tranck / geschos noch buchsen clöse bi Inen das Inen gar swer anlag als nit vnbillich war / vnd liessent die fall bruck wider nider mit gůter gewarsami einer hůt / vnd liffent harus in die nechsten huser vnd nament win brott vnd annder ding Vnd mit sunderheit zynnen geschirr von kannen Vnd blatten / was si des ertragen vnd mit Inen bringen mochten / aller vienden halb / vnd gussent von stund an buchsen clös vnd rustent sich gar manlichen zů Si nament ouch aller nechst bi der kilchen ein gůt Slangen buchsen / vnd trůgent die mit gewalt ouch in das Slos / wie wol die viend all byeinandern in der kilchen warent / vnd ein gantz gemeinde vnd ratt hatten / do halff Inen dennoch der barmhertzig gotte / das si das alles mit Inen in das Slos brachtent / das ouch Inen gar wol kam / dann si darab manlich wurdent /",
+   "preklad": "Když se nyní dostali do hradu, nebylo v něm vůbec nic, ani jídlo, ani pití, ani málo, ani mnoho. Ptali se také jeden druhého, a nikdo u sebe neměl ani jídlo, ani pití, ani střelivo, ani kule do ručnic. To na ně velmi těžce dolehlo, a ne bez důvodu. A pod dobrým zajištěním stráže spustili padací most zase dolů, vyběhli ven do nejbližších domů a vzali víno, chléb a jiné věci a zvláště cínové nádobí, konve a mísy, co ho jen navzdory všem nepřátelům mohli unést a přinést s sebou. A hned lili kule do ručnic a velmi mužně se chystali. Vzali také hned vedle u kostela dobrou serpentinu a násilím ji rovněž odnesli do hradu. Ačkoli nepřátelé byli všichni pohromadě v kostele a měli [tam] společné shromáždění a radu, milosrdný Bůh jim přesto pomohl, že to všechno donesli s sebou do hradu. To jim také přišlo velmi vhod, neboť tím nabyli mužné odvahy."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Z cínových konvic a mís slévali obránci kule – doklad improvizace střeliva. „Slangen buchsen“ = serpentina; „buchsen clöse“ = kule do ručnic (nebo lehkých děl).",
+  "Rozdíl proti Bernu 3 (kap. 266): A 5 končí „dann si darab manlich wurdent“ bez dalšího dovětku."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

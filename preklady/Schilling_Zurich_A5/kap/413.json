@@ -1,0 +1,31 @@
+{
+ "cislo": 413,
+ "nadpis": "Das man zů Bernn güldin slůg vnd muntzet",
+ "nadpis_preklad": "Že se v Bernu razily a mincovaly zlaté",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "1033",
+ "strany": [
+  "1033",
+  "1034"
+ ],
+ "odstavce": [
+  {
+   "text": "Do man zalt von gottes gebürt Tusent vierhundert achtzig vnd vier Jare / an einem mentag nach Sant othmars tag / hat man Zů Bernn güldin geslagen vnd gemuntzet / namlich an einem ort Sant peter mit dem Slüssel / vnd am anndern ort den beren in einem Schilt / die selb gnad vnd friheit hat der vorgerürt babst Sixtus der vierde / denen von Bernn verluchen vnd Inen darumb ein versigelt bull geben / vn[d] die ouch ewiclichen bestetet / Vnd nach dem man dann den selben anfang getan hat / So mag ein Statt von Bernn / nů fürwerthin zů ewigen ziten güldin slachen / vnd des niemer mer beroubt werden / Vnd warent darbi da man die güldin slůg / herr wilhelm von diespach ritter Schulth[e]s zů Bernn / vnd herr ze Signow / herr peterman von wabren ritter herr ze Belp / Vrban von mülron / heinrich matter / Anthoni archer ludwig ditlinger / vnd vrss werder",
+   "preklad": "Když se počítalo od Božího narození tisíc čtyři sta osmdesát a čtyři léta, v pondělí po dni svatého Othmara, byly v Bernu raženy a mincovány zlaté, totiž na jedné straně se svatým Petrem s klíčem a na druhé straně s medvědem ve štítě. Tuto milost a svobodu udělil Bernským výše zmíněný papež Sixtus Čtvrtý, vydal jim o tom zapečetěnou bulu a také ji navěky potvrdil. A protože byl takto učiněn začátek, smí nyní město Bern od nynějška na věčné časy razit zlaté a už nikdy o to nesmí být připraveno. A při ražbě těch zlatých byli pan Wilhelm von Diesbach, rytíř, starosta v Bernu a pán ze Signau, pan Peterman von Wabern, rytíř, pán z Belpu, Urban von Mülron, Heinrich Matter, Anthoni Archer, Ludwig Ditlinger a Urs Werder."
+  },
+  {
+   "text": "Item man hat ouch vnnder andernn Zů Bernn gemüntzet vnd geslagen ein merglich gros zal / dick plaphart mit dem rich vnd dem beren / der dryg ein rinschen güldin tůnd / ze glicher wise als die dicken meylenschen plapha[r]t die wurden ouch bald verzuckt / das man Ir wenig me vand .",
+   "preklad": "Item: V Bernu se také mimo jiné mincovalo a razilo značně velké množství tlustých grošů s [orlem] říše a medvědem, z nichž tři dělají jeden rýnský zlatý, stejně jako tlusté milánské groše. Ty byly také brzy rozebrány, takže se jich už našlo jen málo."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Datum: pondělí po svatém Othmarovi (16. 11. 1484, úterý) = 22. 11. 1484 (juliánský kalendář).",
+  "Papež Sixtus IV. podle kap. 414 zemřel již 12. 8. 1484; výsadu tedy musel udělit dříve – text uvádí jen, že ji „verluchen“ (udělil). „an einem ort … am anndern ort“ = na jedné a druhé straně mince.",
+  "Osoby podle pramene, jen „diespach“ a „wabren“ jsou sjednoceny na ustálené Diesbach a Wabern: „herr ze Signow“ = pán ze Signau, „peterman von wabren … herr ze Belp“ = pán z Belpu; „vrss werder“ = Urs Werder. „mülron“ – nad slovem je rozmazaný inkoust, čtení je však ověřeno na skenu.",
+  "„dick plaphart“ = tlustý groš; „mit dem rich vnd dem beren“ = s [orlem] říše (určení znaku mimo přepis) a medvědem; „meylenschen“ = milánské. Tři tlusté groše = 1 rýnský zlatý. „verzuckt“ = rychle rozebrány, zmizely z oběhu.",
+  "Odstavec o tlustých groších stojí v rukopisu až na s. 1034 (na s. 1033 zůstalo prázdné místo). Bern 3 pro tato léta souběžný text nemá.",
+  "„Vrban von mülron“ = patrně Urban von Muleren, bernský radní (mimo přepis)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

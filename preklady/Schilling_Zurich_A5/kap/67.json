@@ -1,0 +1,23 @@
+{
+ "cislo": 67,
+ "nadpis": "Das die von Bernn vnd ander eidgno[sse]n denen von Basel gar trostlich zů seitent",
+ "nadpis_preklad": "Že Bernští a ostatní Spříseženci dali Basilejským velmi povzbudivý příslib",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "128",
+ "strany": [
+  "128",
+  "129"
+ ],
+ "odstavce": [
+  {
+   "text": "Dis ir ernstlich anbringen / da das gemeiner eidgno[sse]n botten von Stetten vnd lendern verstůnden / vnd ouch zů grunde betrachteten / was Inen an der Statt Basel gelegen sin möcht / ob die von Inen in gewalt des hertzogen von Burgunn komen solte / als man dann das in mengen weg betrachten mag / wurdent die von Bernn vnd gemein eidgnossen daruff zů Ratt / vnd seiten denen von Basel Zů achthundert man / die si in ir Statt legen woltent wann si dero begertent / der ieglichem si alle tage dryg basel plaphart zů Solde solten geben vnd nit me. Vnd ob si vom hertzogen von Burgunn belegert wurden / das si dann tetent als biderb lüte So wolt man si mit der hilff gottes ritterlich vnd trostlich entschütten / vnd si bis in den tod nit verlassen / Dis was wol ein trostlich antwurt / ab der die von Basel / ein gůt hertz vnd fröude gewunnen / wan man sich von stund an in allen orten / vnd mit iren zůgewanten mit dem zůsatz / vnd yederman mit siner paner vnd machte / Inmassen zů ruste / Als balde es notdurftig were worden / das man dann denen von Basel / Si zů entschütten / zůgezogen were /",
+   "preklad": "Když poslové všech Spříseženců z měst a zemí vyslechli toto jejich naléhavé přednesení a také důkladně uvážili, co by pro ně mohlo být s městem Basilejí v sázce, kdyby se mělo od nich dostat do moci vévody burgundského, což lze uvažovat z mnoha hledisek, usnesli se na tom Bernští a všichni Spříseženci a přislíbili Basilejským osm set mužů, které jim chtěli položit do města, kdykoli o ně požádají. Každému z nich měli [Basilejští] dávat denně jako žold tři basilejské groše a ne víc. A kdyby je vévoda burgundský oblehl, ať se zachovají jako poctiví lidé. Pak je [Spříseženci] s Boží pomocí rytířsky a statečně vyprostí a neopustí je až do smrti. To byla vskutku povzbudivá odpověď, z níž Basilejští nabyli dobré mysli a radosti. Neboť na všech místech (v kantonech) i u jejich spřízněných se hned chystali, jak s posádkou, tak každý se svou korouhví a mocí, aby se k Basilejským vytáhlo, jakmile by jich bylo zapotřebí vyprostit."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„dryg basel plaphart“ = tři basilejské groše denně na muže; počet 800 mužů ponechán podle textu.",
+  "Pro reenactory: žold posádky platí hostitelské město, a to výslovně „nic víc“ než tři groše denně."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

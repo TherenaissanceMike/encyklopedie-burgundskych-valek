@@ -1,0 +1,30 @@
+{
+ "cislo": 135,
+ "nadpis": "Das die von Bernn vnd von friburg das Slos Illingen Innamen vnd gewunnen",
+ "nadpis_preklad": "Že Bernští a Fribourgští zabrali a dobyli hrad Illens",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "255",
+ "strany": [
+  "255",
+  "256",
+  "257"
+ ],
+ "odstavce": [
+  {
+   "text": "Vff mitwochen nach der heiligen dreyer kungen tag do man von der gebürt Cristi zalt Tusent Vier / hundert Sibentzig vnd funff Jar / wart das gůt Starck Slos Illingen gewunnen vnd ingenomen Von denen von Bernn vnd friburg von wenig Lüten die darzů geordnet würden / Das selb Slos was des herren von Irlen / der was des hertzogen von Burgunn Ratt vnd diener / vnd gar ein listiger man / darum man Inn entsitzen můst / Also besatzten es beid Stett mit costen darnach wart es gantz zerbrochen",
+   "preklad": "Ve středu po dni svatých Tří králů, když se od narození Krista počítalo tisíc čtyři sta sedmdesát a pět let, dobyli a zabrali Bernští a Fribourgští dobrý, pevný hrad Illens, a to s málo lidmi, kteří k tomu byli určeni. Tento hrad patřil pánu von Irlen [Illens]. Ten byl rádcem a služebníkem burgundského vévody a byl to velmi lstivý muž, proto se ho bylo třeba obávat. Obě města tedy hrad na své náklady obsadila; potom byl zcela pobořen."
+  },
+  {
+   "text": "Vnd nach der vorgenanten slacht vnd niderlege zů Erikoret / do bestůnden dis sachen etwas zits / das kein recht angriff noch zug beschach in Burgunn / So waren ouch die Burgunner als zam worden / das si sich gantz still vnd verborgen hatten / vnd was ouch darzü gar hert kalt wetter / das man mit Inen nit mocht geschaffen Wie wol etwie menig mal / von Bernn vnd anndern der eidgnossen knechten versampnungen beschachen / In Burgunn zů ziechen / So wurdent si doch dicke gewent vnd hinder halten / dann ir wenig was vnd hatten kein ordnung / vnd můst man entsitzen das si schaden nemen /",
+   "preklad": "Po výše uvedené bitvě a porážce u Héricourtu pak věci nějaký čas stály, takže v Burgundsku nedošlo k žádnému pořádnému útoku ani tažení. I Burgunďané jako by zkrotli, takže se drželi zcela tiše a skrytě. Bylo k tomu také velmi kruté, studené počasí, takže se s nimi nedalo nic pořídit. Ačkoli se mnohokrát shromáždili knechti z Bernu a od ostatních Spříseženců, aby táhli do Burgundska, byli přesto často odvráceni a zadrženi, neboť jich bylo málo a neměli žádný řád, a bylo třeba se obávat, že utrpí škodu."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Středa po svátku Tří králů 1475 = 11. 1. 1475 (juliánský kalendář).",
+  "„Illingen“ = Illens u Fribourgu (mimo přepis). Majitel je v textu „des herren von Irlen“, zřetelně s r – jméno ponecháno, jak stojí, s dnešní podobou v závorce; Bern 3 (kap. 158) má „herren von Illingen[?]“. Pánem Illens byl podle literatury Guillaume de La Baume, komoří vévody Karla (mimo přepis).",
+  "„mit costen“ – Bern 3 „mit grossem costen“; A 5 bez „grossem“.",
+  "Datum dobytí: Schilling má středu po Třech králích (11. 1. 1475), novější literatura uvádí 3. 1. 1475 (nesoulad, mimo přepis)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

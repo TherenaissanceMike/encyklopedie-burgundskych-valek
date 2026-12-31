@@ -1,0 +1,23 @@
+{
+ "cislo": 324,
+ "nadpis": "Das die von Bernn wol drü tusentt werlicher mannen in ir Statt beschicktentt",
+ "nadpis_preklad": "Že Bernští povolali do svého města dobré tři tisíce mužů schopných boje",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "802",
+ "strany": [
+  "802",
+  "803"
+ ],
+ "odstavce": [
+  {
+   "text": "In disen dingen wurden die von Bernn betrachten vnd zů hertzen nemen / die vnfruntlichen tröw wort So dann von den selben knechten gerett vnd gebrucht wurden / in eim vnd dem anndern / Vnd beschribent daruff der iren von Stetten vnd lendern zů Inen in ir Statt von Bernn / By drü tusentt werlicher mannen / vmb das si vor Inen sicher were[n] / vnd ouch ir meister vnd herren möchten bliben vnd sin / Do zwüschent warent si ouch von Burgdorf harzů gezogen / vnd lagent lang vor der Statt Bern das man si darin nit wolt lassen / vnd beschach das darumb / das man entsas vnd in vorchten was / Solt man si also ingelassen / vnd dann deheinerley vnfrüntlicher worten oder wercken / Von Inen gehört haben / das man dann noch Zů grössern vnrůwen were komen / Dann es dem gemeinen man zů Bernn gar vnlidig w[a]z / das man Inen also tröwen / Vnd semlich vnuernunft bruchen solt / So was ouch die Statt vol fromer lüten / die das ouch nit hetten mögen erliden / von semlicher sach wegen / man si am ersten in die Statt nit wolt lassen / das si gar übel verdros / Vnd meinten wolt man Inen also die Statt vor besliessen / So woltent si durch die Aren watten / damit si in die Statt / vnd von semlicher grosser kelte / kementt /",
+   "preklad": "Mezitím Bernští zvážili a vzali si k srdci nepřátelské výhružné řeči, které titíž knechti v tom i onom vedli a pronášeli. A nato písemně povolali k sobě do svého města Bernu na tři tisíce bojeschopných mužů ze svých měst a zemí, aby před nimi byli v bezpečí a také aby mohli nad nimi zůstat a být pány. Mezitím [knechti] také přitáhli z Burgdorfu a dlouho leželi před městem Bernem, protože je do něho nechtěli pustit. A stalo se to proto, že měli obavy a strach: kdyby je takto vpustili a pak od nich uslyšeli jakákoli nepřátelská slova nebo viděli takové skutky, došlo by k ještě většímu nepokoji. Neboť prostému lidu v Bernu bylo zcela nesnesitelné, že by jim měli takto vyhrožovat a dopouštět se takových nerozumností. Také bylo město plné statečných lidí, kteří by to rovněž nebyli mohli strpět. Kvůli takové věci je zprvu nechtěli do města pustit. To je velmi mrzelo a říkali, že když jim chtějí město takto zavřít, budou brodit přes Aaru, aby se dostali do města a pryč z tak veliké zimy."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Nadpis „wol drü tusentt“ = dobře tři tisíce, v textu „By drü tusentt“ = asi tři tisíce (Bern 3: „přes tři tisíce“).",
+  "„durch die Aren watten“ – posměšná výhrůžka: raději se přebrodí ledovou Aarou."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

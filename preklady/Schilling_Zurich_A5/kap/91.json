@@ -1,0 +1,23 @@
+{
+ "cislo": 91,
+ "nadpis": "Das der kunig denen von Bernn vnd  anndern eidgnoss[en] treffenlich warnung tet",
+ "nadpis_preklad": "Že král dal Bernským a ostatním Spřísežencům důležitou výstrahu",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "164",
+ "strany": [
+  "164",
+  "165"
+ ],
+ "odstavce": [
+  {
+   "text": "Darnach kam aber ein kungklicher[?] bott Von franckenreich mit einer Credentz vom kung / vnd enbot der kunig den eidgnoss[en] / wie das Im treffenlich warnungen komen / das der hertzog von Burgunn mit aller siner macht vnd gezüge / von büchsen vnd annderm gantz zů gerüst / vnd dez willens were / Sich harus in dz Sunckow fur Mulhusen zů legern Darumb wer es der eidgnoss[en] geuallen So hette sich der kunig zů widerstand / dem Burgunschen hertzogen mit einer grossen macht zů gerüst / vnd zů trost vnd eren den eidgnossen / wolt er lib vnd gůt zů Inen setzen / vnd si nit verlassen / Des dancket man dem kunig gnediclichen / Der hertzog von Burgunn kam ouch nit harus / vnd nam darnach sinen weg das land hinab als harnach etwas bas erluteret wirt",
+   "preklad": "Potom opět přijel královský posel z Francie s pověřovacím listem od krále. Král Spřísežencům vzkázal, že k němu došly závažné výstrahy, že vévoda burgundský je se vší svou mocí a výzbrojí, s děly i jiným, zcela připraven a má v úmyslu přitáhnout sem do Sundgau a položit se ležením před Mulhouse. Proto, bylo-li by to Spřísežencům po vůli, se král s velkou mocí vyzbrojil k odporu burgundskému vévodovi a ke cti a posile Spříseženců by za ně nasadil život i majetek a neopustil by je. Za to se králi vděčně poděkovalo. Vévoda burgundský však sem nepřitáhl a potom se dal cestou dolů po zemi, jak bude dále o něco lépe vysvětleno."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„das land hinab“ = dolů po zemi (po Rýně), tj. k obléhání Neussu 1474 (mimo přepis).",
+  "A 5 čte „gnediclichen“, Bern 3 (kap. 108) „demüticlichen“ (pokorně). Ve spojení s děkováním = vděčně, s vděkem (Lexer, genædeclîche)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

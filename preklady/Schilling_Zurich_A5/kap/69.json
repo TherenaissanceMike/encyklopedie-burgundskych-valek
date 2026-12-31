@@ -1,0 +1,24 @@
+{
+ "cislo": 69,
+ "nadpis": "Das ein botschaft von gemeiner eidgno[sse]n wegen zem hertzogen geordnert[?] wart /",
+ "nadpis_preklad": "Že bylo jménem všech Spříseženců určeno poselstvo k vévodovi",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "131",
+ "strany": [
+  "131",
+  "132"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd do nů die von Bernn vnd Sollottern / dene[n][?] dann nit allein von ir anstossenden landschaft Sunder ouch von ir eidgno[sse]n der von Mülhusen Vnd annder sachen vnd vngerechtikeit wegen / die dann wie vor zem teil statt Inen vnd gemeiner eidgnosschaft / herr Bilgris von höwdorfs / ouch der von Schaffhusen der nüwen zöllen zů waltzhůt / vnd ir geuangne[n] kouflüten halb / von dem lantuogt dem von hagenbach mengerley begegnet warent / vnd an disen dingen vil gelegen was / des hertzogen von Burgunn zůkunft Vernament / datent si als wise lüte vnd mit Ratt der eidgno[sse]n Vnd in ir aller namen / ordnettent si ein treffenliche botschaft zů Im / in das Sunckow vnd schribent Im aber vorhin als harnach statt",
+   "preklad": "O příchodu vévody burgundského se dozvěděli Bernští a Solothurnští. Těm záleželo na těchto věcech mnoho, a to nejen kvůli jejich sousední krajině, nýbrž také kvůli jejich Spřísežencům z Mulhouse a kvůli jiným věcem a bezprávím. Těch se totiž jim i celému Spříseženstvu, jak zčásti stojí výše, přihodilo od zemského fojta von Hagenbach mnoho, kvůli panu Bilgrinovi von Heudorf a také kvůli Schaffhausenským, kvůli novým clům ve Waldshutu a jejich zajatým kupcům. Jednali tedy jako moudří lidé a s radou Spříseženců a jménem jich všech k němu určili do Sundgau významné poselstvo. Předem mu však napsali, jak stojí dále."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„herr Bilgris von höwdorfs“ = Bilgeri von Heudorf (mimo přepis); příjmení sjednoceno s dřívějšími kapitolami jako Heudorf, křestní jméno jako v kap. 40 (Bilgrin); zde má text 2. pád „Bilgris“.",
+  "Mulhouse byl od roku 1466 ve spolku s Bernem a Solothurnem (mimo přepis); Schilling Mulhouseské nazývá „ir eidgno[sse]n“.",
+  "Souvětí je v originále velmi spletité; rozděleno do několika vět."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

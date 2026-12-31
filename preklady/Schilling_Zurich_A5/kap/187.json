@@ -1,0 +1,30 @@
+{
+ "cislo": 187,
+ "nadpis": "Das die von obersibental vnd annder dero von Bernn lüte gen vifis zugen / Vnd meintent die lamparter ze straffen",
+ "nadpis_preklad": "Že ti z Horního Simmentalu a jiní bernští lidé táhli k Vevey a chtěli potrestat Lombarďany",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "370",
+ "strany": [
+  "370",
+  "371",
+  "372"
+ ],
+ "odstavce": [
+  {
+   "text": "Do nů alle manungen vnd schreiben an die hertzogin vn[d] landschaft von Saffoÿ nit wolt helfen / Vnd die geswornen ewigen punde / in etwie mengen weg gebrochen vnd nit gehalten wurden / Do vernamen etlich dero von Bernn lüte von obersibental vnd annder wie die von vifis denen von Bernn iren herren zů schand vnd smach / etlich vncreistenliche wort wider si rettent / vnd hetten von Inen schantlich vnd vnerlich sachen lassen molen / Darzů wurden ouch die Lamparte[n] Vnd annder ir viend / vast do durch gelassen / Vnd wart nit betracht das si an das hus von Saffoÿ gehorte mit den man gern in friden vnd růw were beliben doch meintent si villicht der hertzogin von Safoÿ daran zů dienen / Also zugent die von obersibental vnd etlich annder ir nachburen durch sich selber gen vifis Vnd meinten die lamparter zů s[tra]ffen / Vnd semlich durch zug vnd wege zů erleiden / Do das die von Bernn vernamen / vmb das si mit dem hus von Saffoÿ nit zů kriege kement / vnd die ewigen geswornen punde durch si gehalten wurden / Do schicktent si botschaft zů den iren / daran zů sinde / das man nůzemal mit denen von vifis nit fürneme / damit man mit dem hus von Saffoÿ zů keinen vnrůwen keme / das beschach ouch dazemal / wie wol die Von Vifis wol hetten verdienet / das man si swarlichen hette gestrafft / doch wart Inen nachmalen ir rechter lon",
+   "preklad": "Když tedy všechny výzvy a psaní vévodkyni a zemi savojské nechtěly pomoci a odpřisáhnuté věčné smlouvy byly mnoha způsoby porušovány a nedodržovány, dozvěděli se někteří lidé Bernských, z Horního Simmentalu i jiní, jak ti z Vevey, na hanbu a potupu Bernským, jejich pánům, pronášeli proti nim různá nekřesťanská slova a dali o nich namalovat hanebné a nečestné věci. Nadto tudy byli také hojně propouštěni Lombarďané a jiní jejich nepřátelé. A nebralo se v úvahu, že [ti z Vevey] patří k domu savojskému, s nímž by [Bernští] rádi zůstali v míru a pokoji; [ti z Vevey] se však snad domnívali, že tím vévodkyni savojské slouží. A tak ti z Horního Simmentalu a někteří jiní jejich sousedé táhli na vlastní pěst k Vevey a chtěli Lombarďany potrestat a takové průtahy a cesty jim znechutit. Když se to dozvěděli Bernští, poslali ke svým lidem poselstvo, aby se nedostali do války s domem savojským a aby z jejich strany byly věčné odpřisáhnuté smlouvy dodrženy: mají se přičinit o to, aby se tentokrát proti těm z Vevey nic nepodnikalo, aby se nedostali do žádných nepokojů s domem savojským. To se tehdy také stalo, ačkoli by si ti z Vevey byli dobře zasloužili, aby byli těžce potrestáni. Později se jim však dostalo jejich pravé odměny."
+  },
+  {
+   "text": "Als nů die von Bernn marckten vnd sachen / das si von der hertzogin von Saffoÿ vnd den iren / So menigualticlichen angereitzt wurden / vnd si uberein von irem bosen fürnemen vnd můtwillen / nit woltent stan vnd die geswornen punde als gantz verachtent / Do woltent die von Bernn ir fürbas nit me schreiben / noch si manen / dann es alles nit verfieng / Vnd schribent dem Grauen von Greyers der margschalck in Saffoÿ was als harnach statt /",
+   "preklad": "Když tedy Bernští poznali a viděli, že je vévodkyně savojská a její lidé tak mnohonásobně popouzejí, že naprosto nechtějí upustit od svého zlého jednání a svévole a že odpřisáhnutými smlouvami tak zcela pohrdají, nechtěli jí už dále psát ani je vyzývat, neboť to všechno nic nezmohlo. A napsali hraběti z Gruyère, který byl maršálkem v Savojsku, jak stojí dále."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„vifis“ = Vevey (německy Vivis) na Ženevském jezeře; „obersibental“ = Horní Simmental, bernské území (mimo přepis).",
+  "„doch wart Inen nachmalen ir rechter lon“ – narážka na pozdější vyplenění Vevey Spříseženci v r. 1476 (mimo přepis).",
+  "„Grauen von Greyers der marcgschalck[?] in Saffoÿ“ = hrabě z Gruyère, savojský maršálek (mimo přepis: Ludvík z Gruyère).",
+  "„Vnd wart nit betracht das si an das hus von Saffoÿ gehorte“: text neříká, kdo to nebral v úvahu. Podle souvislosti (předtím i potom je řeč o urážkách z Vevey a o jejich domněnce, že tím slouží vévodkyni) jde nejspíš o obyvatele Vevey; méně pravděpodobně o lidi ze Simmentalu, kteří se chystali zasáhnout."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

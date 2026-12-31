@@ -1,0 +1,23 @@
+{
+ "cislo": 24,
+ "nadpis": "Wann das heilig Sacrament us dem münster zů Bernn verstolen wart /",
+ "nadpis_preklad": "Kdy byla z münsteru v Bernu ukradena Nejsvětější svátost",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "40",
+ "strany": [
+  "40"
+ ],
+ "odstavce": [
+  {
+   "text": "In dem Jare do man zalt von der gebürt vnnsers lieben herren Jhesu Cristi Tusent vierhundert Sechtzig vnd funff Jare / wart leider das heilig wirdig Sacrament / mit sampt einer kostlichen Silbrin Monstrantzen / us dem munster verstolen vnd hin weg getrage[n] Vnd beschach das in einer nacht / Vnd do man morndes in die kilchen kam / vnd den grossen merglichen verlust sach da erschrack menglich von gantzem hertzen als nit vnbillich was / vnd wurden etlich personen geistlich vnd weltlich darum geuangen / vnd in mengen weg ersůcht / vnd mocht man doch vff keinen rechten grund komen Die von Bernn schribent ouch in tütsch vnd welsch land / vnd schickten mengen botten us / des si grossen costen hatten / vnd kond man das niendert erfragen / bis lang darnach befant man das es durch einen priester / der dann gestorben / verstolen was / der selb hat das an dem tott bette veriechen / Das wart den räten von Bernn in geheimd durch etlich from priester geseit / Vnd beschach das darumb / das annder from lüte / die man damit Verlumdet / vnd beschuldiget hatt / us dem grossen argwon koment / das gar wol getan / vnd nach minem erkennen gein gott dem almechtigen nit suntlich was",
+   "preklad": "V roce, kdy se psalo od narození našeho milého Pána Ježíše Krista tisíc čtyři sta šedesát pět let, byla z münsteru v Bernu bohužel ukradena a odnesena svatá a důstojná svátost i s drahocennou stříbrnou monstrancí. Stalo se to v noci. A když lidé nazítří přišli do kostela a uviděli tu velkou, citelnou ztrátu, každý se z celého srdce zděsil, což nebylo nepatřičné. Několik osob, duchovních i světských, bylo kvůli tomu zajato a rozličným způsobem vyšetřováno, a přece se nedalo přijít na skutečnou podstatu věci. Bernští také psali do německých i vlašských zemí a rozeslali mnoho poslů, s čímž měli velké výdaje, a nikde se to nedalo vypátrat. Až dlouho potom se zjistilo, že ji ukradl jeden kněz, který mezitím zemřel; ten to na smrtelné posteli vyznal. Několik poctivých kněží to důvěrně povědělo bernským radám. A stalo se to proto, aby se jiní poctiví lidé, kteří tím byli pomlouváni a obviňováni, zbavili velkého podezření. Bylo to velmi dobře učiněno a podle mého soudu to před všemohoucím Bohem nebyl hřích."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„münster“ = bernský minstr (farní kostel sv. Vincence, mimo přepis).",
+  "A 5 čte „veriechen“ (verjehen = vyznat se) zřetelně; Bern 3 (kap. 39) má nejisté „verieechen[?]“. Rubrika A 5 je kratší než v Bernu 3 (chybí „zlodějsky odnesena“).",
+  "Schilling zde ospravedlňuje porušení zpovědního tajemství: kněží sdělili radě vyznání umírajícího, aby očistili nevinně podezřelé."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

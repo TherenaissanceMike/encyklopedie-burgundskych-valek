@@ -1,0 +1,29 @@
+{
+ "cislo": 304,
+ "nadpis": "Das etlich panern von Burgunn vnd and[er] in dem munster vffgehenckt wurden",
+ "nadpis_preklad": "Jak byly v münsteru zavěšeny některé burgundské a jiné korouhve",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "754",
+ "strany": [
+  "754",
+  "755"
+ ],
+ "odstavce": [
+  {
+   "text": "Vff fritag vor Sant michels in dem vorgenant[en] Jare / wurden etlich paner von Burgunn Vnd annder / So man in beiden Stritten vor Granson vnd Murten / ouch in der wätt vnd anndern enden gewunnen hatt / in dem munster zů Bernn / vff gehencket / der was gar vil / Vnd wurdent darnach die selben panern / der merteil wider us dem munster genomen vnd gen lützern gefürt do teilt man die selben vnd annder paner / Vnnder gemein eidgno[sse]n / Vnd hanckten die von Bernn iren teil wider in das munster / als die noch do hangen man macht ouch us etlichen panern / messachel fanen vnd annder gotz gezierde /",
+   "preklad": "V pátek před svatým Michalem výše řečeného roku byly v münsteru v Bernu zavěšeny některé burgundské a jiné korouhve, které byly získány v obou bitvách před Grandsonem a Murtenem a také ve Vaudu a na jiných místech. Bylo jich velmi mnoho. A potom byla většina těchto korouhví z münsteru zase vzata a odvezena do Luzernu. Tam se tyto i jiné korouhve rozdělily mezi všechny Spřísežence a Bernští svůj díl zavěsili opět do münsteru, kde ještě visí. Z některých korouhví se také zhotovily ornáty, kostelní prapory a jiné bohoslužebné ozdoby."
+  },
+  {
+   "text": "Darzů haben ouch die von Bernn / gar vil köschlich[e]r Guldiner vnd Sidiner tücher / ouch ander gezierden us der offnen bütt kouft / Vnd das alles durch gottes willen / in ir münster vnd in annder clöster / in der Statt / vnd in annder Gotzhüser / in iren landen geben vnd geteilt / Das gar vil costet / vnd von Inen merenteils mit barem gelt bezalt ist",
+   "preklad": "K tomu také Bernští z veřejného prodeje kořisti koupili velmi mnoho nádherných zlatých a hedvábných látek i jiných ozdob a to všechno pro Boha darovali a rozdělili do svého münsteru, do jiných klášterů ve městě a do jiných Božích domů ve svých zemích. Stálo to velmi mnoho a z větší části to zaplatili hotovými penězi."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Pátek před sv. Michalem 1476 = 27. 9. 1476 (juliánský kalendář), tedy den před začátkem „římské pouti“ (kap. 303).",
+  "„in der wätt“ = ve Vaudu. „messachel“ = mešní ornát (kasule); „fanen“ zde = chrámové (procesní) prapory.",
+  "„offne butt“ = společná (veřejná) kořist, která se dělila mezi místa.",
+  "Pro reenactory: část burgundských korouhví a látek z kořisti se dochovala v Bernském historickém muzeu (mimo přepis)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

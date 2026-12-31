@@ -1,0 +1,24 @@
+{
+ "cislo": 144,
+ "nadpis": "Das die von Bernn vnd annder ir Eidgnossen Sich für Granson slůgen vnd das gewunnen",
+ "nadpis_preklad": "Že Bernští a další jejich Spříseženci se položili před Grandson a dobyli ho",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "271",
+ "strany": [
+  "271",
+  "272"
+ ],
+ "odstavce": [
+  {
+   "text": "Vff mitwochen nach Sant Jörien tag des vorgenant[en] Jares / zugent die von Bernn so in Burgunn gewesen vnd die so nach hin gezogen warent / mit ir paner für Granson vnd slůgent ein leger daruor Vnd zugen ouch mit Inen ir getrüwen mitburger vnd eidgno[sse]n von friburg vnd von Sollottern / mit iren panern vnd vennlinen / vnd e / man mit dem huffen vnd der macht dar kam / do luffen etlich von Bernn vor dannen vnd meintent das closter zů Sturmen vnd ab ze louffen / das mocht dozemal nit gesin Dann es gar starck vnd wol versechen was / vnd wurden etlich von Bernn übel wund vnd zwen erschossen",
+   "preklad": "Ve středu po dni svatého Jiří výše uvedeného roku táhli Bernští, ti, kteří byli v Burgundsku, i ti, kteří vytáhli za nimi, se svou korouhví před Grandson a rozbili před ním ležení. Táhli s nimi také jejich věrní spoluměšťané a Spříseženci z Fribourgu a Solothurnu se svými korouhvemi a praporci. A dříve, než se tam přišlo s hlavním houfem a mocí, vyběhli někteří z Bernu napřed a chtěli klášter vzít útokem a ztéct. To se tehdy nepodařilo, neboť byl velmi pevný a dobře opatřený. Někteří z Bernu byli těžce raněni a dva zastřeleni."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Středa po sv. Jiří (23. 4., v roce 1475 neděle) = 26. 4. 1475 (juliánský kalendář).",
+  "Klášter = bosácký (františkánský) klášter v Grandsonu, viz kap. 146 „closter zen Barfůssen“.",
+  "„mitburger vnd eidgno[sse]n“ – Fribourg byl s Bernem spjat měšťanským právem (burgrecht), Spříseženstva se stal členem až 1481 (mimo přepis)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

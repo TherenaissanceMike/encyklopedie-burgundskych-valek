@@ -1,0 +1,31 @@
+{
+ "cislo": 275,
+ "nadpis": "Das der hertzog von Burgunn von sinem leger zů Losann schied / vnd mit allem sinem zuge vnd gantzer macht / gegen Murten zoch",
+ "nadpis_preklad": "Že burgundský vévoda odešel ze svého ležení u Lausanne a s celým svým vojskem a veškerou mocí táhl k Murtenu",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "620",
+ "strany": [
+  "620",
+  "621",
+  "622",
+  "623"
+ ],
+ "odstavce": [
+  {
+   "text": "Vnd also an einem Samstag vor der heiligen driualtikeit tag des vorgenanten Jares / Schied der hertzog von Burgunn mit vnsaglicher grosser macht / vnd allem sinem züge / von Büchsen / buluer vnd anndern dingen / us sinem leger vnd wagenburg zů Losann / gegen der Statt Murten zů / Vnd ruckt sin vorhůt ein teil bis gen wiblispurg vnd vnd in die selben gegnen zů ring vmb / Vnd tribent grossen mutwillen vnd hochuart / Vnd meinten es solt alles nach irem willen gan / der hertzog beleip aber persönlich zů Betterlingen",
+   "preklad": "A tak v sobotu před dnem Nejsvětější Trojice výše řečeného roku vyrazil burgundský vévoda s nevýslovně velkou mocí a s celým svým trénem z děl, prachu a dalších věcí ze svého ležení a vozové hradby u Lausanne směrem k městu Murten. Jeho předvoj postoupil zčásti až k Avenches a do tamního kraje kolem dokola. Páchali tam velkou zvůli, chovali se zpupně a mysleli si, že všechno půjde podle jejich vůle. Vévoda sám však zůstal v Payerne."
+  },
+  {
+   "text": "Des wart der vorgenant houptman in Murten Innen vnd zugen Inen angendes us der Statt mit Sechs hundert mannen / gar vnerschrocken engegen / vnd iagtent si wider hinder sich bis für wiblispurg hinuss vnd viengen desselben mals ein Edelman vnd ein knecht mit Im / die fůrtent si mit Inen gen Murten vmb erfarung des hertzogen gelegenheit / Si brachten ouch holtz vnd annder ding mit Inen heim des si notdürftig warent / vnd beschach Inen von gnaden gots kein leid / dann ir einer wart durch ein arm geschossen / Si warent ouch vorhin me dann ein mal / vff der vienden land getretten vnd hatten Inen grossen schaden getan . vnd schribent semlichs von stund an gen Bernn /",
+   "preklad": "Toho si povšiml výše jmenovaný hejtman v Murtenu. Ihned jim s šesti sty muži zcela neohroženě vytáhli z města naproti, zahnali je zase zpátky až za Avenches a při té příležitosti zajali jednoho šlechtice a s ním jednoho knechta. Ty odvedli s sebou do Murtenu, aby od nich zvěděli, jak je na tom vévoda. Přivezli si domů také dřevo a jiné věci, které potřebovali. Z Boží milosti se jim nic zlého nestalo, jen jednomu z nich prostřelili paži. Také už předtím nejednou vkročili na nepřátelskou půdu a způsobili jim velké škody. A to vše hned psali do Bernu."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Schilling: sobota před sv. Trojicí 1476 = 8. 6. 1476 (neděle sv. Trojice 9. 6.). Podle jiných pramenů opustil Karel ležení u Lausanne už koncem května 1476 (mimo přepis).",
+  "„wiblispurg“ = Avenches (Wiflisburg); „Betterlingen“ = Payerne. Zdvojené „vnd vnd“ přes zlom strany (dittografie), přeloženo jednou.",
+  "A 5 spojuje do jedné kapitoly text, který Bern 3 dělí do kap. 321 a 322 (výpad z Murtenu má v Bernu 3 vlastní nadpis).",
+  "„ein Edelman vnd ein knecht“ – knecht podle glosáře (může jít i o šlechticova pacholka)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

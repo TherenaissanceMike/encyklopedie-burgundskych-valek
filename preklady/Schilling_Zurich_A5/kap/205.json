@@ -1,0 +1,24 @@
+{
+ "cislo": 205,
+ "nadpis": "Das Laserra das Slos mit dem Swert ouch gantz gewunnen / vnd verbrönt wartt",
+ "nadpis_preklad": "Jak byl také hrad La Sarraz zcela dobyt mečem a spálen",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "428",
+ "strany": [
+  "428",
+  "429",
+  "430"
+ ],
+ "odstavce": [
+  {
+   "text": "In dem als man dann vorhin Stefis vnd annder Stette vnd Slos ingenomen vnd gewunnen hatt Do machtent sich etlich knecht von Bern Vnd den anndern Stetten zů samen / vnd kamend gen Laserra zů dem Slos vnd gewunnent das Vnd erslügent darinne ob zwentzig mannen Edel Vnd annder / vnd fundent vil gůtes / das nament si als vnd fůrten es mit Inen von dannen / Als man dann ze orban desselben gůtes vil sach / das si verkouften Vnd stiessen das Slos mit füre an / das was mengliche[m] liep / dann die herren von Laserra / Sich mit den knechte[n] vnd Soldern / So zů Jungÿ vnd in den anndern Slosse[n] lagent gar vnfruntlich hielten / als dann das Zů mengem mal gen Bernn / vnd in die anndern Stette geschriben wart /",
+   "preklad": "Mezitím, když předtím byly obsazeny a získány Estavayer a další města a hrady, sešli se někteří knechti z Bernu a z ostatních měst, přišli k hradu La Sarraz a dobyli ho. Pobili v něm přes dvacet mužů, urozených i jiných, a našli mnoho majetku. Všechen ho vzali a odvezli ho s sebou, jak se také v Orbe hodně z toho majetku vidělo, když ho prodávali. A hrad zapálili. To bylo každému milé, neboť páni z La Sarraz se ke knechtům a žoldnéřům, kteří leželi v Jougne a v ostatních hradech, chovali velmi nepřátelsky, jak se o tom mnohokrát psalo do Bernu a do ostatních měst."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„Laserra“ = La Sarraz.",
+  "Rozdíl proti Bernu 3 (kap. 241): A 5 nemá zmínku o obrovském hrnci (pro uvaření celého vola) mezi kořistí ani závěrečné „a byla to také pravda“; v A 5 dobývají výslovně „knechti“."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

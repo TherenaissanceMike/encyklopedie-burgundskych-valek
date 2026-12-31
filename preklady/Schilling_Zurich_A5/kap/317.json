@@ -1,0 +1,70 @@
+{
+ "cislo": 317,
+ "nadpis": "Die namen der geuangnen stand ouch zem teil harnach geschriben",
+ "nadpis_preklad": "Zde dále jsou zčásti zapsána také jména zajatých",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "782",
+ "strany": [
+  "782",
+  "783"
+ ],
+ "odstavce": [
+  {
+   "text": "Item herr Anthonius vnd herr Badrin Beid bastart von Burgunn",
+   "preklad": "Item: pan Anthonius a pan Badrin, oba bastardi burgundští."
+  },
+  {
+   "text": "Denne der Rich Graff von nassow / des Marggrafe[n] von nidern baden tochterman / des recht houptpaner kam gen Bernn",
+   "preklad": "Dále bohatý hrabě nasavský, zeť dolnobádenského markraběte; jeho pravá hlavní korouhev se dostala do Bernu."
+  },
+  {
+   "text": "Denne der herr von Samarÿ",
+   "preklad": "Dále pán ze Samarÿ [?]."
+  },
+  {
+   "text": "Denne der herr von Blomont",
+   "preklad": "Dále pán z Blâmontu."
+  },
+  {
+   "text": "Denne der herr von Croÿ",
+   "preklad": "Dále pán z Croÿ."
+  },
+  {
+   "text": "Denne herr Jop von alubun houptman vo[n] napels",
+   "preklad": "Dále pan Jop von Alubun, hejtman z Neapole."
+  },
+  {
+   "text": "Denne der herr von Thafana",
+   "preklad": "Dále pán z Thafany [?]."
+  },
+  {
+   "text": "Denne der herr von fontenie",
+   "preklad": "Dále pán z Fontenie [?]."
+  },
+  {
+   "text": "Denne ein mechtiger herr us picardie /",
+   "preklad": "Dále jeden mocný pán z Pikardie."
+  },
+  {
+   "text": "Denne der herr von Montensÿ",
+   "preklad": "Dále pán z Montensÿ [?]."
+  },
+  {
+   "text": "Denne des hagenbachs tochterma[n]",
+   "preklad": "Dále Hagenbachův zeť."
+  },
+  {
+   "text": "Darzů vil annder herren Grafen fryen / Rittern vnd knechten der namen ich nit weis",
+   "preklad": "K tomu mnoho jiných pánů, hrabat, svobodných pánů, rytířů a panošů, jejichž jména neznám."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Souběžně Bern 3, kap. 380. Jména ponechána podle pramene; [?] u jmen označuje nejisté určení.",
+  "Anthonius = Antonín, Velký bastard Burgundský; Badrin = patrně Balduin, rovněž levoboček Filipa Dobrého (mimo přepis). Bern 3 má „Anthonig“ a „Badein“.",
+  "„des recht houptpaner kam gen Bernn“ = jehož vlastní hlavní korouhev přišla do Bernu (jako kořist). Bern 3 má na tomto místě „houptman“ – výrazný rozdíl, A 5 dává jasnější smysl. Hrabě z Nassau = Engelbert II. Nasavský (mimo přepis).",
+  "„Samarÿ“, „Jop von alubun“, „Thafana“, „fontenie“, „Montensÿ“ – Bern 3 má Samaris[?], Iop[?] von Alabin, Thasana[?], Fontaine, Montensi[?]. Určení nejisté, ponecháno.",
+  "„Blomont“ = Blâmont, „Croÿ“ = Croÿ, „napels“ = Neapol, „picardie“ = Pikardie. Hagenbach = patrně Peter von Hagenbach, popravený 1474 v Breisachu (mimo přepis)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

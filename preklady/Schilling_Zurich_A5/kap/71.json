@@ -1,0 +1,24 @@
+{
+ "cislo": 71,
+ "nadpis": "Aber ein brieff an hertzogen von Burgunn als herr Niclaus von Scharnachtal / vnd herr peterman von wabren zů Im fůrent",
+ "nadpis_preklad": "Další list vévodovi burgundskému, když k němu jeli pan Niclaus von Scharnachtal a pan Peterman von Wabern",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "134",
+ "strany": [
+  "134",
+  "135"
+ ],
+ "odstavce": [
+  {
+   "text": "Sich gar demüticlich beuelhent / durlüchtester hochmechtigester fürst vnd gnediger herr / Bewegt us etlichen reden yetzt an vnns gelangt / Die Statt Mülhusen die dann dem pfallentzgrafen bi Rine / anndern Vnd vnns mit schirm / us keiserlicher beuelhe vnd puntnüsse zů gewant ist / vnd annders berüren / Schicken wir zů üwern gnaden / Die Edlenn Strengen herrnn Niclausen von Scharnachtal Rittern herren zů oberhofen / vnd peterman von wabren herren zů Belp / vnnser alt Schulth[esse]n vnd Rete / den selben vnd anndern vnnseren eidgno[sse]n vnd Mitburgern / Inen in der sach zů geordnet / haben wir in beuelhe geben / etwas von der selben von Mülhusen vnd annder gescheften wegen mit üweren gnaden zů reden / Harumb wir mit gar demütigem ernste begeren / das ir vnnser Vorgemelten botten / vnd annder bi Inen gnedi[…]en verhören / Ir sage vesten glouben / als vnns selb[…] zů disen ziten setzen / vnd vnnser begirden zů gunstliche[m] ende fürdern / In solichen dingen die zů bestant Vnd vffenthalt / der verstentnüss zwüschen üwern gnaden / vnns vnd anndern vffgenomen / dienen / D[a]z wellen wir in allen zimlichen sachen mit bereitem willen verdienen / Datum secunda Januarÿ Anno lxxiiij^o",
+   "preklad": "„Velmi pokorně se poroučíme, nejjasnější, nejmocnější kníže a milostivý pane. Pohnuti některými řečmi, které se k nám nyní donesly a týkají se města Mulhouse, jež je s falckrabětem rýnským, s jinými i s námi spojeno ochranou, z císařského pověření i spolkem, a také jiných věcí, posíláme k vaší milosti urozené a statečné pány Niclause von Scharnachtal, rytíře, pána na Oberhofenu, a Petermana von Wabern, pána na Belpu, naše bývalé starosty a radní. Jim a ostatním našim Spřísežencům a spoluměšťanům, kteří k nim byli v této věci přiděleni, jsme dali pověření promluvit s vaší milostí o něčem ohledně týchž Mulhouseských a jiných záležitostí. Proto s velmi pokornou naléhavostí žádáme, abyste naše výše zmíněné posly a ostatní, kteří jsou s nimi, milostivě vyslechl, jejich řeči nyní pevně uvěřil jako nám samým a naši žádost přivedl k příznivému konci v takových věcech, které slouží k trvání a udržení dorozumění (smlouvy) uzavřeného mezi vaší milostí, námi a ostatními. To si chceme ve všech náležitých věcech s ochotnou vůlí odsloužit. Dáno druhého ledna léta [14]74.“"
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Datum secunda Januarii anno lxxiiij = 2. 1. 1474 (neděle; výpočet mimo přepis).",
+  "„Edlenn Strengen“ = urození a stateční. „alt Schulth[esse]n“ = bývalí starostové. Jméno posla text píše „wabren“ (Peterman von Wabern).",
+  "Nadpis v A 5 jmenuje oba bernské posly, kdežto Bern 3 (kap. 88) má posly z Bernu, Fribourgu a Solothurnu. V listu je mezera „gnedi[…]en“ – smysl „milostivě“ je zřejmý; „selb[…]“ nejisté čtení."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

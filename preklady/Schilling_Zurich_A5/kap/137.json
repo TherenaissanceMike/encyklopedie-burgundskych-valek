@@ -1,0 +1,22 @@
+{
+ "cislo": 137,
+ "nadpis": "Das aber etlich knecht von Bernn / Sollottern vnd Biell miteinandern in Burgunn luffen vnd ouch mit Inen einen roup brachtent",
+ "nadpis_preklad": "Že někteří knechti z Bernu, Solothurnu a Bielu opět společně vběhli do Burgundska a také s sebou přivedli kořist",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "258",
+ "strany": [
+  "258",
+  "259"
+ ],
+ "odstavce": [
+  {
+   "text": "Darnach zugent etlich knecht von Bernn Sollottern vnd Biell / der gar wenig was / gen Granson vnd namen ouch ein grossen roup / ob funff hundert gehirnt houpten vnd annders / das treibent si ouch us dem lande mit gewerter hand / vnd beschach Inen nit",
+   "preklad": "Potom táhli někteří knechti z Bernu, Solothurnu a Bielu, kterých bylo velmi málo, ke Grandsonu a také vzali velkou kořist, přes pět set kusů hovězího dobytka a další věci. I to vyhnali se zbraní v ruce ze země a nic se jim nestalo."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "Biell = Biel/Bienne. „luffen“ v rubrice = vyběhli, vpadli (výprava dobrovolníků bez korouhve)."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}

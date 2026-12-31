@@ -1,0 +1,26 @@
+{
+ "cislo": 158,
+ "nadpis": "Das die von Strassburg ir botten gen Bern schickten / vnd si baten vmb etwas lüten denen woltent si darumb Sold geben",
+ "nadpis_preklad": "Že Štrasburští poslali své posly do Bernu a prosili je o nějaké lidi; těm chtěli za to dát žold",
+ "rukopis": "Zürich, Zentralbibliothek, Ms A 5",
+ "rukopis_strana": "311",
+ "strany": [
+  "311",
+  "312",
+  "313"
+ ],
+ "odstavce": [
+  {
+   "text": "Dis gestůnd also an / bis zů angendem höwmonat des vorgenanten Jares / do wart aber ein zug in Burgunn angeslagen / von allen herren vnd Stetten So dann mit denen von Bernn vnd anndern eidgno[sse]n in der vereynung warent Vnd also schicktent die von Strassburg ir wisen botten gen Bernn / namlich herrnn petern Schotten iren ammeister / Vnd gabent Inen Semlichen zug vnd anslag / den si mit anndern in Burgunn tůn wolten / zů erkennen / Vnd rett der selbe ammeister vor einem Ratt vnd den zweyhunderten also / Wie dann si vnd ander fürsten vnd Stette der nüwen vereynunge / Sich des gantz vereinbert hetten / einen gemeinen herzug in Burgunn ze tůnde / vnd dasselb land vnderstan ze verwůsten vnd schedigen / Dann der hertzog von Burgunn mit gewalt vnd macht in lothringen lege / Vnd wann er dann das gewunnen vnd erobert hette / So wurde dann das zem nechsten über si gan / vnd also von einem an den andern / damit er das heilig rich vnd gemein tütsch nacion / gezwingen Vnd vnder sich bringen möcht Vnd batt also die von Bernn Innamen siner herren vnd obern / d[a]z si Inen einen cleinen zů schůp / namlich vier hundert man geben / So woltent si Inen die versolden Vnd das zů ewigen ziten niemer mer vergessen / Vmb das si den namen von Bernn vnd annder eidgnossen by Inen haben möchtent / So hofte er semlichs wurde Inen gein vnnser aller vienden / gar vil nutzes vnd frommen bringen vnd wol erschiessen / Dann die von Bernn vnd annder eidgnossen ir lop also harbracht hetten / Wo oder an welchen enden si im velde werent / Das alweg ir viend darabe gros vorcht vnd schrecken hetten / mit mer gůter vernunftiger worten So dann der selbe ammeister Innamen siner herren rett",
+   "preklad": "Tak to trvalo až do začátku července téhož roku. Tehdy všichni páni a města, kteří byli s Bernskými a jinými Spříseženci ve spolku, znovu rozvrhli tažení do Burgundska. A tak Štrasburští poslali do Bernu své moudré posly, jmenovitě pana Petera Schotta, svého cechmistra, a oznámili jim toto tažení a rozvrh, které chtěli s ostatními v Burgundsku podniknout. Tento cechmistr mluvil před Malou radou a Radou dvou set takto: oni a jiná knížata a města Dolního spolku se zcela sjednotili na tom, že vykonají společné válečné tažení do Burgundska a pokusí se tuto zemi zpustošit a poškodit. Vévoda burgundský totiž leží s velkou silou a mocí v Lotrinsku, a až je získá a dobude, půjde potom hned nato na ně, a tak od jednoho k druhému, aby mohl Svatou říši a celý německý národ přemoci a podrobit si. A tak jménem svých pánů a představených prosil Bernské, aby jim dali malou posilu, jmenovitě čtyři sta mužů. Těm chtějí platit žold a na věčné časy jim to nikdy nezapomenou, jen aby mezi sebou mohli mít jméno Bernských a jiných Spříseženců. Doufá, že jim to proti nepřátelům nás všech přinese velmi mnoho užitku a prospěchu a dobře poslouží. Neboť Bernští a jiní Spříseženci si svou slávu přinesli až do dnešního dne tak, že kdekoli a na kterýchkoli místech jsou v poli, tam z nich mají jejich nepřátelé vždy velký strach a hrůzu. [K tomu přidal] ještě více dobrých a rozumných slov, která tento cechmistr jménem svých pánů pronesl."
+  }
+ ],
+ "poznamky": [],
+ "poznamky_prekladu": [
+  "„angendem höwmonat“ = na počátku července (höwmonat = červenec) 1475.",
+  "„ammeister“ = cechmistr (glosář); Peter Schott byl štrasburský cechmistr (mimo přepis).",
+  "„rät und zweihundert“ = Malá rada a Rada dvou set (glosář). „nüwen vereynunge“ = Dolní spolek (doslova „nový spolek“; viz kap. 155–156).",
+  "„zů schůp“ = posila, přípomoc. „lop“ = chvála, pověst. „erschiessen“ = vyplatit se, prospět."
+ ],
+ "prelozil": "Claude (AI), 2026-12, z vlastního přepisu rukopisu Ms A 5 (strany/); termíny podle glosáře (Google tabulka, list Schilling staroněmčina); neprošlo lidskou korekturou"
+}
